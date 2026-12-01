@@ -13,7 +13,7 @@ export function installedMacApp({environment=process.env,home=os.homedir(),exist
 }
 
 /** Stage and verify on the destination volume before preserving the previous app. */
-export async function installMacApp(source,installed,{verify=app=>execFileSync('codesign',['--verify','--deep','--strict',app],{stdio:'pipe',timeout:600000}),copy=copyBuildAssets,forceCopy=false,receipt=path.join(os.homedir(),'Library/Application Support/OET Study/installation.json')}={}) {
+export async function installMacApp(source,installed,{verify=app=>execFileSync('codesign',['--verify','--deep','--strict',app],{stdio:'pipe',timeout:app.startsWith('/Volumes/')?1800000:600000}),copy=copyBuildAssets,forceCopy=false,receipt=path.join(os.homedir(),'Library/Application Support/OET Study/installation.json')}={}) {
   const parent=path.dirname(installed);
   if(installed.startsWith('/Volumes/'))await fs.access(path.join('/Volumes',installed.split('/')[2]));
   await fs.mkdir(parent,{recursive:true});
