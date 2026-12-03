@@ -7,6 +7,9 @@ it('keeps documents, unrelated sites and desktop assets local while routing only
  expect(isRepositoryStudyAsset(file)).toBe(true);
  expect(isRepositoryStudyAsset('audio/listening/../private.mp3')).toBe(false);
  expect(isRepositoryStudyAsset('benchmark/files/listening.pdf')).toBe(false);
+ // Full-test recordings are served from GitHub source to keep Pages under its size budget.
+ expect(isRepositoryStudyAsset('audio/real-listening/source-sample-test-1.mp3')).toBe(true);
+ expect(isRepositoryStudyAsset('audio/real-listening/../private.mp3')).toBe(false);
  expect(repositoryStudyUrl(asset)).toMatch(new RegExp(`^https://raw.githubusercontent.com/genododi/OET/(?:main|[a-f0-9]{40})/public/${file}$`));
  expect(repositoryStudyUrl(`https://unrelated.example/OET/${file}`)).toContain('unrelated.example');
  expect(repositoryStudyUrl('/OET/benchmark/files/listening.pdf')).toBe('/OET/benchmark/files/listening.pdf');

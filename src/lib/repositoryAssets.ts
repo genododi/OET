@@ -5,7 +5,7 @@ export function isRepositoryStudyAsset(path: string) {
   return /^usmle-library\/pages\/[a-f0-9]{64}\.webp$/.test(path)
     || /^jahshan-audio\/[A-Za-z0-9_-]+\.m4a$/.test(path)
     || /^supplied-materials\/files\/[a-f0-9]{64}\.(mp3|m4a)$/.test(path)
-    || /^audio\/listening\/[A-Za-z0-9_./-]+\.(mp3|m4a|wav|ogg)$/.test(path);
+    || /^audio\/(?:listening|real-listening)\/[A-Za-z0-9_./-]+\.(mp3|m4a|wav|ogg)$/.test(path);
 }
 
 declare const __OET_RELEASE_COMMIT__: string;
