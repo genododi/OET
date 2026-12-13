@@ -1,0 +1,2617 @@
+{
+ "version": 1,
+ "kind": "drafted-model-answers",
+ "answers": {
+  "diabetes-checkup": {
+   "id": "diabetes-checkup",
+   "title": "Tiredness and possible diabetes — 45-year-old office worker",
+   "source": "OET Sample Test · Candidate card 3 (Local Medical Clinic)",
+   "phrases": [
+    "What brings you in today?",
+    "Diabetes is only one possible explanation",
+    "It can be managed very well",
+    "The next step would be a simple blood test"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good morning, I'm Dr Ahmed. Please have a seat. What brings you in today?"
+    },
+    {
+     "role": "patient",
+     "text": "I've been feeling tired and unwell lately, and with all this news about diabetes I thought I'd better get checked."
+    },
+    {
+     "role": "doctor",
+     "text": "That's a sensible decision. Could you tell me a bit more about how you've been feeling? Have you noticed any other symptoms?"
+    },
+    {
+     "role": "patient",
+     "text": "Sometimes I feel dizzy and really thirsty, I get a bit breathless, and my skin is itchy."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you, that's very helpful. And how about your daily routine — do you get much chance to exercise?"
+    },
+    {
+     "role": "patient",
+     "text": "Not really. My office job is busy and stressful, and with three teenagers at home there's no time left. Do you think these symptoms mean I have diabetes?"
+    },
+    {
+     "role": "doctor",
+     "text": "I can understand why you're worried. Tiredness, thirst and itching can be signs of diabetes, but they can also have other causes, such as stress, lack of sleep or a minor infection. So diabetes is only one possibility, and even if it is diabetes, it can be managed very well."
+    },
+    {
+     "role": "patient",
+     "text": "If it is diabetes, how would it be treated?"
+    },
+    {
+     "role": "doctor",
+     "text": "Let me explain briefly. Diabetes means the sugar level in the blood is too high. In type 1 diabetes, the body doesn't produce insulin, the hormone that moves sugar into the cells. In type 2, which is far more common in adults, the body still makes insulin but either not enough or it doesn't work properly. Treatment usually starts with a healthy diet and regular exercise, sometimes tablets, and occasionally insulin. We'd also teach you how to check your blood sugar at home."
+    },
+    {
+     "role": "patient",
+     "text": "That's helpful, but I'm not sure what to do next."
+    },
+    {
+     "role": "doctor",
+     "text": "That's perfectly understandable. The first step is a simple fasting blood test to measure your sugar level. Once the results are back, I'd like to see you again to go through them together, and we can also look at your overall health and some realistic changes to your lifestyle. How does that sound?"
+    },
+    {
+     "role": "patient",
+     "text": "Fine, I'll do the blood test and make an appointment for the results."
+    },
+    {
+     "role": "doctor",
+     "text": "Excellent. The nurse will give you the form. Is there anything else you'd like to ask today?"
+    }
+   ]
+  },
+  "back-strain-86": {
+   "id": "back-strain-86",
+   "title": "Mild back strain — 86-year-old at chair exercise classes",
+   "source": "OET Sample Test · Candidate card 5 (Medical Clinic)",
+   "phrases": [
+    "Could you show me exactly where it is?",
+    "It's nothing to be alarmed about",
+    "I'd recommend a week off your classes",
+    "With your permission, I'd like to examine you"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good morning, Mrs Hill. What can I do for you today?"
+    },
+    {
+     "role": "patient",
+     "text": "When I got out of bed this morning I noticed some discomfort in my back. I'm worried I might have damaged it."
+    },
+    {
+     "role": "doctor",
+     "text": "I'm sorry to hear that. Could you show me exactly where it is? And would you call it pain, or more of a discomfort?"
+    },
+    {
+     "role": "patient",
+     "text": "It's my lower back. It's not really pain, more discomfort."
+    },
+    {
+     "role": "doctor",
+     "text": "I see. Have you had any falls or injuries recently?"
+    },
+    {
+     "role": "patient",
+     "text": "No. I went to my chair exercise class yesterday, but nothing happened there. I only noticed it this morning."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. From what you've described, I think this is most likely a mild back strain. That means some of the muscles or ligaments in your back have been slightly over-stretched, perhaps during the class, even if you didn't feel it at the time. It isn't a cause for concern, but I'd like to examine you to confirm it. I'd also recommend having one week off your exercise classes."
+    },
+    {
+     "role": "patient",
+     "text": "But I'm not in real pain. I don't think it's necessary to miss a whole week."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand you enjoy the classes. The reason I suggest a week's rest is to prevent further strain and give your back time to recover. If we exercise while something hurts, we can turn a small problem into a bigger one, so it's important not to ignore it. In the meantime, a warm heat pack on your lower back and paracetamol if needed should help."
+    },
+    {
+     "role": "patient",
+     "text": "Now I'm wondering whether the classes are right for me at all. Maybe I should just give them up."
+    },
+    {
+     "role": "doctor",
+     "text": "Oh, I wouldn't recommend that. The classes are very good for you — they improve your posture, keep your muscles strong, boost your energy and mood, and they're a nice chance to see other people. The key is simply not to overdo it and to stop if something doesn't feel right. Once you've rested this week, you can go back gently."
+    },
+    {
+     "role": "patient",
+     "text": "All right, I'll follow your advice. I'm happy for you to examine me."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. Let's start the examination, and tell me straight away if anything is uncomfortable."
+    }
+   ]
+  },
+  "gastro-child-discharge": {
+   "id": "gastro-child-discharge",
+   "title": "Viral gastroenteritis — discharging a 4-year-old (talking to the parent)",
+   "source": "OET Sample Test · Candidate card 4 (Emergency Department)",
+   "phrases": [
+    "He's well enough to go home today",
+    "It's an irritation of the stomach and bowel caused by a virus",
+    "Small, frequent sips are the key",
+    "Please bring him back straight away if..."
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello, I'm Dr Ahmed. I've just reviewed your son, and I'm pleased to say he's tolerated the fluids well and is ready to go home. Before he does, do you have any questions or worries?"
+    },
+    {
+     "role": "patient",
+     "text": "To be honest, I still don't really understand what viral gastroenteritis is."
+    },
+    {
+     "role": "doctor",
+     "text": "That's a good question. Gastroenteritis is an irritation, or inflammation, of the stomach and intestines. In your son's case it's caused by a virus, which is why he has had vomiting and tummy pain. It's very common in young children and usually settles on its own within a few days."
+    },
+    {
+     "role": "patient",
+     "text": "But how did he get it?"
+    },
+    {
+     "role": "doctor",
+     "text": "These viruses spread very easily. They're found in the vomit and stools of someone who is infected, so they pass on through hands — for example shaking hands or touching toys and door handles — or through contaminated food. That's why careful handwashing at home is so important, for everyone in the family."
+    },
+    {
+     "role": "patient",
+     "text": "He looks so weak, though. I really think he should stay in hospital."
+    },
+    {
+     "role": "doctor",
+     "text": "I completely understand why you feel that way, and it's natural to be worried. But he has responded well to the oral rehydration fluids, which is the main treatment, and that works just as well at home. Children usually recover more comfortably in their own surroundings, too. Can I ask what worries you most about taking him home?"
+    },
+    {
+     "role": "patient",
+     "text": "I just don't know what to do if he gets worse."
+    },
+    {
+     "role": "doctor",
+     "text": "That's very reasonable. The most important thing is to keep him hydrated: give small, frequent sips of clear fluids such as oral rehydration drinks, or unsweetened fruit juice diluted with water. Avoid fizzy drinks and sugary juices. Please bring him back straight away if he becomes extremely thirsty, very sleepy or floppy, unusually irritable, if his eyes look sunken or he looks pale, or if he's passing very little urine. Those are signs of dehydration."
+    },
+    {
+     "role": "patient",
+     "text": "That makes me feel much better about taking him home, now I know what to look for."
+    },
+    {
+     "role": "doctor",
+     "text": "I'm glad. I'll give you a leaflet with this information as well. Is there anything else I can help with?"
+    }
+   ]
+  },
+  "tinnitus-journalist": {
+   "id": "tinnitus-journalist",
+   "title": "Tinnitus and a faint — music journalist",
+   "source": "OET May 2015 · Candidate card 3 (Suburban Clinic)",
+   "phrases": [
+    "When did you first notice the ringing?",
+    "It may have been developing without you noticing",
+    "I'd like to refer you to an ENT specialist",
+    "Would you be willing to at least try ear plugs?"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good afternoon. I understand you've been having some trouble with your ears. Could you tell me about it?"
+    },
+    {
+     "role": "patient",
+     "text": "I've had a loud ringing in my ears, and it's got worse over the past month. And yesterday I felt faint. I'm really worried."
+    },
+    {
+     "role": "doctor",
+     "text": "I can see why that's worrying. When did you first notice the ringing, and is it in one ear or both?"
+    },
+    {
+     "role": "patient",
+     "text": "Both, about a few months ago. I thought it would go away, but it hasn't. Why has it come on so quickly?"
+    },
+    {
+     "role": "doctor",
+     "text": "The ringing you describe is called tinnitus. The most common cause is exposure to loud noise, which gradually damages the tiny hair cells in the inner ear. Often this damage builds up over months or years without you noticing, so it may only seem sudden. The inner ear also controls balance, which can sometimes explain feeling faint or unsteady."
+    },
+    {
+     "role": "patient",
+     "text": "Can it be treated?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'd like to refer you to an ear, nose and throat specialist, who can test your hearing and balance properly and look for any other cause. I do need to be honest, though: tinnitus can't always be cured. What we can do is stop it getting worse, and the most important thing is to protect your ears from loud noise, because continued exposure can lead to permanent hearing loss."
+    },
+    {
+     "role": "patient",
+     "text": "But I can't avoid loud music — I'm a music journalist. It's my job, and I love it."
+    },
+    {
+     "role": "doctor",
+     "text": "I appreciate that music is central to your work, and I'm not asking you to give it up. Modern musicians' ear plugs reduce the volume evenly, so the music still sounds natural, just quieter. Many professional musicians wear them for exactly this reason. Would you be willing to at least try them at your next concert?"
+    },
+    {
+     "role": "patient",
+     "text": "Well... all right. I suppose I could try them."
+    },
+    {
+     "role": "doctor",
+     "text": "That's great. I'll write the referral today. In the meantime, if you feel faint again or lose consciousness, please come straight back."
+    }
+   ]
+  },
+  "vegan-fainting": {
+   "id": "vegan-fainting",
+   "title": "Fainting on the train — possible arrhythmia and malnutrition",
+   "source": "OET August 2015 · Candidate card 6 (Private Medical Clinic)",
+   "phrases": [
+    "Could you talk me through what happened?",
+    "Have you noticed any palpitations?",
+    "I'd like to rule out a few things with a blood test",
+    "Good sources of protein include..."
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good morning. I understand you fainted on the train yesterday. Could you talk me through what happened?"
+    },
+    {
+     "role": "patient",
+     "text": "It was hot and crowded and I just passed out — only for a few seconds. I felt fine otherwise. My husband insisted I come."
+    },
+    {
+     "role": "doctor",
+     "text": "He did the right thing. Did you notice any warning signs before, like palpitations, or anything afterwards such as biting your tongue or losing control of your bladder?"
+    },
+    {
+     "role": "patient",
+     "text": "No, nothing like that."
+    },
+    {
+     "role": "doctor",
+     "text": "That's reassuring. Can you tell me a little about your lifestyle — your diet, work and exercise?"
+    },
+    {
+     "role": "patient",
+     "text": "I'm very healthy. I eat mainly a vegan diet — no meat or dairy. I work hard, but I walk for an hour every day."
+    },
+    {
+     "role": "doctor",
+     "text": "That's great to hear. Have you been feeling tired or irritable lately, or had any problems with your bowels?"
+    },
+    {
+     "role": "patient",
+     "text": "Actually, I do often feel tired and irritable, and I sometimes get diarrhoea."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. Putting this together, I'm concerned your faint may have been caused by an irregular heart rhythm, which we call an arrhythmia. One possible reason is that your diet may not be giving you all the nutrients you need, which can upset the balance of salts like potassium in the blood, and may cause low iron."
+    },
+    {
+     "role": "patient",
+     "text": "Malnutrition? That's impossible. I eat mainly fresh fruit and vegetables!"
+    },
+    {
+     "role": "doctor",
+     "text": "I understand it's surprising — you clearly look after yourself. Fruit and vegetables are very healthy, but they don't contain much protein, iron or vitamin B12, which usually come from meat and dairy. That's why I'd like to do some blood tests: to check for iron deficiency anaemia and to make sure your electrolytes are within normal limits."
+    },
+    {
+     "role": "patient",
+     "text": "Well... I suppose a blood test can't hurt."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. In the meantime, I'd encourage you to increase the protein in your diet — tofu, lentils, beans, nuts and seeds are all excellent vegan options. Then come back in two weeks so we can review the results together. Does that sound reasonable?"
+    },
+    {
+     "role": "patient",
+     "text": "Yes, I'll do that."
+    }
+   ]
+  },
+  "rowing-back-pain": {
+   "id": "rowing-back-pain",
+   "title": "Lower back pain from overtraining — 29-year-old rower",
+   "source": "OET October 2015 · Candidate card 5 (Clinic)",
+   "phrases": [
+    "Could you describe the pain for me?",
+    "Have there been any changes in your training?",
+    "It's most likely an overuse injury",
+    "A physiotherapist can design a balanced programme"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good morning. What can I do for you today?"
+    },
+    {
+     "role": "patient",
+     "text": "I've got a tender spot in my lower back, especially when I'm sitting."
+    },
+    {
+     "role": "doctor",
+     "text": "I'm sorry to hear that. Could you describe the pain for me?"
+    },
+    {
+     "role": "patient",
+     "text": "It's a dull pain, like a bruise, and it's worse when I sit down."
+    },
+    {
+     "role": "doctor",
+     "text": "I see. Have there been any recent changes in your routine — at work, in your leisure time or in sport?"
+    },
+    {
+     "role": "patient",
+     "text": "I've been training for a rowing competition for six weeks, three times a week. Lots of sit-ups, leg raises and the rowing machine."
+    },
+    {
+     "role": "doctor",
+     "text": "That's very useful. The most likely cause is an overuse injury. When we suddenly increase repetitive exercises like sit-ups and rowing, the joints and muscles of the lower back are put under extra strain, and they can become inflamed and tender."
+    },
+    {
+     "role": "patient",
+     "text": "So what do you recommend?"
+    },
+    {
+     "role": "doctor",
+     "text": "The most important thing is to reduce your training for a while to let the tissues heal. I'd also recommend seeing a physiotherapist, who can treat the area and design a well-balanced training programme so this doesn't happen again. If the symptoms continue for more than a month, please come back so we can investigate further."
+    },
+    {
+     "role": "patient",
+     "text": "That's not really possible. I can't cut back before the competition, and I'm too busy to see a physio."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand the competition is very important to you. But if you keep training at the same level, there's a real risk of a more serious injury that could stop you competing altogether. Reducing the load now is the best way to make sure you're on the boat on race day. A physiotherapist can also help you train smarter rather than harder — many athletes find it actually improves their performance."
+    },
+    {
+     "role": "patient",
+     "text": "I suppose you're right. I'll ease off and try to book a physio."
+    },
+    {
+     "role": "doctor",
+     "text": "I think that's a very wise decision."
+    }
+   ]
+  },
+  "cricket-bursitis": {
+   "id": "cricket-bursitis",
+   "title": "Shoulder bursitis — 41-year-old cricketer",
+   "source": "OET February 2015 · Candidate card 5 (Medical Clinic)",
+   "phrases": [
+    "When did you first notice the pain?",
+    "It's unlikely that you injured it during the game",
+    "Bursitis is inflammation of a small fluid-filled sac",
+    "Resting it now will speed up your recovery"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. I've examined your right shoulder. Before I explain what I found, can I ask when you first noticed the pain?"
+    },
+    {
+     "role": "patient",
+     "text": "The day after I played cricket. I think I injured it while playing."
+    },
+    {
+     "role": "doctor",
+     "text": "I see. Did you feel any pain during the game itself?"
+    },
+    {
+     "role": "patient",
+     "text": "No, it was the next day."
+    },
+    {
+     "role": "doctor",
+     "text": "That's useful to know. If you had injured it during the game — for example, pulled a muscle — you would usually feel pain straight away. So an injury is unlikely."
+    },
+    {
+     "role": "patient",
+     "text": "Then what could be wrong with my shoulder?"
+    },
+    {
+     "role": "doctor",
+     "text": "I believe you have bursitis. Around the shoulder there are small fluid-filled sacs, called bursae, that act as cushions between muscles, tendons and bones. When they're used repeatedly — for example by swinging a bat and throwing a ball — they can become inflamed and swollen, which causes pain."
+    },
+    {
+     "role": "patient",
+     "text": "That's a relief! I thought I'd pulled a muscle. So when can I play again?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'd recommend resting the shoulder and not playing until the swelling has gone down completely."
+    },
+    {
+     "role": "patient",
+     "text": "Rest it? I don't see how resting will help."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand it may seem like doing nothing, but rest is actually the treatment. The swelling comes from repeated pressure on the bursa; if you keep using the shoulder, the inflammation continues and can become long-term, which would keep you out of cricket for much longer. Resting now gives it the chance to settle quickly. An ice pack and anti-inflammatory tablets can help too."
+    },
+    {
+     "role": "patient",
+     "text": "Hmm. All right, if it gets me back sooner."
+    },
+    {
+     "role": "doctor",
+     "text": "Exactly. In the longer term, a physiotherapist can strengthen the muscles around your shoulder and teach you joint protection techniques, such as warming up properly, to stop it coming back. Shall I arrange that for you?"
+    },
+    {
+     "role": "patient",
+     "text": "Yes, please."
+    }
+   ]
+  },
+  "obesity-health-check": {
+   "id": "obesity-health-check",
+   "title": "Obesity and cardiovascular risk — 50-year-old at a routine health check",
+   "source": "OET Speaking · Medicine (Suburban Medical Practice)",
+   "phrases": [
+    "Can you tell me about a typical day's eating?",
+    "Even small changes can make a big difference",
+    "I'm concerned about your risk of heart disease",
+    "A dietitian could tailor a plan to you"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good morning. It's good to see you for your health check. I notice your weight has gone up quite a lot since your last visit. Could we talk about your diet and lifestyle?"
+    },
+    {
+     "role": "patient",
+     "text": "Sure. I work from home at a computer, long hours. It's boring, so I snack a lot — cakes, biscuits — and I eat takeaway often."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you for being honest. How have you been feeling in yourself — your mood and stress levels?"
+    },
+    {
+     "role": "patient",
+     "text": "Fine, no problems there. Honestly, my weight is just beyond my control."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand it can feel that way, especially with a busy job. Your BMI today is 35, which is in the obese range, and I'm genuinely concerned about it. I'd like to help you lose some weight, and even small changes can make a big difference."
+    },
+    {
+     "role": "patient",
+     "text": "Like what? I don't have time to exercise, and I've got arthritis in my knee."
+    },
+    {
+     "role": "doctor",
+     "text": "That's a fair point, but there are options that are kind to your knees, like swimming, cycling or walking in short bursts — even ten minutes between work tasks counts. On the diet side, keeping healthy snacks like fruit at your desk and cooking simple meals instead of takeaways would help a lot."
+    },
+    {
+     "role": "patient",
+     "text": "I don't think I need to change."
+    },
+    {
+     "role": "doctor",
+     "text": "I do need to be frank with you, because I care about your health. Carrying extra weight significantly increases the risk of heart disease, high blood pressure and type 2 diabetes. I'm aware your father died suddenly of a heart attack in his fifties, which also increases your own risk."
+    },
+    {
+     "role": "patient",
+     "text": "What happened to my father won't happen to me."
+    },
+    {
+     "role": "doctor",
+     "text": "I really hope not, and the good news is that many of these risks can be reduced. That's exactly why I'd like to act now. I'd like to refer you to a specialist weight clinic — or, if you'd prefer, a dietitian, who can design a plan that suits your routine."
+    },
+    {
+     "role": "patient",
+     "text": "I don't want a specialist... but I suppose I could see a dietitian."
+    },
+    {
+     "role": "doctor",
+     "text": "That's a great start. I'll arrange the referral today."
+    }
+   ]
+  },
+  "asthma-annual-review": {
+   "id": "asthma-annual-review",
+   "title": "Annual asthma review — stopped the preventer inhaler",
+   "source": "OET Sample Test (2022) · Candidate card 1 (Doctor's Clinic)",
+   "phrases": [
+    "How has your asthma been since we last met?",
+    "Using the reliever often is a sign your asthma isn't controlled",
+    "The preventer works over weeks, not minutes",
+    "Let's review things in four weeks"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello, nice to see you again. This is your annual asthma review. How has your asthma been over the past year?"
+    },
+    {
+     "role": "patient",
+     "text": "Not great. I've been waking up coughing and wheezing, I've stopped playing sport because it makes me wheeze, and I sometimes feel short of breath during the day."
+    },
+    {
+     "role": "doctor",
+     "text": "I'm sorry to hear that. Last year we found dust mites were a major trigger. Have you been able to reduce your exposure at home?"
+    },
+    {
+     "role": "patient",
+     "text": "I think so. I've got allergy covers on my mattress, I removed the carpets and I wipe down surfaces regularly."
+    },
+    {
+     "role": "doctor",
+     "text": "That's excellent, well done. And how are you using your inhalers at the moment?"
+    },
+    {
+     "role": "patient",
+     "text": "I finished my preventer a few months ago and haven't bought a new one. I use the reliever when I have symptoms. It helps a bit."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you for telling me. How often are you using the reliever?"
+    },
+    {
+     "role": "patient",
+     "text": "Most days. The preventer didn't seem to help much, so I don't think I need it."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand why you felt that. But needing your reliever that often tells us your asthma isn't well controlled. Overusing salbutamol can actually make your airways more sensitive over time, and it increases the risk of a serious asthma attack and of being admitted to hospital."
+    },
+    {
+     "role": "patient",
+     "text": "I didn't realise there were risks to using the reliever."
+    },
+    {
+     "role": "doctor",
+     "text": "Many people don't. The preventer works differently: it's a low-dose steroid that reduces the swelling and inflammation inside your airways, makes them less sensitive to triggers like dust mites, and reduces mucus. It doesn't give instant relief, which is why it can feel as if it isn't working, but used every day it prevents symptoms like the night-time coughing you've been having."
+    },
+    {
+     "role": "patient",
+     "text": "All right, I'll follow your advice and buy a new preventer."
+    },
+    {
+     "role": "doctor",
+     "text": "Excellent. I'd like to see you again in four weeks to see how it's working and review your medication."
+    },
+    {
+     "role": "patient",
+     "text": "I'll come back in four weeks."
+    }
+   ]
+  },
+  "bipolar-stopping-medication": {
+   "id": "bipolar-stopping-medication",
+   "title": "Wanting to stop medication after a new diagnosis of bipolar disorder",
+   "source": "OET May 2015 · Candidate card 1 (Suburban Medical Clinic)",
+   "phrases": [
+    "How have you been getting on with the medication?",
+    "Feeling well is a sign that it's working",
+    "Stopping suddenly can bring the symptoms back",
+    "Your health information is confidential"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good to see you again. How have you been getting on with the medication since our last appointment?"
+    },
+    {
+     "role": "patient",
+     "text": "I feel great — so much better since I started the Zoloft."
+    },
+    {
+     "role": "doctor",
+     "text": "I'm really pleased to hear that. Have you had any side effects at all — trouble sleeping, for example — or any thoughts of harming yourself?"
+    },
+    {
+     "role": "patient",
+     "text": "No, none at all. It's worked really well. In fact, I feel completely normal again, so I don't think I need to keep taking it."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand why you'd think that. But feeling well is actually a sign that the medication is working. Bipolar disorder is a long-term condition, and if the treatment is stopped, especially suddenly, the symptoms are very likely to come back."
+    },
+    {
+     "role": "patient",
+     "text": "I'd still rather stop."
+    },
+    {
+     "role": "doctor",
+     "text": "Could I ask what's making you want to stop?"
+    },
+    {
+     "role": "patient",
+     "text": "I don't want people to find out I have a psychiatric disorder. They'd think differently of me."
+    },
+    {
+     "role": "doctor",
+     "text": "That's a very understandable worry, and thank you for sharing it. Please be reassured that your medical information is completely confidential; nobody — including your employer — can see it without your permission. Taking your medication is private, just like any other tablet. And bipolar disorder is far more common than many people realise; staying well is what allows you to carry on with your life as normal."
+    },
+    {
+     "role": "patient",
+     "text": "I hadn't thought of it like that."
+    },
+    {
+     "role": "doctor",
+     "text": "I'd strongly encourage you to continue the treatment exactly as prescribed for now. If you ever want to change or reduce it, we can discuss it together with your psychiatrist and do it safely. Would you be willing to continue for now?"
+    },
+    {
+     "role": "patient",
+     "text": "All right, I'll keep taking it."
+    },
+    {
+     "role": "doctor",
+     "text": "That's great. Let's book a review in a few weeks, and please contact me sooner if anything changes."
+    }
+   ]
+  },
+  "diverticulitis-followup": {
+   "id": "diverticulitis-followup",
+   "title": "After an acute episode of diverticulitis — anxious elderly patient",
+   "source": "OET February 2015 · Candidate card 4 (Suburban Clinic)",
+   "phrases": [
+    "I've received the report from the hospital",
+    "There was no perforation or abscess",
+    "Fibre and fluids help prevent constipation",
+    "Please come back straight away if..."
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good morning. I've received your report from the hospital. How are you feeling now?"
+    },
+    {
+     "role": "patient",
+     "text": "Better, but I'm really frightened. Nobody explained anything. I've heard people can die from a burst bowel."
+    },
+    {
+     "role": "doctor",
+     "text": "I'm sorry nobody explained things to you; that must have been very worrying. Let me reassure you straight away: the hospital report shows no perforation, no abscess, no infection of the abdominal lining and no fistula. Those are the serious complications, and you didn't have any of them."
+    },
+    {
+     "role": "patient",
+     "text": "So what did they find? And will it happen again?"
+    },
+    {
+     "role": "doctor",
+     "text": "You had diverticulitis. Diverticula are small pouches that can form in the wall of the bowel, often after many years of constipation. Sometimes one becomes inflamed or infected, which causes pain on the lower left side and sometimes bleeding. I do have to be honest that it can happen again, but there's a lot you can do to reduce that risk."
+    },
+    {
+     "role": "patient",
+     "text": "What can I do?"
+    },
+    {
+     "role": "doctor",
+     "text": "The most important thing is to avoid constipation. Gradually increase the fibre in your diet — vegetables, fruit, wholegrain bread and cereals — and drink plenty of water. However, I'd ask you not to rely too heavily on laxatives, because overusing them can cause other problems."
+    },
+    {
+     "role": "patient",
+     "text": "Why did the hospital give me antibiotics?"
+    },
+    {
+     "role": "doctor",
+     "text": "Because the inflamed pouch was infected with bacteria. The antibiotics treated that infection and helped it settle."
+    },
+    {
+     "role": "patient",
+     "text": "I'm still scared it will come back."
+    },
+    {
+     "role": "doctor",
+     "text": "That's completely understandable after such a frightening experience. If you have rectal bleeding or bad abdominal pain again, please come back straight away. And if your bowel habits change or the bleeding returns, the next step might be a colonoscopy, a camera test to look inside the bowel. Would you like me to write these points down for you?"
+    },
+    {
+     "role": "patient",
+     "text": "Yes, please. That would help."
+    }
+   ]
+  },
+  "rheumatoid-arthritis-flare": {
+   "id": "rheumatoid-arthritis-flare",
+   "title": "Rheumatoid arthritis flare — 49-year-old accountant who smokes",
+   "source": "OET October 2014 · Candidate card 1 (Suburban Clinic)",
+   "phrases": [
+    "RA is a long-term condition",
+    "It tends to come and go in flares",
+    "Early treatment improves the outlook",
+    "Stopping smoking is one of the most helpful things you can do"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. I understand you've had a flare of your arthritis this week. How can I help today?"
+    },
+    {
+     "role": "patient",
+     "text": "I'm confused. Why won't it just go away? Is there a cure for RA?"
+    },
+    {
+     "role": "doctor",
+     "text": "That's a very fair question. Rheumatoid arthritis is a chronic, or long-term, condition. At the moment there isn't a cure, but it tends to go through periods of being quiet and periods of flaring up. This flare will probably settle on its own, but it settles more quickly with the right medication."
+    },
+    {
+     "role": "patient",
+     "text": "Then I want aggressive treatment to make it go away."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand you want to get on top of it. Medication is important, and there are also several things that can really help you cope day to day: getting enough rest and sleep, a balanced diet, sensible exercise such as long walks, and things like massage or warm treatments on painful joints."
+    },
+    {
+     "role": "patient",
+     "text": "I'm not interested in that. I just want strong medicine."
+    },
+    {
+     "role": "doctor",
+     "text": "That's okay, and I hear you. The good news is that you've been diagnosed early, and early diagnosis and treatment make a big difference to the long-term outcome. There's one more thing I do need to mention: smoking. It's linked to more severe RA and it makes some treatments work less well, so I'd strongly advise stopping completely."
+    },
+    {
+     "role": "patient",
+     "text": "I've tried before and failed. My job is stressful, and smoking helps me relax."
+    },
+    {
+     "role": "doctor",
+     "text": "I appreciate how hard it is, and many people need several attempts before they succeed. There's support available, such as nicotine replacement and quit programmes, which doubles your chances. We can talk about that whenever you're ready."
+    },
+    {
+     "role": "patient",
+     "text": "Hmm."
+    },
+    {
+     "role": "doctor",
+     "text": "Finally, I'd like to refer you to a rheumatologist, a specialist in this condition, who can discuss stronger treatment options, including possible cortisone treatment for flares. Would you be happy for me to do that?"
+    },
+    {
+     "role": "patient",
+     "text": "All right, I'll see the specialist."
+    }
+   ]
+  },
+  "tetanus-garden-wound": {
+   "id": "tetanus-garden-wound",
+   "title": "Tetanus booster after a garden nail wound — 63-year-old",
+   "source": "OET February 2015 · Candidate card 1 (Community Health Centre)",
+   "phrases": [
+    "You're not bothering me at all",
+    "Have you noticed any stiffness in your jaw or neck?",
+    "Protection fades with time",
+    "Strong, closed shoes with thick soles"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good morning. What brings you in today?"
+    },
+    {
+     "role": "patient",
+     "text": "I'm sorry to bother you, doctor. Six days ago a rusty nail went through my sandal into my foot while I was gardening. Then I read an article about people over 50 getting tetanus."
+    },
+    {
+     "role": "doctor",
+     "text": "You're not bothering me at all; I'm glad you came. Let me ask a few questions. Have you had any stiffness or spasms in your muscles, particularly your neck or jaw?"
+    },
+    {
+     "role": "patient",
+     "text": "No, just a little tenderness around the wound. Is tetanus serious?"
+    },
+    {
+     "role": "doctor",
+     "text": "Tetanus is a serious disease, which is why it's worth taking precautions. The bacteria live in soil and can enter through a wound. They produce a toxin that affects the nerves, causing painful muscle stiffness and spasms, often starting in the jaw — that's why it's called lockjaw. Symptoms usually appear between 4 and 21 days after the injury."
+    },
+    {
+     "role": "patient",
+     "text": "But I had a tetanus vaccine as a child. Wasn't that permanent? Was the article exaggerating?"
+    },
+    {
+     "role": "doctor",
+     "text": "The article was right to raise awareness. Childhood vaccination doesn't last for life; we recommend a booster every ten years, and our immune system may not respond as strongly as we get older. When was your last tetanus injection?"
+    },
+    {
+     "role": "patient",
+     "text": "I honestly can't remember. Probably not since I was a child."
+    },
+    {
+     "role": "doctor",
+     "text": "Then I'd recommend a booster today. It's a simple injection."
+    },
+    {
+     "role": "patient",
+     "text": "Is it safe for me to carry on gardening at my age?"
+    },
+    {
+     "role": "doctor",
+     "text": "Absolutely — gardening is excellent exercise and very good for you, so please keep enjoying it. I'd just suggest wearing strong, closed shoes or boots with thick soles that cover your whole foot, rather than sandals, and gardening gloves for your hands."
+    },
+    {
+     "role": "patient",
+     "text": "That makes sense. I'll do that."
+    },
+    {
+     "role": "doctor",
+     "text": "Wonderful. The nurse will give you the injection now."
+    }
+   ]
+  },
+  "renal-colic-hospital": {
+   "id": "renal-colic-hospital",
+   "title": "Suspected kidney stone — elderly patient afraid of hospital",
+   "source": "OET July 2015 · Candidate card 4 (24-hour Clinic)",
+   "phrases": [
+    "I'm afraid you need to go to hospital today",
+    "There's blood in your urine",
+    "Open surgery is very unlikely",
+    "I'll make sure the team knows about your allergy"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "I've looked at your urine sample, and I'm afraid I need to send you to hospital straight away."
+    },
+    {
+     "role": "patient",
+     "text": "Hospital? No, please. I just want something for the pain. Can't you treat me here?"
+    },
+    {
+     "role": "doctor",
+     "text": "I can see you're in a lot of pain, and I'll make sure you get pain relief. But there's blood in your urine, and together with this severe pain in your side, I think you have a kidney stone. It may have moved into the tube that drains the kidney, called the ureter, and that can block the flow of urine and damage the kidney if it isn't treated. That's why it needs hospital care."
+    },
+    {
+     "role": "patient",
+     "text": "Why are you so insistent? What happens if I don't go?"
+    },
+    {
+     "role": "doctor",
+     "text": "If the stone is blocking the kidney, there's a risk of serious infection and kidney damage. The pain is also likely to get worse. I wouldn't be doing my job if I let you go home."
+    },
+    {
+     "role": "patient",
+     "text": "I'm terrified of hospitals. People always get worse or die there. What will they actually do?"
+    },
+    {
+     "role": "doctor",
+     "text": "That's a very understandable fear, so let me explain exactly what to expect. First, they'll give you strong pain relief. Then they'll take an X-ray or scan to find where the stone is. Many small stones pass by themselves with fluids and medication. If it's larger, they can break it up using a laser through a thin tube, with no cut needed."
+    },
+    {
+     "role": "patient",
+     "text": "Will I need surgery? How long will I be in there?"
+    },
+    {
+     "role": "doctor",
+     "text": "Open surgery is very unlikely these days. Most people stay only a day or two, depending on the treatment."
+    },
+    {
+     "role": "patient",
+     "text": "I'm allergic to penicillin, and maybe other medicines too."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you for telling me — that's very important. I'll write it clearly in my letter to the hospital, and they'll check with you before giving you anything. You won't be given penicillin."
+    },
+    {
+     "role": "patient",
+     "text": "Well... if I really have to."
+    },
+    {
+     "role": "doctor",
+     "text": "I truly think it's the safest thing for you. May I call an ambulance for you now?"
+    },
+    {
+     "role": "patient",
+     "text": "All right. Call the ambulance."
+    }
+   ]
+  },
+  "syncope-real-estate": {
+   "id": "syncope-real-estate",
+   "title": "Two blackouts — persuading a busy patient to see a neurologist and stop driving",
+   "source": "OET February 2015 · Candidate card 3 (Suburban Medical Clinic)",
+   "phrases": [
+    "We need to find out what's causing these episodes",
+    "This is a precaution",
+    "I know the timing is difficult",
+    "Please don't drive until we know more"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. Can you tell me about these episodes?"
+    },
+    {
+     "role": "patient",
+     "text": "Two days ago I fainted and blacked out for a couple of minutes. The same thing happened three months ago. What do you think is wrong with me?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'm glad you came in. At this stage I can't say for certain, because nobody saw what happened. It could have been a simple faint, but it could also have been a seizure or a heart rhythm problem. So we need some tests. I'd like to do an ECG, a heart tracing, here today, plus some blood tests and a CT scan of your head."
+    },
+    {
+     "role": "patient",
+     "text": "Right."
+    },
+    {
+     "role": "doctor",
+     "text": "I'd also like you to see a neurologist, a specialist in the brain and nerves. This is a precaution, to make sure we don't miss anything."
+    },
+    {
+     "role": "patient",
+     "text": "What tests would the specialist do?"
+    },
+    {
+     "role": "doctor",
+     "text": "The main one is an EEG, which records the electrical activity of your brain through small sensors placed on your scalp. It's painless and takes about an hour. They might also arrange an MRI scan."
+    },
+    {
+     "role": "patient",
+     "text": "I can't see a specialist for at least two weeks. I've got very important business deals coming up."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand that work is extremely busy right now. However, two blackouts in three months is something we need to take seriously. I'd really encourage you to make time for this appointment soon; it's usually only an hour or two."
+    },
+    {
+     "role": "patient",
+     "text": "I'll see what I can do."
+    },
+    {
+     "role": "doctor",
+     "text": "There's one more important thing. Until we know the cause, I must ask you not to drive."
+    },
+    {
+     "role": "patient",
+     "text": "Not drive? I'm a real estate agent; I drive all day."
+    },
+    {
+     "role": "doctor",
+     "text": "I appreciate how difficult that is. But if you blacked out at the wheel, you could seriously hurt yourself or others. Also, your car insurance is unlikely to cover you in an accident until this is sorted out. Could you use taxis or ask a colleague to drive for a short time?"
+    },
+    {
+     "role": "patient",
+     "text": "All right. I won't drive until it's clear."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. I'll arrange the ECG now and the referral today."
+    }
+   ]
+  },
+  "student-medical-certificate": {
+   "id": "student-medical-certificate",
+   "title": "Normal blood tests — stressed student asking for a sick certificate",
+   "source": "OET June 2014 · Candidate card 6 (Suburban General Practice)",
+   "phrases": [
+    "Your results are all normal",
+    "Stress and poor sleep are the most likely cause",
+    "I'm unable to write a certificate for a future date",
+    "How are you feeling about the exams?"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello again. I have your blood test results, and I'm pleased to say they're all completely normal."
+    },
+    {
+     "role": "patient",
+     "text": "Then why do I feel so tired?"
+    },
+    {
+     "role": "doctor",
+     "text": "Your examination last week was also normal, so there's no major medical cause. From what you've described, the most likely explanation is the stress of your exams combined with poor sleep. Stress makes it harder to fall asleep, and poor sleep makes you feel exhausted the next day."
+    },
+    {
+     "role": "patient",
+     "text": "So what can I do?"
+    },
+    {
+     "role": "doctor",
+     "text": "Regular gentle exercise, like a 30-minute walk, is one of the best ways to reduce stress and sleep better. I'd also suggest cutting down on coffee and sugary foods, especially later in the day, and setting aside some time to relax each evening."
+    },
+    {
+     "role": "patient",
+     "text": "Can you give me a medical certificate for my exam in two weeks? I'm too sick to sit it."
+    },
+    {
+     "role": "doctor",
+     "text": "I'm sorry, but I'm unable to write a medical certificate for a future date. A certificate can only describe your health at the time I examine you."
+    },
+    {
+     "role": "patient",
+     "text": "But I'll fail! Exams have a terrible effect on me. I just can't cope."
+    },
+    {
+     "role": "doctor",
+     "text": "I can hear how anxious you are, and I don't want to dismiss that. Can you tell me what worries you most about the exams?"
+    },
+    {
+     "role": "patient",
+     "text": "I just freeze. I'm sure I'll fail."
+    },
+    {
+     "role": "doctor",
+     "text": "That's a very common feeling, and it's completely understandable. Many students feel this way. The good news is that the steps we've talked about can make a real difference, and your university's counselling service can also help with exam anxiety. How about you try these recommendations, and come back to see me next week so we can see how you're getting on?"
+    },
+    {
+     "role": "patient",
+     "text": "All right. I'll try, and come back the week before the exams."
+    },
+    {
+     "role": "doctor",
+     "text": "That sounds like a good plan."
+    }
+   ]
+  },
+  "waterhole-diarrhoea": {
+   "id": "waterhole-diarrhoea",
+   "title": "Persistent diarrhoea after swimming in a water hole",
+   "source": "OET March 2015 · Candidate card 6 (Suburban Clinic)",
+   "phrases": [
+    "Did you swallow any water while swimming?",
+    "Contaminated water can carry germs from animal or human waste",
+    "A stool sample will tell us the cause",
+    "It's important not to stop the diarrhoea until we know it isn't an infection"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good morning. I understand you've had stomach cramps, nausea and diarrhoea for two weeks. When did it start?"
+    },
+    {
+     "role": "patient",
+     "text": "After a hiking trip with friends. At first I thought it was the flu."
+    },
+    {
+     "role": "doctor",
+     "text": "Did you swim anywhere on the trip? And did you swallow any water?"
+    },
+    {
+     "role": "patient",
+     "text": "Yes, in a water hole. I did swallow some."
+    },
+    {
+     "role": "doctor",
+     "text": "That may well be the cause. Natural water like that can be contaminated."
+    },
+    {
+     "role": "patient",
+     "text": "What does contaminated mean exactly — contaminated with what?"
+    },
+    {
+     "role": "doctor",
+     "text": "It means the water contains micro-organisms — bacteria, viruses or parasites — usually from animal or human waste. When you swallow them, they can infect your gut."
+    },
+    {
+     "role": "patient",
+     "text": "How can you know for sure what's causing it?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'd like you to give a stool sample. The laboratory will look at it under the microscope and grow any bacteria, and check for parasites, their eggs and cysts, and for viruses such as norovirus. That will tell us exactly what's responsible."
+    },
+    {
+     "role": "patient",
+     "text": "I'm really worried. Can't I get treatment straight away?"
+    },
+    {
+     "role": "doctor",
+     "text": "I understand you want to feel better quickly. For now I can give you something for the nausea, and the most important thing is to keep well hydrated with plenty of fluids or oral rehydration drinks, because you're losing a lot through the diarrhoea. That's probably why you feel dizzy."
+    },
+    {
+     "role": "patient",
+     "text": "Couldn't you just give me something to stop the diarrhoea?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'd advise against anti-diarrhoeal tablets at the moment. If the cause is an infection, the diarrhoea is the body's way of clearing it, and stopping it can keep the germs in your gut longer and make things worse. Once the tests show it isn't infective, they'll be fine to use, and if it is an infection, we'll give you the right specific treatment."
+    },
+    {
+     "role": "patient",
+     "text": "Okay. I'll wait for the results before taking those tablets."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. The results should be back in a few days."
+    }
+   ]
+  },
+  "aspirin-stomach-pain": {
+   "id": "aspirin-stomach-pain",
+   "title": "Stomach pain on daily aspirin — worried 62-year-old",
+   "source": "OET Speaking · Medicine (Suburban Clinic)",
+   "phrases": [
+    "Aspirin can irritate the stomach lining",
+    "I'd suggest a trial period without it",
+    "Blood pressure depends on many factors",
+    "A gastroscopy can exclude cancer if the symptoms persist"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. How have you been since your last check-up?"
+    },
+    {
+     "role": "patient",
+     "text": "My blood pressure has never been better since I started aspirin three months ago. But I've been feeling tired and irritable, and for a month I've had stomach pains."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. Aspirin is very effective for some people, but it can irritate and inflame the stomach lining, and sometimes cause an ulcer. I think that may be causing your pain. I'd like you to try stopping the aspirin for a while to see if the pain improves. I may also prescribe an antacid and a medication called a proton-pump inhibitor, which reduces stomach acid and protects the lining."
+    },
+    {
+     "role": "patient",
+     "text": "But how will I keep my blood pressure down without it?"
+    },
+    {
+     "role": "doctor",
+     "text": "That's an important question. Actually, aspirin doesn't lower blood pressure; it thins the blood. Blood pressure depends on several things, such as regular exercise and a low-salt diet, which you can continue. Since you don't have heart disease, diabetes or kidney disease, aspirin isn't a medication you need."
+    },
+    {
+     "role": "patient",
+     "text": "I'm not convinced. Lots of my friends take it with no problems. I think I might have stomach cancer. I want further tests."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand how worrying stomach pain can be. Based on your symptoms and their timing, it's very unlikely to be cancer; the aspirin is a much more likely cause. Let's stop it and see how you feel over the next few weeks. If the symptoms continue, I'll arrange a gastroscopy, where a thin camera looks into your stomach. That would rule out cancer completely."
+    },
+    {
+     "role": "patient",
+     "text": "All right. As long as I can have the test if it doesn't get better."
+    },
+    {
+     "role": "doctor",
+     "text": "Absolutely. Let's book a review in four weeks."
+    }
+   ]
+  },
+  "meniscus-tear": {
+   "id": "meniscus-tear",
+   "title": "Meniscus tear — 18-year-old basketball player",
+   "source": "OET August 2014 · Candidate card 2 (General Practice)",
+   "phrases": [
+    "How did the injury happen?",
+    "The cartilage cushion in your knee has torn",
+    "RICER: rest, ice, compression, elevation and referral",
+    "Returning too early could cause permanent damage"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hi, I've examined your knee. Before I explain, can you tell me exactly how it happened?"
+    },
+    {
+     "role": "patient",
+     "text": "I was at practice and felt a sudden, severe pain at the front of my knee. It's been sore for a few days when I run."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. I believe you've torn your meniscus. The meniscus is a C-shaped cushion of cartilage inside the knee that acts as a shock absorber between the thigh bone and the shin bone. Twisting movements in sport often tear it."
+    },
+    {
+     "role": "patient",
+     "text": "What do I do now?"
+    },
+    {
+     "role": "doctor",
+     "text": "For the first few days we follow something called RICER: Rest the knee, put Ice on it for 20 minutes every two to three hours, use a Compression bandage, keep it Elevated on a pillow, and Referral to a physiotherapist."
+    },
+    {
+     "role": "patient",
+     "text": "Can't I just take painkillers and keep playing?"
+    },
+    {
+     "role": "doctor",
+     "text": "Painkillers will help with the pain, but on their own they don't heal the tear. In fact, by masking the pain, they can let you do more damage."
+    },
+    {
+     "role": "patient",
+     "text": "Why do I need a physio?"
+    },
+    {
+     "role": "doctor",
+     "text": "A physiotherapist will design an exercise plan to strengthen the muscles around your knee and protect the cartilage, give you a recovery strategy and specific treatments, and tell you when it's safe to return."
+    },
+    {
+     "role": "patient",
+     "text": "When can I play again?"
+    },
+    {
+     "role": "doctor",
+     "text": "Not until the pain has completely gone. If you play too early, the tear could get bigger, your knee could lock or give way, and you could end up needing surgery or have long-term problems like early arthritis. Getting it right now is the best way to protect your playing career."
+    },
+    {
+     "role": "patient",
+     "text": "Okay, I'll rest it."
+    },
+    {
+     "role": "doctor",
+     "text": "Great. I'll write a letter for your coach as well."
+    }
+   ]
+  },
+  "sleeping-pills-benzodiazepine": {
+   "id": "sleeping-pills-benzodiazepine",
+   "title": "Requesting more sleeping pills — benzodiazepine dependence risk",
+   "source": "OET August 2014 · Candidate card 1 (Suburban Clinic)",
+   "phrases": [
+    "How often have you been taking them?",
+    "They don't solve the underlying sleep problem",
+    "I'm not able to prescribe any more",
+    "Please don't stop them suddenly"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. What can I do for you today?"
+    },
+    {
+     "role": "patient",
+     "text": "I've run out of the sleeping pills you prescribed, so I need another prescription."
+    },
+    {
+     "role": "doctor",
+     "text": "Okay, let's talk about that. How often have you been taking them?"
+    },
+    {
+     "role": "patient",
+     "text": "Every night. I travel a lot for work and my job is stressful."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you for being honest. Long-term nightly use of any sleeping pill isn't recommended. They help you fall asleep, but they don't fix the underlying cause of poor sleep. Your body also gets used to them, so you need more for the same effect, and there's a real risk of becoming dependent on them."
+    },
+    {
+     "role": "patient",
+     "text": "But they work for me."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand they've helped, and I want you to sleep well. But for these reasons I'm not able to give you another prescription at the moment. Instead, I'd like to help you find other ways to improve your sleep and anxiety."
+    },
+    {
+     "role": "patient",
+     "text": "Like what?"
+    },
+    {
+     "role": "doctor",
+     "text": "Regular exercise is one of the best natural sleep aids. It also helps to control your workload — learning to say no to extra tasks when you can. Reducing alcohol and caffeine, especially in the evening, makes a big difference too. And for anxiety, some people find relaxation techniques or talking to a psychologist very helpful."
+    },
+    {
+     "role": "patient",
+     "text": "So should I just stop the pills now?"
+    },
+    {
+     "role": "doctor",
+     "text": "Not suddenly, no. Stopping them abruptly after nightly use can cause withdrawal symptoms, such as anxiety, shakiness and even worse sleep. I'd like us to reduce the dose gradually together over a few weeks, while you start using these other strategies."
+    },
+    {
+     "role": "patient",
+     "text": "Okay, that sounds sensible."
+    },
+    {
+     "role": "doctor",
+     "text": "Great. Let's make a plan for reducing the dose, and I'll see you in two weeks to see how you're getting on."
+    }
+   ]
+  },
+  "food-allergy-anaphylaxis": {
+   "id": "food-allergy-anaphylaxis",
+   "title": "Possible food allergy after an emergency reaction — 3-year-old (talking to the parent)",
+   "source": "OET September 2014 · Candidate card 1",
+   "phrases": [
+    "She's recovering well now",
+    "An allergy is when the immune system overreacts",
+    "We'll identify the cause with tests",
+    "An EpiPen and calling an ambulance"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. Your daughter is recovering well after the adrenaline injection. I know this must have been very frightening for you."
+    },
+    {
+     "role": "patient",
+     "text": "It was. Do you know what caused it?"
+    },
+    {
+     "role": "doctor",
+     "text": "We won't know for certain until the test results are back, but from what you've told me, it was most likely something she ate or drank at the party. We'll confirm exactly what it was with allergy tests, such as skin-prick or blood tests."
+    },
+    {
+     "role": "patient",
+     "text": "What actually is an allergy?"
+    },
+    {
+     "role": "doctor",
+     "text": "An allergy is when the immune system overreacts to a substance that is normally harmless, such as nuts or eggs. It treats it as if it were dangerous and releases chemicals that cause swelling, rash and difficulty breathing. Sometimes, like today, the reaction can be life-threatening, which is why we take it seriously."
+    },
+    {
+     "role": "patient",
+     "text": "Will she always have it?"
+    },
+    {
+     "role": "doctor",
+     "text": "Not necessarily. Many children outgrow their allergies as they get older, so there's good reason to be hopeful. We'll keep reviewing it."
+    },
+    {
+     "role": "patient",
+     "text": "How do I stop it happening again?"
+    },
+    {
+     "role": "doctor",
+     "text": "Once we know the cause, the most important thing is to avoid it completely. Please make sure every adult who looks after her — at nursery, school or friends' homes — knows about the allergy, what triggers it and how dangerous it can be."
+    },
+    {
+     "role": "patient",
+     "text": "And if it does happen again?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'll prescribe an adrenaline auto-injector called an EpiPen. If she has another serious reaction, you inject it into her outer thigh straight away and then call an ambulance immediately, even if she seems to improve. We'll show you exactly how to use it before you go."
+    },
+    {
+     "role": "patient",
+     "text": "Thank you. That makes me feel a lot more prepared."
+    }
+   ]
+  },
+  "conjunctivitis": {
+   "id": "conjunctivitis",
+   "title": "Red, itchy eyes — viral conjunctivitis",
+   "source": "OET September 2014 · Candidate card 3 (Suburban Clinic)",
+   "phrases": [
+    "Is the discharge clear or thick and yellow?",
+    "It's most likely caused by a virus",
+    "It should clear up within one to two weeks",
+    "It won't affect your vision permanently"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good morning. I understand your eyes are red and itchy. How long have you had a discharge from your eyes?"
+    },
+    {
+     "role": "patient",
+     "text": "About three or four days."
+    },
+    {
+     "role": "doctor",
+     "text": "Is the discharge clear and watery, or thick and yellow-green?"
+    },
+    {
+     "role": "patient",
+     "text": "Mostly clear and watery."
+    },
+    {
+     "role": "doctor",
+     "text": "Have you had a cold recently?"
+    },
+    {
+     "role": "patient",
+     "text": "Yes, last week."
+    },
+    {
+     "role": "doctor",
+     "text": "That's helpful. You have conjunctivitis, which is inflammation of the thin membrane covering the white of the eye — often called pink eye. Because the discharge is watery and you've had a cold, the most likely cause is a virus."
+    },
+    {
+     "role": "patient",
+     "text": "What's the treatment?"
+    },
+    {
+     "role": "doctor",
+     "text": "Viral conjunctivitis usually gets better on its own within one to two weeks. Antibiotics don't work against viruses. To ease the symptoms, you can use cool or warm compresses on your eyes, and antihistamine eye drops can help the itching. Lubricating drops also help."
+    },
+    {
+     "role": "patient",
+     "text": "Do I need an allergy test? Could it come back?"
+    },
+    {
+     "role": "doctor",
+     "text": "As it seems linked to your cold, you don't need an allergy test at this stage. If it keeps returning, particularly in certain seasons, we could consider allergy testing then. It can come back if you catch another virus, but good hygiene reduces the risk."
+    },
+    {
+     "role": "patient",
+     "text": "Will it damage my eyesight?"
+    },
+    {
+     "role": "doctor",
+     "text": "No, please don't worry; it won't affect your vision permanently. But if your eyes become very painful or your vision becomes blurred, please come back straight away."
+    },
+    {
+     "role": "patient",
+     "text": "Okay."
+    },
+    {
+     "role": "doctor",
+     "text": "One more thing: it's very contagious. Wash your hands often, avoid touching your eyes, and please don't share face washers, towels or pillowcases with anyone else until it has cleared."
+    }
+   ]
+  },
+  "workplace-health-check": {
+   "id": "workplace-health-check",
+   "title": "Reluctant factory worker at a workplace health check",
+   "source": "OET September 2014 · Candidate card 6 (Workplace Health Check)",
+   "phrases": [
+    "Everything you tell me is confidential",
+    "You'll get your results straight away",
+    "Finding diabetes early makes it much easier to treat",
+    "Small changes can lower your risk"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello, I'm Dr Ahmed. I'm doing the 15-minute health checks today. I notice you seem a bit hesitant — is something worrying you?"
+    },
+    {
+     "role": "patient",
+     "text": "I don't want my boss getting my medical information."
+    },
+    {
+     "role": "doctor",
+     "text": "That's a very fair concern. Please be reassured that these health checks are completely confidential. Your employer won't see your results; they only go to you. And the advantage is that you get your results and advice straight away."
+    },
+    {
+     "role": "patient",
+     "text": "I don't really see the point."
+    },
+    {
+     "role": "doctor",
+     "text": "Health checks have benefits for everyone. For the workplace, a healthier workforce means fewer injuries and better productivity. For you personally, it's a chance to learn more about your own health, such as your blood pressure, weight and sugar level."
+    },
+    {
+     "role": "patient",
+     "text": "To be honest, I haven't had a check for years. I'm scared I might have diabetes or something. I'd rather not know."
+    },
+    {
+     "role": "doctor",
+     "text": "I can understand that; many people feel the same. But if something like diabetes is there, it's much better to find out early, because then it's much easier to treat and we can prevent complications such as heart, kidney or eye problems. Not knowing doesn't stop it causing harm."
+    },
+    {
+     "role": "patient",
+     "text": "I suppose so."
+    },
+    {
+     "role": "doctor",
+     "text": "I'd encourage you to see your local doctor and have a simple blood test for diabetes. Whatever the result, there's a lot you can do to reduce your risk — a healthier diet with fewer sugary and fatty foods, and regular exercise, such as walking for 30 minutes a day."
+    },
+    {
+     "role": "patient",
+     "text": "Okay, I'll go and see my GP."
+    },
+    {
+     "role": "doctor",
+     "text": "That's great. Shall we do your blood pressure and weight now, while you're here?"
+    }
+   ]
+  },
+  "blurred-vision-diabetes": {
+   "id": "blurred-vision-diabetes",
+   "title": "Blurred vision, weight loss and tiredness — possible diabetes in a 58-year-old",
+   "source": "OET October 2014 · Candidate card 3 (Suburban Clinic)",
+   "phrases": [
+    "Your symptoms could be caused by diabetes",
+    "A quick finger-prick test today",
+    "Several of your risk factors point that way",
+    "I'd also like an eye specialist to check your eyes"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. Your wife asked you to come in about your eyes. Can you tell me what's been happening?"
+    },
+    {
+     "role": "patient",
+     "text": "My vision's been a bit blurry. I spend long hours on the computer, so I think it's eye strain and I need reading glasses."
+    },
+    {
+     "role": "doctor",
+     "text": "That's possible, but I'd like to look at the bigger picture. You mentioned you've also been unusually tired and have lost a few kilograms without trying."
+    },
+    {
+     "role": "patient",
+     "text": "Yes, I've been overworked."
+    },
+    {
+     "role": "doctor",
+     "text": "Those symptoms together — blurred vision, tiredness and weight loss — could be caused by diabetes. When the blood sugar is high, it can change the shape of the lens in the eye and cause blurred vision."
+    },
+    {
+     "role": "patient",
+     "text": "Diabetes? Really?"
+    },
+    {
+     "role": "doctor",
+     "text": "It's a possibility I'd like to check. You have some risk factors: you're carrying some extra weight, and you don't exercise regularly. And these symptoms have come on recently."
+    },
+    {
+     "role": "patient",
+     "text": "What tests would I need?"
+    },
+    {
+     "role": "doctor",
+     "text": "They're very straightforward. I can do a quick finger-prick test right now to check your sugar level, and then a blood test from your arm to confirm it. Nothing to worry about."
+    },
+    {
+     "role": "patient",
+     "text": "I really just want reading glasses."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand, and we can sort that out too. But if this is diabetes, glasses won't fix the cause, and untreated diabetes can damage the eyes, kidneys and heart. I'd also like to refer you to an ophthalmologist, an eye specialist, to examine the back of your eyes properly. Would you be happy to do the finger-prick test now?"
+    },
+    {
+     "role": "patient",
+     "text": "All right, let's do it."
+    }
+   ]
+  },
+  "false-sick-certificate": {
+   "id": "false-sick-certificate",
+   "title": "Refusing a false medical certificate after a stressful divorce",
+   "source": "OET October 2014 · Candidate card (Suburban Clinic)",
+   "phrases": [
+    "I'm afraid I can't issue a certificate",
+    "That would be professional misconduct",
+    "Stress really does affect health",
+    "A psychologist can help with stress in the long term"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. What can I do for you today?"
+    },
+    {
+     "role": "patient",
+     "text": "My divorce has been really stressful and I need a holiday, but my boss refused my leave. Could you give me a medical certificate for two weeks off?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'm sorry to hear you've been through such a difficult time. Can I ask a few questions about how you've been feeling — your mood, sleep and appetite?"
+    },
+    {
+     "role": "patient",
+     "text": "I'm fine, just exhausted. I just need a break."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. From what you've told me, you're not depressed or unwell, so I'm afraid I can't issue a medical certificate."
+    },
+    {
+     "role": "patient",
+     "text": "Come on, it's only a piece of paper."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand why it might seem that way, but a medical certificate is a legal document. Writing one that I know to be false or misleading would be professional misconduct, and I could lose my registration."
+    },
+    {
+     "role": "patient",
+     "text": "Nobody would know."
+    },
+    {
+     "role": "doctor",
+     "text": "Using sick leave to go on holiday is a serious matter for you too. If your employer questioned the certificate — for example, if they found out you'd been on holiday — it could lead to disciplinary action or even the loss of your job."
+    },
+    {
+     "role": "patient",
+     "text": "I hadn't thought about that."
+    },
+    {
+     "role": "doctor",
+     "text": "I do recognise that stress affects your health, and a divorce is one of the most stressful experiences anyone can go through. I'd really like to help with that. Would you consider seeing a psychologist? Stress-management therapy can give you tools that help in the long term, not just for two weeks."
+    },
+    {
+     "role": "patient",
+     "text": "Maybe. I'll think about it."
+    },
+    {
+     "role": "doctor",
+     "text": "That's all I ask. I can give you a referral today if you'd like."
+    }
+   ]
+  },
+  "croup-steroids": {
+   "id": "croup-steroids",
+   "title": "Worsening croup — offering steroid treatment (talking to Linda's parent)",
+   "source": "OET October 2014 · Candidate card 6 (Suburban Clinic)",
+   "phrases": [
+    "Tell me how Linda has been since yesterday",
+    "A single dose of steroid medicine",
+    "Antibiotics don't work against viruses",
+    "I'd like to see her again in 24 hours"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello again. I can see you're worried. Tell me how Linda has been since yesterday."
+    },
+    {
+     "role": "patient",
+     "text": "Her barking cough seems worse, especially at night, and she still has a fever."
+    },
+    {
+     "role": "doctor",
+     "text": "Is she having any difficulty breathing — a noisy, high-pitched sound when she breathes in at rest, or pulling in under her ribs? Is she drinking well?"
+    },
+    {
+     "role": "patient",
+     "text": "No, she's breathing okay when she's calm, and she's drinking a bit."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. That's reassuring. I'd like to give her some steroid medicine, usually just a single dose by mouth. It reduces the swelling in her windpipe, which eases the cough and breathing."
+    },
+    {
+     "role": "patient",
+     "text": "Steroids? Aren't they dangerous?"
+    },
+    {
+     "role": "doctor",
+     "text": "It's a very sensible question. Steroids can weaken the immune system and make a child more likely to catch infections, but that's mainly when they're taken for a long time. One or two doses carry very little risk."
+    },
+    {
+     "role": "patient",
+     "text": "Wouldn't antibiotics be better?"
+    },
+    {
+     "role": "doctor",
+     "text": "Croup is caused by a virus, and antibiotics only work against bacteria, so they wouldn't help Linda. Steroids are the best treatment for croup and are recommended worldwide, because they work quickly and reduce the chance of her needing hospital."
+    },
+    {
+     "role": "patient",
+     "text": "Okay, that makes sense."
+    },
+    {
+     "role": "doctor",
+     "text": "I'd also like to see her again in 24 hours. But if she has difficulty breathing, makes a high-pitched noise at rest, turns pale or blue, or can't drink, please take her straight to the emergency department."
+    },
+    {
+     "role": "patient",
+     "text": "Thank you, doctor."
+    }
+   ]
+  },
+  "infected-thigh-wound": {
+   "id": "infected-thigh-wound",
+   "title": "Infected cut on the thigh — cleaning and a tetanus booster",
+   "source": "OET November 2014 · Candidate card 1 (Medical Clinic)",
+   "phrases": [
+    "Have you put anything on the wound?",
+    "The cut has become infected",
+    "There may be small pieces of dirt or metal inside",
+    "I'd like to see you again tomorrow"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "I've had a look at your cut. Before we talk about it, have you taken anything for it, or put any cream or medication on it?"
+    },
+    {
+     "role": "patient",
+     "text": "Just some paracetamol, and I put a plaster on it."
+    },
+    {
+     "role": "doctor",
+     "text": "And do you know when you last had a tetanus injection?"
+    },
+    {
+     "role": "patient",
+     "text": "I think when I was at school."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. The cut looks red, swollen and painful, which means it has become infected. It will need treatment, including a course of antibiotics."
+    },
+    {
+     "role": "patient",
+     "text": "Can't I just take the antibiotics?"
+    },
+    {
+     "role": "doctor",
+     "text": "The antibiotics are important, but I also need to clean the wound properly. Because you cut it on a piece of metal, there may be tiny fragments of metal or dirt inside. If they stay there, the infection won't clear, even with antibiotics. I'll numb the area first so it won't hurt."
+    },
+    {
+     "role": "patient",
+     "text": "Okay."
+    },
+    {
+     "role": "doctor",
+     "text": "As your last tetanus injection was a long time ago, I'd also recommend a booster today, since the cut came from a dirty piece of metal."
+    },
+    {
+     "role": "patient",
+     "text": "Fine."
+    },
+    {
+     "role": "doctor",
+     "text": "I'd like to see you again tomorrow to check the wound. If it's getting worse, you may need a small procedure called surgical debridement, where unhealthy tissue is removed so it can heal properly. But hopefully the cleaning and antibiotics will be enough."
+    },
+    {
+     "role": "patient",
+     "text": "Okay. I'll come back tomorrow."
+    },
+    {
+     "role": "doctor",
+     "text": "Great. If you develop a fever or the redness spreads quickly before then, please come in straight away."
+    }
+   ]
+  },
+  "fish-bone-scratch": {
+   "id": "fish-bone-scratch",
+   "title": "Throat pain after eating fish — scratched oesophagus",
+   "source": "OET November 2014 · Candidate card 2 (Medical Clinic)",
+   "phrases": [
+    "When did the pain start?",
+    "I couldn't see any bone",
+    "A scratch can be just as painful",
+    "If it hasn't settled in a few days, we can arrange an X-ray"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. When did the pain in your throat start?"
+    },
+    {
+     "role": "patient",
+     "text": "Two days ago, when I ate a whole fish at a restaurant. I'm sure there's a bone stuck."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand. I've examined your throat carefully, and I couldn't see any bone. However, the lining of your throat is red and swollen, so I think the bone scratched your oesophagus, the food pipe, as it went down."
+    },
+    {
+     "role": "patient",
+     "text": "But it really feels like it's still there."
+    },
+    {
+     "role": "doctor",
+     "text": "That's very common. A scratch can be just as painful as a stuck bone, and it can feel exactly as though something is still there."
+    },
+    {
+     "role": "patient",
+     "text": "How would I know if there really was a bone?"
+    },
+    {
+     "role": "doctor",
+     "text": "If a bone were actually stuck, you'd usually have more severe symptoms, such as difficulty swallowing or being unable to swallow saliva, vomiting, drooling or pain in your chest. You haven't got any of those."
+    },
+    {
+     "role": "patient",
+     "text": "So what should I do?"
+    },
+    {
+     "role": "doctor",
+     "text": "The discomfort should settle by itself over the next few days as the scratch heals. Soft foods, cool drinks and simple painkillers will help."
+    },
+    {
+     "role": "patient",
+     "text": "And if it doesn't go away?"
+    },
+    {
+     "role": "doctor",
+     "text": "If the pain hasn't settled in a few days, please come back. We can do an X-ray and, if needed, refer you to a gastroenterologist, a specialist who can look down your food pipe with a camera. But if you develop difficulty swallowing, chest pain or vomiting before that, please seek help immediately."
+    },
+    {
+     "role": "patient",
+     "text": "That's reassuring. Thank you."
+    }
+   ]
+  },
+  "mpoa-motor-neurone-disease": {
+   "id": "mpoa-motor-neurone-disease",
+   "title": "Medical power of attorney — patient with motor neurone disease",
+   "source": "OET November 2014 · Candidate card 4 (Suburban Clinic)",
+   "phrases": [
+    "You don't have to appoint anyone",
+    "The choice is entirely yours",
+    "No one can appoint themselves",
+    "An advance care plan records your wishes"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. You mentioned you wanted some advice about your son and a medical power of attorney."
+    },
+    {
+     "role": "patient",
+     "text": "Yes. My son wants to become my medical power of attorney, but we're not close, and I feel pressured."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you for telling me; that must be difficult. First, I want to reassure you that you don't have to appoint anyone. It's not compulsory. And if you do decide to have one, you can choose anyone you trust; it doesn't have to be your son."
+    },
+    {
+     "role": "patient",
+     "text": "Really? He seems to think it's automatic."
+    },
+    {
+     "role": "doctor",
+     "text": "No, it isn't. No one can appoint themselves as someone else's power of attorney. Only you can make that appointment, and you must fully understand what it means and its consequences at the time. Otherwise it isn't legally valid."
+    },
+    {
+     "role": "patient",
+     "text": "What if I get worse and he makes decisions I don't want?"
+    },
+    {
+     "role": "doctor",
+     "text": "I understand that fear. Please be reassured that a medical power of attorney cannot arrange euthanasia or refuse palliative care on your behalf. Whatever happens, you'll be supported and kept comfortable throughout your illness."
+    },
+    {
+     "role": "patient",
+     "text": "That's a relief."
+    },
+    {
+     "role": "doctor",
+     "text": "Something that might help is an advance care plan. It's a document where you record your own wishes about future treatment and end-of-life care, so your choices are clear to everyone, including any power of attorney. I'd be happy to help you prepare one. I'd also suggest making sure you have an up-to-date will."
+    },
+    {
+     "role": "patient",
+     "text": "I'd like to do that."
+    },
+    {
+     "role": "doctor",
+     "text": "Let's book a longer appointment to work on it together."
+    }
+   ]
+  },
+  "hashimoto-disclosure": {
+   "id": "hashimoto-disclosure",
+   "title": "Hashimoto's thyroiditis — whether to tell adult children",
+   "source": "OET November 2014 · Candidate card 5 (Suburban Clinic)",
+   "phrases": [
+    "Your records remain confidential",
+    "The decision is yours, and there's no rush",
+    "Early awareness can help them",
+    "A genetic counsellor can guide you"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. The endocrinologist mentioned you have some concerns about telling your children. What's on your mind?"
+    },
+    {
+     "role": "patient",
+     "text": "I'm worried about telling them. Do I have to? Will it go on my records for anyone to see?"
+    },
+    {
+     "role": "doctor",
+     "text": "Let me reassure you: your medical records remain confidential, and nobody can access them without your consent. As Hashimoto's thyroiditis isn't life-threatening and can't be prevented, there's no urgency and nobody can force you to tell them. It's your decision."
+    },
+    {
+     "role": "patient",
+     "text": "That's a relief."
+    },
+    {
+     "role": "doctor",
+     "text": "That said, I would encourage you to consider telling them, because the condition can run in families. If they know, they can look out for symptoms like tiredness, weight gain or low mood, and careful lifestyle management might delay the onset. It also means that if they do develop symptoms, their doctor can diagnose it quickly and accurately, with a simple blood test, and treatment with a daily thyroid tablet works very well."
+    },
+    {
+     "role": "patient",
+     "text": "What about their insurance? Could it affect them?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'm afraid I can't advise on insurance policies, as that's outside my expertise. But I do think there are many health benefits for them in knowing."
+    },
+    {
+     "role": "patient",
+     "text": "I'm still not sure."
+    },
+    {
+     "role": "doctor",
+     "text": "That's completely understandable; it's a big decision. Would you like me to refer you to a genetic counsellor? They specialise in exactly these questions and can help you decide how and when to talk to your children."
+    },
+    {
+     "role": "patient",
+     "text": "Yes, I think that would help."
+    },
+    {
+     "role": "doctor",
+     "text": "I'll arrange it today."
+    }
+   ]
+  },
+  "lactose-intolerance": {
+   "id": "lactose-intolerance",
+   "title": "Secondary lactose intolerance after gastroenteritis — 35-year-old",
+   "source": "OET November 2014 · Candidate card 6 (Medical Clinic)",
+   "phrases": [
+    "Have you had any bloating, wind or diarrhoea?",
+    "Have you had a stomach bug recently?",
+    "It's not inherited — it's temporary",
+    "It should settle within a few weeks"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. I understand milk products have been upsetting your stomach recently. Apart from the cramps and nausea, have you noticed any bloating, wind or diarrhoea?"
+    },
+    {
+     "role": "patient",
+     "text": "Yes, quite a lot of wind, and diarrhoea after milk."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. Have you had any stomach problems recently, like gastroenteritis or a stomach bug?"
+    },
+    {
+     "role": "patient",
+     "text": "Yes, about a month ago I had a bad stomach bug."
+    },
+    {
+     "role": "doctor",
+     "text": "That's very helpful. I think you have secondary lactose intolerance. Lactose is the sugar in milk, and it's broken down by an enzyme in the lining of the small bowel. Gastroenteritis can damage that lining, so you temporarily don't make enough of the enzyme. The undigested lactose then causes cramps, wind and diarrhoea."
+    },
+    {
+     "role": "patient",
+     "text": "But I can't be lactose intolerant. Nobody in my family is."
+    },
+    {
+     "role": "doctor",
+     "text": "That's a good point, but this type is different. The secondary type isn't inherited; it's caused by the damage to the gut from the infection, not by your genes. So a family history isn't relevant here."
+    },
+    {
+     "role": "patient",
+     "text": "Will it last forever?"
+    },
+    {
+     "role": "doctor",
+     "text": "No, it's usually temporary. As the lining of the gut heals, the enzyme returns, typically within several weeks. In the meantime, try reducing milk and dairy, or use lactose-free milk. Hard cheeses and yoghurt are often tolerated better. Then you can gradually reintroduce dairy."
+    },
+    {
+     "role": "patient",
+     "text": "That's a relief."
+    },
+    {
+     "role": "doctor",
+     "text": "If your symptoms haven't improved in six to eight weeks, please come back and we'll investigate further."
+    }
+   ]
+  },
+  "hip-pain-76": {
+   "id": "hip-pain-76",
+   "title": "Worsening hip pain — overweight 76-year-old using a walking stick",
+   "source": "OET February 2015 · Candidate card 2 (Suburban Medical Clinic)",
+   "phrases": [
+    "There are several possible causes",
+    "It's very common over the age of 65",
+    "We'll need an examination and an X-ray",
+    "Treatment depends on the diagnosis"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. I understand your right hip has been getting more painful. You seem a little anxious — what's worrying you most?"
+    },
+    {
+     "role": "patient",
+     "text": "It's been getting worse for years, and now I need a stick. What's causing it? Will I need an operation?"
+    },
+    {
+     "role": "doctor",
+     "text": "Let me reassure you that hip pain is very common in people over 65, and the most common cause is arthritis — osteoarthritis, which is wear and tear of the joint. There are other possible causes, such as bursitis, which is inflammation of a small cushion near the joint, tendinitis, or pain coming from the back."
+    },
+    {
+     "role": "patient",
+     "text": "Why is it getting worse?"
+    },
+    {
+     "role": "doctor",
+     "text": "If the underlying cause hasn't been treated, it can gradually progress, and extra weight puts more pressure on the joint."
+    },
+    {
+     "role": "patient",
+     "text": "What happens now?"
+    },
+    {
+     "role": "doctor",
+     "text": "To make a diagnosis, I'll examine your hip today and arrange an X-ray, which will show whether there's arthritis."
+    },
+    {
+     "role": "patient",
+     "text": "And the treatment?"
+    },
+    {
+     "role": "doctor",
+     "text": "That depends on the diagnosis. If it's osteoarthritis, there's a lot we can do. Losing some weight reduces the load on your hip. We can adjust your activities, use pain relief such as paracetamol or anti-inflammatory tablets, and physiotherapy can strengthen the muscles. Only if these don't help would we consider referring you for a hip replacement, which is a very successful operation."
+    },
+    {
+     "role": "patient",
+     "text": "That's reassuring."
+    },
+    {
+     "role": "doctor",
+     "text": "After the X-ray, I'll see you again to confirm the diagnosis, agree a treatment plan and monitor how it works."
+    }
+   ]
+  },
+  "lipoma-pre-op": {
+   "id": "lipoma-pre-op",
+   "title": "Before removal of a large benign lipoma — surgical resident",
+   "source": "OET Speaking · Medicine · Candidate card 1 (Operating Theatre Suite)",
+   "phrases": [
+    "The risk of cancer is extremely low",
+    "It will be examined under the microscope",
+    "There will be a scar, but it will fade",
+    "It's unlikely to come back"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello, I'm Dr Ahmed, one of the surgical residents. I understand you have some questions before your operation?"
+    },
+    {
+     "role": "patient",
+     "text": "Yes. Could this lump be cancer?"
+    },
+    {
+     "role": "doctor",
+     "text": "That's a very natural worry. The lump is a lipoma, which is a growth of fat cells. The risk of it being cancer is extremely low. To be completely sure, after it's removed it will be sent to the laboratory and examined under the microscope."
+    },
+    {
+     "role": "patient",
+     "text": "When will I find out?"
+    },
+    {
+     "role": "doctor",
+     "text": "You're already booked into the outpatient clinic in two weeks. You'll normally get the results then, and we'll check your wound at the same time."
+    },
+    {
+     "role": "patient",
+     "text": "Will there be a scar?"
+    },
+    {
+     "role": "doctor",
+     "text": "Because it's quite a large lump, yes, there will be a scar. But it will fade with time. Keeping the area covered with thin tapes called steri-strips for about a month can help minimise it. The surgeon will discuss this further with you."
+    },
+    {
+     "role": "patient",
+     "text": "Could it grow back?"
+    },
+    {
+     "role": "doctor",
+     "text": "Once it's completely removed, it's unlikely to come back. The operation itself is very routine."
+    },
+    {
+     "role": "patient",
+     "text": "That's a relief."
+    },
+    {
+     "role": "doctor",
+     "text": "Is there anything else you'd like to ask before the surgeon comes to see you?"
+    }
+   ]
+  },
+  "migraine-teacher": {
+   "id": "migraine-teacher",
+   "title": "One-sided headaches with nausea — migraine in a 24-year-old teacher",
+   "source": "OET August 2014 · Candidate card 3 (Suburban Clinic)",
+   "phrases": [
+    "Could you describe the headaches for me?",
+    "I'd like to do a neurological examination",
+    "The pattern fits migraine",
+    "Preventive and acute treatment"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. I understand you've been having severe headaches. Could you describe them for me?"
+    },
+    {
+     "role": "patient",
+     "text": "They're on one side of my head and very painful. I feel sick with them. It's been happening for about three months."
+    },
+    {
+     "role": "doctor",
+     "text": "How long do they last, and does anything seem to bring them on?"
+    },
+    {
+     "role": "patient",
+     "text": "Several hours. I've noticed they often come after I drink red wine. My mother gets bad headaches too."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. Do you have any problems with your vision before them, any weakness or numbness?"
+    },
+    {
+     "role": "patient",
+     "text": "Sometimes I see flashing lights first."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. I'd like to do a neurological examination now, checking your eyes, reflexes, strength and coordination, to make sure there are no signs of a problem with the brain or nerves."
+    },
+    {
+     "role": "patient",
+     "text": "Do you think it's something serious?"
+    },
+    {
+     "role": "doctor",
+     "text": "Your examination is normal, which is very reassuring. The pattern you describe — one-sided headaches with nausea, flashing lights beforehand, a trigger like red wine and a family history — is very typical of migraine, rather than anything serious."
+    },
+    {
+     "role": "patient",
+     "text": "How can it be treated?"
+    },
+    {
+     "role": "doctor",
+     "text": "There are two approaches. Acute treatment stops an attack once it starts: painkillers like paracetamol or anti-inflammatories, anti-sickness tablets, or medicines called triptans taken at the start. If you get frequent attacks, preventive tablets taken every day can reduce how often they happen. Avoiding triggers like red wine and keeping regular sleep and meals also helps."
+    },
+    {
+     "role": "patient",
+     "text": "A friend said barbiturates work. Could I have those?"
+    },
+    {
+     "role": "doctor",
+     "text": "I wouldn't recommend them. Barbiturates are habit-forming and rarely used nowadays, because safer and more effective options exist."
+    },
+    {
+     "role": "patient",
+     "text": "Okay. I'll try what you suggest."
+    },
+    {
+     "role": "doctor",
+     "text": "Keep a headache diary, and let's review in a month."
+    }
+   ]
+  },
+  "dog-bite-face-child": {
+   "id": "dog-bite-face-child",
+   "title": "Small dog bite on a 5-year-old's face — visiting from overseas (talking to the parent)",
+   "source": "OET August 2014 · Candidate card 4 (Hospital Emergency Department)",
+   "phrases": [
+    "She's in safe hands",
+    "Can you tell me what happened?",
+    "It only needs cleaning and closing",
+    "The face has an excellent blood supply"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello, I'm Dr Ahmed. I know this is very upsetting, but your daughter is in safe hands, and she's doing well. Can you tell me what happened?"
+    },
+    {
+     "role": "patient",
+     "text": "We were visiting friends, and their dog bit her when she tried to hug it. We washed it with water and put a cloth on it."
+    },
+    {
+     "role": "doctor",
+     "text": "You did exactly the right thing. I've examined the wound, and I'm pleased to say it's small and superficial. It only needs cleaning and closing. I'll clean it thoroughly with saline, and then close it with special skin glue or small stitches after numbing it, so she won't feel pain."
+    },
+    {
+     "role": "patient",
+     "text": "Does she need antibiotics?"
+    },
+    {
+     "role": "doctor",
+     "text": "No, they aren't necessary here. The risk of infection is low because the wound is very recent, it's being cleaned properly, and the face has an excellent blood supply, which helps it heal and fight infection."
+    },
+    {
+     "role": "patient",
+     "text": "What about tetanus — and rabies?"
+    },
+    {
+     "role": "doctor",
+     "text": "Is her tetanus vaccination up to date?"
+    },
+    {
+     "role": "patient",
+     "text": "Yes, she's had all her childhood vaccines."
+    },
+    {
+     "role": "doctor",
+     "text": "Then she won't need a booster. And there's no need to worry about rabies, because Australia is free of rabies."
+    },
+    {
+     "role": "patient",
+     "text": "That's a relief."
+    },
+    {
+     "role": "doctor",
+     "text": "Keep the wound clean and dry for the next few days. I'd like her to be reviewed after 48 hours to check that it's healing. Please come back sooner if you notice redness, swelling, pus or a fever."
+    },
+    {
+     "role": "patient",
+     "text": "Thank you."
+    },
+    {
+     "role": "doctor",
+     "text": "And one last thing: young children should always be supervised around dogs, even friendly ones, because they can't always read the warning signs."
+    }
+   ]
+  },
+  "wilms-tumour-results": {
+   "id": "wilms-tumour-results",
+   "title": "Breaking bad news — Wilms' tumour in an 8-year-old (talking to the parent)",
+   "source": "OET August 2014 · Candidate card 6 (Suburban Medical Clinic)",
+   "phrases": [
+    "I'm afraid the news isn't good",
+    "I'm so sorry",
+    "It's very treatable, and most children do well",
+    "I'll arrange the appointment straight away"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello, please have a seat. Is anyone with you today?"
+    },
+    {
+     "role": "patient",
+     "text": "No, just me. Do you have the ultrasound results?"
+    },
+    {
+     "role": "doctor",
+     "text": "Yes, I do. I'm afraid the news isn't what we'd hoped. The scan shows that the lump I felt is a tumour on your daughter's kidney. It's a type of kidney cancer called Wilms' tumour."
+    },
+    {
+     "role": "patient",
+     "text": "Cancer? Oh no..."
+    },
+    {
+     "role": "doctor",
+     "text": "I'm so sorry. I know this is a huge shock. Take your time. (pause) Would you like a glass of water?"
+    },
+    {
+     "role": "patient",
+     "text": "Is she going to die?"
+    },
+    {
+     "role": "doctor",
+     "text": "I understand that's your first fear. I want you to know that Wilms' tumour is the most common kidney cancer in children, so doctors have a lot of experience treating it. It can be treated effectively in most cases, and the outlook is good for most children."
+    },
+    {
+     "role": "patient",
+     "text": "What happens now?"
+    },
+    {
+     "role": "doctor",
+     "text": "She needs to see a specialist in children's cancer, a paediatric oncologist, as soon as possible. They'll do some more tests and plan her treatment, which usually involves surgery and medicine."
+    },
+    {
+     "role": "patient",
+     "text": "How soon?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'll arrange the appointment with the specialist straight away, today. I'll call them myself after we finish."
+    },
+    {
+     "role": "patient",
+     "text": "Thank you. I don't know how to tell her."
+    },
+    {
+     "role": "doctor",
+     "text": "That's completely understandable. The specialist team has nurses and counsellors who will help you explain it to her in a way she can understand. You won't be on your own. Is there someone I can call to be with you now?"
+    }
+   ]
+  },
+  "flu-vaccine-workplace": {
+   "id": "flu-vaccine-workplace",
+   "title": "Flu vaccination ordered by an employer — anxious 39-year-old factory worker",
+   "source": "OET October 2014 · Candidate card (Suburban Clinic)",
+   "phrases": [
+    "It's especially recommended for people at higher risk",
+    "Serious reactions are very rare",
+    "Your boss can't see your records without your consent",
+    "The decision is yours alone"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. How can I help today?"
+    },
+    {
+     "role": "patient",
+     "text": "My boss has ordered everyone to have the flu vaccine, but my uncle had a bad reaction five years ago. I'm anxious about it, but I've applied for a promotion, so I don't want to upset my boss."
+    },
+    {
+     "role": "doctor",
+     "text": "I can see you're in a difficult position. Let me give you some information. Anyone can have the flu vaccine, but it's especially recommended for people at higher risk: young children, pregnant women, the elderly, people with reduced immunity and healthcare workers."
+    },
+    {
+     "role": "patient",
+     "text": "Will it stop me getting colds at work?"
+    },
+    {
+     "role": "doctor",
+     "text": "Not completely. Most flu-like illnesses aren't actually influenza, so even vaccinated workers still get coughs and colds."
+    },
+    {
+     "role": "patient",
+     "text": "What about my uncle's reaction?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'm sorry to hear about that. The vaccine is considered relatively safe. Most people just have a sore arm or feel a bit unwell for a day; serious reactions are very rare. Flu itself can have serious complications, such as pneumonia or inflammation of the brain or heart. Your uncle's reaction doesn't mean you would react the same way."
+    },
+    {
+     "role": "patient",
+     "text": "Will my boss know if I don't have it?"
+    },
+    {
+     "role": "doctor",
+     "text": "Your boss cannot access your medical records without your consent. Whether you've been vaccinated is your private medical information."
+    },
+    {
+     "role": "patient",
+     "text": "So should I have it?"
+    },
+    {
+     "role": "doctor",
+     "text": "This is a decision only you can make, and it shouldn't be because of pressure from work. It's your body and your choice. Take some time to think about what we've discussed, and if you decide to go ahead, I'm happy to give it to you here."
+    },
+    {
+     "role": "patient",
+     "text": "Thank you. That really helps."
+    }
+   ]
+  },
+  "asthma-new-diagnosis": {
+   "id": "asthma-new-diagnosis",
+   "title": "New diagnosis of moderate asthma — 52-year-old teacher",
+   "source": "OET Practice Test · Candidate card 5 (General Practice Clinic)",
+   "phrases": [
+    "Your results confirm asthma",
+    "How do you feel about that?",
+    "The preventer is used every day",
+    "Asthma can be very well controlled"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. Your chest X-ray and breathing test results have come back. Your X-ray is clear, but the breathing test shows the airways narrowing, and together with your cough and breathlessness this confirms moderate asthma."
+    },
+    {
+     "role": "patient",
+     "text": "Asthma? At my age? I thought it was a childhood illness."
+    },
+    {
+     "role": "doctor",
+     "text": "It's quite common to develop it as an adult. How do you feel about the diagnosis? Is there anything worrying you?"
+    },
+    {
+     "role": "patient",
+     "text": "I'm worried it will affect my teaching — I talk all day."
+    },
+    {
+     "role": "doctor",
+     "text": "That's an understandable concern. Let me explain what's happening. In asthma, the airways in your lungs are inflamed and sensitive, so they narrow in response to triggers like dust, cold air or exercise. That's what causes the dry cough and shortness of breath."
+    },
+    {
+     "role": "patient",
+     "text": "How is it treated?"
+    },
+    {
+     "role": "doctor",
+     "text": "Treatment is with two inhalers. A preventer inhaler, a low-dose steroid, is used every day, even when you feel well, to reduce the inflammation. A reliever inhaler, usually blue, opens the airways quickly when you have symptoms. Avoiding your triggers, such as chalk dust or cold air, also helps."
+    },
+    {
+     "role": "patient",
+     "text": "Will I be able to work normally?"
+    },
+    {
+     "role": "doctor",
+     "text": "Yes. With regular treatment, asthma can be very well controlled, and most people live completely normal lives, including teaching. I'd like to see you again in four weeks to check your inhaler technique and how your symptoms are."
+    },
+    {
+     "role": "patient",
+     "text": "Thank you. That's reassuring."
+    }
+   ]
+  },
+  "post-mi-activity": {
+   "id": "post-mi-activity",
+   "title": "Recovery after a mild heart attack — exercise and return to work",
+   "source": "OET Sample Test · Candidate card 1 (Local Medical Clinic)",
+   "phrases": [
+    "Feeling tired is completely normal",
+    "Recovery is gradual",
+    "Cardiac rehabilitation lets you exercise safely under supervision",
+    "Most people return to a desk job within four to six weeks"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. How are you feeling since you came out of hospital?"
+    },
+    {
+     "role": "patient",
+     "text": "I'm okay, but I get tired easily. I'm not sure how much activity I should be doing."
+    },
+    {
+     "role": "doctor",
+     "text": "Feeling tired is completely normal after a heart attack. It usually takes four to six weeks for your energy levels to return fully. Recovery is gradual, and lifestyle changes together with your medication will help your heart heal."
+    },
+    {
+     "role": "patient",
+     "text": "I'm scared exercise might cause another heart attack."
+    },
+    {
+     "role": "doctor",
+     "text": "That's a very common fear. Actually, exercise is one of the most important parts of your recovery. It strengthens your heart, lowers your cholesterol and improves your overall health. Because your recovery has been uncomplicated and it's already two weeks since your heart attack, moderate activity, like walking a little further each day, is safe for you."
+    },
+    {
+     "role": "patient",
+     "text": "Okay."
+    },
+    {
+     "role": "doctor",
+     "text": "I'd also strongly recommend joining a cardiac rehabilitation programme. You'll gradually increase your exercise under the supervision of nurses and physiotherapists, which many people find reassuring. What kind of work do you do?"
+    },
+    {
+     "role": "patient",
+     "text": "I work in an office. When can I go back?"
+    },
+    {
+     "role": "doctor",
+     "text": "For a desk job, most people return within four to six weeks. It's important to be physically and emotionally ready and not to rush back. It might help to plan your return with your employer, for example starting with shorter days. Is there anything worrying you about going back?"
+    },
+    {
+     "role": "patient",
+     "text": "I'm worried it will happen again."
+    },
+    {
+     "role": "doctor",
+     "text": "That's completely normal and appropriate. There's a lot you can do to prevent another heart attack: a diet rich in vegetables and wholegrains, low in saturated fat; staying physically active; not smoking; and taking your medication every day."
+    },
+    {
+     "role": "patient",
+     "text": "That's reassuring. Thank you."
+    }
+   ]
+  }
+ },
+ "bySha": {
+  "03693b32e9af9ab13ebcb9c8a79f7e15a82430f9f080179d553f4fa5af2b03a5": [
+   "gastro-child-discharge"
+  ],
+  "0452eaed29404355b55f8bf201d5f9ab9204d5fb4db67d82345103ac59d44ae8": [
+   "diverticulitis-followup"
+  ],
+  "06c56fe9dec3ce502e7f84ff4bb813ba55912c03f6017a3953ecb16eb2053759": [
+   "post-mi-activity"
+  ],
+  "08608b9aa3e791aba54a625837f8b3a2abe68cf6076fd492750d3670a6d84843": [
+   "tetanus-garden-wound"
+  ],
+  "08fb441cbe745d7c1132fc98808ea374cc4aacec57eb5486f233f8d3c2b02fa9": [
+   "back-strain-86"
+  ],
+  "09fe6f5076c18502dcedd24d5a7c410cd0e59b2b53f077321ba7e3f61e61f5bc": [
+   "tinnitus-journalist"
+  ],
+  "16479bcf736dbc10fbcfbf608316765a75cc1f4d9c1576115268728ae429e6d8": [
+   "hip-pain-76"
+  ],
+  "22eb3a05e3e064a956ab502148d6ca667dc489849edd38a500a980fe57032508": [
+   "tetanus-garden-wound"
+  ],
+  "24f8e7801bbd583fb5c799646fabe51d6164927e2234fc8876c380fccae994fa": [
+   "mpoa-motor-neurone-disease"
+  ],
+  "2590b8ae6a315c928e57d23f33d0016e5544aa30df920c17b9cca0fc16106f29": [
+   "rheumatoid-arthritis-flare"
+  ],
+  "2d3e5314c74a8e98ced3075f8b894fc5117bd2440ab85bf203d0afb843f29c29": [
+   "syncope-real-estate"
+  ],
+  "37c85f125e2d99438e227cd0242a0fb6fa1018507a73f3dbc51722fda7cc3093": [
+   "infected-thigh-wound"
+  ],
+  "3b7166fec777202cb83093f98c74687af08cf11fcacd953603e01ea6176ffe13": [
+   "asthma-annual-review"
+  ],
+  "3ed65885732f036653ebdf4cb9993b6d451e6e774cb1d6b82ffa23ada4770ffc": [
+   "cricket-bursitis"
+  ],
+  "4ee4b204600e04a48c526f31958cc4b2b33626204eaaafb0c565998928186582": [
+   "student-medical-certificate"
+  ],
+  "54d6a66f5acd2beb669d1aa7b7ea0b7643c78bd87f55610a3f4359ecd8a58d2d": [
+   "renal-colic-hospital"
+  ],
+  "5a98b3fcc7ee68ebaa98505d146e6a40b17f5e68a1df33d376c44d4a414ef59c": [
+   "workplace-health-check"
+  ],
+  "5ed312b3815ceb36314e1441dbf5e78bee3157302571cfb603408ccb2effbe84": [
+   "meniscus-tear"
+  ],
+  "5eea63391e19d4eda00b72f0302aa954761d97afdb16207514af5e2c2c7c4c72": [
+   "vegan-fainting"
+  ],
+  "607bd2566b271c2879d29de845855c03f3cb1b6f0a2a59c8260cc81e6831c38d": [
+   "sleeping-pills-benzodiazepine"
+  ],
+  "650827f44959a15ec0c56427c7ba117187de64a859570693f2106be7eb65f464": [
+   "conjunctivitis"
+  ],
+  "66666b655ad8d31ee6e71ba2dd66686287b6fd56793c77438271ebfd9340dccc": [
+   "waterhole-diarrhoea"
+  ],
+  "6e1f987758ae1c1f03d4c7c68fedc694a091402dc8418ccbe0ce9b94a4c63e4e": [
+   "asthma-new-diagnosis"
+  ],
+  "74f45232e984cc6d54e610c2e80682ebb148dd21c2a1b2e9553c54f6537b2bba": [
+   "dog-bite-face-child"
+  ],
+  "8072c86f18ffab5f6a865bc02d99c707138c31f93a890e6b021746e466186253": [
+   "diabetes-checkup"
+  ],
+  "859d59112695c828465ee2728171b44d99e415df278a9d0f21919f47e08c81f3": [
+   "rowing-back-pain"
+  ],
+  "868a655c607498c9640cf83b5f5f9f5c689703be28ac886fa864e1ff151e348f": [
+   "diabetes-checkup"
+  ],
+  "8af77a4bb19c317fc216445e93f822b90ea703f0c499561cbfddaf4daaf897e1": [
+   "food-allergy-anaphylaxis"
+  ],
+  "8f96adc70404f18b7dae9d47ec451c0d17f40b1d15a82ac1f7e268348476ae88": [
+   "gastro-child-discharge"
+  ],
+  "943cf5c3da22603a36dc98ad413886b22f334b95b59fce662d82e8958e73febd": [
+   "conjunctivitis"
+  ],
+  "950c08984755edc2ce8e2aab86052f6a034826fc1cb1b0c149f1b7a982303d0a": [
+   "back-strain-86"
+  ],
+  "a714ceffb291972dc85bcb18c8d633f8d0fe8b0092c547e16e03e79917ef91a1": [
+   "flu-vaccine-workplace"
+  ],
+  "a7dba7b779a1e628c71c36627e778486d61a1dfd37c53bc1220407c3bd24535b": [
+   "lipoma-pre-op"
+  ],
+  "adf2117d6786fa8920935c3fc1a112680e2bf4554befe1da82d2b6662ebe2b3f": [
+   "hashimoto-disclosure"
+  ],
+  "ae5380ba9ae4e9419b92718845cc2ed8e8c856026ccf30531ec431c27708da6b": [
+   "obesity-health-check"
+  ],
+  "b0f1cbe76f815c99048042e5e150a6cd76b6b828fc7bc7c505ce9b1fd2d8e777": [
+   "blurred-vision-diabetes"
+  ],
+  "b2351c60e76eac7d6df5e09e4dc2f5924d8dd0ce53b47cc803dca346982ad77a": [
+   "wilms-tumour-results"
+  ],
+  "b7401b20ee276eb17015b56ead05deefbd77cd8629d392fde36945e773867657": [
+   "meniscus-tear"
+  ],
+  "c30e68bc14720707fe2c5a93af2826b9b582ba02b14f1cbca15ca2ef7de657e5": [
+   "diverticulitis-followup"
+  ],
+  "c656848dc8d5e030506bffe6ae6feebb5728dcf8a7bd468abbf69adac1cb0ab4": [
+   "student-medical-certificate"
+  ],
+  "c65e78377f8b22cd54989f75a4ea4f8a91c6023d4ab23fff8cdede0fdb96b733": [
+   "aspirin-stomach-pain"
+  ],
+  "c95d5850a48361163b40b08e198bd90d4d93fb31fffe974e01d4e737ad5e504e": [
+   "gastro-child-discharge"
+  ],
+  "c9b7faa550d605b2a13fcef3675e2c73223ccafb5c5684dd48a4ea15b214b799": [
+   "rheumatoid-arthritis-flare"
+  ],
+  "cd58ef7b62322096b51b0c4657bc234e83cd56e49766a787688895fbd768ec40": [
+   "croup-steroids"
+  ],
+  "d2828ed8ba6954860886e76840b75549cc8a495379f4aedd5b6679faf6d2ed52": [
+   "fish-bone-scratch"
+  ],
+  "d6a8c8025b0011a552c4c78b47592328ba07a9c2409d27ce2db0c94420bd87ec": [
+   "migraine-teacher"
+  ],
+  "d85cd3bfb511e405241265649efcddf43dfc02b195de8b706cb7268e22de92bf": [
+   "false-sick-certificate"
+  ],
+  "de39077edba56e873a8f5672f5e2fa6c7b7f8ee388f2e3d2a1d1208068a7950b": [
+   "lactose-intolerance"
+  ],
+  "e355a6d383e330cc724596831afcc2dd086fcd613ba49ece0830ff3236e208af": [
+   "student-medical-certificate"
+  ],
+  "e6a1fee6bcf965d268ccc86de3672f5e1b3f830b060837c6b0926ebd6bea6723": [
+   "bipolar-stopping-medication"
+  ]
+ }
+}

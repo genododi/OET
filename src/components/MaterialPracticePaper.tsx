@@ -13,6 +13,8 @@ import './jahshanReading.css';
 import { MaterialQuestionRows } from './MaterialQuestionRows';
 import { buildHash, parseRoute } from '../lib/routing';
 import { MaterialDone } from './MaterialDone';
+import { MaterialModelAnswer } from './MaterialModelAnswer';
+import { modelAnswersPath } from '../lib/modelAnswers';
 
 type File = { id: string; sha256: string; filename: string; format: string; textPath: string; assetPath: string };
 export type MaterialContext = { id: string; title: string; textPath: string; startPage: number; endPage: number; ranges?: MaterialTextRange[] };
@@ -53,6 +55,7 @@ export function MaterialPracticePaper({ file, skill, wideSource = true, onAnswer
   const offlineAssets = [
     { url: materialUrl(`material-practice/sheets/${file.sha256}.json`), label: 'Questions and source matches' },
     { url: materialUrl(file.textPath), label: 'Complete source text' },
+    ...(['speaking','writing'].includes(skill) ? [{ url: materialUrl(modelAnswersPath), label: 'Drafted model answers', optional: true }] : []),
     ...[file,...(sheet?.documents ?? [])].filter(document => sourceImageFormats.includes(document.format)).flatMap(document => [
       {url: materialUrl(document.assetPath),label:`Original photo · ${document.filename}`,sha256:document.sha256,optional:true},
       ...(!['jpg','jpeg','png','webp','gif','avif'].includes(document.format) ? [{url:materialUrl(`imported-resources/previews/${document.sha256}.png`),label:`Photo preview · ${document.filename}`,optional:true}] : []),
@@ -98,6 +101,7 @@ export function MaterialPracticePaper({ file, skill, wideSource = true, onAnswer
       {unit.answerSources.length>0 && <details className="card material-source-review"><summary>{skill==='writing'?'Show / hide supplied model letters or feedback':skill==='speaking'?'Show / hide supplied review material':'Show / hide original answer documents'}</summary>{unit.answerSources.map(key=><MaterialSourceText key={key.id} id={`${unit.id}-${key.id}`} filename={key.filename} format={key.format} textPath={key.textPath} assetPath={materialOriginal(key)} pageNumbers={key.pages} defaultAll heading={key.filename} />)}</details>}
       {skill==='speaking' && sheet?.documents.filter(item=>item.role==='partner-card' && item.sha256!==source.sha256).map(partner=><details className="card material-source-review" key={partner.id}><summary>Show / hide partner card · {partner.filename}</summary><MaterialSourceText id={partner.id} filename={partner.filename} format={partner.format} textPath={partner.textPath} assetPath={materialOriginal(partner)} defaultAll heading="Partner card" /></details>)}
     </> : <MaterialSourceText key={file.id} id={file.id} filename={file.filename} format={file.format} textPath={file.textPath} assetPath={materialOriginal(file)}>{!track && audioFormats.includes(file.format) ? <StudyAudioPlayer src={materialOriginal(file)} label={file.filename} mimeType={audioMimeType(file.format)} /> : ['mp4','mov'].includes(file.format) ? <video controls preload="metadata" aria-label={file.filename} style={{width:'100%'}} src={materialOriginal(file)} /> : skill==='listening' && !recordings.length && !track ? <MaterialListeningAudio /> : undefined}</MaterialSourceText>}
+    {['speaking','writing'].includes(skill) && <MaterialModelAnswer sha256={file.sha256} />}
     {!loading && !hasQuestions && ['reading','listening'].includes(skill) && <p className="meta">This source has no confidently extracted numbered questions for this selection. Its full text and original remain available; use the answer notes below.</p>}
   </div></ReadingEvidenceProvider>;
 }
