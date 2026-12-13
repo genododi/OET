@@ -43,3 +43,6 @@ __pycache__/
 /release/
 /desktop-stage/
 *.gguf
+
+# Xcode per-user state
+ios/**/xcuserdata/

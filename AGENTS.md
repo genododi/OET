@@ -20,3 +20,27 @@ Do not interrupt a running app that might contain an unsaved speaking recording.
 Tell the user to reopen it when an installed update needs a fresh launch.
 The app must remain usable offline; GitHub checking is a release check, not a
 network requirement for studying.
+
+# iPhone app independence
+
+The user requires the iPhone app (`ios/`) to stay independent of the Mac app:
+
+- It loads the published website (GitHub Pages from `main`). Never make it read
+  the Mac app, its offline library, the GENODODI drive or a Mac-only address
+  (such as the `127.0.0.1` source gateway). Mac app releases must not trigger,
+  block or gate it.
+- Features that need Mac-only bytes (the private source vault, local AI) must
+  show a clear "Mac app only" state on the hosted site, never a broken link.
+- Private originals stay private: do not publish them to reach the iPhone.
+- `ios/refresh-iphone-app.sh` reinstalls the app only when the `ios/` tree on
+  GitHub `main` changes; `com.mahmoudsami.apprenew` (or `oet-resign`) renews the
+  7-day signing. Commit and push `ios/` changes before expecting an install.
+
+# Telegram study sources
+
+New study files from the OET Telegram groups (OET beginners for all, OET study
+group for all, OET SPEAKING MASTER) arrive through the daily Telegram checker into
+`/Volumes/GENODODI/OET/Telegram Inbox` and are published by
+`scripts/sync-study-library.py`. Keep that path working: a fetched file is only
+done once it is committed to GitHub `main` and live on GitHub Pages, which is
+also how it reaches the iPhone app.

@@ -5,7 +5,7 @@ import localSourceFiles from '../data/googleDriveFolderLibrary.generated.json';
 import localSourceSummary from '../data/googleDriveFolderCatalog.generated.json';
 import { ListPagination } from '../components/ListPagination';
 import { usePagination } from '../hooks/usePagination';
-import { localSourceFileUrl } from '../lib/localSourceGateway';
+import { canConnectLocalSource, localSourceFileUrl } from '../lib/localSourceGateway';
 import suppliedMaterials from '../data/desktopMaterials.generated.json';
 import { isDesktop } from '../lib/desktop';
 import { MaterialDone, CompletionFilter } from '../components/MaterialDone';
@@ -49,6 +49,10 @@ export function ResourcesPage({ onNavigate }: Props) {
     });
   }, [integrationStatus, learningRole, privateFormat, query, subtest]);
   const privatePagination = usePagination(privateFiles.filter(file => matchesCompletion(file.sha256)));
+  // Private originals never leave the Mac. Only the Mac app, or a page served from
+  // this Mac (loopback, for the read-only gateway), can open them; on the hosted site
+  // and the iPhone app the card says so instead of linking to an unreachable address.
+  const privateOpenMode = isDesktop() ? 'app' : canConnectLocalSource() ? 'gateway' : 'mac-only';
   const privateFormats = useMemo(
     () => ['all', ...new Set(localSourceFiles.map((file) => file.format).sort())],
     [],
@@ -193,7 +197,9 @@ export function ResourcesPage({ onNavigate }: Props) {
         <>
           <div className="private-vault-note">
             <strong>{privateFiles.filter(file => matchesCompletion(file.sha256)).length.toLocaleString()} indexed private files</strong>
-            <span>Open files through the read-only local gateway when GENODODI is mounted. Private bytes stay on this Mac and are never uploaded by the public site.</span>
+            <span>{privateOpenMode === 'mac-only'
+              ? 'These originals stay on your Mac and are never uploaded. Open them in the OET Study Mac app; everything else here works on this device.'
+              : 'Open files through the read-only local gateway when GENODODI is mounted. Private bytes stay on this Mac and are never uploaded by the public site.'}</span>
           </div>
           <ListPagination {...privatePagination} onPageChange={privatePagination.setPage} />
           <div className="private-source-grid" data-testid="private-source-grid">
@@ -216,13 +222,19 @@ export function ResourcesPage({ onNavigate }: Props) {
                   <span>{file.archiveMatched ? 'Archive matched' : 'Direct folder record'}</span>
                 </div>
                 <code>SHA-256 {file.sha256.slice(0, 16)}…</code>
-                <a
-                  className="btn btn-primary btn-sm private-source-open"
-                  href={isDesktop() ? `${import.meta.env.BASE_URL}desktop/original/${file.sha256}?format=${file.format.toLowerCase()}` : localSourceFileUrl(file.relativePath)}
-                  title={isDesktop() ? 'Open the original included in this app' : 'Requires the GENODODI drive and OET local source gateway on this Mac'}
-                >
-                  Open local file
-                </a>
+                {privateOpenMode === 'mac-only' ? (
+                  <span className="btn btn-secondary btn-sm private-source-open" aria-disabled="true" title="This private original stays on your Mac. Open it in the OET Study Mac app.">
+                    Mac app only
+                  </span>
+                ) : (
+                  <a
+                    className="btn btn-primary btn-sm private-source-open"
+                    href={privateOpenMode === 'app' ? `${import.meta.env.BASE_URL}desktop/original/${file.sha256}?format=${file.format.toLowerCase()}` : localSourceFileUrl(file.relativePath)}
+                    title={privateOpenMode === 'app' ? 'Open the original included in this app' : 'Requires the GENODODI drive and OET local source gateway on this Mac'}
+                  >
+                    Open local file
+                  </a>
+                )}
               </article>
             ))}
           </div>
