@@ -89,7 +89,7 @@ def main():
     external = read_files(Path(args.library)/'catalog.json')
     attachments = []
     state = Path.home()/'Library/Application Support/OET Study/library-sync'
-    for name in ['telegram-downloads.json', 'telegram-study-group-for-all-downloads.json']:
+    for name in ['telegram-downloads.json', 'telegram-study-group-for-all-downloads.json', 'telegram-oet-speaking-master-downloads.json']:
         path = state/name
         if path.exists():
             ledger = json.loads(path.read_text())

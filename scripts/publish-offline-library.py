@@ -19,7 +19,17 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser();parser.add_argument('--library',required=True);parser.add_argument('--apply',action='store_true');parser.add_argument('--workers',type=int,default=1);parser.add_argument('--finalize',action='store_true');args=parser.parse_args()
 library=Path(args.library).resolve();catalog=json.loads((library/'catalog.json').read_text())
-rows={row['sha256']:row for row in catalog['files']}
+# Apply local privacy decisions before creating any GitHub asset or searchable copy.
+state = Path.home() / 'Library/Application Support/OET Study/library-sync'
+private_hashes = set()
+for ledger_name in ('telegram-downloads.json', 'telegram-study-group-for-all-downloads.json', 'telegram-oet-speaking-master-downloads.json'):
+    ledger = state / ledger_name
+    if ledger.exists():
+        private_hashes.update(item['sha256'] for item in json.loads(ledger.read_text())['saved']
+                              if item.get('publicSharing') is False)
+rows = {row['sha256']: row for row in catalog['files'] if row['sha256'] not in private_hashes}
+if private_hashes:
+    print('Held locally by attachment privacy review:', len(private_hashes.intersection(row['sha256'] for row in catalog['files'])), flush=True)
 # Preserve existing release assignments when new small files arrive. Re-sorting
 # the whole library would move old assets into different release batches.
 previous_path=ROOT/'public/imported-resources/catalog.json'
