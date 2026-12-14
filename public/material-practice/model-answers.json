@@ -754,6 +754,1374 @@
     ]
    }
   },
+  "warfarin-codeine-father": {
+   "id": "warfarin-codeine-father",
+   "kind": "dialogue",
+   "title": "Refusing a codeine prescription for an absent father on warfarin (talking to the son or daughter)",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 7 (OET sample role-play)",
+   "phrases": [
+    "I can see you want to help your father",
+    "I need to examine him before prescribing",
+    "A fall on warfarin can cause internal bleeding",
+    "Codeine can make him drowsy and more likely to fall",
+    "I can arrange a home visit today"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good morning. I understand you've come about your father, Harry. How can I help?"
+    },
+    {
+     "role": "patient",
+     "text": "Dad fell at home two days ago. His right thigh is badly bruised and very painful. My sister gave him a couple of her Panadeine Forte yesterday and it really helped, so I've come to get a prescription for him."
+    },
+    {
+     "role": "doctor",
+     "text": "I'm sorry to hear he's in pain, and it's good of you to come. Can I ask whether he hit his head, and whether the bruise is getting bigger or the leg is swollen?"
+    },
+    {
+     "role": "patient",
+     "text": "He didn't hit his head. The bruise is quite large, though. He's just too sore to walk here."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. As your father takes warfarin for his atrial fibrillation, I'm concerned. Warfarin thins the blood, so after a fall there can be bleeding into the thigh or elsewhere that isn't obvious from the outside."
+    },
+    {
+     "role": "patient",
+     "text": "He's fine apart from the pain. I just need the tablets."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand, but I'm not able to prescribe a strong medicine like Panadeine Forte for someone I haven't examined. Codeine can make older people drowsy and constipated and increase the risk of another fall."
+    },
+    {
+     "role": "patient",
+     "text": "That's ridiculous. It worked for him yesterday. Why are you making this so difficult?"
+    },
+    {
+     "role": "doctor",
+     "text": "I can hear how frustrated you are, and I really do want to get his pain under control. It's also important that he doesn't take his sister's tablets again, as they weren't prescribed for him."
+    },
+    {
+     "role": "patient",
+     "text": "So what am I supposed to do?"
+    },
+    {
+     "role": "doctor",
+     "text": "I can visit him at home later today, or arrange an ambulance if he can't move his leg. I'll check the thigh, his blood pressure and his INR, which tells us how thin his blood is. In the meantime, regular paracetamol is safe, and an ice pack on the thigh will help."
+    },
+    {
+     "role": "patient",
+     "text": "Can't you just see him and then give him something stronger?"
+    },
+    {
+     "role": "doctor",
+     "text": "Yes, once I've examined him I can prescribe the safest effective pain relief. If he becomes dizzy, confused, pale or the swelling increases, call 000 straight away. Shall I book the home visit for this afternoon?"
+    },
+    {
+     "role": "patient",
+     "text": "Fine. This afternoon, then."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     7
+    ]
+   }
+  },
+  "benign-mole-family-melanoma": {
+   "id": "benign-mole-family-melanoma",
+   "kind": "dialogue",
+   "title": "Benign skin lesion in a 34-year-old whose father died of melanoma",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 12 (OET sample role-play)",
+   "phrases": [
+    "I'm very sorry about your father",
+    "This looks like a seborrhoeic keratosis",
+    "It's harmless and doesn't turn into cancer",
+    "Given your family history, regular skin checks are wise",
+    "Come back straight away if it changes"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. I understand your partner noticed a mark on your back. What worries you most about it?"
+    },
+    {
+     "role": "patient",
+     "text": "It's a small dark spot on my lower back. My father died of malignant melanoma, so I'm terrified it's the same thing."
+    },
+    {
+     "role": "doctor",
+     "text": "I'm very sorry about your father. It's completely understandable that you're worried. Has it itched, bled or changed in size or colour?"
+    },
+    {
+     "role": "patient",
+     "text": "Not that I know of. I'm not sure how long it's been there."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. I've had a close look with the dermatoscope. It has a stuck-on, waxy surface with a regular edge, which is typical of a seborrhoeic keratosis. That's a very common, harmless growth of the skin's surface layer."
+    },
+    {
+     "role": "patient",
+     "text": "Are you sure? It could still be cancer, couldn't it?"
+    },
+    {
+     "role": "doctor",
+     "text": "I understand your concern. These lesions don't become cancer, and this one doesn't show the warning signs of melanoma, such as an irregular border, several colours or recent growth."
+    },
+    {
+     "role": "patient",
+     "text": "So what will you do about it now? Shouldn't I go into hospital and have it removed completely?"
+    },
+    {
+     "role": "doctor",
+     "text": "It doesn't need to be removed, and hospital isn't necessary. If you'd feel more comfortable, I can take a small biopsy here in the clinic under local anaesthetic to confirm it."
+    },
+    {
+     "role": "patient",
+     "text": "What will happen if you're wrong and it's cancer after all?"
+    },
+    {
+     "role": "doctor",
+     "text": "That's why I'd like to photograph it today and review it in three months. Because of your family history, I'd also recommend a full skin check every year and checking your own skin monthly. If any mole changes, bleeds or looks different, come back straight away."
+    },
+    {
+     "role": "patient",
+     "text": "A biopsy would put my mind at rest."
+    },
+    {
+     "role": "doctor",
+     "text": "That's perfectly reasonable. Let's book it for next week, and I'll call you with the result."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     12
+    ]
+   }
+  },
+  "reflux-gord": {
+   "id": "reflux-gord",
+   "kind": "dialogue",
+   "title": "Bitter taste and heartburn — reflux in a middle-aged smoker",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 13",
+   "phrases": [
+    "These symptoms suggest gastro-oesophageal reflux",
+    "Acid flows back up from the stomach",
+    "Barrett's oesophagus is uncommon and we can check for it",
+    "Lifestyle changes really do help",
+    "I take your concerns seriously"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good morning. What can I do for you today?"
+    },
+    {
+     "role": "patient",
+     "text": "I've had a bitter taste in my mouth, worse when I wake up, and a burning at the back of my throat. Sometimes food comes back up, especially on my walk after breakfast."
+    },
+    {
+     "role": "doctor",
+     "text": "That sounds uncomfortable. Can I ask about smoking, alcohol and coffee?"
+    },
+    {
+     "role": "patient",
+     "text": "I smoke five to ten cigarettes a day, drink several coffees and have two glasses of wine with dinner. I've also got a slight cough."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. Your symptoms suggest gastro-oesophageal reflux disease, or reflux. The valve at the top of the stomach isn't closing properly, so acid flows back up into the oesophagus and throat."
+    },
+    {
+     "role": "patient",
+     "text": "Reflux? I've heard that can lead to a pre-cancerous condition. Is that true?"
+    },
+    {
+     "role": "doctor",
+     "text": "You're right that long-standing reflux can occasionally cause a change called Barrett's oesophagus. It's uncommon, and if your symptoms continue despite treatment, I'll arrange a camera test, an endoscopy, to check."
+    },
+    {
+     "role": "patient",
+     "text": "How do you treat it?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'll prescribe a medicine called a proton pump inhibitor, which reduces stomach acid, for four to eight weeks. Just as important are changes like losing some weight, cutting down on coffee and wine, avoiding late meals and raising the head of your bed."
+    },
+    {
+     "role": "patient",
+     "text": "That doesn't sound serious enough. I'd rather see a specialist now."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand you want this taken seriously, and I do. Smoking also weakens that valve, so stopping would make a real difference. If you have trouble swallowing, vomit blood or lose weight, I'll refer you urgently. Otherwise, could we review you in four weeks and refer you then if things haven't improved?"
+    },
+    {
+     "role": "patient",
+     "text": "All right, but I want that referral if it's not better."
+    },
+    {
+     "role": "doctor",
+     "text": "That's a deal. I'll make a note of it today."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     13
+    ]
+   }
+  },
+  "parkinsons-medication": {
+   "id": "parkinsons-medication",
+   "kind": "dialogue",
+   "title": "New Parkinson's disease — patient who wants to stop medication",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 27 (OET September 2014)",
+   "phrases": [
+    "Parkinson's affects the cells that make dopamine",
+    "The medicine replaces what the brain is missing",
+    "Exercise is one of the best things you can do",
+    "Complementary therapies can be used alongside, not instead",
+    "Let's review the dose together"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. How have you been since starting the new medication?"
+    },
+    {
+     "role": "patient",
+     "text": "To be honest, I don't like taking drugs. I'd rather find alternatives so I can stop it."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you for telling me. Many people feel that way. Can you tell me how the stiffness and the spasms in your left foot have been?"
+    },
+    {
+     "role": "patient",
+     "text": "The stiffness is a bit better, but I still can't swing my arms properly. Why do I need to keep taking it?"
+    },
+    {
+     "role": "doctor",
+     "text": "Parkinson's disease happens when the brain cells that make a chemical called dopamine gradually stop working. Dopamine helps control smooth movement, so without enough of it you get stiffness, slowness and spasms. The medication replaces what your brain is missing."
+    },
+    {
+     "role": "patient",
+     "text": "What causes it in the first place?"
+    },
+    {
+     "role": "doctor",
+     "text": "In most people we don't know the exact cause. It's probably a mix of genetic and environmental factors. It isn't caused by anything you did."
+    },
+    {
+     "role": "patient",
+     "text": "Isn't there anything else that would help, like exercise, acupuncture or massage?"
+    },
+    {
+     "role": "doctor",
+     "text": "Yes. Regular exercise is one of the most helpful things you can do. Walking, stretching and balance training improve movement. I'd also like to refer you to a physiotherapist. Massage may ease the muscle tightness, and you can use these alongside the medicine."
+    },
+    {
+     "role": "patient",
+     "text": "But not instead of it?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'm afraid not. Without the medication, your stiffness and spasms are likely to worsen and affect your daily life. Stopping suddenly can also make you quite unwell."
+    },
+    {
+     "role": "patient",
+     "text": "I really wanted to avoid tablets."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand. We'll keep you on the lowest dose that works, and review it regularly with the neurologist. Would you be willing to continue it for now, with physiotherapy and exercise as well?"
+    },
+    {
+     "role": "patient",
+     "text": "Reluctantly, yes. I'll keep taking it."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     27
+    ]
+   }
+  },
+  "emphysema-new-diagnosis": {
+   "id": "emphysema-new-diagnosis",
+   "kind": "dialogue",
+   "title": "New diagnosis of emphysema — guilty former smoker",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 29 (OET September 2014)",
+   "phrases": [
+    "The air sacs in your lungs have lost their stretch",
+    "That's why breathing out is hard",
+    "Pulmonary rehabilitation can improve your breathing",
+    "Vaccinations help prevent chest infections",
+    "Blaming yourself won't help your lungs now"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. Last time we confirmed that you have emphysema. How have you been feeling about it?"
+    },
+    {
+     "role": "patient",
+     "text": "Quite scared, to be honest. I don't really understand the disease, and I know it can't be cured."
+    },
+    {
+     "role": "doctor",
+     "text": "That's completely understandable. Emphysema means the tiny air sacs in the lungs have been damaged and lost their stretch, so they don't empty properly when you breathe out."
+    },
+    {
+     "role": "patient",
+     "text": "Is that why it's so hard to breathe out? Why can't the air get out?"
+    },
+    {
+     "role": "doctor",
+     "text": "Exactly. Normally the air sacs spring back like a balloon. In emphysema the small airways collapse as you breathe out, so air gets trapped. Inhalers that open the airways and a technique called pursed-lip breathing can make breathing out easier."
+    },
+    {
+     "role": "patient",
+     "text": "What could physiotherapy do? Would it help me live longer?"
+    },
+    {
+     "role": "doctor",
+     "text": "A pulmonary rehabilitation programme teaches breathing control and builds your fitness. It improves breathlessness and quality of life and reduces hospital admissions. Stopping smoking is what most helps people live longer."
+    },
+    {
+     "role": "patient",
+     "text": "Are there any operations?"
+    },
+    {
+     "role": "doctor",
+     "text": "For a small number of people, surgery or valves can reduce the size of over-inflated parts of the lung. A lung specialist can assess whether that might suit you later on."
+    },
+    {
+     "role": "patient",
+     "text": "I keep getting chest infections. How can I prevent them?"
+    },
+    {
+     "role": "doctor",
+     "text": "Yearly flu and pneumococcal vaccinations are important. Washing your hands often and avoiding sick contacts help too. I can also give you a plan to start antibiotics early if your phlegm changes colour."
+    },
+    {
+     "role": "patient",
+     "text": "I feel it's my own fault. I smoked for 25 years."
+    },
+    {
+     "role": "doctor",
+     "text": "I can hear how much that weighs on you. Your father's history suggests that genes may have played a part too. What matters now is what we do next, and you've already taken the most important step by stopping. Shall I refer you to the rehabilitation programme?"
+    },
+    {
+     "role": "patient",
+     "text": "Yes, please."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     29
+    ]
+   }
+  },
+  "bee-sting-toddler": {
+   "id": "bee-sting-toddler",
+   "kind": "dialogue",
+   "title": "Bee sting in a 3-year-old — parent requesting admission",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 36 (OET October 2014)",
+   "phrases": [
+    "This is a large local reaction, not anaphylaxis",
+    "Anaphylaxis affects breathing or the whole body",
+    "We'll observe him here for an hour",
+    "I'll give you a written action plan",
+    "Call 000 immediately if…"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. I can see your son has been stung. Let me look at him while you tell me what happened."
+    },
+    {
+     "role": "patient",
+     "text": "He was stung by a bee in the garden a few minutes ago. My sister's child had a severe reaction last year and ended up in hospital. I want him admitted for observation, just to be safe."
+    },
+    {
+     "role": "doctor",
+     "text": "I can understand why you're so worried after what happened to your nephew. Is he having any trouble breathing, a hoarse voice, swelling of his lips or face, vomiting or a rash elsewhere?"
+    },
+    {
+     "role": "patient",
+     "text": "No, just this big red swelling on his arm. He's in a lot of pain."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. His breathing, colour and pulse are normal. What he has is a large local reaction, which is swelling and redness around the sting. It's common and isn't the same as anaphylaxis."
+    },
+    {
+     "role": "patient",
+     "text": "How can you be sure he'll be all right?"
+    },
+    {
+     "role": "doctor",
+     "text": "Anaphylaxis usually starts within minutes and affects breathing, circulation or the whole body. He has none of those signs. I'll remove the sting, put a cold pack on it, and give him paracetamol and an antihistamine for the itch and pain."
+    },
+    {
+     "role": "patient",
+     "text": "I still don't understand why he can't go to hospital."
+    },
+    {
+     "role": "doctor",
+     "text": "He doesn't need hospital at the moment, but I'll keep him here for an hour to observe him. The swelling may grow over the next day or two, which is expected."
+    },
+    {
+     "role": "patient",
+     "text": "All right. But what if it happens at home?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'll give you a written plan. If he has difficulty breathing, wheezing, swelling of the tongue, a pale floppy appearance or vomiting, call 000 immediately. Because of the family history, I'll also refer him to an allergy specialist for advice."
+    },
+    {
+     "role": "patient",
+     "text": "OK. I'll stay here and watch him."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     36
+    ]
+   }
+  },
+  "bowel-cancer-results": {
+   "id": "bowel-cancer-results",
+   "kind": "dialogue",
+   "title": "Breaking bad news — bowel cancer on colonoscopy in a 49-year-old",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 40 (OET November 2014)",
+   "phrases": [
+    "I'm afraid the results aren't what we hoped",
+    "Take your time",
+    "Treatment depends on the stage",
+    "Not everyone needs chemotherapy or a stoma",
+    "You won't go through this alone"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. Thank you for coming in for your colonoscopy results. Is there anyone you'd like with you?"
+    },
+    {
+     "role": "patient",
+     "text": "No, I'm fine on my own. What did it show?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'm afraid the results aren't what we'd hoped for. The colonoscopy found a growth in the bowel wall, and the biopsy shows that it is a cancer."
+    },
+    {
+     "role": "patient",
+     "text": "Cancer? I can't believe it. How am I going to manage this with the kids and work?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'm so sorry. This is a lot to take in. Take your time. I'm here to answer anything you need."
+    },
+    {
+     "role": "patient",
+     "text": "My aunt died of bowel cancer five years ago. I watched her suffer through chemotherapy. I don't want chemo or radiotherapy."
+    },
+    {
+     "role": "doctor",
+     "text": "I'm sorry you went through that with her. Treatment has improved a lot since then, and every case is different. For many people the main treatment is surgery to remove the tumour. Whether chemotherapy is needed depends on the stage, and that will be your decision."
+    },
+    {
+     "role": "patient",
+     "text": "Will I need a colostomy, with a bag?"
+    },
+    {
+     "role": "doctor",
+     "text": "Not necessarily. Many people with a tumour in this area have the affected part removed and the bowel joined again without a bag. Sometimes a temporary stoma is needed. The surgeon will explain what applies to you."
+    },
+    {
+     "role": "patient",
+     "text": "What happens now?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'd like to refer you urgently to a colorectal surgeon this week. You'll need some scans to see whether it has spread, and a specialist team will plan your treatment together with you."
+    },
+    {
+     "role": "patient",
+     "text": "It's so much to think about."
+    },
+    {
+     "role": "doctor",
+     "text": "It is. You won't go through this alone. There's a cancer nurse who can support you and your family, and I'm here whenever you need me. Would you like me to call you after the scans to go through them?"
+    },
+    {
+     "role": "patient",
+     "text": "Yes, please. Thank you."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     40
+    ]
+   }
+  },
+  "boostrix-grandparent": {
+   "id": "boostrix-grandparent",
+   "kind": "dialogue",
+   "title": "Whooping cough vaccine for a grandparent-to-be",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 61 (OET May 2015)",
+   "phrases": [
+    "Whooping cough can be very dangerous for newborns",
+    "Babies can't be fully vaccinated until several months old",
+    "Adults often catch it without knowing",
+    "The vaccine is safe and side effects are usually mild",
+    "It's your decision"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. I understand you'd like to talk about the Boostrix vaccine."
+    },
+    {
+     "role": "patient",
+     "text": "Yes. My daughter's having a baby and she wants me to have it, but I think she's being overanxious."
+    },
+    {
+     "role": "doctor",
+     "text": "Congratulations on becoming a grandparent. Can I explain why she's suggested it? Boostrix protects against tetanus, diphtheria and, most importantly here, whooping cough."
+    },
+    {
+     "role": "patient",
+     "text": "I'd rather not have unnecessary injections, especially one with three dangerous diseases in it."
+    },
+    {
+     "role": "doctor",
+     "text": "That's a fair concern. The vaccine doesn't contain live germs, so it can't give you any of these diseases. It trains your immune system to recognise them. The most common side effects are a sore arm or feeling tired for a day."
+    },
+    {
+     "role": "patient",
+     "text": "I'm not out in public much. I don't catch things."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand. The problem with whooping cough is that adults often have only a mild cough and don't realise they have it. They can easily pass it to a newborn, and in babies it can cause severe breathing problems and can sometimes be fatal."
+    },
+    {
+     "role": "patient",
+     "text": "Can't the baby just be vaccinated?"
+    },
+    {
+     "role": "doctor",
+     "text": "Babies start their vaccinations at six weeks, but they aren't fully protected until around six months. Until then, they rely on the people around them being immune. That's why it's recommended for anyone in close contact, including grandparents."
+    },
+    {
+     "role": "patient",
+     "text": "So she's not just being overanxious?"
+    },
+    {
+     "role": "doctor",
+     "text": "She's following the current recommendation. It's ideally given at least two weeks before you have contact with the baby. Of course, it's your decision. Would you like some written information to think about?"
+    },
+    {
+     "role": "patient",
+     "text": "No, I think I'll have it. I don't want to put the baby at risk."
+    },
+    {
+     "role": "doctor",
+     "text": "That's a kind thing to do for your grandchild. I'll arrange it today."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     61
+    ]
+   }
+  },
+  "moles-removal-request": {
+   "id": "moles-removal-request",
+   "kind": "dialogue",
+   "title": "Anxious 25-year-old requesting removal of all moles",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 79",
+   "phrases": [
+    "Removing all moles isn't necessary or helpful",
+    "Most melanomas start as new spots",
+    "Know your skin and watch for change",
+    "The ABCDE checklist",
+    "Sun protection is the best prevention"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. What brings you in today?"
+    },
+    {
+     "role": "patient",
+     "text": "My friend was just diagnosed with melanoma after one of her moles changed. I spent so much time on the beach as a child and got sunburnt lots of times. I want you to remove all my moles."
+    },
+    {
+     "role": "doctor",
+     "text": "I'm sorry to hear about your friend. It's understandable that you're worried. Have you noticed any of your moles changing, bleeding or itching?"
+    },
+    {
+     "role": "patient",
+     "text": "No, but I don't want to take the risk."
+    },
+    {
+     "role": "doctor",
+     "text": "I've examined your skin and your moles all look regular and healthy. I understand the idea, but removing all of them isn't recommended. Most melanomas actually appear as a new spot on normal skin, not in an existing mole."
+    },
+    {
+     "role": "patient",
+     "text": "How can I be sure a mole won't turn dangerous?"
+    },
+    {
+     "role": "doctor",
+     "text": "No one can predict that with complete certainty. That's why checking for change is so important. Use the ABCDE guide: asymmetry, irregular border, more than one colour, diameter over six millimetres, and evolving, meaning changing over time."
+    },
+    {
+     "role": "patient",
+     "text": "Wouldn't removing them be safer?"
+    },
+    {
+     "role": "doctor",
+     "text": "Each removal leaves a scar, and with many moles that adds up, without lowering your risk much. Because of your sunburn history, I'd suggest a full skin check with me every year, plus mapping photographs so we can compare."
+    },
+    {
+     "role": "patient",
+     "text": "What else can I do to prevent skin cancer?"
+    },
+    {
+     "role": "doctor",
+     "text": "Sun protection is the best prevention: broad-brimmed hats, protective clothing, SPF 50+ sunscreen reapplied every two hours, sunglasses and staying in the shade in the middle of the day. Never use solariums."
+    },
+    {
+     "role": "patient",
+     "text": "All right. I'll check my skin and come back every year."
+    },
+    {
+     "role": "doctor",
+     "text": "That's an excellent plan. If you notice anything new or changing, book in straight away."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     79
+    ]
+   }
+  },
+  "recurrent-uti-elderly": {
+   "id": "recurrent-uti-elderly",
+   "kind": "dialogue",
+   "title": "Recurrent urinary tract infections — active 88-year-old",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 81 (OET October 2015)",
+   "phrases": [
+    "Your urine test shows another infection",
+    "Older people are more prone to UTIs",
+    "Drinking more water really helps",
+    "Low-dose preventive antibiotics are an option",
+    "No treatment can promise it won't come back"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good morning. Your urine test results are back and they show another urinary tract infection. How are you feeling?"
+    },
+    {
+     "role": "patient",
+     "text": "I'm sick of these infections. I want to take more precautions so they stop happening."
+    },
+    {
+     "role": "doctor",
+     "text": "That's understandable after having several recently. Can you tell me about your usual diet, drinks and activity?"
+    },
+    {
+     "role": "patient",
+     "text": "I eat well, with plenty of fruit and vegetables. I drink about two glasses of water and two coffees a day. I walk for 15 to 30 minutes every day."
+    },
+    {
+     "role": "doctor",
+     "text": "That's an excellent routine for your age. One thing I'd suggest is increasing your water to about six to eight glasses a day, unless you've been told to limit fluids. Coffee can irritate the bladder, so swapping one for water may help."
+    },
+    {
+     "role": "patient",
+     "text": "What treatment do you suggest for this infection?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'll prescribe a short course of antibiotics, which should clear it in a few days. Because they keep coming back, I'd also like to check your kidney function and arrange an ultrasound to make sure your bladder empties properly."
+    },
+    {
+     "role": "patient",
+     "text": "And to prevent them?"
+    },
+    {
+     "role": "doctor",
+     "text": "There are several options. Emptying your bladder regularly, wiping front to back, and, for women after menopause, a vaginal oestrogen cream can reduce infections. If they continue, a low-dose antibiotic taken every night for a few months is very effective."
+    },
+    {
+     "role": "patient",
+     "text": "Will that stop them for good?"
+    },
+    {
+     "role": "doctor",
+     "text": "I can't promise they'll never come back, but these measures usually reduce infections considerably. If you develop a fever, back pain, confusion or vomiting, please contact me or go to hospital straight away."
+    },
+    {
+     "role": "patient",
+     "text": "That makes sense. I'll drink more water and come back after the tests."
+    },
+    {
+     "role": "doctor",
+     "text": "Good. Let's review you in two weeks with the results."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     81
+    ]
+   }
+  },
+  "carer-stress-sleeping-pills": {
+   "id": "carer-stress-sleeping-pills",
+   "kind": "dialogue",
+   "title": "Insomnia from caring for a mother-in-law with Alzheimer's — request for sleeping pills",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 9 (OET sample role-play)",
+   "phrases": [
+    "It sounds like you're carrying a lot",
+    "Sleeping pills can lose effect and cause dependence",
+    "I'm not suggesting you'd misuse them",
+    "Treating the cause of the stress",
+    "Carer support and respite care"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good morning. What can I do for you today?"
+    },
+    {
+     "role": "patient",
+     "text": "I'm not sleeping. My mother-in-law was diagnosed with Alzheimer's three months ago and she lives with us now. Between my business, three teenagers and looking after her, I'm exhausted. I'd like some sleeping pills."
+    },
+    {
+     "role": "doctor",
+     "text": "That sounds like a great deal to manage at once. How long has your sleep been a problem, and is it getting to sleep or staying asleep?"
+    },
+    {
+     "role": "patient",
+     "text": "Both, for about two months. I lie awake worrying about how we'll cope."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you for explaining. Sleeping tablets can help for a few nights, but they don't treat the worry that's keeping you awake. They can also cause next-day drowsiness and, if used for more than a couple of weeks, dependence."
+    },
+    {
+     "role": "patient",
+     "text": "I'm not the kind of person who gets addicted to anything. I find that a bit insulting."
+    },
+    {
+     "role": "doctor",
+     "text": "I'm sorry, I didn't mean to suggest that at all. Dependence is a property of the medicine. It can happen to anyone, which is why I'm careful with it for everyone."
+    },
+    {
+     "role": "patient",
+     "text": "So what am I supposed to do? I need to sleep."
+    },
+    {
+     "role": "doctor",
+     "text": "I'd like to help with both the sleep and the cause. Simple steps like a regular bedtime, no screens or work emails an hour before bed and limiting caffeine after lunch make a real difference. I can also refer you to a psychologist for a short course of therapy for insomnia, which works well."
+    },
+    {
+     "role": "patient",
+     "text": "That doesn't solve the problem of my mother-in-law, though."
+    },
+    {
+     "role": "doctor",
+     "text": "You're right. There's support available for carers, including Dementia Australia, respite care so you can have a break, and an aged care assessment to arrange help at home. I can start that referral today."
+    },
+    {
+     "role": "patient",
+     "text": "And if I still can't sleep?"
+    },
+    {
+     "role": "doctor",
+     "text": "Then I could prescribe a small number of tablets for a few nights only, as a short-term measure while the other help is set up. Shall we review how you're going in two weeks?"
+    },
+    {
+     "role": "patient",
+     "text": "All right, that sounds reasonable."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     9
+    ]
+   }
+  },
+  "otitis-media-perforation": {
+   "id": "otitis-media-perforation",
+   "kind": "dialogue",
+   "title": "Ear infection with a perforated eardrum — 32-year-old afraid of deafness",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 10 (OET sample role-play)",
+   "phrases": [
+    "The pressure from the infection made a small hole in the eardrum",
+    "That's why the pain eased",
+    "Most small perforations heal on their own in a few weeks",
+    "Your hearing should return as it heals",
+    "Keep the ear dry"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. I understand you've had trouble with your left ear. Can you tell me what happened?"
+    },
+    {
+     "role": "patient",
+     "text": "It started hurting three days ago, and paracetamol didn't help. Last night the pain was severe, and this morning there was pus on my pillow. The pain's a bit better now, but I can't hear properly."
+    },
+    {
+     "role": "doctor",
+     "text": "That must have been worrying. I've looked in your ear, and you have a middle ear infection, called otitis media. Pus built up behind the eardrum, and the pressure caused a small hole, or perforation."
+    },
+    {
+     "role": "patient",
+     "text": "A hole in my eardrum? Isn't that serious? Am I going to go deaf?"
+    },
+    {
+     "role": "doctor",
+     "text": "I understand why that sounds alarming. The hole actually released the pressure, which is why your pain improved. Small perforations like this usually heal on their own within a few weeks."
+    },
+    {
+     "role": "patient",
+     "text": "There was so much pus. Is that normal?"
+    },
+    {
+     "role": "doctor",
+     "text": "Yes, that's the infection draining out, which is expected. Your hearing is reduced because of the fluid and the hole, and it should return to normal as the eardrum heals."
+    },
+    {
+     "role": "patient",
+     "text": "What can be done to treat it?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'll prescribe a course of antibiotics, and you can keep taking paracetamol or ibuprofen for the pain. It's important to keep the ear dry, so no swimming, and put a cotton ball with a little petroleum jelly in your ear when you shower."
+    },
+    {
+     "role": "patient",
+     "text": "What if it doesn't heal?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'll check it again in four to six weeks. If the hole hasn't closed or your hearing hasn't improved, I'll refer you to an ear, nose and throat specialist. Please come back sooner if you get a fever, dizziness or swelling behind your ear."
+    },
+    {
+     "role": "patient",
+     "text": "That's a relief. Thank you."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     10
+    ]
+   }
+  },
+  "infant-gastro-dehydration": {
+   "id": "infant-gastro-dehydration",
+   "kind": "dialogue",
+   "title": "Diarrhoea and vomiting in a 10-month-old — panicky parent",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 11 (OET sample role-play)",
+   "phrases": [
+    "Let me ask a few questions",
+    "He isn't dehydrated at the moment",
+    "Small, frequent amounts of oral rehydration fluid",
+    "Let me say that another way",
+    "Signs to bring him back straight away"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. I can see you're worried about your little boy. Can you tell me what's been happening?"
+    },
+    {
+     "role": "patient",
+     "text": "He's had diarrhoea for 24 hours, about eight to ten times, and he's vomited twice. He's crying more than usual, he's got a fever and a cough, and his nappy area looks sore."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you, that's very helpful. Is he still having wet nappies, and is he feeding?"
+    },
+    {
+     "role": "patient",
+     "text": "He's weeing normally, and he's taking some milk. But I'm scared he's getting dehydrated. Shouldn't he have some medicine?"
+    },
+    {
+     "role": "doctor",
+     "text": "That's an important question. I've examined him. His mouth is moist, his eyes aren't sunken and he has tears, so he isn't dehydrated at the moment. This looks like viral gastroenteritis."
+    },
+    {
+     "role": "patient",
+     "text": "Sorry, I'm so worried I'm not really taking it in. Can you explain again?"
+    },
+    {
+     "role": "doctor",
+     "text": "Of course. It's a tummy bug caused by a virus. Right now he has enough fluid in his body. The main thing is to keep giving him fluids so he stays that way."
+    },
+    {
+     "role": "patient",
+     "text": "So what should I do exactly?"
+    },
+    {
+     "role": "doctor",
+     "text": "Keep breastfeeding or giving his milk, and in between give oral rehydration fluid, like Gastrolyte, a small amount every few minutes, about one teaspoon at a time from a syringe or spoon. Small amounts often are easier for him to keep down."
+    },
+    {
+     "role": "patient",
+     "text": "What about medicine to stop the diarrhoea?"
+    },
+    {
+     "role": "doctor",
+     "text": "Medicines to stop diarrhoea aren't safe for babies, so we don't use them. Paracetamol can help with the fever and discomfort, and a barrier cream will soothe the sore nappy area."
+    },
+    {
+     "role": "patient",
+     "text": "How will I know if he's getting worse?"
+    },
+    {
+     "role": "doctor",
+     "text": "Let me put it simply: bring him straight back or go to hospital if he has fewer than four wet nappies a day, is very sleepy or floppy, keeps vomiting everything, or has blood in his stools. I'll write these down for you. Shall we check him again tomorrow?"
+    },
+    {
+     "role": "patient",
+     "text": "Yes, please. Thank you for explaining it twice."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     11
+    ]
+   }
+  },
+  "hypertension-travel-check": {
+   "id": "hypertension-travel-check",
+   "kind": "dialogue",
+   "title": "Very high blood pressure found at a pre-travel check — 64-year-old opposed to medication",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 14",
+   "phrases": [
+    "Your blood pressure is quite high today",
+    "High blood pressure often has no symptoms",
+    "Stress can raise it",
+    "Herbal remedies aren't proven to lower it",
+    "You should be able to travel once it's controlled"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good morning. I understand you need a check-up before your trip. I've just measured your blood pressure, and it's quite high: 175 over 105."
+    },
+    {
+     "role": "patient",
+     "text": "Really? That's surprising. I'm very active, I'm not overweight, I don't smoke and I only drink moderately."
+    },
+    {
+     "role": "doctor",
+     "text": "Those are all excellent habits. High blood pressure often has no symptoms at all, so many healthy people don't know they have it. Has anything been putting you under pressure lately?"
+    },
+    {
+     "role": "patient",
+     "text": "To be honest, work has been very stressful. That's why I need this holiday."
+    },
+    {
+     "role": "doctor",
+     "text": "That can certainly raise blood pressure. I'd like to confirm the reading with a 24-hour monitor and some blood and urine tests, to check your kidneys and cholesterol."
+    },
+    {
+     "role": "patient",
+     "text": "How do I deal with it? I'm completely against taking medication. Are there herbal remedies?"
+    },
+    {
+     "role": "doctor",
+     "text": "I understand. Some lifestyle changes help, such as reducing salt, limiting alcohol and managing stress. Unfortunately, herbal remedies haven't been shown to lower blood pressure reliably, and some can interact with other medicines."
+    },
+    {
+     "role": "patient",
+     "text": "So you think I'll need tablets?"
+    },
+    {
+     "role": "doctor",
+     "text": "At this level, it's likely. Untreated high blood pressure increases the risk of stroke and heart attack. Modern tablets are usually well tolerated, and we'd start with a low dose. We can review it once you're back and your stress has settled."
+    },
+    {
+     "role": "patient",
+     "text": "Will I still be able to travel?"
+    },
+    {
+     "role": "doctor",
+     "text": "I expect so. If the tests are normal and your blood pressure starts coming down, I'm happy to sign your insurance form. Take your tablets in your hand luggage, and stay well hydrated on the flight."
+    },
+    {
+     "role": "patient",
+     "text": "All right. I'll do the tests and consider the tablets."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     14
+    ]
+   }
+  },
+  "mouth-ulcers-salesperson": {
+   "id": "mouth-ulcers-salesperson",
+   "kind": "dialogue",
+   "title": "Recurrent mouth ulcers — salesperson with an important meeting tomorrow",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 15",
+   "phrases": [
+    "These are aphthous ulcers",
+    "Stress is a common trigger",
+    "There's no treatment that clears them overnight",
+    "A steroid paste can speed healing",
+    "I'd like to check for any underlying cause"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. I understand you have some mouth ulcers. Can you tell me about them?"
+    },
+    {
+     "role": "patient",
+     "text": "They came up on my tongue last night. I've had them on and off since I was a child, but there have been several attacks recently. They're really painful when I talk or eat."
+    },
+    {
+     "role": "doctor",
+     "text": "That sounds very uncomfortable. Have you noticed anything that sets them off, and are you otherwise well, with no weight loss, bowel problems or ulcers anywhere else?"
+    },
+    {
+     "role": "patient",
+     "text": "I'm generally well. I started a high-pressure sales job six months ago, and I talk a lot and entertain clients."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. These look like aphthous ulcers, which are very common. Stress, tiredness, minor injury from biting and some foods can trigger them."
+    },
+    {
+     "role": "patient",
+     "text": "I have to speak at a really important meeting tomorrow. I need something that will clear them up within 24 hours."
+    },
+    {
+     "role": "doctor",
+     "text": "I can understand the pressure you're under. Unfortunately, no treatment will make them disappear overnight. They usually heal within one to two weeks. However, I can make them much more comfortable for tomorrow."
+    },
+    {
+     "role": "patient",
+     "text": "There must be something stronger you can give me."
+    },
+    {
+     "role": "doctor",
+     "text": "I'll prescribe a steroid paste to apply to the ulcers after meals and at bedtime, which reduces inflammation and helps them heal faster. A local anaesthetic gel or mouthwash before the meeting will numb the pain while you speak."
+    },
+    {
+     "role": "patient",
+     "text": "What else can I do?"
+    },
+    {
+     "role": "doctor",
+     "text": "Avoid spicy, acidic and very hot foods, use a soft toothbrush and a toothpaste without sodium lauryl sulfate, and try to make time for rest. Because they've become more frequent, I'd also like to do a blood test to check your iron, B12 and folate levels."
+    },
+    {
+     "role": "patient",
+     "text": "OK. As long as I can get through tomorrow."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     15
+    ]
+   }
+  },
+  "returned-traveller-malaria": {
+   "id": "returned-traveller-malaria",
+   "kind": "dialogue",
+   "title": "Fever after tropical travel — possible malaria in the emergency department",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 59 (OET May 2015)",
+   "phrases": [
+    "Where exactly did you travel?",
+    "Did you take malaria tablets?",
+    "Malaria must be ruled out urgently",
+    "A blood test can give us an answer within hours",
+    "Malaria can become serious quickly"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. I understand your friend thinks you might have malaria. Can you tell me about your trip?"
+    },
+    {
+     "role": "patient",
+     "text": "I spent three weeks in a tropical area and got back three days ago. I was bitten by lots of mosquitoes."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. Did you take any antimalarial tablets, or have any vaccinations before you went?"
+    },
+    {
+     "role": "patient",
+     "text": "No tablets. I've had flu-like symptoms for a few days: a slight temperature, headaches and aching joints, but no rash, sore throat or cough. I feel worse by the end of each day."
+    },
+    {
+     "role": "doctor",
+     "text": "That's very helpful. With fever after travel to a tropical area, we always need to rule out malaria, as it can become serious very quickly. Other possibilities include dengue fever or a viral infection."
+    },
+    {
+     "role": "patient",
+     "text": "I'm worried I'll have to spend more time in the ED. I really don't want to be admitted."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand. The first step is a blood test called a malaria smear and a rapid test. We should have the result within a few hours. I'll also check your blood count, liver and kidney function."
+    },
+    {
+     "role": "patient",
+     "text": "And if it's malaria?"
+    },
+    {
+     "role": "doctor",
+     "text": "Then we'll start treatment straight away. Depending on the type and how unwell you are, you may need to stay in hospital for a day or two, at least at the start, so we can monitor you closely."
+    },
+    {
+     "role": "patient",
+     "text": "And if the test is negative?"
+    },
+    {
+     "role": "doctor",
+     "text": "Malaria can sometimes be missed on the first test, so we usually repeat it over the next day or two. If you feel well enough, you might be able to go home between tests, with clear instructions to come back if you get worse."
+    },
+    {
+     "role": "patient",
+     "text": "That sounds sensible. Let's do the tests."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     59
+    ]
+   }
+  },
+  "alzheimers-genetic-testing": {
+   "id": "alzheimers-genetic-testing",
+   "kind": "dialogue",
+   "title": "Request for genetic testing for Alzheimer's — 65-year-old with a strong family history",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 60 (OET May 2015)",
+   "phrases": [
+    "I can see why this is on your mind",
+    "Genetic testing only applies to a small number of families",
+    "Memory problems can have several causes",
+    "Depression can affect concentration and memory",
+    "A neuropsychologist can assess your thinking in detail"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. What would you like to discuss today?"
+    },
+    {
+     "role": "patient",
+     "text": "My father and my older sister both have early-onset Alzheimer's. I know the symptoms well, and I'd like to have genetic testing."
+    },
+    {
+     "role": "doctor",
+     "text": "I'm very sorry about your father and sister. I can see why this is on your mind. Have you noticed any changes in your own memory or thinking?"
+    },
+    {
+     "role": "patient",
+     "text": "I retired early because I was finding my workload hard to manage. That's what worries me."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you for telling me. Genetic testing for inherited Alzheimer's is available, but only a small number of families carry these genes. A positive result can have big implications for you and your relatives, so it's always done with genetic counselling first."
+    },
+    {
+     "role": "patient",
+     "text": "I understand that. I still want to know."
+    },
+    {
+     "role": "doctor",
+     "text": "Of course. Before we consider testing, though, I'd like to understand what's causing your difficulties at work. Problems with concentration and memory can have several causes, including stress, thyroid problems, vitamin deficiencies and depression."
+    },
+    {
+     "role": "patient",
+     "text": "Depression? I hardly think so. I know what Alzheimer's looks like."
+    },
+    {
+     "role": "doctor",
+     "text": "I'm not suggesting you're wrong, and I apologise if it sounded that way. Depression can make it hard to concentrate and remember things, and it's very treatable, so it's important not to miss it. Have you been feeling low, losing interest in things or sleeping poorly?"
+    },
+    {
+     "role": "patient",
+     "text": "Perhaps a little since retiring."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you for being open. I'd like to do some blood tests and refer you to a clinical neuropsychologist, who can assess your memory and thinking in detail. Their findings will help us decide whether genetic testing and counselling would be useful."
+    },
+    {
+     "role": "patient",
+     "text": "Very well. I'll see the neuropsychologist first."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     60
+    ]
+   }
+  },
+  "teenager-cannabis": {
+   "id": "teenager-cannabis",
+   "kind": "dialogue",
+   "title": "Parent who suspects their 16-year-old son uses cannabis",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 70",
+   "phrases": [
+    "It's clear how much you care about him",
+    "Can you tell me what changes you've noticed?",
+    "Cannabis can affect mood, motivation and memory",
+    "Keeping communication open",
+    "He can see me confidentially"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. I understand you're worried about your son. Can you tell me what's been happening?"
+    },
+    {
+     "role": "patient",
+     "text": "I found marijuana equipment hidden in his room. He's sixteen. He denies there's a problem and won't see a counsellor. I'm desperate."
+    },
+    {
+     "role": "doctor",
+     "text": "That must be very distressing for you. It's clear how much you care about him. What changes have you noticed in him?"
+    },
+    {
+     "role": "patient",
+     "text": "He stays in his room and sleeps for whole days at a time. He often says he's too sick to go to school, and he's lost weight."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. What about his friends and social life?"
+    },
+    {
+     "role": "patient",
+     "text": "He used to be social and lively, but now he's a bit of a loner. He doesn't have close friends any more and he's more and more withdrawn."
+    },
+    {
+     "role": "doctor",
+     "text": "Those changes are important. They could be related to cannabis, but withdrawal and sleeping a lot can also be signs of depression, which sometimes goes hand in hand with drug use. Both are treatable."
+    },
+    {
+     "role": "patient",
+     "text": "How does marijuana actually affect him?"
+    },
+    {
+     "role": "doctor",
+     "text": "In teenagers, regular cannabis can reduce motivation, affect memory and concentration, and worsen anxiety or low mood. In some young people it can trigger more serious mental health problems, so it's right to take it seriously."
+    },
+    {
+     "role": "patient",
+     "text": "What can I do to help him?"
+    },
+    {
+     "role": "doctor",
+     "text": "Try to keep communication open and calm, rather than confrontational. Choose a relaxed moment to tell him you're worried about him, not just about the drug. I'd really like to see him myself. At sixteen, he can talk to me confidentially, which young people often find easier."
+    },
+    {
+     "role": "patient",
+     "text": "And if he refuses to come?"
+    },
+    {
+     "role": "doctor",
+     "text": "Then services like Headspace offer youth-friendly support, including online. There's also family support you can access yourself. Would it help if I gave you some information and a letter he could bring to an appointment?"
+    },
+    {
+     "role": "patient",
+     "text": "Yes, please. I'll try to get him to come in."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     70
+    ]
+   }
+  },
+  "night-leg-cramps": {
+   "id": "night-leg-cramps",
+   "kind": "dialogue",
+   "title": "Night-time calf cramps — active 65-year-old",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 75",
+   "phrases": [
+    "Night cramps are very common as we get older",
+    "The exact cause often isn't clear",
+    "Vitamins and minerals are rarely the cause",
+    "Stretching before bed often helps",
+    "Quinine is no longer recommended"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good morning. I understand you've been having cramps at night. Can you tell me more?"
+    },
+    {
+     "role": "patient",
+     "text": "Yes, in my calves. They're happening about twice a week now, always at night. They're getting worse and waking me up, and my spouse too."
+    },
+    {
+     "role": "doctor",
+     "text": "That must be frustrating for both of you. Are you otherwise in good health, and are you on any medications, such as water tablets or cholesterol medicines?"
+    },
+    {
+     "role": "patient",
+     "text": "I'm healthy and not on any medication. I eat well, drink plenty of water and exercise regularly."
+    },
+    {
+     "role": "doctor",
+     "text": "That's excellent. Night-time leg cramps are very common as we get older, and often there's no single cause. Muscles and tendons naturally shorten with age, and this can trigger cramps."
+    },
+    {
+     "role": "patient",
+     "text": "I've heard they're caused by a lack of vitamins or minerals. Is that true?"
+    },
+    {
+     "role": "doctor",
+     "text": "It's a common belief, but in most people it isn't the cause. Occasionally low magnesium, potassium or calcium, or problems like kidney disease or diabetes, are responsible, so I'd like to do a simple blood test to check."
+    },
+    {
+     "role": "patient",
+     "text": "My spouse won't cope with another disturbed night. I need something that works now."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand. The most effective step is stretching your calves for a few minutes before bed. Stand facing a wall and lean forward with your heels on the floor. When a cramp starts, flexing your foot upwards or walking around helps it pass quickly."
+    },
+    {
+     "role": "patient",
+     "text": "Is there a tablet I could take?"
+    },
+    {
+     "role": "doctor",
+     "text": "Quinine was used in the past, but it's no longer recommended because of serious side effects. Magnesium hasn't been shown to work for most people. Stretching is usually the best treatment."
+    },
+    {
+     "role": "patient",
+     "text": "All right. I'll try the stretches and have the blood test."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     75
+    ]
+   }
+  },
   "diabetes-checkup": {
    "id": "diabetes-checkup",
    "kind": "dialogue",
@@ -1868,7 +3236,12 @@
      "role": "doctor",
      "text": "That sounds like a good plan."
     }
-   ]
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     19
+    ]
+   }
   },
   "waterhole-diarrhoea": {
    "id": "waterhole-diarrhoea",
@@ -3550,6 +4923,145 @@
      8
     ]
    }
+  },
+  "letter-tracy-bowen-pcos": {
+   "id": "letter-tracy-bowen-pcos",
+   "kind": "letter",
+   "title": "Referral to an endocrinologist — suspected polycystic ovary syndrome and subfertility",
+   "source": "WRITING TASKS_ · Medicine, OET March 2014, pages 9–10",
+   "phrases": [
+    "I am writing to refer … for assessment of possible …",
+    "Recent investigations revealed …",
+    "Of relevance, …",
+    "A pelvic ultrasound has been ordered and the results will be forwarded to you"
+   ],
+   "letter": [
+    "Dr Susan Clayton",
+    "Endocrinologist",
+    "Women's Health Centre",
+    "11–13 Bell Street",
+    "Newtown",
+    "28 March 2014",
+    "Dear Dr Clayton,",
+    "Re: Mrs Tracy Bowen, DOB 22/07/1988",
+    "I am writing to refer Mrs Bowen, a 25-year-old married woman, for assessment of suspected polycystic ovary syndrome (PCOS), as she is having difficulty conceiving.",
+    "Mrs Bowen has had very irregular periods since menarche, with intervals of up to 90 days, and was treated with the oral contraceptive pill from 2004 until January 2013. She also had severe cystic acne, which was eventually treated with isotretinoin. Since stopping the pill, she has developed amenorrhoea, weight gain and depression, and she has needed electrolysis for hirsutism.",
+    "On examination today, her BMI was 28 and her blood pressure was 100/60. Investigations showed an elevated fasting glucose of 6.5 mmol/L, a low SHBG of 19 nmol/L and a raised free androgen index of 11.1%, although her total testosterone was within the normal range. Her prolactin was markedly raised at 115.3 µg/L and her vitamin D was low. Her FSH, LH, oestradiol and thyroid function were normal.",
+    "I have started her on Climen. A pelvic ultrasound has been ordered, and the results will be forwarded to you. Of note, she also has a history of childhood asthma.",
+    "I would appreciate your further assessment and management, particularly of her raised prolactin and fertility.",
+    "Yours sincerely,",
+    "Doctor"
+   ],
+   "pages": {
+    "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
+     9,
+     10
+    ]
+   }
+  },
+  "letter-betty-johnson-knee-replacement": {
+   "id": "letter-betty-johnson-knee-replacement",
+   "kind": "letter",
+   "title": "Discharge update to a GP — 81-year-old after a total knee replacement and rehabilitation",
+   "source": "WRITING TASKS_ · Medicine, OET March 2015, pages 11–12",
+   "phrases": [
+    "I am writing to update you on … following …",
+    "Her postoperative course was complicated by …",
+    "She was discharged on …",
+    "I would be grateful if you could review her in one week and repeat …"
+   ],
+   "letter": [
+    "Dr Tony Jones",
+    "Private Practice",
+    "12 New Street",
+    "Stillwater",
+    "21 March 2015",
+    "Dear Dr Jones,",
+    "Re: Ms Betty Johnson, 12 Merry Street, Stillwater",
+    "I am writing to update you on Ms Johnson, an 81-year-old widow, who has been discharged today following a right total knee replacement on 25 February 2015 and subsequent rehabilitation.",
+    "Ms Johnson has a history of osteoarthritis, an aortic valve replacement and a pacemaker, for which she takes warfarin. Her warfarin was stopped before surgery and bridged with enoxaparin.",
+    "Postoperatively, she required a blood transfusion for a haemoglobin of 80 g/L, and she was started on iron supplements. Her haemoglobin improved to 111 g/L. Warfarin was restarted on the second day, and enoxaparin was ceased once her INR reached 3.0. Her wound healed well, and the clips were removed by 6 March.",
+    "She was then transferred to rehabilitation, where her mobility and independence improved steadily. Her INR rose to 3.8 on 14 March, so her warfarin dose was reduced to 4mg at night. She now walks with a stick or frame and needs minimal assistance with showering.",
+    "Her discharge medications are warfarin 4mg at night, Feratab 150mg in the morning, paracetamol 1g four times a day and oxycodone 5–10mg as needed. Home nursing has been arranged, and she has a rehabilitation appointment in two weeks.",
+    "I would be grateful if you could review her in one week and repeat her full blood count and INR.",
+    "Yours sincerely,",
+    "Doctor"
+   ],
+   "pages": {
+    "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
+     11,
+     12
+    ]
+   }
+  },
+  "letter-patricia-welshman-memory": {
+   "id": "letter-patricia-welshman-memory",
+   "kind": "letter",
+   "title": "Referral to a memory clinic — 85-year-old with progressive memory loss",
+   "source": "WRITING TASKS_ · Medicine, OET April 2015, pages 13–14",
+   "phrases": [
+    "I am writing to request a full memory assessment and diagnosis for …",
+    "Her family has noticed …",
+    "A brief cognitive assessment showed …",
+    "Thank you for your assistance"
+   ],
+   "letter": [
+    "Dr Jones",
+    "Newton Memory Clinic",
+    "400 Rail Road",
+    "Newtown",
+    "19 April 2015",
+    "Dear Dr Jones,",
+    "Re: Mrs Patricia Welshman, DOB 28/03/1930",
+    "I am writing to request a full memory assessment and diagnosis for Mrs Welshman, an 85-year-old widow, who I suspect has early-stage Alzheimer's disease.",
+    "Mrs Welshman attended today with her daughter, Christine, as both are concerned about her memory. She has recently forgotten appointments and dinner engagements, and has missed social events. Her family has also noticed changes in her behaviour and decision-making. There is a family history of Alzheimer's disease.",
+    "A brief assessment showed poor short-term memory. She could not state the day or date despite several attempts, and needed three attempts to name the month, although she correctly stated the year. She is quite worried and has requested further assessment.",
+    "Her medical history includes osteoporosis and hypercholesterolaemia. She takes vitamin D, atorvastatin, metoprolol, and paracetamol or ibuprofen as needed. Last year, there were concerns that she was not taking her medication regularly, and she now uses a Webster pack, which has improved her vitamin D levels and blood pressure.",
+    "Mrs Welshman lives alone and receives fortnightly council home care. She had a minor fall in June 2014, after which an occupational therapist assessed her home. Her children live nearby.",
+    "Thank you for your assistance.",
+    "Yours sincerely,",
+    "Doctor"
+   ],
+   "pages": {
+    "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
+     13,
+     14
+    ]
+   }
+  },
+  "letter-james-seymour-gout": {
+   "id": "letter-james-seymour-gout",
+   "kind": "letter",
+   "title": "Referral to a rheumatologist — recurrent gout in a patient worried about rheumatoid arthritis",
+   "source": "WRITING TASKS_ · Medicine, OET May 2014, pages 15–16",
+   "phrases": [
+    "I am writing to refer … at his request",
+    "In my opinion, … is the more likely explanation",
+    "Investigations showed …",
+    "I have enclosed a copy of his pathology results"
+   ],
+   "letter": [
+    "Dr Malcolm Still",
+    "Rheumatologist",
+    "5 Grant Street",
+    "Fairmont",
+    "3 May 2014",
+    "Dear Dr Still,",
+    "Re: Mr James Seymour, DOB 19/09/1953",
+    "I am writing to refer Mr Seymour, a 60-year-old retired academic, who has recurrent gout of the left first toe, for further assessment. He has requested this referral because his father developed rheumatoid arthritis at 28, and he wishes to exclude it.",
+    "Mr Seymour has had recurrent episodes of inflammation of the first toe since 2010. This is his third attack in eight months. He stopped taking allopurinol a few months ago after a period without symptoms, and he took colchicine and indomethacin erratically and at sub-therapeutic doses. He drinks heavily, consuming five to six beers and three glasses of wine a day.",
+    "On examination on 25 April, his left first toe was moderately inflamed and very painful, with no other joints involved. Investigations showed a raised urate level of 0.48 mmol/L and a mildly elevated CRP of 6.0 mg/L. An X-ray revealed only minor degenerative changes in the left first metatarsophalangeal joint.",
+    "With full-dose medication, the attack is now subsiding. I have restarted long-term allopurinol and reinforced advice on diet and alcohol. In my opinion, poor adherence is the more likely cause of his recurrent attacks.",
+    "I have enclosed a copy of his pathology results. I would value your opinion on further treatment or investigations.",
+    "Yours sincerely,",
+    "Doctor"
+   ],
+   "pages": {
+    "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
+     15,
+     16
+    ]
+   }
   }
  },
  "bySha": {
@@ -3656,7 +5168,11 @@
    "letter-joshua-vance-constipation",
    "letter-brett-collister-diabetes",
    "letter-daniel-mccrae-colon-cancer",
-   "letter-patrick-newton-ibd"
+   "letter-patrick-newton-ibd",
+   "letter-tracy-bowen-pcos",
+   "letter-betty-johnson-knee-replacement",
+   "letter-patricia-welshman-memory",
+   "letter-james-seymour-gout"
   ],
   "adf2117d6786fa8920935c3fc1a112680e2bf4554befe1da82d2b6662ebe2b3f": [
    "hashimoto-disclosure"
@@ -3705,6 +5221,25 @@
    "smoking-epilepsy-zyban",
    "post-strep-haematuria",
    "angina-smoker",
+   "warfarin-codeine-father",
+   "benign-mole-family-melanoma",
+   "reflux-gord",
+   "parkinsons-medication",
+   "emphysema-new-diagnosis",
+   "bee-sting-toddler",
+   "bowel-cancer-results",
+   "boostrix-grandparent",
+   "moles-removal-request",
+   "recurrent-uti-elderly",
+   "carer-stress-sleeping-pills",
+   "otitis-media-perforation",
+   "infant-gastro-dehydration",
+   "hypertension-travel-check",
+   "mouth-ulcers-salesperson",
+   "returned-traveller-malaria",
+   "alzheimers-genetic-testing",
+   "teenager-cannabis",
+   "night-leg-cramps",
    "gastro-child-discharge",
    "tinnitus-journalist",
    "vegan-fainting",
@@ -3717,6 +5252,7 @@
    "tetanus-garden-wound",
    "renal-colic-hospital",
    "syncope-real-estate",
+   "student-medical-certificate",
    "waterhole-diarrhoea",
    "aspirin-stomach-pain",
    "meniscus-tear",

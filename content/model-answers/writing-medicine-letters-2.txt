@@ -1,0 +1,88 @@
+# Drafted model letters for WRITING TASKS_.pdf (Medicine case notes), batch 2.
+
+=== letter-tracy-bowen-pcos
+kind: letter
+title: Referral to an endocrinologist — suspected polycystic ovary syndrome and subfertility
+source: WRITING TASKS_ · Medicine, OET March 2014, pages 9–10
+shas: a91ea113@9-10
+phrases: I am writing to refer … for assessment of possible … | Recent investigations revealed … | Of relevance, … | A pelvic ultrasound has been ordered and the results will be forwarded to you
+L: Dr Susan Clayton
+L: Endocrinologist
+L: Women's Health Centre
+L: 11–13 Bell Street
+L: Newtown
+L: 28 March 2014
+L: Dear Dr Clayton,
+L: Re: Mrs Tracy Bowen, DOB 22/07/1988
+L: I am writing to refer Mrs Bowen, a 25-year-old married woman, for assessment of suspected polycystic ovary syndrome (PCOS), as she is having difficulty conceiving.
+L: Mrs Bowen has had very irregular periods since menarche, with intervals of up to 90 days, and was treated with the oral contraceptive pill from 2004 until January 2013. She also had severe cystic acne, which was eventually treated with isotretinoin. Since stopping the pill, she has developed amenorrhoea, weight gain and depression, and she has needed electrolysis for hirsutism.
+L: On examination today, her BMI was 28 and her blood pressure was 100/60. Investigations showed an elevated fasting glucose of 6.5 mmol/L, a low SHBG of 19 nmol/L and a raised free androgen index of 11.1%, although her total testosterone was within the normal range. Her prolactin was markedly raised at 115.3 µg/L and her vitamin D was low. Her FSH, LH, oestradiol and thyroid function were normal.
+L: I have started her on Climen. A pelvic ultrasound has been ordered, and the results will be forwarded to you. Of note, she also has a history of childhood asthma.
+L: I would appreciate your further assessment and management, particularly of her raised prolactin and fertility.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-betty-johnson-knee-replacement
+kind: letter
+title: Discharge update to a GP — 81-year-old after a total knee replacement and rehabilitation
+source: WRITING TASKS_ · Medicine, OET March 2015, pages 11–12
+shas: a91ea113@11-12
+phrases: I am writing to update you on … following … | Her postoperative course was complicated by … | She was discharged on … | I would be grateful if you could review her in one week and repeat …
+L: Dr Tony Jones
+L: Private Practice
+L: 12 New Street
+L: Stillwater
+L: 21 March 2015
+L: Dear Dr Jones,
+L: Re: Ms Betty Johnson, 12 Merry Street, Stillwater
+L: I am writing to update you on Ms Johnson, an 81-year-old widow, who has been discharged today following a right total knee replacement on 25 February 2015 and subsequent rehabilitation.
+L: Ms Johnson has a history of osteoarthritis, an aortic valve replacement and a pacemaker, for which she takes warfarin. Her warfarin was stopped before surgery and bridged with enoxaparin.
+L: Postoperatively, she required a blood transfusion for a haemoglobin of 80 g/L, and she was started on iron supplements. Her haemoglobin improved to 111 g/L. Warfarin was restarted on the second day, and enoxaparin was ceased once her INR reached 3.0. Her wound healed well, and the clips were removed by 6 March.
+L: She was then transferred to rehabilitation, where her mobility and independence improved steadily. Her INR rose to 3.8 on 14 March, so her warfarin dose was reduced to 4mg at night. She now walks with a stick or frame and needs minimal assistance with showering.
+L: Her discharge medications are warfarin 4mg at night, Feratab 150mg in the morning, paracetamol 1g four times a day and oxycodone 5–10mg as needed. Home nursing has been arranged, and she has a rehabilitation appointment in two weeks.
+L: I would be grateful if you could review her in one week and repeat her full blood count and INR.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-patricia-welshman-memory
+kind: letter
+title: Referral to a memory clinic — 85-year-old with progressive memory loss
+source: WRITING TASKS_ · Medicine, OET April 2015, pages 13–14
+shas: a91ea113@13-14
+phrases: I am writing to request a full memory assessment and diagnosis for … | Her family has noticed … | A brief cognitive assessment showed … | Thank you for your assistance
+L: Dr Jones
+L: Newton Memory Clinic
+L: 400 Rail Road
+L: Newtown
+L: 19 April 2015
+L: Dear Dr Jones,
+L: Re: Mrs Patricia Welshman, DOB 28/03/1930
+L: I am writing to request a full memory assessment and diagnosis for Mrs Welshman, an 85-year-old widow, who I suspect has early-stage Alzheimer's disease.
+L: Mrs Welshman attended today with her daughter, Christine, as both are concerned about her memory. She has recently forgotten appointments and dinner engagements, and has missed social events. Her family has also noticed changes in her behaviour and decision-making. There is a family history of Alzheimer's disease.
+L: A brief assessment showed poor short-term memory. She could not state the day or date despite several attempts, and needed three attempts to name the month, although she correctly stated the year. She is quite worried and has requested further assessment.
+L: Her medical history includes osteoporosis and hypercholesterolaemia. She takes vitamin D, atorvastatin, metoprolol, and paracetamol or ibuprofen as needed. Last year, there were concerns that she was not taking her medication regularly, and she now uses a Webster pack, which has improved her vitamin D levels and blood pressure.
+L: Mrs Welshman lives alone and receives fortnightly council home care. She had a minor fall in June 2014, after which an occupational therapist assessed her home. Her children live nearby.
+L: Thank you for your assistance.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-james-seymour-gout
+kind: letter
+title: Referral to a rheumatologist — recurrent gout in a patient worried about rheumatoid arthritis
+source: WRITING TASKS_ · Medicine, OET May 2014, pages 15–16
+shas: a91ea113@15-16
+phrases: I am writing to refer … at his request | In my opinion, … is the more likely explanation | Investigations showed … | I have enclosed a copy of his pathology results
+L: Dr Malcolm Still
+L: Rheumatologist
+L: 5 Grant Street
+L: Fairmont
+L: 3 May 2014
+L: Dear Dr Still,
+L: Re: Mr James Seymour, DOB 19/09/1953
+L: I am writing to refer Mr Seymour, a 60-year-old retired academic, who has recurrent gout of the left first toe, for further assessment. He has requested this referral because his father developed rheumatoid arthritis at 28, and he wishes to exclude it.
+L: Mr Seymour has had recurrent episodes of inflammation of the first toe since 2010. This is his third attack in eight months. He stopped taking allopurinol a few months ago after a period without symptoms, and he took colchicine and indomethacin erratically and at sub-therapeutic doses. He drinks heavily, consuming five to six beers and three glasses of wine a day.
+L: On examination on 25 April, his left first toe was moderately inflamed and very painful, with no other joints involved. Investigations showed a raised urate level of 0.48 mmol/L and a mildly elevated CRP of 6.0 mg/L. An X-ray revealed only minor degenerative changes in the left first metatarsophalangeal joint.
+L: With full-dose medication, the attack is now subsiding. I have restarted long-term allopurinol and reinforced advice on diet and alcohol. In my opinion, poor adherence is the more likely cause of his recurrent attacks.
+L: I have enclosed a copy of his pathology results. I would value your opinion on further treatment or investigations.
+L: Yours sincerely,
+L: Doctor

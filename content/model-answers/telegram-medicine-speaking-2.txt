@@ -42,7 +42,7 @@ D: Thank you. I'll arrange the ECG now and the referral today.
 === student-medical-certificate
 title: Normal blood tests — stressed student asking for a sick certificate
 source: OET June 2014 · Candidate card 6 (Suburban General Practice)
-shas: c656848dc8d5 e355a6d383e3 4ee4b204600e
+shas: c656848dc8d5 e355a6d383e3 4ee4b204600e d4fb0462@19
 phrases: Your results are all normal | Stress and poor sleep are the most likely cause | I'm unable to write a certificate for a future date | How are you feeling about the exams?
 D: Hello again. I have your blood test results, and I'm pleased to say they're all completely normal.
 P: Then why do I feel so tired?

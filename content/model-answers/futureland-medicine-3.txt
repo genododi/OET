@@ -1,0 +1,169 @@
+# Drafted model answers for SPEAKING FUTURE LAND - Cards Roleplay.pdf (Medicine), batch 3.
+
+=== carer-stress-sleeping-pills
+title: Insomnia from caring for a mother-in-law with Alzheimer's — request for sleeping pills
+source: SPEAKING FUTURE LAND · Medicine card, page 9 (OET sample role-play)
+shas: d4fb0462@9
+phrases: It sounds like you're carrying a lot | Sleeping pills can lose effect and cause dependence | I'm not suggesting you'd misuse them | Treating the cause of the stress | Carer support and respite care
+D: Good morning. What can I do for you today?
+P: I'm not sleeping. My mother-in-law was diagnosed with Alzheimer's three months ago and she lives with us now. Between my business, three teenagers and looking after her, I'm exhausted. I'd like some sleeping pills.
+D: That sounds like a great deal to manage at once. How long has your sleep been a problem, and is it getting to sleep or staying asleep?
+P: Both, for about two months. I lie awake worrying about how we'll cope.
+D: Thank you for explaining. Sleeping tablets can help for a few nights, but they don't treat the worry that's keeping you awake. They can also cause next-day drowsiness and, if used for more than a couple of weeks, dependence.
+P: I'm not the kind of person who gets addicted to anything. I find that a bit insulting.
+D: I'm sorry, I didn't mean to suggest that at all. Dependence is a property of the medicine. It can happen to anyone, which is why I'm careful with it for everyone.
+P: So what am I supposed to do? I need to sleep.
+D: I'd like to help with both the sleep and the cause. Simple steps like a regular bedtime, no screens or work emails an hour before bed and limiting caffeine after lunch make a real difference. I can also refer you to a psychologist for a short course of therapy for insomnia, which works well.
+P: That doesn't solve the problem of my mother-in-law, though.
+D: You're right. There's support available for carers, including Dementia Australia, respite care so you can have a break, and an aged care assessment to arrange help at home. I can start that referral today.
+P: And if I still can't sleep?
+D: Then I could prescribe a small number of tablets for a few nights only, as a short-term measure while the other help is set up. Shall we review how you're going in two weeks?
+P: All right, that sounds reasonable.
+
+=== otitis-media-perforation
+title: Ear infection with a perforated eardrum — 32-year-old afraid of deafness
+source: SPEAKING FUTURE LAND · Medicine card, page 10 (OET sample role-play)
+shas: d4fb0462@10
+phrases: The pressure from the infection made a small hole in the eardrum | That's why the pain eased | Most small perforations heal on their own in a few weeks | Your hearing should return as it heals | Keep the ear dry
+D: Hello. I understand you've had trouble with your left ear. Can you tell me what happened?
+P: It started hurting three days ago, and paracetamol didn't help. Last night the pain was severe, and this morning there was pus on my pillow. The pain's a bit better now, but I can't hear properly.
+D: That must have been worrying. I've looked in your ear, and you have a middle ear infection, called otitis media. Pus built up behind the eardrum, and the pressure caused a small hole, or perforation.
+P: A hole in my eardrum? Isn't that serious? Am I going to go deaf?
+D: I understand why that sounds alarming. The hole actually released the pressure, which is why your pain improved. Small perforations like this usually heal on their own within a few weeks.
+P: There was so much pus. Is that normal?
+D: Yes, that's the infection draining out, which is expected. Your hearing is reduced because of the fluid and the hole, and it should return to normal as the eardrum heals.
+P: What can be done to treat it?
+D: I'll prescribe a course of antibiotics, and you can keep taking paracetamol or ibuprofen for the pain. It's important to keep the ear dry, so no swimming, and put a cotton ball with a little petroleum jelly in your ear when you shower.
+P: What if it doesn't heal?
+D: I'll check it again in four to six weeks. If the hole hasn't closed or your hearing hasn't improved, I'll refer you to an ear, nose and throat specialist. Please come back sooner if you get a fever, dizziness or swelling behind your ear.
+P: That's a relief. Thank you.
+
+=== infant-gastro-dehydration
+title: Diarrhoea and vomiting in a 10-month-old — panicky parent
+source: SPEAKING FUTURE LAND · Medicine card, page 11 (OET sample role-play)
+shas: d4fb0462@11
+phrases: Let me ask a few questions | He isn't dehydrated at the moment | Small, frequent amounts of oral rehydration fluid | Let me say that another way | Signs to bring him back straight away
+D: Hello. I can see you're worried about your little boy. Can you tell me what's been happening?
+P: He's had diarrhoea for 24 hours, about eight to ten times, and he's vomited twice. He's crying more than usual, he's got a fever and a cough, and his nappy area looks sore.
+D: Thank you, that's very helpful. Is he still having wet nappies, and is he feeding?
+P: He's weeing normally, and he's taking some milk. But I'm scared he's getting dehydrated. Shouldn't he have some medicine?
+D: That's an important question. I've examined him. His mouth is moist, his eyes aren't sunken and he has tears, so he isn't dehydrated at the moment. This looks like viral gastroenteritis.
+P: Sorry, I'm so worried I'm not really taking it in. Can you explain again?
+D: Of course. It's a tummy bug caused by a virus. Right now he has enough fluid in his body. The main thing is to keep giving him fluids so he stays that way.
+P: So what should I do exactly?
+D: Keep breastfeeding or giving his milk, and in between give oral rehydration fluid, like Gastrolyte, a small amount every few minutes, about one teaspoon at a time from a syringe or spoon. Small amounts often are easier for him to keep down.
+P: What about medicine to stop the diarrhoea?
+D: Medicines to stop diarrhoea aren't safe for babies, so we don't use them. Paracetamol can help with the fever and discomfort, and a barrier cream will soothe the sore nappy area.
+P: How will I know if he's getting worse?
+D: Let me put it simply: bring him straight back or go to hospital if he has fewer than four wet nappies a day, is very sleepy or floppy, keeps vomiting everything, or has blood in his stools. I'll write these down for you. Shall we check him again tomorrow?
+P: Yes, please. Thank you for explaining it twice.
+
+=== hypertension-travel-check
+title: Very high blood pressure found at a pre-travel check — 64-year-old opposed to medication
+source: SPEAKING FUTURE LAND · Medicine card, page 14
+shas: d4fb0462@14
+phrases: Your blood pressure is quite high today | High blood pressure often has no symptoms | Stress can raise it | Herbal remedies aren't proven to lower it | You should be able to travel once it's controlled
+D: Good morning. I understand you need a check-up before your trip. I've just measured your blood pressure, and it's quite high: 175 over 105.
+P: Really? That's surprising. I'm very active, I'm not overweight, I don't smoke and I only drink moderately.
+D: Those are all excellent habits. High blood pressure often has no symptoms at all, so many healthy people don't know they have it. Has anything been putting you under pressure lately?
+P: To be honest, work has been very stressful. That's why I need this holiday.
+D: That can certainly raise blood pressure. I'd like to confirm the reading with a 24-hour monitor and some blood and urine tests, to check your kidneys and cholesterol.
+P: How do I deal with it? I'm completely against taking medication. Are there herbal remedies?
+D: I understand. Some lifestyle changes help, such as reducing salt, limiting alcohol and managing stress. Unfortunately, herbal remedies haven't been shown to lower blood pressure reliably, and some can interact with other medicines.
+P: So you think I'll need tablets?
+D: At this level, it's likely. Untreated high blood pressure increases the risk of stroke and heart attack. Modern tablets are usually well tolerated, and we'd start with a low dose. We can review it once you're back and your stress has settled.
+P: Will I still be able to travel?
+D: I expect so. If the tests are normal and your blood pressure starts coming down, I'm happy to sign your insurance form. Take your tablets in your hand luggage, and stay well hydrated on the flight.
+P: All right. I'll do the tests and consider the tablets.
+
+=== mouth-ulcers-salesperson
+title: Recurrent mouth ulcers — salesperson with an important meeting tomorrow
+source: SPEAKING FUTURE LAND · Medicine card, page 15
+shas: d4fb0462@15
+phrases: These are aphthous ulcers | Stress is a common trigger | There's no treatment that clears them overnight | A steroid paste can speed healing | I'd like to check for any underlying cause
+D: Hello. I understand you have some mouth ulcers. Can you tell me about them?
+P: They came up on my tongue last night. I've had them on and off since I was a child, but there have been several attacks recently. They're really painful when I talk or eat.
+D: That sounds very uncomfortable. Have you noticed anything that sets them off, and are you otherwise well, with no weight loss, bowel problems or ulcers anywhere else?
+P: I'm generally well. I started a high-pressure sales job six months ago, and I talk a lot and entertain clients.
+D: Thank you. These look like aphthous ulcers, which are very common. Stress, tiredness, minor injury from biting and some foods can trigger them.
+P: I have to speak at a really important meeting tomorrow. I need something that will clear them up within 24 hours.
+D: I can understand the pressure you're under. Unfortunately, no treatment will make them disappear overnight. They usually heal within one to two weeks. However, I can make them much more comfortable for tomorrow.
+P: There must be something stronger you can give me.
+D: I'll prescribe a steroid paste to apply to the ulcers after meals and at bedtime, which reduces inflammation and helps them heal faster. A local anaesthetic gel or mouthwash before the meeting will numb the pain while you speak.
+P: What else can I do?
+D: Avoid spicy, acidic and very hot foods, use a soft toothbrush and a toothpaste without sodium lauryl sulfate, and try to make time for rest. Because they've become more frequent, I'd also like to do a blood test to check your iron, B12 and folate levels.
+P: OK. As long as I can get through tomorrow.
+
+=== returned-traveller-malaria
+title: Fever after tropical travel — possible malaria in the emergency department
+source: SPEAKING FUTURE LAND · Medicine card, page 59 (OET May 2015)
+shas: d4fb0462@59
+phrases: Where exactly did you travel? | Did you take malaria tablets? | Malaria must be ruled out urgently | A blood test can give us an answer within hours | Malaria can become serious quickly
+D: Hello. I understand your friend thinks you might have malaria. Can you tell me about your trip?
+P: I spent three weeks in a tropical area and got back three days ago. I was bitten by lots of mosquitoes.
+D: Thank you. Did you take any antimalarial tablets, or have any vaccinations before you went?
+P: No tablets. I've had flu-like symptoms for a few days: a slight temperature, headaches and aching joints, but no rash, sore throat or cough. I feel worse by the end of each day.
+D: That's very helpful. With fever after travel to a tropical area, we always need to rule out malaria, as it can become serious very quickly. Other possibilities include dengue fever or a viral infection.
+P: I'm worried I'll have to spend more time in the ED. I really don't want to be admitted.
+D: I understand. The first step is a blood test called a malaria smear and a rapid test. We should have the result within a few hours. I'll also check your blood count, liver and kidney function.
+P: And if it's malaria?
+D: Then we'll start treatment straight away. Depending on the type and how unwell you are, you may need to stay in hospital for a day or two, at least at the start, so we can monitor you closely.
+P: And if the test is negative?
+D: Malaria can sometimes be missed on the first test, so we usually repeat it over the next day or two. If you feel well enough, you might be able to go home between tests, with clear instructions to come back if you get worse.
+P: That sounds sensible. Let's do the tests.
+
+=== alzheimers-genetic-testing
+title: Request for genetic testing for Alzheimer's — 65-year-old with a strong family history
+source: SPEAKING FUTURE LAND · Medicine card, page 60 (OET May 2015)
+shas: d4fb0462@60
+phrases: I can see why this is on your mind | Genetic testing only applies to a small number of families | Memory problems can have several causes | Depression can affect concentration and memory | A neuropsychologist can assess your thinking in detail
+D: Hello. What would you like to discuss today?
+P: My father and my older sister both have early-onset Alzheimer's. I know the symptoms well, and I'd like to have genetic testing.
+D: I'm very sorry about your father and sister. I can see why this is on your mind. Have you noticed any changes in your own memory or thinking?
+P: I retired early because I was finding my workload hard to manage. That's what worries me.
+D: Thank you for telling me. Genetic testing for inherited Alzheimer's is available, but only a small number of families carry these genes. A positive result can have big implications for you and your relatives, so it's always done with genetic counselling first.
+P: I understand that. I still want to know.
+D: Of course. Before we consider testing, though, I'd like to understand what's causing your difficulties at work. Problems with concentration and memory can have several causes, including stress, thyroid problems, vitamin deficiencies and depression.
+P: Depression? I hardly think so. I know what Alzheimer's looks like.
+D: I'm not suggesting you're wrong, and I apologise if it sounded that way. Depression can make it hard to concentrate and remember things, and it's very treatable, so it's important not to miss it. Have you been feeling low, losing interest in things or sleeping poorly?
+P: Perhaps a little since retiring.
+D: Thank you for being open. I'd like to do some blood tests and refer you to a clinical neuropsychologist, who can assess your memory and thinking in detail. Their findings will help us decide whether genetic testing and counselling would be useful.
+P: Very well. I'll see the neuropsychologist first.
+
+=== teenager-cannabis
+title: Parent who suspects their 16-year-old son uses cannabis
+source: SPEAKING FUTURE LAND · Medicine card, page 70
+shas: d4fb0462@70
+phrases: It's clear how much you care about him | Can you tell me what changes you've noticed? | Cannabis can affect mood, motivation and memory | Keeping communication open | He can see me confidentially
+D: Hello. I understand you're worried about your son. Can you tell me what's been happening?
+P: I found marijuana equipment hidden in his room. He's sixteen. He denies there's a problem and won't see a counsellor. I'm desperate.
+D: That must be very distressing for you. It's clear how much you care about him. What changes have you noticed in him?
+P: He stays in his room and sleeps for whole days at a time. He often says he's too sick to go to school, and he's lost weight.
+D: Thank you. What about his friends and social life?
+P: He used to be social and lively, but now he's a bit of a loner. He doesn't have close friends any more and he's more and more withdrawn.
+D: Those changes are important. They could be related to cannabis, but withdrawal and sleeping a lot can also be signs of depression, which sometimes goes hand in hand with drug use. Both are treatable.
+P: How does marijuana actually affect him?
+D: In teenagers, regular cannabis can reduce motivation, affect memory and concentration, and worsen anxiety or low mood. In some young people it can trigger more serious mental health problems, so it's right to take it seriously.
+P: What can I do to help him?
+D: Try to keep communication open and calm, rather than confrontational. Choose a relaxed moment to tell him you're worried about him, not just about the drug. I'd really like to see him myself. At sixteen, he can talk to me confidentially, which young people often find easier.
+P: And if he refuses to come?
+D: Then services like Headspace offer youth-friendly support, including online. There's also family support you can access yourself. Would it help if I gave you some information and a letter he could bring to an appointment?
+P: Yes, please. I'll try to get him to come in.
+
+=== night-leg-cramps
+title: Night-time calf cramps — active 65-year-old
+source: SPEAKING FUTURE LAND · Medicine card, page 75
+shas: d4fb0462@75
+phrases: Night cramps are very common as we get older | The exact cause often isn't clear | Vitamins and minerals are rarely the cause | Stretching before bed often helps | Quinine is no longer recommended
+D: Good morning. I understand you've been having cramps at night. Can you tell me more?
+P: Yes, in my calves. They're happening about twice a week now, always at night. They're getting worse and waking me up, and my spouse too.
+D: That must be frustrating for both of you. Are you otherwise in good health, and are you on any medications, such as water tablets or cholesterol medicines?
+P: I'm healthy and not on any medication. I eat well, drink plenty of water and exercise regularly.
+D: That's excellent. Night-time leg cramps are very common as we get older, and often there's no single cause. Muscles and tendons naturally shorten with age, and this can trigger cramps.
+P: I've heard they're caused by a lack of vitamins or minerals. Is that true?
+D: It's a common belief, but in most people it isn't the cause. Occasionally low magnesium, potassium or calcium, or problems like kidney disease or diabetes, are responsible, so I'd like to do a simple blood test to check.
+P: My spouse won't cope with another disturbed night. I need something that works now.
+D: I understand. The most effective step is stretching your calves for a few minutes before bed. Stand facing a wall and lean forward with your heels on the floor. When a cramp starts, flexing your foot upwards or walking around helps it pass quickly.
+P: Is there a tablet I could take?
+D: Quinine was used in the past, but it's no longer recommended because of serious side effects. Magnesium hasn't been shown to work for most people. Stretching is usually the best treatment.
+P: All right. I'll try the stretches and have the blood test.

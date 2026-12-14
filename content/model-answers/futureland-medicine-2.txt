@@ -1,0 +1,194 @@
+# Drafted model answers for SPEAKING FUTURE LAND - Cards Roleplay.pdf (Medicine), batch 2.
+
+=== warfarin-codeine-father
+title: Refusing a codeine prescription for an absent father on warfarin (talking to the son or daughter)
+source: SPEAKING FUTURE LAND · Medicine card, page 7 (OET sample role-play)
+shas: d4fb0462@7
+phrases: I can see you want to help your father | I need to examine him before prescribing | A fall on warfarin can cause internal bleeding | Codeine can make him drowsy and more likely to fall | I can arrange a home visit today
+D: Good morning. I understand you've come about your father, Harry. How can I help?
+P: Dad fell at home two days ago. His right thigh is badly bruised and very painful. My sister gave him a couple of her Panadeine Forte yesterday and it really helped, so I've come to get a prescription for him.
+D: I'm sorry to hear he's in pain, and it's good of you to come. Can I ask whether he hit his head, and whether the bruise is getting bigger or the leg is swollen?
+P: He didn't hit his head. The bruise is quite large, though. He's just too sore to walk here.
+D: Thank you. As your father takes warfarin for his atrial fibrillation, I'm concerned. Warfarin thins the blood, so after a fall there can be bleeding into the thigh or elsewhere that isn't obvious from the outside.
+P: He's fine apart from the pain. I just need the tablets.
+D: I understand, but I'm not able to prescribe a strong medicine like Panadeine Forte for someone I haven't examined. Codeine can make older people drowsy and constipated and increase the risk of another fall.
+P: That's ridiculous. It worked for him yesterday. Why are you making this so difficult?
+D: I can hear how frustrated you are, and I really do want to get his pain under control. It's also important that he doesn't take his sister's tablets again, as they weren't prescribed for him.
+P: So what am I supposed to do?
+D: I can visit him at home later today, or arrange an ambulance if he can't move his leg. I'll check the thigh, his blood pressure and his INR, which tells us how thin his blood is. In the meantime, regular paracetamol is safe, and an ice pack on the thigh will help.
+P: Can't you just see him and then give him something stronger?
+D: Yes, once I've examined him I can prescribe the safest effective pain relief. If he becomes dizzy, confused, pale or the swelling increases, call 000 straight away. Shall I book the home visit for this afternoon?
+P: Fine. This afternoon, then.
+
+=== benign-mole-family-melanoma
+title: Benign skin lesion in a 34-year-old whose father died of melanoma
+source: SPEAKING FUTURE LAND · Medicine card, page 12 (OET sample role-play)
+shas: d4fb0462@12
+phrases: I'm very sorry about your father | This looks like a seborrhoeic keratosis | It's harmless and doesn't turn into cancer | Given your family history, regular skin checks are wise | Come back straight away if it changes
+D: Hello. I understand your partner noticed a mark on your back. What worries you most about it?
+P: It's a small dark spot on my lower back. My father died of malignant melanoma, so I'm terrified it's the same thing.
+D: I'm very sorry about your father. It's completely understandable that you're worried. Has it itched, bled or changed in size or colour?
+P: Not that I know of. I'm not sure how long it's been there.
+D: Thank you. I've had a close look with the dermatoscope. It has a stuck-on, waxy surface with a regular edge, which is typical of a seborrhoeic keratosis. That's a very common, harmless growth of the skin's surface layer.
+P: Are you sure? It could still be cancer, couldn't it?
+D: I understand your concern. These lesions don't become cancer, and this one doesn't show the warning signs of melanoma, such as an irregular border, several colours or recent growth.
+P: So what will you do about it now? Shouldn't I go into hospital and have it removed completely?
+D: It doesn't need to be removed, and hospital isn't necessary. If you'd feel more comfortable, I can take a small biopsy here in the clinic under local anaesthetic to confirm it.
+P: What will happen if you're wrong and it's cancer after all?
+D: That's why I'd like to photograph it today and review it in three months. Because of your family history, I'd also recommend a full skin check every year and checking your own skin monthly. If any mole changes, bleeds or looks different, come back straight away.
+P: A biopsy would put my mind at rest.
+D: That's perfectly reasonable. Let's book it for next week, and I'll call you with the result.
+
+=== reflux-gord
+title: Bitter taste and heartburn — reflux in a middle-aged smoker
+source: SPEAKING FUTURE LAND · Medicine card, page 13
+shas: d4fb0462@13
+phrases: These symptoms suggest gastro-oesophageal reflux | Acid flows back up from the stomach | Barrett's oesophagus is uncommon and we can check for it | Lifestyle changes really do help | I take your concerns seriously
+D: Good morning. What can I do for you today?
+P: I've had a bitter taste in my mouth, worse when I wake up, and a burning at the back of my throat. Sometimes food comes back up, especially on my walk after breakfast.
+D: That sounds uncomfortable. Can I ask about smoking, alcohol and coffee?
+P: I smoke five to ten cigarettes a day, drink several coffees and have two glasses of wine with dinner. I've also got a slight cough.
+D: Thank you. Your symptoms suggest gastro-oesophageal reflux disease, or reflux. The valve at the top of the stomach isn't closing properly, so acid flows back up into the oesophagus and throat.
+P: Reflux? I've heard that can lead to a pre-cancerous condition. Is that true?
+D: You're right that long-standing reflux can occasionally cause a change called Barrett's oesophagus. It's uncommon, and if your symptoms continue despite treatment, I'll arrange a camera test, an endoscopy, to check.
+P: How do you treat it?
+D: I'll prescribe a medicine called a proton pump inhibitor, which reduces stomach acid, for four to eight weeks. Just as important are changes like losing some weight, cutting down on coffee and wine, avoiding late meals and raising the head of your bed.
+P: That doesn't sound serious enough. I'd rather see a specialist now.
+D: I understand you want this taken seriously, and I do. Smoking also weakens that valve, so stopping would make a real difference. If you have trouble swallowing, vomit blood or lose weight, I'll refer you urgently. Otherwise, could we review you in four weeks and refer you then if things haven't improved?
+P: All right, but I want that referral if it's not better.
+D: That's a deal. I'll make a note of it today.
+
+=== parkinsons-medication
+title: New Parkinson's disease — patient who wants to stop medication
+source: SPEAKING FUTURE LAND · Medicine card, page 27 (OET September 2014)
+shas: d4fb0462@27
+phrases: Parkinson's affects the cells that make dopamine | The medicine replaces what the brain is missing | Exercise is one of the best things you can do | Complementary therapies can be used alongside, not instead | Let's review the dose together
+D: Hello. How have you been since starting the new medication?
+P: To be honest, I don't like taking drugs. I'd rather find alternatives so I can stop it.
+D: Thank you for telling me. Many people feel that way. Can you tell me how the stiffness and the spasms in your left foot have been?
+P: The stiffness is a bit better, but I still can't swing my arms properly. Why do I need to keep taking it?
+D: Parkinson's disease happens when the brain cells that make a chemical called dopamine gradually stop working. Dopamine helps control smooth movement, so without enough of it you get stiffness, slowness and spasms. The medication replaces what your brain is missing.
+P: What causes it in the first place?
+D: In most people we don't know the exact cause. It's probably a mix of genetic and environmental factors. It isn't caused by anything you did.
+P: Isn't there anything else that would help, like exercise, acupuncture or massage?
+D: Yes. Regular exercise is one of the most helpful things you can do. Walking, stretching and balance training improve movement. I'd also like to refer you to a physiotherapist. Massage may ease the muscle tightness, and you can use these alongside the medicine.
+P: But not instead of it?
+D: I'm afraid not. Without the medication, your stiffness and spasms are likely to worsen and affect your daily life. Stopping suddenly can also make you quite unwell.
+P: I really wanted to avoid tablets.
+D: I understand. We'll keep you on the lowest dose that works, and review it regularly with the neurologist. Would you be willing to continue it for now, with physiotherapy and exercise as well?
+P: Reluctantly, yes. I'll keep taking it.
+
+=== emphysema-new-diagnosis
+title: New diagnosis of emphysema — guilty former smoker
+source: SPEAKING FUTURE LAND · Medicine card, page 29 (OET September 2014)
+shas: d4fb0462@29
+phrases: The air sacs in your lungs have lost their stretch | That's why breathing out is hard | Pulmonary rehabilitation can improve your breathing | Vaccinations help prevent chest infections | Blaming yourself won't help your lungs now
+D: Hello. Last time we confirmed that you have emphysema. How have you been feeling about it?
+P: Quite scared, to be honest. I don't really understand the disease, and I know it can't be cured.
+D: That's completely understandable. Emphysema means the tiny air sacs in the lungs have been damaged and lost their stretch, so they don't empty properly when you breathe out.
+P: Is that why it's so hard to breathe out? Why can't the air get out?
+D: Exactly. Normally the air sacs spring back like a balloon. In emphysema the small airways collapse as you breathe out, so air gets trapped. Inhalers that open the airways and a technique called pursed-lip breathing can make breathing out easier.
+P: What could physiotherapy do? Would it help me live longer?
+D: A pulmonary rehabilitation programme teaches breathing control and builds your fitness. It improves breathlessness and quality of life and reduces hospital admissions. Stopping smoking is what most helps people live longer.
+P: Are there any operations?
+D: For a small number of people, surgery or valves can reduce the size of over-inflated parts of the lung. A lung specialist can assess whether that might suit you later on.
+P: I keep getting chest infections. How can I prevent them?
+D: Yearly flu and pneumococcal vaccinations are important. Washing your hands often and avoiding sick contacts help too. I can also give you a plan to start antibiotics early if your phlegm changes colour.
+P: I feel it's my own fault. I smoked for 25 years.
+D: I can hear how much that weighs on you. Your father's history suggests that genes may have played a part too. What matters now is what we do next, and you've already taken the most important step by stopping. Shall I refer you to the rehabilitation programme?
+P: Yes, please.
+
+=== bee-sting-toddler
+title: Bee sting in a 3-year-old — parent requesting admission
+source: SPEAKING FUTURE LAND · Medicine card, page 36 (OET October 2014)
+shas: d4fb0462@36
+phrases: This is a large local reaction, not anaphylaxis | Anaphylaxis affects breathing or the whole body | We'll observe him here for an hour | I'll give you a written action plan | Call 000 immediately if…
+D: Hello. I can see your son has been stung. Let me look at him while you tell me what happened.
+P: He was stung by a bee in the garden a few minutes ago. My sister's child had a severe reaction last year and ended up in hospital. I want him admitted for observation, just to be safe.
+D: I can understand why you're so worried after what happened to your nephew. Is he having any trouble breathing, a hoarse voice, swelling of his lips or face, vomiting or a rash elsewhere?
+P: No, just this big red swelling on his arm. He's in a lot of pain.
+D: Thank you. His breathing, colour and pulse are normal. What he has is a large local reaction, which is swelling and redness around the sting. It's common and isn't the same as anaphylaxis.
+P: How can you be sure he'll be all right?
+D: Anaphylaxis usually starts within minutes and affects breathing, circulation or the whole body. He has none of those signs. I'll remove the sting, put a cold pack on it, and give him paracetamol and an antihistamine for the itch and pain.
+P: I still don't understand why he can't go to hospital.
+D: He doesn't need hospital at the moment, but I'll keep him here for an hour to observe him. The swelling may grow over the next day or two, which is expected.
+P: All right. But what if it happens at home?
+D: I'll give you a written plan. If he has difficulty breathing, wheezing, swelling of the tongue, a pale floppy appearance or vomiting, call 000 immediately. Because of the family history, I'll also refer him to an allergy specialist for advice.
+P: OK. I'll stay here and watch him.
+
+=== bowel-cancer-results
+title: Breaking bad news — bowel cancer on colonoscopy in a 49-year-old
+source: SPEAKING FUTURE LAND · Medicine card, page 40 (OET November 2014)
+shas: d4fb0462@40
+phrases: I'm afraid the results aren't what we hoped | Take your time | Treatment depends on the stage | Not everyone needs chemotherapy or a stoma | You won't go through this alone
+D: Hello. Thank you for coming in for your colonoscopy results. Is there anyone you'd like with you?
+P: No, I'm fine on my own. What did it show?
+D: I'm afraid the results aren't what we'd hoped for. The colonoscopy found a growth in the bowel wall, and the biopsy shows that it is a cancer.
+P: Cancer? I can't believe it. How am I going to manage this with the kids and work?
+D: I'm so sorry. This is a lot to take in. Take your time. I'm here to answer anything you need.
+P: My aunt died of bowel cancer five years ago. I watched her suffer through chemotherapy. I don't want chemo or radiotherapy.
+D: I'm sorry you went through that with her. Treatment has improved a lot since then, and every case is different. For many people the main treatment is surgery to remove the tumour. Whether chemotherapy is needed depends on the stage, and that will be your decision.
+P: Will I need a colostomy, with a bag?
+D: Not necessarily. Many people with a tumour in this area have the affected part removed and the bowel joined again without a bag. Sometimes a temporary stoma is needed. The surgeon will explain what applies to you.
+P: What happens now?
+D: I'd like to refer you urgently to a colorectal surgeon this week. You'll need some scans to see whether it has spread, and a specialist team will plan your treatment together with you.
+P: It's so much to think about.
+D: It is. You won't go through this alone. There's a cancer nurse who can support you and your family, and I'm here whenever you need me. Would you like me to call you after the scans to go through them?
+P: Yes, please. Thank you.
+
+=== boostrix-grandparent
+title: Whooping cough vaccine for a grandparent-to-be
+source: SPEAKING FUTURE LAND · Medicine card, page 61 (OET May 2015)
+shas: d4fb0462@61
+phrases: Whooping cough can be very dangerous for newborns | Babies can't be fully vaccinated until several months old | Adults often catch it without knowing | The vaccine is safe and side effects are usually mild | It's your decision
+D: Hello. I understand you'd like to talk about the Boostrix vaccine.
+P: Yes. My daughter's having a baby and she wants me to have it, but I think she's being overanxious.
+D: Congratulations on becoming a grandparent. Can I explain why she's suggested it? Boostrix protects against tetanus, diphtheria and, most importantly here, whooping cough.
+P: I'd rather not have unnecessary injections, especially one with three dangerous diseases in it.
+D: That's a fair concern. The vaccine doesn't contain live germs, so it can't give you any of these diseases. It trains your immune system to recognise them. The most common side effects are a sore arm or feeling tired for a day.
+P: I'm not out in public much. I don't catch things.
+D: I understand. The problem with whooping cough is that adults often have only a mild cough and don't realise they have it. They can easily pass it to a newborn, and in babies it can cause severe breathing problems and can sometimes be fatal.
+P: Can't the baby just be vaccinated?
+D: Babies start their vaccinations at six weeks, but they aren't fully protected until around six months. Until then, they rely on the people around them being immune. That's why it's recommended for anyone in close contact, including grandparents.
+P: So she's not just being overanxious?
+D: She's following the current recommendation. It's ideally given at least two weeks before you have contact with the baby. Of course, it's your decision. Would you like some written information to think about?
+P: No, I think I'll have it. I don't want to put the baby at risk.
+D: That's a kind thing to do for your grandchild. I'll arrange it today.
+
+=== moles-removal-request
+title: Anxious 25-year-old requesting removal of all moles
+source: SPEAKING FUTURE LAND · Medicine card, page 79
+shas: d4fb0462@79
+phrases: Removing all moles isn't necessary or helpful | Most melanomas start as new spots | Know your skin and watch for change | The ABCDE checklist | Sun protection is the best prevention
+D: Hello. What brings you in today?
+P: My friend was just diagnosed with melanoma after one of her moles changed. I spent so much time on the beach as a child and got sunburnt lots of times. I want you to remove all my moles.
+D: I'm sorry to hear about your friend. It's understandable that you're worried. Have you noticed any of your moles changing, bleeding or itching?
+P: No, but I don't want to take the risk.
+D: I've examined your skin and your moles all look regular and healthy. I understand the idea, but removing all of them isn't recommended. Most melanomas actually appear as a new spot on normal skin, not in an existing mole.
+P: How can I be sure a mole won't turn dangerous?
+D: No one can predict that with complete certainty. That's why checking for change is so important. Use the ABCDE guide: asymmetry, irregular border, more than one colour, diameter over six millimetres, and evolving, meaning changing over time.
+P: Wouldn't removing them be safer?
+D: Each removal leaves a scar, and with many moles that adds up, without lowering your risk much. Because of your sunburn history, I'd suggest a full skin check with me every year, plus mapping photographs so we can compare.
+P: What else can I do to prevent skin cancer?
+D: Sun protection is the best prevention: broad-brimmed hats, protective clothing, SPF 50+ sunscreen reapplied every two hours, sunglasses and staying in the shade in the middle of the day. Never use solariums.
+P: All right. I'll check my skin and come back every year.
+D: That's an excellent plan. If you notice anything new or changing, book in straight away.
+
+=== recurrent-uti-elderly
+title: Recurrent urinary tract infections — active 88-year-old
+source: SPEAKING FUTURE LAND · Medicine card, page 81 (OET October 2015)
+shas: d4fb0462@81
+phrases: Your urine test shows another infection | Older people are more prone to UTIs | Drinking more water really helps | Low-dose preventive antibiotics are an option | No treatment can promise it won't come back
+D: Good morning. Your urine test results are back and they show another urinary tract infection. How are you feeling?
+P: I'm sick of these infections. I want to take more precautions so they stop happening.
+D: That's understandable after having several recently. Can you tell me about your usual diet, drinks and activity?
+P: I eat well, with plenty of fruit and vegetables. I drink about two glasses of water and two coffees a day. I walk for 15 to 30 minutes every day.
+D: That's an excellent routine for your age. One thing I'd suggest is increasing your water to about six to eight glasses a day, unless you've been told to limit fluids. Coffee can irritate the bladder, so swapping one for water may help.
+P: What treatment do you suggest for this infection?
+D: I'll prescribe a short course of antibiotics, which should clear it in a few days. Because they keep coming back, I'd also like to check your kidney function and arrange an ultrasound to make sure your bladder empties properly.
+P: And to prevent them?
+D: There are several options. Emptying your bladder regularly, wiping front to back, and, for women after menopause, a vaginal oestrogen cream can reduce infections. If they continue, a low-dose antibiotic taken every night for a few months is very effective.
+P: Will that stop them for good?
+D: I can't promise they'll never come back, but these measures usually reduce infections considerably. If you develop a fever, back pain, confusion or vomiting, please contact me or go to hospital straight away.
+P: That makes sense. I'll drink more water and come back after the tests.
+D: Good. Let's review you in two weeks with the results.
