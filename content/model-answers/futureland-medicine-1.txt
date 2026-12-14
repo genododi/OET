@@ -1,0 +1,200 @@
+# Drafted model answers for SPEAKING FUTURE LAND - Cards Roleplay.pdf (Medicine).
+# Each block is tied to the page of its card inside the PDF (sha@page).
+
+=== new-diabetes-doubting
+title: New diagnosis of type 2 diabetes — 42-year-old who doubts the result
+source: SPEAKING FUTURE LAND · Medicine card, page 8 (OET sample role-play)
+shas: d4fb0462@8
+phrases: I can see why that's surprising | Diabetes isn't only about eating sugar | Two fasting results above 7 confirm the diagnosis | Treating it early protects your eyes, kidneys and heart | What would make it easier for you to start?
+D: Good morning. I have the results of your second fasting blood glucose test here. Would you like me to go through them with you?
+P: Yes, please. Is everything all right?
+D: The level this time was 7.6. Together with last week's result, it tells us that you have type 2 diabetes mellitus. How do you feel hearing that?
+P: I've heard of diabetes. Is that the same as sugar diabetes?
+D: Yes, it is the same condition. It means your body doesn't respond to insulin properly, so sugar builds up in your blood instead of being used for energy.
+P: Could that be right? I don't eat sugar or anything.
+D: I can see why that's surprising. Diabetes isn't caused only by eating sugar. Weight, family history, activity and age all play a part, and many people who rarely eat sweets still develop it.
+P: You only did the two tests. Can you be sure?
+D: That's a fair question. Two fasting results above 7.0, taken on different days, are the internationally accepted way to confirm diabetes. If it helps, we can also do an HbA1c test, which shows your average sugar level over the past three months.
+P: I'd still rather not start any medication until I'm certain.
+D: I understand. For now, the first step isn't tablets at all. It's changes to diet and regular exercise, and I'd like to refer you to a dietitian and a diabetes educator. Would you be willing to start there?
+P: I suppose I could do that.
+D: That's a good start. Untreated diabetes can quietly damage the eyes, kidneys, nerves and heart over time, so we'll recheck your levels in three months and decide together whether medication is needed. Is there anything you'd like me to explain again?
+P: No, I think I understand. I'll see the dietitian first.
+
+=== tia-advertising-executive
+title: Sudden right-sided weakness and slurred speech — possible TIA
+source: SPEAKING FUTURE LAND · Medicine card, page 16
+shas: d4fb0462@16
+phrases: Can you describe exactly what happened? | This sounds like a transient ischaemic attack, a mini-stroke | It is a warning sign we must take seriously | The tests help us lower your risk of a major stroke | Call an ambulance immediately if it happens again
+D: Hello, I understand you had a frightening episode at work this morning. Could you tell me exactly what happened?
+P: I was giving a presentation and suddenly my right side felt weak, especially my arm. A colleague said my speech was slurred for about five minutes.
+D: That must have been worrying. Did you notice any change in your vision, numbness, a headache or difficulty understanding people?
+P: No, nothing like that. And I feel completely fine now.
+D: I'm glad it has settled. Have you had any episode like this before, and do you have high blood pressure, diabetes or high cholesterol, or do you smoke?
+P: Never before. I'm otherwise healthy, though my job is very stressful. Why are you asking all this?
+D: Because these symptoms suggest a transient ischaemic attack, or TIA. It's a temporary interruption of blood flow to part of the brain, which recovers fully within minutes.
+P: Are you saying I've had a mild stroke? Does that mean a bigger one is coming?
+D: A TIA isn't a stroke, because there is no lasting damage, but it is an important warning sign. Without treatment, the risk of a stroke is highest in the next few days, which is why I want to act today.
+P: So what tests do I need? It all sounds a bit much.
+D: I'm going to arrange urgent blood tests, an ECG to check your heart rhythm, a scan of the arteries in your neck and a brain scan. These show us the cause so we can treat it. I'd also like you to start a low-dose aspirin today unless you have any allergies.
+P: Is there anything I can do myself?
+D: Yes. Please don't drive until you've been assessed, keep alcohol to a minimum, and we'll look at ways to manage stress. Most importantly, if your face droops, your arm weakens or your speech changes again, call 000 straight away. Does that make sense?
+P: Yes. I'll have the tests today.
+
+=== gout-attack-wedding
+title: Acute gout attack — 47-year-old worried about a wedding
+source: SPEAKING FUTURE LAND · Medicine card, page 30 (OET September 2014)
+shas: d4fb0462@30
+phrases: Gout happens when uric acid forms crystals in a joint | Aspirin can actually make gout worse | Anti-inflammatory tablets usually settle it within days | Rest, raise and ice the foot | Cutting down on alcohol and red meat helps prevent attacks
+D: Good afternoon. I can see you're in a lot of pain. Can you tell me about your toe?
+P: It's the joint of my big toe on the right. Since yesterday it's red, swollen and so tender I can't even put a sheet over it.
+D: That sounds very painful. Have you had anything like this before, and what have you taken for it?
+P: I've had gout twice, but this is much worse. I've been taking aspirin and it's not working at all.
+D: Thank you for telling me. Looking at your toe, this is another attack of gout. Aspirin can actually raise uric acid levels, so I'd suggest stopping it for this.
+P: What actually causes gout?
+D: Gout happens when there is too much uric acid in the blood. It forms tiny sharp crystals in a joint, most often the big toe, and that causes intense inflammation. Things like alcohol, especially beer, red meat, seafood, dehydration and some medicines can trigger it.
+P: How do I get rid of the pain?
+D: I'll prescribe an anti-inflammatory tablet such as naproxen, or colchicine if that doesn't suit you. Rest the foot, keep it raised, put an ice pack on it for short periods and drink plenty of water.
+P: I'm going to my friend's wedding on the weekend. Will it be better by then?
+D: Most attacks settle within three to seven days with treatment, so there's a good chance you'll feel much better, though it may still be a little tender.
+P: That's so frustrating. I don't understand why I keep getting gout.
+D: I understand your frustration. Because this is your third attack, I'd like to check your uric acid, kidney function and cholesterol once this settles. You may benefit from a daily tablet called allopurinol, which prevents attacks. Shall we plan that review for a few weeks' time?
+P: Yes, I'd like to stop this happening again.
+
+=== tall-child-growth
+title: Fast-growing 8-year-old — explaining a specialist referral (talking to the parent)
+source: SPEAKING FUTURE LAND · Medicine card, page 49 (OET February 2015)
+shas: d4fb0462@49
+phrases: His measurements are at the high end of normal | Children grow at different rates | It could be an early growth spurt or early puberty | A specialist can check this with simple tests | Early assessment gives us more options
+D: Hello, thank you for bringing your son in. You mentioned you're worried about his growth. What have you noticed?
+P: He's growing so much faster than his classmates. His older brother wasn't nearly that tall at eight. There must be something wrong.
+D: I can hear how worried you are. Can I ask how tall you and your partner were as children?
+P: We were both about average height.
+D: Thank you. I've measured his height and weight, and they are both on the 90th percentile. That means he is at the high end of the normal range for his age, so this is not a sign of a serious problem on its own.
+P: Oh. So he could just be tall?
+D: Yes, that's quite possible. Children grow at different rates, and he may simply be having an early growth spurt. Another possibility is early puberty, which means the body starts the changes of puberty sooner than usual.
+P: That's a relief. But you still want him to see a specialist?
+D: I do, just to be thorough. A paediatric endocrinologist can check his hormones and do a simple X-ray of his hand to measure his bone age.
+P: If he's within normal limits, why not wait until his growth slows down?
+D: That's a reasonable question. If it is early puberty, starting it too early can make children stop growing sooner and end up shorter as adults. If we find it early, there are good treatment options, so a single check now is worthwhile.
+P: I see. So the appointment is more about making sure.
+D: Exactly. Most likely it will be reassuring. In the meantime, I'd suggest keeping a note of any changes such as body hair, body odour or voice changes. Would you like me to arrange the referral today?
+P: Yes, please. Thank you for explaining.
+
+=== neck-lymph-nodes
+title: Painless swollen neck glands with night sweats — 33-year-old
+source: SPEAKING FUTURE LAND · Medicine card, page 51
+shas: d4fb0462@51
+phrases: Lymph nodes are part of your immune system | Most swollen glands are caused by infection | Some of your symptoms need careful checking | A biopsy is the only way to be certain | We'll do the tests quickly
+D: Good morning. You mentioned some swollen glands in your neck. Can you tell me more about them?
+P: Yes, they've been there for several months. They don't hurt, except when I drink alcohol, and then my armpits feel a bit sore too.
+D: Thank you. Have you noticed any other changes, such as tiredness, weight loss, fever or sweating at night?
+P: I've been more tired than usual, and I think I've lost some weight, but I'm not sure. I do get night sweats, especially after drinking.
+D: Thank you, that's helpful. Has anyone in your family had a blood cancer or lymphoma?
+P: Not as far as I know. What is it, exactly, that I have?
+D: It's called lymphadenopathy, which simply means enlarged lymph nodes. Lymph nodes are small glands that are part of your immune system, and they most often swell because of an infection.
+P: I read on the internet that these symptoms can mean cancer. I'm really worried. I want to know exactly what's causing it.
+D: I understand why you're worried, and I won't ignore that possibility. Because the swelling has lasted for months and you have night sweats and possible weight loss, we need to rule out a condition such as lymphoma.
+P: So what happens next?
+D: I'd like to start with blood tests today, including a full blood count and tests for infections like glandular fever.
+P: I'll have the blood tests, but I also want a scan. I don't want to wait.
+D: That's reasonable. I'll also arrange an ultrasound of your neck and a chest X-ray, and if the nodes remain enlarged, a biopsy, which is the only way to be completely certain. I'll call you as soon as the results are back.
+P: Thank you. That makes me feel a bit better.
+
+=== post-herpetic-neuralgia
+title: Burning pain after facial shingles — post-herpetic neuralgia
+source: SPEAKING FUTURE LAND · Medicine card, page 52 (OET March 2015)
+shas: d4fb0462@52
+phrases: This is called post-herpetic neuralgia | The virus has irritated the nerve | Standard painkillers often aren't enough on their own | These medicines calm the nerve signals | Surgery isn't needed and wouldn't help
+D: Hello, it's good to see you again. How have you been since the shingles cleared up?
+P: The rash has gone, but now I have a burning pain above my right eye. It's quite severe, and when I touch the skin it goes into a spasm.
+D: That sounds very unpleasant. Is the pain there all the time, and does anything make it worse?
+P: It's nearly constant, and even a light touch makes it worse. Is it related to the shingles?
+D: Yes, it is. This is a common complication called post-herpetic neuralgia. The virus that caused the shingles has irritated the nerve in that area, so it keeps sending pain signals even though the rash has healed.
+P: What can you do for it?
+D: I'd like to start you on a cream containing lidocaine for the area and regular paracetamol. Because nerve pain often doesn't respond well to standard painkillers, I'd also suggest a low dose of a medicine such as amitriptyline at night, which calms nerve signals.
+P: Standard painkillers? Will they really work?
+D: On their own they may only help a little, which is why I'm combining them. The nerve medicine usually takes one to two weeks to start working, so please be patient with it.
+P: Will I need surgery to remove the painful skin?
+D: No, surgery isn't needed and wouldn't help, because the problem is in the nerve, not the skin.
+P: I really don't like taking drugs. Is there anything else I can try?
+D: That's understandable. Cool compresses, loose clothing over the area and a TENS machine, which uses mild electrical pulses, can help some people. Most people improve gradually over several months. Shall we review how you're going in two weeks?
+P: Yes, that sounds sensible.
+
+=== palpitations-lawyer
+title: Palpitations in a busy 29-year-old lawyer — stress, caffeine and lifestyle
+source: SPEAKING FUTURE LAND · Medicine card, page 57 (OET May 2015)
+shas: d4fb0462@57
+phrases: Your ECG and examination are normal | Caffeine and stress are very common causes | I understand you're worried about your heart | Small changes can make a big difference | We can arrange a heart monitor to be sure
+D: Good afternoon. What brings you in today?
+P: I've been having heart palpitations, where my heart pounds or beats irregularly for a few minutes. It used to be three times a week, but now it's almost every night.
+D: That must be unsettling. Have you had any chest pain, dizziness, fainting or shortness of breath with them?
+P: No, it's just the pounding.
+D: Thank you. Could you tell me a little about your lifestyle, such as work, diet, caffeine and sleep?
+P: I'm extremely busy. I eat fast food at least five times a week and drink several cups of coffee a day. I know it's unhealthy, but I'm not overweight.
+D: Thank you for being honest. Your examination and ECG today are normal, and from what you describe, the most likely causes are stress and the amount of caffeine you're having.
+P: Stress? I really don't think so. I'm sure there's something wrong with my heart.
+D: I understand why you'd think that, and it's right to take palpitations seriously. To be completely sure, I'll arrange blood tests, including thyroid function, and a heart monitor that you wear for 24 hours.
+P: Is there anything I can do in the meantime to stop them?
+D: Yes. Try gradually reducing coffee to one or two cups a day, avoid energy drinks, drink more water and aim for regular meals with less fast food. Regular exercise and better sleep also help lower stress.
+P: I don't really have time to cook or exercise.
+D: I appreciate how busy you are. Even small changes help, such as a 20-minute walk at lunchtime or healthier takeaway options. If you ever have chest pain or faint, go straight to the emergency department. Shall we go through the monitor results together next week?
+P: All right. I'll try cutting down on coffee first.
+
+=== smoking-epilepsy-zyban
+title: Request for Zyban — smoker with epilepsy
+source: SPEAKING FUTURE LAND · Medicine card, page 66 (OET August 2015)
+shas: d4fb0462@66
+phrases: Thank you for wanting to quit | Bupropion can trigger seizures | I can't prescribe it safely for you | There are other effective options | Combining support with medication doubles your chances
+D: Hello. I understand you'd like some help to stop smoking. Can you tell me about your smoking?
+P: I've been a heavy smoker since I was eighteen. I've tried to quit many times using willpower alone. My friend stopped with Zyban, so I'd like a prescription.
+D: Thank you for wanting to quit. It's the single best thing you can do for your health. Before we decide on a medicine, I need to check your medical history. Do you have any medical conditions?
+P: Just epilepsy, since childhood. It's well controlled.
+D: Thank you. That's very important. Zyban, or bupropion, lowers the seizure threshold, which means it can trigger fits. For people with epilepsy, the risk is significant, so I'm not able to prescribe it safely for you.
+P: But my friend had no problems with it, and I'm prepared to take the risk.
+D: I understand your frustration, and your friend's experience is genuine. However, your friend doesn't have epilepsy. A seizure could cause serious injury and affect things like your driving licence, so I wouldn't be doing my job if I prescribed it.
+P: I've tried so many times. I really don't think I can do it without a drug.
+D: You don't have to do it without help. Nicotine replacement therapy, such as patches combined with gum or lozenges, is safe with epilepsy and is very effective. Another tablet, varenicline, may also be suitable, and we can discuss it.
+P: Patches didn't really work for me before.
+D: Many people use too low a dose, or only one product. Using a patch together with a fast-acting form, and getting support from Quitline, roughly doubles your chances of success. Would you be willing to try that plan?
+P: I suppose I could give it another go.
+
+=== post-strep-haematuria
+title: Blood in the urine after a sore throat — anxious parent who opposes antibiotics
+source: SPEAKING FUTURE LAND · Medicine card, page 71 (OET September 2015)
+shas: d4fb0462@71
+phrases: The urine test shows blood and protein | This can follow a throat infection | The antibiotic treats the infection that is still there | I respect your concerns about antibiotics | We'll check his blood pressure and kidney tests
+D: Hello. Thank you for bringing your son in. I have the result of his urine test. Before I explain it, what has worried you most?
+P: He's had a sore throat and a fever for two days, and this morning I saw blood in his urine. Is it a kidney problem?
+D: That must have been frightening. The urine test confirms there is some blood in it. In children, this can happen when a throat infection, usually caused by a bacterium called streptococcus, leads to inflammation in the kidneys.
+P: So he might have a kidney problem?
+D: It's possible that the kidneys are inflamed. The good news is that in children this usually settles completely. I'll also check his blood pressure and do a blood test to look at his kidney function.
+P: You want to prescribe antibiotics, but I'm against them for childhood infections. I can't see the connection between his throat and his urine.
+D: I respect your concerns, and you're right that many childhood infections don't need antibiotics. In this case, though, a throat swab may show strep, and the antibiotic clears the bacteria that are triggering the inflammation. That protects his kidneys and stops it spreading to others.
+P: Why is it really needed? Couldn't it just get better on its own?
+D: The throat might, but if the bacteria remain, the reaction affecting the kidneys can continue. A short course of penicillin is safe, and the benefit here clearly outweighs the risk.
+P: I see. If the situation warrants it, I'll give him the antibiotics.
+D: Thank you. Please give the full course, keep him drinking fluids and watch for swelling around his eyes or legs, very little urine, or a headache. If any of these happen, bring him back immediately.
+P: What are the next steps?
+D: I'll take a throat swab and blood today, and I'd like to see him in a week to repeat his urine test and blood pressure. Do you have any other questions?
+P: No, thank you. That's much clearer.
+
+=== angina-smoker
+title: Exertional chest pain in a 52-year-old smoker — likely angina
+source: SPEAKING FUTURE LAND · Medicine card, page 73 (OET September 2015)
+shas: d4fb0462@73
+phrases: This pattern suggests angina | Angina is a warning that the heart isn't getting enough oxygen | Stopping smoking is the most important step | Keep active, but within your comfort | Call 000 if pain lasts more than 10 minutes
+D: Good morning. You mentioned some chest pain. Can you describe it for me?
+P: It's a heavy, central discomfort that comes on when I walk my dog up the steep hill near my house. It's happening more often, but it settles after a few minutes of rest.
+D: Thank you, that's very clear. Do you get breathless with it, and has it ever come on at rest or woken you at night?
+P: I do get breathless, but never at rest. I'm worried I'm going to have a heart attack. My father died of one at 53.
+D: I'm sorry about your father, and I understand why this worries you. The pattern you describe suggests angina, which means the heart muscle isn't getting enough oxygen during exertion, usually because the arteries are narrowed.
+P: So is it a heart attack waiting to happen?
+D: Angina is a warning sign, and it means your risk is higher, but we can lower that risk considerably. I'll arrange an ECG, blood tests and an exercise stress test, and refer you to a cardiologist.
+P: Should I stop walking the dog?
+D: Please keep active, but walk on flat ground at a comfortable pace for now and stop if the pain starts. I'll give you a spray to use under your tongue if the pain comes on. If pain lasts more than 10 minutes or happens at rest, call 000 immediately.
+P: All right. What else can I do?
+D: The most important change is to stop smoking, because smoking damages the arteries and greatly increases the risk of a heart attack.
+P: I know it's important, but I've failed so many times. I don't think I can.
+D: I can hear how discouraging that's been. Many people need several attempts before they succeed, and having medication and support makes a big difference. Would you be willing to set a quit date and try nicotine replacement with Quitline support?
+P: Yes, I'll try again.

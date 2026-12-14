@@ -7,7 +7,9 @@ import { sourceImageFormats, sourceHasColumns, validSourceLayout } from '../lib/
 import type { MaterialTextRange } from '../lib/materialPractice';
 interface SourcePage { number: number; text: string; extraction?: string; layout?: unknown; display?: { text: string; layout: unknown }; previewPath?: string; needsReview?: boolean; blocks?: unknown; questionExtractionBlocked?: boolean }
 interface Props { id: string; filename: string; format: string; textPath: string; assetPath: string; children?: ReactNode; pageNumbers?: number[]; ranges?: MaterialTextRange[]; heading?: string; defaultAll?: boolean }
-const url = (path: string) => /^https?:\/\//.test(path) ? path : `${import.meta.env.BASE_URL}${path}`;
+// Original links arrive already resolved ("/OET/desktop/original/…" in the Mac app, https:// or blob: elsewhere);
+// only repository-relative paths such as text JSON need the site base added.
+const url = (path: string) => /^(?:[a-z][a-z0-9+.-]*:|\/)/i.test(path) ? path : `${import.meta.env.BASE_URL}${path}`;
 export function MaterialSourceText({ id, filename, format, textPath, assetPath, children, pageNumbers, ranges, heading, defaultAll = false }: Props) {
   const pageControl=useId();
   const storageKey = `oet-material-page-v1:${id}`;

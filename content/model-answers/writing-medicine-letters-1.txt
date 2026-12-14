@@ -1,0 +1,89 @@
+# Drafted model letters for WRITING TASKS_.pdf (Medicine case notes).
+# Each block is tied to the pages of its case notes and task inside the PDF (sha@pages).
+
+=== letter-joshua-vance-constipation
+kind: letter
+title: Referral to the Children's Hospital ED — 8-week-old with constipation and mild dehydration
+source: WRITING TASKS_ · Medicine, OET January 2014, pages 1–2
+shas: a91ea113@1-2
+phrases: I am writing to refer … for rehydration and further assessment | Despite a trial of … | On examination today, he was … | I would be grateful if you could …
+L: The Admitting Officer
+L: Emergency Department
+L: Children's Hospital
+L: Newtown
+L: 18 January 2014
+L: Dear Doctor,
+L: Re: Joshua Vance, DOB 17/11/2013
+L: I am writing to refer Joshua, an eight-and-a-half-week-old breastfed infant, who requires rehydration and further assessment of his constipation.
+L: Joshua was born at 38 weeks by normal vaginal delivery without complications. At his routine six-week check on 31 December, his mother reported hard stools every three days, but his examination was otherwise normal. She was reassured and advised to give some expressed milk with cooled boiled water once a day.
+L: However, at review on 13 January, his stools remained hard, and he had begun waking every half hour at night, crying and drawing his legs up, and pulling away from the breast during feeds. Hard faeces were palpable, although he had gained weight to 4200g. Coloxyl drops were therefore started.
+L: Today, Joshua has not passed a bowel action for five days, is refusing feeds, has vomited once and has had no wet nappies. On examination, he was irritable and mildly dehydrated with dry mucous membranes, although his capillary return was normal. His abdomen was mildly tender without guarding, and his weight has fallen to 4100g.
+L: I would be grateful if you could rehydrate Joshua and investigate the cause of his persistent constipation.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-brett-collister-diabetes
+kind: letter
+title: Referral to an endocrinologist — new type 2 diabetes in a 44-year-old
+source: WRITING TASKS_ · Medicine, OET January 2015, pages 3–4
+shas: a91ea113@3-4
+phrases: I am writing to refer … for assessment and a management plan | His recent blood tests showed … | Of note, … | Thank you for seeing this patient
+L: Dr Grantley Cross
+L: Consultant Endocrinologist
+L: City Hospital, Suite 32
+L: 55 Main Road
+L: Newtown
+L: 24 January 2015
+L: Dear Dr Cross,
+L: Re: Mr Brett Collister, DOB 20/11/1970
+L: I am writing to refer Mr Collister, a 44-year-old factory foreman, who has recently been diagnosed with type 2 diabetes mellitus, for your assessment and a management plan.
+L: Since early January, Mr Collister has complained of tiredness, feeling run-down, sore eyes and intermittent dizziness, which initially suggested orthostatic hypotension. His blood pressure has remained low-normal at around 105/60. He is overweight, with a BMI of 28.4 (89kg), and he has not changed his diet or exercise habits, partly due to work pressures.
+L: Blood tests organised on 4 January revealed a random glucose of 13.5 mmol/L, a fasting glucose of 7.4 mmol/L and an HbA1c of 8.5%. His total cholesterol was raised at 6.4 mmol/L, with an LDL of 4.2 mmol/L and triglycerides of 3.3 mmol/L. At review today, he reported ongoing tiredness and sore eyes.
+L: His medical history includes recurrent throat infections and probable osteoarthritis of the right knee, for which he takes ibuprofen as needed and attends physiotherapy. He has no known allergies.
+L: I would appreciate your advice on the management of his diabetes and dyslipidaemia.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-daniel-mccrae-colon-cancer
+kind: letter
+title: Urgent referral to a colorectal surgeon — adenocarcinoma of the ascending colon
+source: WRITING TASKS_ · Medicine, OET February 2014, pages 5–6
+shas: a91ea113@5-6
+phrases: I am writing to refer … for urgent surgical assessment | Investigations revealed … | He has no family history of … | I would be grateful if you could see him as soon as possible
+L: Associate Professor Simon Anderson
+L: Surgeon
+L: Suite 65, City Hospital
+L: 25–29 Main Road
+L: Centreville
+L: 22 February 2014
+L: Dear Associate Professor Anderson,
+L: Re: Mr Daniel McCrae, DOB 17/10/1962
+L: I am writing to refer Mr McCrae, a 51-year-old barrister, who has been diagnosed with adenocarcinoma of the ascending colon, for your urgent assessment and management.
+L: Mr McCrae first presented in September 2013 with a viral illness. On 8 February, he reported that he had never fully recovered, and complained of fatigue and several weeks of abdominal discomfort, flatulence and alternating diarrhoea and constipation. He has no family history of colorectal cancer, polyps or inflammatory bowel disease. His abdominal examination was unremarkable.
+L: Investigations showed a low haemoglobin of 91 g/L and a haematocrit of 34%, with a normal white cell count, and his faecal occult blood test was positive. Colonoscopy revealed a malignancy in the ascending colon, and the biopsy confirmed adenocarcinoma.
+L: He continues to feel unwell, although his observations today were stable and no abdominal mass was palpable. Relevant risk factors include smoking and being overweight (BMI 28.4). He is married with four children and has a demanding job, which may add to his stress at this time.
+L: I would be grateful if you could see Mr McCrae as soon as possible.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-patrick-newton-ibd
+kind: letter
+title: Referral to a gastroenterologist — suspected inflammatory bowel disease in a 25-year-old
+source: WRITING TASKS_ · Medicine, OET February 2015, pages 7–8
+shas: a91ea113@7-8
+phrases: I am writing to seek your advice on … | He presented with a four-month history of … | Investigations revealed … | He has been counselled about …
+L: Dr Jack Thomas
+L: Department of Gastroenterology
+L: City Hospital
+L: Main Road
+L: Stillwater
+L: 21 February 2015
+L: Dear Dr Thomas,
+L: Re: Mr Patrick Newton, DOB 06/07/1989
+L: I am writing to seek your advice on the diagnosis and assessment of Mr Newton, a 25-year-old accountant with suspected inflammatory bowel disease.
+L: Mr Newton presented today with a four-month history of chronic mild diarrhoea, intermittent low-grade right lower quadrant abdominal pain and lethargy, together with a reduced appetite and a 3kg weight loss. He has also had intermittent pain in both wrists for six months. Dietary changes and over-the-counter ibuprofen, which he takes three to four times a day, have not relieved his symptoms. Notably, his uncle has Crohn's disease, and he smokes 10–15 cigarettes daily.
+L: On examination, he was afebrile with generalised abdominal tenderness but no hepatosplenomegaly. Investigations revealed a raised white cell count of 11.1 × 10⁹/L, a low haemoglobin of 125 g/L, a positive faecal occult blood test and mildly elevated inflammatory markers (CRP 13 mg/L, ESR 14 mm/hr). There were no urgent systemic signs.
+L: He is anxious and embarrassed about his symptoms, which have led him to stop playing squash with colleagues. I have counselled him about possible investigations and advised him to stop smoking.
+L: Thank you for seeing Mr Newton.
+L: Yours sincerely,
+L: Doctor

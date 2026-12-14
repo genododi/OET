@@ -109,3 +109,7 @@
 .material-model-turn.doctor { background: #e8f5f4; border-left: 4px solid #126e75; }
 .material-model-turn.patient { background: #f6f4ef; border-left: 4px solid #b9ad8f; }
 .material-model-turn .tag { margin-right: 6px; }
+.material-model-letter { background: var(--surface, #fff); border: 1px solid rgba(15, 118, 110, .25); border-radius: 10px; padding: .9rem 1.1rem; line-height: 1.55; }
+.material-model-letter p { margin: 0 0 .7rem; white-space: pre-line; }
+.material-model-other { margin: .6rem 0; }
+.material-model-other > summary { cursor: pointer; font-weight: 600; }

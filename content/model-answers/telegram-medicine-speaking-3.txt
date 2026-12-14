@@ -1,7 +1,7 @@
 === hashimoto-disclosure
 title: Hashimoto's thyroiditis — whether to tell adult children
 source: OET November 2014 · Candidate card 5 (Suburban Clinic)
-shas: adf2117d6786
+shas: adf2117d6786 d4fb0462@42
 phrases: Your records remain confidential | The decision is yours, and there's no rush | Early awareness can help them | A genetic counsellor can guide you
 D: Hello. The endocrinologist mentioned you have some concerns about telling your children. What's on your mind?
 P: I'm worried about telling them. Do I have to? Will it go on my records for anyone to see?
@@ -18,7 +18,7 @@ D: I'll arrange it today.
 === lactose-intolerance
 title: Secondary lactose intolerance after gastroenteritis — 35-year-old
 source: OET November 2014 · Candidate card 6 (Medical Clinic)
-shas: de39077edba5
+shas: de39077edba5 d4fb0462@43
 phrases: Have you had any bloating, wind or diarrhoea? | Have you had a stomach bug recently? | It's not inherited — it's temporary | It should settle within a few weeks
 D: Hello. I understand milk products have been upsetting your stomach recently. Apart from the cramps and nausea, have you noticed any bloating, wind or diarrhoea?
 P: Yes, quite a lot of wind, and diarrhoea after milk.
@@ -35,7 +35,7 @@ D: If your symptoms haven't improved in six to eight weeks, please come back and
 === hip-pain-76
 title: Worsening hip pain — overweight 76-year-old using a walking stick
 source: OET February 2015 · Candidate card 2 (Suburban Medical Clinic)
-shas: 16479bcf736d
+shas: 16479bcf736d d4fb0462@45
 phrases: There are several possible causes | It's very common over the age of 65 | We'll need an examination and an X-ray | Treatment depends on the diagnosis
 D: Hello. I understand your right hip has been getting more painful. You seem a little anxious — what's worrying you most?
 P: It's been getting worse for years, and now I need a stick. What's causing it? Will I need an operation?
@@ -52,7 +52,7 @@ D: After the X-ray, I'll see you again to confirm the diagnosis, agree a treatme
 === lipoma-pre-op
 title: Before removal of a large benign lipoma — surgical resident
 source: OET Speaking · Medicine · Candidate card 1 (Operating Theatre Suite)
-shas: a7dba7b779a1
+shas: a7dba7b779a1 d4fb0462@17
 phrases: The risk of cancer is extremely low | It will be examined under the microscope | There will be a scar, but it will fade | It's unlikely to come back
 D: Hello, I'm Dr Ahmed, one of the surgical residents. I understand you have some questions before your operation?
 P: Yes. Could this lump be cancer?
@@ -69,7 +69,7 @@ D: Is there anything else you'd like to ask before the surgeon comes to see you?
 === migraine-teacher
 title: One-sided headaches with nausea — migraine in a 24-year-old teacher
 source: OET August 2014 · Candidate card 3 (Suburban Clinic)
-shas: d6a8c8025b00
+shas: d6a8c8025b00 d4fb0462@22
 phrases: Could you describe the headaches for me? | I'd like to do a neurological examination | The pattern fits migraine | Preventive and acute treatment
 D: Hello. I understand you've been having severe headaches. Could you describe them for me?
 P: They're on one side of my head and very painful. I feel sick with them. It's been happening for about three months.
@@ -90,7 +90,7 @@ D: Keep a headache diary, and let's review in a month.
 === dog-bite-face-child
 title: Small dog bite on a 5-year-old's face — visiting from overseas (talking to the parent)
 source: OET August 2014 · Candidate card 4 (Hospital Emergency Department)
-shas: 74f45232e984
+shas: 74f45232e984 d4fb0462@23
 phrases: She's in safe hands | Can you tell me what happened? | It only needs cleaning and closing | The face has an excellent blood supply
 D: Hello, I'm Dr Ahmed. I know this is very upsetting, but your daughter is in safe hands, and she's doing well. Can you tell me what happened?
 P: We were visiting friends, and their dog bit her when she tried to hug it. We washed it with water and put a cloth on it.
@@ -109,7 +109,7 @@ D: And one last thing: young children should always be supervised around dogs, e
 === wilms-tumour-results
 title: Breaking bad news — Wilms' tumour in an 8-year-old (talking to the parent)
 source: OET August 2014 · Candidate card 6 (Suburban Medical Clinic)
-shas: b2351c60e76e
+shas: b2351c60e76e d4fb0462@25
 phrases: I'm afraid the news isn't good | I'm so sorry | It's very treatable, and most children do well | I'll arrange the appointment straight away
 D: Hello, please have a seat. Is anyone with you today?
 P: No, just me. Do you have the ultrasound results?
@@ -128,7 +128,7 @@ D: That's completely understandable. The specialist team has nurses and counsell
 === flu-vaccine-workplace
 title: Flu vaccination ordered by an employer — anxious 39-year-old factory worker
 source: OET October 2014 · Candidate card (Suburban Clinic)
-shas: a714ceffb291
+shas: a714ceffb291 d4fb0462@33
 phrases: It's especially recommended for people at higher risk | Serious reactions are very rare | Your boss can't see your records without your consent | The decision is yours alone
 D: Hello. How can I help today?
 P: My boss has ordered everyone to have the flu vaccine, but my uncle had a bad reaction five years ago. I'm anxious about it, but I've applied for a promotion, so I don't want to upset my boss.

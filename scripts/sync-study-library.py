@@ -95,6 +95,9 @@ def main():
                 run([str(matcher),'scripts/verify-recording-question-links.py','--library',args.library,'--apply'])
                 run([sys.executable,'scripts/build-material-practice.py','--library',args.library])
             run([sys.executable,'scripts/build-recent-materials.py','--library',args.library])
+            # Re-link drafted model answers and list new Telegram cards/tasks that still need one.
+            answers=json.loads(run([sys.executable,'scripts/build-model-answers.py','--pending',str(state_root/'model-answers-pending.json')],capture=True).splitlines()[-1])
+            save(modelAnswers=answers.get('modelAnswers'),pendingModelAnswers=answers.get('pendingCards'),pendingModelAnswerFiles=answers.get('pendingFiles'))
             run(['node','scripts/verify-material-practice.mjs'])
             run(['node','scripts/verify-imported-resources.mjs'])
             changed=run(['git','status','--porcelain'],capture=True)

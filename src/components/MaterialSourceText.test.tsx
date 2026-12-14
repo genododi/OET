@@ -61,3 +61,13 @@ it('uses recovered PDF positions and rotation without changing the stable questi
  view.rerender(<MaterialSourceText {...props} format="pdf" ranges={[{page:1,start:0,end:8}]} />);
  expect(screen.getByText('Original')).toBeVisible();expect(screen.queryByText('Category')).toBeNull();
 });
+it('uses an already-resolved original link exactly, as the Mac app supplies it, without doubling the site base',async()=>{
+ vi.stubGlobal('fetch',vi.fn(async()=>({ok:true,json:async()=>({text:'',pages:[{number:1,text:''}]})})));
+ const original='/OET/desktop/original/'+'a'.repeat(64)+'?format=jpg';
+ render(<MaterialSourceText {...props} assetPath={original} filename="photo.jpg"/>);
+ expect(await screen.findByAltText('Original source: photo.jpg')).toHaveAttribute('src',original);
+ expect(screen.getByRole('link',{name:'Open original ↗'})).toHaveAttribute('href',original);
+ cleanup();
+ render(<MaterialSourceText {...props} format="pdf" assetPath="/OET/supplied-materials/files/x.pdf" filename="notes.pdf"/>);
+ expect(await screen.findByRole('link',{name:/Open original · page 1/})).toHaveAttribute('href','/OET/supplied-materials/files/x.pdf#page=1');
+});

@@ -1,10 +1,18 @@
 #!/usr/bin/env python3
 """Build public/material-practice/model-answers.json from content/model-answers/*.txt.
 
-Each answer block is tied to the published Telegram card files (by sha256 prefix).
+Each answer block is tied to published card files by sha256 prefix, optionally narrowed to the
+pages that hold that card inside a multi-card PDF (``shas: d4fb0462@49 d4fb0462@52-53``).
 A prefix must match exactly one file already published in public/material-practice/index.json,
 so drafted answers can never point at private (unpublished) originals.
+
+Blocks are role-play dialogues (``D:``/``P:`` lines) or, with ``kind: letter``, writing-task
+model letters (``L:`` paragraph lines).
+
+``--pending FILE`` also writes the Telegram speaking cards and writing tasks that still have
+no drafted answer, so new cards fetched by the daily sync are flagged for drafting.
 """
+import argparse
 import json
 import re
 import sys
@@ -15,6 +23,8 @@ SOURCE = ROOT / 'content/model-answers'
 INDEX = ROOT / 'public/material-practice/index.json'
 OUT = ROOT / 'public/material-practice/model-answers.json'
 ROLES = {'D': 'doctor', 'P': 'patient'}
+RECENT = ROOT / 'public/recent-materials.json'
+CATALOG = ROOT / 'public/imported-resources/catalog.json'
 
 
 def parse(path, published):
@@ -28,7 +38,7 @@ def parse(path, published):
             card_id = line[4:].strip()
             if not re.fullmatch(r'[a-z0-9-]+', card_id) or card_id in answers:
                 sys.exit(f'{where}: bad or duplicate id {card_id!r}')
-            current = answers[card_id] = {'id': card_id, 'title': '', 'source': '', 'phrases': [], 'turns': []}
+            current = answers[card_id] = {'id': card_id, 'kind': 'dialogue', 'title': '', 'source': '', 'phrases': [], 'turns': [], 'letter': [], 'pages': {}}
             continue
         if current is None:
             sys.exit(f'{where}: text before the first "=== id" line')
@@ -36,24 +46,100 @@ def parse(path, published):
         if role:
             current['turns'].append({'role': ROLES[role.group(1)], 'text': role.group(2)})
             continue
-        key = re.match(r'^(title|source|shas|phrases):\s*(.+)$', line)
+        paragraph = re.match(r'^L:\s+(.+)$', line)
+        if paragraph:
+            current['letter'].append(paragraph.group(1))
+            continue
+        key = re.match(r'^(title|source|shas|phrases|kind):\s*(.+)$', line)
         if not key:
             sys.exit(f'{where}: unrecognised line {line[:60]!r}')
         name, value = key.groups()
         if name == 'phrases':
             current['phrases'] = [item.strip() for item in value.split('|') if item.strip()]
         elif name == 'shas':
-            for prefix in value.split():
-                matches = [sha for sha in published if sha.startswith(prefix.lower())]
+            for token in value.split():
+                link = re.fullmatch(r'([0-9a-f]{8,64})(?:@(\d+)(?:-(\d+))?)?', token.lower())
+                if not link:
+                    sys.exit(f'{where}: bad sha link {token!r}')
+                prefix, first, last = link.groups()
+                matches = [sha for sha in published if sha.startswith(prefix)]
                 if len(matches) != 1:
                     sys.exit(f'{where}: sha prefix {prefix} matches {len(matches)} published files')
-                by_sha.setdefault(matches[0], []).append(current['id'])
+                ids = by_sha.setdefault(matches[0], [])
+                if current['id'] not in ids:
+                    ids.append(current['id'])
+                if first:
+                    pages = current['pages'].setdefault(matches[0], [])
+                    pages.extend(n for n in range(int(first), int(last or first) + 1) if n not in pages)
+        elif name == 'kind':
+            if value not in ('dialogue', 'letter'):
+                sys.exit(f'{where}: kind must be dialogue or letter')
+            current['kind'] = value
         else:
             current[name] = value
     return answers, by_sha
 
 
+CANDIDATE = re.compile(r'candidate (card|cue)|role ?pl\w*\W{0,3}(card|yer)', re.I)
+NOT_CARD = re.compile(r'listening|reading sub|plab|correction feedback|ticket id|criteria score|yours (sincerely|faithfully)', re.I)
+
+
+def is_card(text):
+    """A role-play scenario card. Candidate and role-player cards describe the same scenario."""
+    if NOT_CARD.search(text):
+        return False
+    return bool(CANDIDATE.search(text) or (re.search(r'\bsetting\b', text, re.I) and re.search(r'\btasks?\b', text, re.I)
+                and re.search(r'\b(doctor|nurse|pharmacist|physiotherapist|dentist|patient|carer|parent)\b', text, re.I)))
+
+
+SIGNED = re.compile(r'yours (sincerely|faithfully)', re.I)
+# Guides, courses and collections that already print sample letters or answered role-plays.
+ANSWERED = re.compile(r'sample|answer|model|grade ?a|corrected|benchmark|guide|advice|grammar|course|criteria|tips|vocab|phrases|recalls? with', re.I)
+TASK = re.compile(r'case notes|writing task|write (a|an) (letter|referral|discharge)|letter of (referral|advice)', re.I)
+
+
+def pending_cards(published, answers, by_sha):
+    """Telegram speaking cards / writing tasks (by page) that no drafted answer covers yet."""
+    telegram = {f['sha256'] for f in json.loads(RECENT.resolve().read_text())['files']
+                if any(s.get('kind') == 'telegram' for s in f.get('sources', []))}
+    covered = {}
+    for sha, ids in by_sha.items():
+        for card_id in ids:
+            pages = answers[card_id].get('pages', {}).get(sha)
+            covered.setdefault(sha, set()).update(pages or {'all'})
+    pending = []
+    for file in json.loads(CATALOG.read_text())['files']:
+        sha, skills = file['sha256'], set(file.get('skills', []))
+        if sha not in telegram or sha not in published or file.get('duplicateOf') or not skills & {'speaking', 'writing'}:
+            continue
+        if 'all' in covered.get(sha, ()) or ANSWERED.search(file['filename']):
+            continue
+        try:
+            data = json.loads((ROOT / 'public' / file['textPath']).read_text())
+        except (OSError, ValueError, KeyError):
+            data = {}
+        pages = data.get('pages') or [{'number': 1, 'text': data.get('text', '')}]
+        image = file['format'] in ('jpg', 'jpeg', 'png', 'heic', 'webp')
+        if sum(len(SIGNED.findall(page.get('text') or '')) for page in pages) >= 3:
+            skills = skills - {'writing'}  # the file already prints sample letters for its tasks
+        found = []
+        for page in pages:
+            text = page.get('text') or ''
+            kind = ('speaking' if 'speaking' in skills and is_card(text)
+                    else 'writing' if 'writing' in skills and TASK.search(text) and not NOT_CARD.search(text) else None)
+            if kind is None and image and len(text.strip()) < 80:
+                kind = 'unreadable photo'
+            if kind and page['number'] not in covered.get(sha, ()):
+                found.append({'page': page['number'], 'kind': kind, 'start': ' '.join(text.split())[:140]})
+        if found:
+            pending.append({'sha256': sha, 'filename': file['filename'], 'format': file['format'], 'pages': found})
+    return pending
+
+
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--pending', type=Path, help='write uncovered Telegram cards/tasks to this JSON file')
+    args = parser.parse_args()
     published = set(json.loads(INDEX.read_text())['files'])
     answers, by_sha = {}, {}
     for path in sorted(SOURCE.glob('*.txt')):
@@ -65,13 +151,29 @@ def main():
         for sha, ids in file_shas.items():
             by_sha.setdefault(sha, []).extend(ids)
     for card in answers.values():
-        if not card['title'] or len(card['turns']) < 6 or card['turns'][0]['role'] != 'doctor':
-            sys.exit(f"{card['id']}: needs a title and a doctor-led dialogue of 6+ turns")
+        if not card['title']:
+            sys.exit(f"{card['id']}: needs a title")
+        if card['kind'] == 'dialogue' and (len(card['turns']) < 6 or card['turns'][0]['role'] != 'doctor' or card['letter']):
+            sys.exit(f"{card['id']}: needs a doctor-led dialogue of 6+ turns")
+        if card['kind'] == 'letter' and (len(card['letter']) < 4 or card['turns']):
+            sys.exit(f"{card['id']}: a model letter needs 4+ L: paragraphs and no dialogue turns")
+        if not card['pages']:
+            del card['pages']
+        if card['kind'] == 'dialogue':
+            del card['letter']
+        else:
+            del card['turns']
         if not any(card['id'] in ids for ids in by_sha.values()):
             sys.exit(f"{card['id']}: not linked to any published card file")
     payload = {'version': 1, 'kind': 'drafted-model-answers', 'answers': answers, 'bySha': dict(sorted(by_sha.items()))}
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
-    print(f'{len(answers)} model answers linked to {len(by_sha)} card files -> {OUT.relative_to(ROOT)}')
+    summary = {'modelAnswers': len(answers), 'letters': sum(a['kind'] == 'letter' for a in answers.values()), 'cardFiles': len(by_sha)}
+    if args.pending:
+        pending = pending_cards(published, answers, by_sha)
+        args.pending.parent.mkdir(parents=True, exist_ok=True)
+        args.pending.write_text(json.dumps({'version': 1, 'files': pending}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+        summary.update(pendingFiles=len(pending), pendingCards=sum(len(f['pages']) for f in pending))
+    print(json.dumps(summary))
 
 
 if __name__ == '__main__':
