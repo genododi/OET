@@ -2122,6 +2122,918 @@
     ]
    }
   },
+  "diverticulitis-fear-of-bowel-cancer": {
+   "id": "diverticulitis-fear-of-bowel-cancer",
+   "kind": "dialogue",
+   "title": "Admitted with diverticulitis — anxious 52-year-old whose mother died of bowel cancer",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 18 (OET June 2014, card 5)",
+   "phrases": [
+    "The CT scan confirmed …",
+    "Small pouches in the wall of the bowel",
+    "Your family history is important",
+    "You're already doing the right things",
+    "Early detection makes a real difference"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good morning. I'm Dr Ahmed, one of the doctors looking after you. How are you feeling today?"
+    },
+    {
+     "role": "patient",
+     "text": "Worried, to be honest. They keep saying diverticulitis, but I've never even heard of it. Are you sure that's what it is?"
+    },
+    {
+     "role": "doctor",
+     "text": "Yes, I can confirm it. Your CT scan clearly showed diverticulitis. Would it help if I explained what that means?"
+    },
+    {
+     "role": "patient",
+     "text": "Please."
+    },
+    {
+     "role": "doctor",
+     "text": "As people get older, small pouches called diverticula can form in the wall of the large bowel. They're very common and usually cause no trouble. Diverticulitis is when one or more of those pouches becomes inflamed or infected, which causes the pain you've had. With antibiotics, it should settle within about a week."
+    },
+    {
+     "role": "patient",
+     "text": "But how do you know it isn't cancer? My mother died of bowel cancer when she was only 55."
+    },
+    {
+     "role": "doctor",
+     "text": "I'm very sorry about your mother. That must make this especially frightening. Can I ask whether anyone else in your family has had bowel cancer or polyps?"
+    },
+    {
+     "role": "patient",
+     "text": "No, just her. But I think about it all the time."
+    },
+    {
+     "role": "doctor",
+     "text": "Your family history is important, and it does mean you should be checked more carefully. However, diverticulitis itself is not cancer and doesn't turn into cancer. Once this infection has settled, we'll arrange a colonoscopy, which lets us look at the whole bowel directly."
+    },
+    {
+     "role": "patient",
+     "text": "What else can I do so I don't end up like her?"
+    },
+    {
+     "role": "doctor",
+     "text": "From what you've told me, you're already doing a lot of the right things: you eat well, you notice changes in your body and you see your doctor regularly. Early detection makes a real difference, so keep having regular check-ups and colonoscopies when they're recommended, and tell your doctor promptly about any bleeding or change in bowel habit."
+    },
+    {
+     "role": "patient",
+     "text": "All right. Is there anything I should change in my diet?"
+    },
+    {
+     "role": "doctor",
+     "text": "Yes. A high-fibre diet with plenty of fruit, vegetables and wholegrains, and drinking enough water, keeps your stools soft and helps prevent constipation. That lowers the pressure in the bowel and makes further attacks less likely."
+    },
+    {
+     "role": "patient",
+     "text": "That's reassuring. Thank you for taking the time to explain it."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     18
+    ]
+   }
+  },
+  "blood-in-urine-8-year-old": {
+   "id": "blood-in-urine-8-year-old",
+   "kind": "dialogue",
+   "title": "Blood in the urine of a well 8-year-old — parent who becomes increasingly uneasy",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 24 (OET August 2014, card 5)",
+   "phrases": [
+    "It isn't a common symptom in children",
+    "It may not be anything serious",
+    "It's too early to say",
+    "We'll start with a blood test today",
+    "Book an appointment as soon as the results are back"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello, please have a seat. What brings you in today?"
+    },
+    {
+     "role": "patient",
+     "text": "It's about my daughter, Emily. She's eight. I've noticed blood in her urine a few times. She seems perfectly fine, though, so I'm sure it's nothing."
+    },
+    {
+     "role": "doctor",
+     "text": "I'm glad you came in. Can you tell me a bit more? When did you first notice it, and has she complained of any pain when passing urine?"
+    },
+    {
+     "role": "patient",
+     "text": "About a week ago. No pain at all. She's full of energy, eating well, and she hasn't had any colds or infections lately."
+    },
+    {
+     "role": "doctor",
+     "text": "That's helpful to know. Has she had any knocks or falls, swelling around her eyes or ankles, or any rashes?"
+    },
+    {
+     "role": "patient",
+     "text": "No, nothing like that. Is it unusual? None of my friends have mentioned their children having it."
+    },
+    {
+     "role": "doctor",
+     "text": "You're right that it isn't a common symptom in young children, so it's worth looking into. The good news is that she's well in herself, and it may turn out to be nothing serious."
+    },
+    {
+     "role": "patient",
+     "text": "What could it mean, then?"
+    },
+    {
+     "role": "doctor",
+     "text": "At this stage, it's really too early to say. Sometimes it's caused by something minor, but blood in the urine can also be a sign that the kidneys aren't working quite as they should, so we need to check."
+    },
+    {
+     "role": "patient",
+     "text": "Her kidneys? Now I'm getting worried."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand, and it's natural to feel uneasy. Please try not to jump ahead. We're checking to be thorough, not because I've found anything worrying. I'd like Emily to have a blood test today, before you leave."
+    },
+    {
+     "role": "patient",
+     "text": "Today? And when will we know?"
+    },
+    {
+     "role": "doctor",
+     "text": "The results will be ready in about 24 hours. Could you book an appointment for as soon as possible after that, so we can go through them together and decide on the next step?"
+    },
+    {
+     "role": "patient",
+     "text": "Yes, I'll do that on the way out. Thank you, doctor."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     24
+    ]
+   }
+  },
+  "suspected-osteoporosis-dexa": {
+   "id": "suspected-osteoporosis-dexa",
+   "kind": "dialogue",
+   "title": "Slow-healing arm fracture on corticosteroids — suspected osteoporosis and DEXA scan",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 54 (OET March 2015, card 5)",
+   "phrases": [
+    "The bone is taking longer to heal than expected",
+    "Bones become thinner and more likely to break",
+    "A bone mineral density test",
+    "It's safe and painless",
+    "The only risk is a very small dose of radiation"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello again. I've looked at your latest X-ray. The fracture is healing, but more slowly than I'd expect after six weeks, so the cast needs to stay on a little longer."
+    },
+    {
+     "role": "patient",
+     "text": "Oh no. Why is it so slow?"
+    },
+    {
+     "role": "doctor",
+     "text": "There may be several reasons, and I'd like to ask you a few questions. You've been taking prednisolone for your asthma for the past three months. Does anyone in your family have thin or brittle bones?"
+    },
+    {
+     "role": "patient",
+     "text": "My mother developed osteoporosis at 55. I don't really know much about it, though."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. And how much calcium do you get, for example milk, yoghurt or cheese? Do you spend much time outdoors in the sun?"
+    },
+    {
+     "role": "patient",
+     "text": "Not much of either. I don't drink milk, and I'm in the office all day."
+    },
+    {
+     "role": "doctor",
+     "text": "Taking those things together, the steroid tablets, your mother's history and low calcium and vitamin D, I suspect you may have osteoporosis."
+    },
+    {
+     "role": "patient",
+     "text": "What exactly is that?"
+    },
+    {
+     "role": "doctor",
+     "text": "Osteoporosis is a condition where the bones gradually lose density and become thinner and weaker, so they're more likely to break, even after a minor fall."
+    },
+    {
+     "role": "patient",
+     "text": "How can you be sure I have it?"
+    },
+    {
+     "role": "doctor",
+     "text": "We can't be sure yet, which is why I'd like to refer you for a bone mineral density test at the local hospital. It's called a DEXA scan."
+    },
+    {
+     "role": "patient",
+     "text": "What does that involve? I'm a bit nervous about tests."
+    },
+    {
+     "role": "doctor",
+     "text": "It's very straightforward. You lie on a padded table while a scanner arm passes over your hip and spine. It uses two X-ray beams of different energy to tell bone and soft tissue apart and measure how dense your bones are. It's painless, you don't need any injections, and it usually takes only a few minutes."
+    },
+    {
+     "role": "patient",
+     "text": "Are there any complications?"
+    },
+    {
+     "role": "doctor",
+     "text": "No, there are no real complications. The only risk is a very small dose of radiation, much less than a normal chest X-ray. Once we have the result, we can talk about treatment to strengthen your bones."
+    },
+    {
+     "role": "patient",
+     "text": "That doesn't sound too bad. Thank you."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     54
+    ]
+   }
+  },
+  "hypertension-not-taking-tablets": {
+   "id": "hypertension-not-taking-tablets",
+   "kind": "dialogue",
+   "title": "Uncontrolled hypertension — overweight 55-year-old who hasn't started the prescribed tablets",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 62 (OET July 2015, card 2)",
+   "phrases": [
+    "I'm concerned about your reading today",
+    "Can you tell me how you've been getting on with the tablets?",
+    "I respect that you prefer natural approaches",
+    "Untreated high blood pressure can lead to …",
+    "Lifestyle changes and medication work best together"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Good morning. Thanks for coming back. Your blood pressure today is 160 over 100, which is still very high, and the nurse's last two readings were similar. I'm quite concerned. How have you been getting on with the atenolol I prescribed last month?"
+    },
+    {
+     "role": "patient",
+     "text": "To be honest, I haven't started it. I don't like the idea of relying on tablets."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you for being honest with me. Can you tell me a bit more about your worries?"
+    },
+    {
+     "role": "patient",
+     "text": "Once you start, you're on them forever. And I believe natural therapies can sort this out. I know I need to lose weight and exercise more."
+    },
+    {
+     "role": "doctor",
+     "text": "I respect that, and you're right that weight loss and exercise are very important. They can lower blood pressure, and I'd like to help you with both. The problem is that your blood pressure is so high right now that lifestyle changes alone won't bring it down quickly enough."
+    },
+    {
+     "role": "patient",
+     "text": "But I feel fine."
+    },
+    {
+     "role": "doctor",
+     "text": "That's what makes high blood pressure dangerous. It often causes no symptoms while it damages the blood vessels. Left untreated, it greatly increases the risk of a stroke, a heart attack, and kidney and eye damage. You were already admitted to hospital with it two months ago."
+    },
+    {
+     "role": "patient",
+     "text": "I don't want to end up back there. But I still don't like it."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand. Starting the tablets now doesn't necessarily mean you'll need them forever. If you lose weight and become more active, your blood pressure may improve enough for us to reduce the dose or even stop it."
+    },
+    {
+     "role": "patient",
+     "text": "What about side effects?"
+    },
+    {
+     "role": "doctor",
+     "text": "Most people take atenolol without any problems. Some feel a little tired or have cold hands at first. If anything bothers you, tell me and we can adjust it or try something else."
+    },
+    {
+     "role": "patient",
+     "text": "I suppose I could give it a go."
+    },
+    {
+     "role": "doctor",
+     "text": "That's great. Could you start it today? I'll also refer you to a dietitian, and we'll check your blood pressure again in two weeks."
+    },
+    {
+     "role": "patient",
+     "text": "All right. I'll start tonight."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     62
+    ]
+   }
+  },
+  "patellofemoral-pain-runner": {
+   "id": "patellofemoral-pain-runner",
+   "kind": "dialogue",
+   "title": "Knee pain after running — patellofemoral pain syndrome in an active 25-year-old",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 64 (OET August 2015, card 1)",
+   "phrases": [
+    "Can you tell me about your exercise routine?",
+    "It's often called runner's knee",
+    "Muscle imbalance or misalignment",
+    "It should improve with physiotherapy",
+    "A temporary switch to low-impact exercise"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello, come in. I understand you've been having trouble with your right knee."
+    },
+    {
+     "role": "patient",
+     "text": "Yes, it aches around the kneecap, especially after running or playing sport."
+    },
+    {
+     "role": "doctor",
+     "text": "Can you tell me about your exercise routine at the moment?"
+    },
+    {
+     "role": "patient",
+     "text": "I play basketball twice a week, go to the gym regularly, and I'm training for a marathon, so I'm running 20 to 30 kilometres a week."
+    },
+    {
+     "role": "doctor",
+     "text": "That's a lot of training. From what you've described and from my examination, I think you have patellofemoral pain syndrome. It's often called runner's knee."
+    },
+    {
+     "role": "patient",
+     "text": "What causes it? And can it be treated?"
+    },
+    {
+     "role": "doctor",
+     "text": "The pain comes from the joint between the kneecap and the thigh bone. It's often caused by an imbalance in the thigh and hip muscles, which means the kneecap doesn't glide quite straight, or by repeated high-impact exercise. The good news is that it usually improves well with physiotherapy, which strengthens those muscles and corrects the alignment."
+    },
+    {
+     "role": "patient",
+     "text": "That's a relief. So I can keep training?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'd recommend a temporary reduction in high-impact exercise, such as running and basketball, until you've seen a physiotherapist."
+    },
+    {
+     "role": "patient",
+     "text": "Exercise is a really important part of my life. I don't think I can just stop."
+    },
+    {
+     "role": "doctor",
+     "text": "I completely understand, and I'm not asking you to stop exercising. You could switch to lower-impact activities, such as cycling, swimming or the rowing machine, which keep you fit without overloading the knee."
+    },
+    {
+     "role": "patient",
+     "text": "And the marathon?"
+    },
+    {
+     "role": "doctor",
+     "text": "Once the physiotherapist has assessed you, they can help you build your running back up gradually. Pushing through the pain now could make it last much longer."
+    },
+    {
+     "role": "patient",
+     "text": "Okay. I'll see a physio and switch to the bike and the pool for now."
+    },
+    {
+     "role": "doctor",
+     "text": "That sounds like a good plan. I'll write you a referral today."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     64
+    ]
+   }
+  },
+  "olecranon-fracture-time-off": {
+   "id": "olecranon-fracture-time-off",
+   "kind": "dialogue",
+   "title": "Undisplaced elbow fracture — aged care assistant reluctant to take time off work",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 65 (OET August 2015, card 2)",
+   "phrases": [
+    "The X-ray shows an undisplaced fracture",
+    "The bone hasn't moved out of place",
+    "I understand this is a worry for you financially",
+    "Alternative duties",
+    "I can provide a certificate and a review in two weeks"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello again. I have your X-ray results. Would you like me to go through them with you?"
+    },
+    {
+     "role": "patient",
+     "text": "Yes, please. What did it show?"
+    },
+    {
+     "role": "doctor",
+     "text": "It shows a fracture of the olecranon, which is the tip of the ulna, one of the two bones in your forearm. It's the bony point of your elbow. Fortunately, it's undisplaced, which means the bone hasn't moved out of place, so you shouldn't need an operation."
+    },
+    {
+     "role": "patient",
+     "text": "How long will it take to heal? I have a family to support, and I need to get back to work."
+    },
+    {
+     "role": "doctor",
+     "text": "Fractures like this usually take about six weeks to heal. For the first two weeks, I'd like you to rest it completely."
+    },
+    {
+     "role": "patient",
+     "text": "Two weeks off? I can't afford that. And my job involves lifting residents."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand this is a real worry for you financially. But if you lift people with this elbow, the fracture could move, and then you might need surgery and a much longer time off work."
+    },
+    {
+     "role": "patient",
+     "text": "I didn't realise that. But I still can't stay home for six weeks."
+    },
+    {
+     "role": "doctor",
+     "text": "You wouldn't need to. After two weeks of full rest, you could return gradually, starting with alternative duties that don't involve lifting, such as office work or mentoring new staff, before going back to full duties."
+    },
+    {
+     "role": "patient",
+     "text": "My manager might agree to that. What about the pain?"
+    },
+    {
+     "role": "doctor",
+     "text": "We'll keep you comfortable with a sling, a splint to keep the elbow still, rest and regular pain relief. I'll write you a prescription for analgesics."
+    },
+    {
+     "role": "patient",
+     "text": "Okay. I'll take the time off."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. I'll give you a medical certificate for your employer, and I'd like to see you again in two weeks with a repeat X-ray."
+    },
+    {
+     "role": "patient",
+     "text": "All right. I'll book that on the way out."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     65
+    ]
+   }
+  },
+  "broken-little-toe-wants-cast": {
+   "id": "broken-little-toe-wants-cast",
+   "kind": "dialogue",
+   "title": "Broken little toe — patient who demands a cast for the whole foot",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 67 (OET August 2015, card 4)",
+   "phrases": [
+    "Only your little toe is broken",
+    "It will heal by itself with proper care",
+    "A cast would make walking harder",
+    "Muscles in your leg can weaken",
+    "A splint is the better option"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. I'm Dr Ahmed. I understand you dropped a weight on your foot this morning."
+    },
+    {
+     "role": "patient",
+     "text": "Yes, at the gym. I lift every day, but I got distracted and dropped a 20-kilogram weight. It's definitely broken. I need a cast."
+    },
+    {
+     "role": "doctor",
+     "text": "That sounds very painful. I've examined your foot and looked at the X-ray. The good news is that only your little toe is broken."
+    },
+    {
+     "role": "patient",
+     "text": "But my whole foot hurts, not just the toe. I want a cast on it."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand the whole foot is sore. That's from bruising, and it should settle. The toe itself should heal on its own with proper care: rest, ice, keeping your foot raised and not putting too much weight on it."
+    },
+    {
+     "role": "patient",
+     "text": "Rest and elevation aren't enough. A cast would support it while it recovers."
+    },
+    {
+     "role": "doctor",
+     "text": "I can see why you'd think that, but a cast wouldn't help the toe heal any faster. It would make walking difficult, and keeping your leg in a cast for weeks would weaken the muscles in your leg, which would make your recovery harder, especially for someone as active as you."
+    },
+    {
+     "role": "patient",
+     "text": "So what can you actually do for it, then?"
+    },
+    {
+     "role": "doctor",
+     "text": "The best option is a splint. We tape the broken toe to the toe next to it, which supports it and keeps it in position while it heals."
+    },
+    {
+     "role": "patient",
+     "text": "Fine, I'll have the splint. But what about the pain?"
+    },
+    {
+     "role": "doctor",
+     "text": "Regular paracetamol should help, along with ice and keeping your foot up. Wear sturdy shoes with a firm sole until it's healed, which usually takes about six weeks."
+    },
+    {
+     "role": "patient",
+     "text": "And the gym?"
+    },
+    {
+     "role": "doctor",
+     "text": "Upper-body work while seated should be fine, but please avoid anything that puts weight through your foot until it feels better."
+    },
+    {
+     "role": "patient",
+     "text": "Okay, thank you."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     67
+    ]
+   }
+  },
+  "late-toilet-training": {
+   "id": "late-toilet-training",
+   "kind": "dialogue",
+   "title": "Toilet training a 3½-year-old — worried parent whose older children trained easily",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 68 (OET August 2015, card 5)",
+   "phrases": [
+    "Every child develops at their own pace",
+    "Has he had any other symptoms?",
+    "Later toilet training is quite normal",
+    "You might try a reward chart",
+    "He'll get there when he's ready"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. What can I help you with today?"
+    },
+    {
+     "role": "patient",
+     "text": "It's my youngest son. He's three and a half, and he's still not toilet trained. My other two children had no problems, so I'm worried something might be wrong."
+    },
+    {
+     "role": "doctor",
+     "text": "I can understand why you're concerned. Has he had any other symptoms, like stomach pains, constipation or irregular bowel movements?"
+    },
+    {
+     "role": "patient",
+     "text": "No, nothing. He's healthy and seems completely normal otherwise."
+    },
+    {
+     "role": "doctor",
+     "text": "That's very reassuring. Every child develops at their own pace, and many boys aren't fully toilet trained until after three, so later toilet training on its own is quite normal."
+    },
+    {
+     "role": "patient",
+     "text": "But my other children were trained much earlier. Could something else be wrong?"
+    },
+    {
+     "role": "doctor",
+     "text": "Brothers and sisters are often very different. As he's healthy and developing normally in every other way, there's no sign of an underlying problem. Can you tell me what you've been trying so far?"
+    },
+    {
+     "role": "patient",
+     "text": "I praise him and put him on the toilet at regular times every day. That worked with the others."
+    },
+    {
+     "role": "doctor",
+     "text": "Those are good techniques. Sometimes a different approach helps. You could try a reward chart with stickers, let him watch his older brother or sister, or read picture books or watch short videos about using the toilet together."
+    },
+    {
+     "role": "patient",
+     "text": "I hadn't thought of using the older children."
+    },
+    {
+     "role": "doctor",
+     "text": "Children often copy their siblings. It's also important not to punish or nag him if he has an accident, because pressure can make him more reluctant."
+    },
+    {
+     "role": "patient",
+     "text": "He's starting kindergarten next year. I'm worried he won't be ready."
+    },
+    {
+     "role": "doctor",
+     "text": "That's still quite a while away, and most children pick up the skills quickly once they're ready. If there's no progress in a few months, come back and we'll look at it again."
+    },
+    {
+     "role": "patient",
+     "text": "Thank you. That makes me feel much better."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     68
+    ]
+   }
+  },
+  "constipation-after-oxycodone": {
+   "id": "constipation-after-oxycodone",
+   "kind": "dialogue",
+   "title": "Severe constipation from oxycodone after a child's tonsillectomy — parent who wants more pain relief",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 72 (OET September 2015, card 3)",
+   "phrases": [
+    "Constipation is a common side effect of oxycodone",
+    "Plenty of fluids and fibre",
+    "A gentle laxative",
+    "Paracetamol and ibuprofen",
+    "Eating normally helps the throat heal"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "I've finished examining your daughter. Her tummy is a bit full, but otherwise she's fine. The constipation is very likely caused by the oxycodone she's been taking for the pain."
+    },
+    {
+     "role": "patient",
+     "text": "Really? She's never had problems like this before. What can we do about it?"
+    },
+    {
+     "role": "doctor",
+     "text": "Constipation is a very common side effect of strong painkillers like oxycodone, because they slow the bowel down. I'd suggest she drinks plenty of water, eats fruit, vegetables and other high-fibre foods, and moves around as much as she can. I'll also give you a gentle laxative to get things going."
+    },
+    {
+     "role": "patient",
+     "text": "Should we avoid oxycodone completely in future?"
+    },
+    {
+     "role": "doctor",
+     "text": "Not necessarily. Side effects like this are common but usually mild and short-lived, and it can be very useful for severe pain. It's more about using it carefully and only when it's really needed."
+    },
+    {
+     "role": "patient",
+     "text": "But she wouldn't need so much if she weren't in so much pain."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand. Watching your child in pain is very hard. The good news is that tonsillectomy pain usually improves after the first few days, and she's now a week past the operation. Regular paracetamol and ibuprofen should control her pain well, so she'll need little or no oxycodone from now on."
+    },
+    {
+     "role": "patient",
+     "text": "All right. Does gargling with salt water help?"
+    },
+    {
+     "role": "doctor",
+     "text": "It can help soothe a sore throat. Use warm water with half a teaspoon of salt, and make sure she spits it out rather than swallowing it."
+    },
+    {
+     "role": "patient",
+     "text": "And is ice cream good for her? Some people say it is and some say it isn't."
+    },
+    {
+     "role": "doctor",
+     "text": "Ice cream is fine and can be soothing. In fact, eating normally, including soft and slightly rough foods, helps the throat heal, so encourage her to eat whatever she can manage."
+    },
+    {
+     "role": "patient",
+     "text": "That's good to know. Thank you."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     72
+    ]
+   }
+  },
+  "bakers-cyst-dancer": {
+   "id": "bakers-cyst-dancer",
+   "kind": "dialogue",
+   "title": "Baker's cyst in a 34-year-old dancer — continuing observation despite a busy schedule",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 74 (OET September 2015, card 5)",
+   "phrases": [
+    "Have you noticed any new symptoms?",
+    "I'd like to keep observing it for now",
+    "Keep going with your current treatment",
+    "If it changes, there are further options",
+    "Let's review it again in three months"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello, it's good to see you again. You've come in a little earlier than planned. What's been happening?"
+    },
+    {
+     "role": "patient",
+     "text": "I'm convinced my Baker's cyst has got bigger. As a dancer, how I look and how I perform really matter."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand. Let me ask you a few questions. Have you noticed any new symptoms, such as pain, swelling in your calf, stiffness or difficulty bending the knee?"
+    },
+    {
+     "role": "patient",
+     "text": "No pain, really, and I can still dance. It just looks bigger to me."
+    },
+    {
+     "role": "doctor",
+     "text": "Thank you. I've examined your knee and compared it with my notes from last time, and the cyst is about the same size. As it isn't causing any symptoms and hasn't grown, I'd like to keep observing it for now."
+    },
+    {
+     "role": "patient",
+     "text": "But I have a busy performance schedule coming up. I need to be sure it won't grow any more."
+    },
+    {
+     "role": "doctor",
+     "text": "That's a fair concern. Baker's cysts often stay the same or even shrink on their own, and there's no sign that yours is getting worse."
+    },
+    {
+     "role": "patient",
+     "text": "I'm doing everything you told me: physio, ice, supportive shoes. It isn't working. What are all my options?"
+    },
+    {
+     "role": "doctor",
+     "text": "Keeping up the physio, ice and supportive footwear is the best way to stop it causing problems. If it does start to grow or cause pain, the next step would be a review by a sports physician or an orthopaedic surgeon. They might suggest a knee arthroscopy to look for and treat any underlying injury or wear in the joint, which is often what causes the cyst."
+    },
+    {
+     "role": "patient",
+     "text": "I'd rather avoid surgery before my shows."
+    },
+    {
+     "role": "doctor",
+     "text": "I agree there's no need for that now. Please come back sooner if you notice pain, swelling in your calf or any change in the size of the cyst."
+    },
+    {
+     "role": "patient",
+     "text": "All right. I'll keep going with the physio."
+    },
+    {
+     "role": "doctor",
+     "text": "Good. Let's review it again in three months."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     74
+    ]
+   }
+  },
+  "sleep-apnoea-father": {
+   "id": "sleep-apnoea-father",
+   "kind": "dialogue",
+   "title": "Father who stops breathing at night — explaining sleep apnoea to a worried son or daughter",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 76 (OET October 2015, card 1)",
+   "phrases": [
+    "It sounds like sleep apnoea",
+    "A sleep study will confirm the diagnosis",
+    "Does he drink alcohol or take sedatives?",
+    "Effective treatment is available",
+    "Low mood can be a separate problem or a result of poor sleep"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. What would you like to talk about today?"
+    },
+    {
+     "role": "patient",
+     "text": "It's my father. He's lived with us since my mother died two years ago. He's overweight and snores really loudly, and sometimes I hear him stop breathing. Then, after a long pause, he gasps. What if one night he doesn't start again?"
+    },
+    {
+     "role": "doctor",
+     "text": "That must be very frightening to hear. What you're describing sounds like sleep apnoea. It's a condition where the throat relaxes and narrows during sleep, so breathing stops for a few seconds until the brain wakes the person enough to breathe again."
+    },
+    {
+     "role": "patient",
+     "text": "Is it dangerous?"
+    },
+    {
+     "role": "doctor",
+     "text": "The pauses themselves rarely stop someone breathing altogether, but untreated sleep apnoea can lead to tiredness, high blood pressure and heart problems, so it's definitely worth treating. Can I ask whether your father drinks alcohol or takes any sleeping tablets or sedatives?"
+    },
+    {
+     "role": "patient",
+     "text": "No, he doesn't drink at all, and he doesn't take anything to help him sleep."
+    },
+    {
+     "role": "doctor",
+     "text": "That's helpful, as both can make it worse. To confirm the diagnosis, he'll need a sleep study, which monitors his breathing overnight. Perhaps you could encourage him to come and see me so I can arrange it."
+    },
+    {
+     "role": "patient",
+     "text": "Is it curable?"
+    },
+    {
+     "role": "doctor",
+     "text": "Effective treatment is available. Many people use a CPAP machine, which gently blows air through a mask at night to keep the airway open. Most people sleep much better and feel more energetic once they start."
+    },
+    {
+     "role": "patient",
+     "text": "How can we help him at home?"
+    },
+    {
+     "role": "doctor",
+     "text": "Losing weight often makes a big difference, so you could support him with healthy family meals and invite him to join you on regular walks."
+    },
+    {
+     "role": "patient",
+     "text": "He's also become withdrawn lately. He isn't interested in the grandchildren any more. Is that from the sleep apnoea?"
+    },
+    {
+     "role": "doctor",
+     "text": "It may be. Poor sleep can cause tiredness and low mood. But depression is also common after losing a partner, so it may be a separate problem. I'd like to look into that too when I see him."
+    },
+    {
+     "role": "patient",
+     "text": "Thank you. I'll bring him in next week."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     76
+    ]
+   }
+  },
+  "heart-attack-risk-medication": {
+   "id": "heart-attack-risk-medication",
+   "kind": "dialogue",
+   "title": "Family history of heart attack — 50-year-old reluctant to start medication",
+   "source": "SPEAKING FUTURE LAND · Medicine card, page 78 (OET October 2015, card 3)",
+   "phrases": [
+    "What worries you most?",
+    "Your risk is higher than average",
+    "I'd strongly recommend starting medication",
+    "Side effects can usually be managed",
+    "Lifestyle changes remain crucial alongside medication"
+   ],
+   "turns": [
+    {
+     "role": "doctor",
+     "text": "Hello. I understand you'd like to talk about your heart health. What worries you most?"
+    },
+    {
+     "role": "patient",
+     "text": "My sister had a heart attack last month. She's only 61. Heart problems run in our family, and I'm desperate not to end up the same way."
+    },
+    {
+     "role": "doctor",
+     "text": "I'm sorry to hear about your sister. It's completely understandable that you're worried. Your recent check-up showed that your cholesterol and blood pressure are both moderately raised. Together with your family history, that means your risk is higher than average."
+    },
+    {
+     "role": "patient",
+     "text": "So what can I do?"
+    },
+    {
+     "role": "doctor",
+     "text": "I'd strongly recommend starting medication to lower your blood pressure and reduce your risk of heart disease. Something like a beta-blocker would be suitable for you."
+    },
+    {
+     "role": "patient",
+     "text": "Medication? I've never needed long-term tablets. What about side effects?"
+    },
+    {
+     "role": "doctor",
+     "text": "That's a reasonable concern. I've checked your history, and there's no reason you can't take a beta-blocker. Some people feel tired or have cold hands at first, but side effects can usually be managed by adjusting the dose or switching to a different medicine. We'll monitor you closely."
+    },
+    {
+     "role": "patient",
+     "text": "I'd rather try changing my lifestyle first. Can't I just improve my diet and exercise?"
+    },
+    {
+     "role": "doctor",
+     "text": "Lifestyle changes are crucial, and I'd like you to make them. Aim for at least 30 minutes of moderate exercise, such as brisk walking, on most days, and a diet low in saturated fat and salt, with plenty of vegetables, fruit, fish and wholegrains."
+    },
+    {
+     "role": "patient",
+     "text": "Then why do I need tablets as well?"
+    },
+    {
+     "role": "doctor",
+     "text": "With your family history and both readings raised, lifestyle changes alone are unlikely to lower your risk enough. The medication and the healthy habits work together, and research shows that the combination reduces the risk of heart attack and death."
+    },
+    {
+     "role": "patient",
+     "text": "I'm still not keen."
+    },
+    {
+     "role": "doctor",
+     "text": "I understand. Why don't you take this information home and think about it? Come back in two weeks, and we'll check your blood pressure and decide together."
+    },
+    {
+     "role": "patient",
+     "text": "All right. I'll think about it."
+    }
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     78
+    ]
+   }
+  },
   "diabetes-checkup": {
    "id": "diabetes-checkup",
    "kind": "dialogue",
@@ -2876,7 +3788,7 @@
    ],
    "pages": {
     "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
-     18
+     47
     ]
    }
   },
@@ -3512,7 +4424,12 @@
      "role": "doctor",
      "text": "Great. Let's make a plan for reducing the dose, and I'll see you in two weeks to see how you're getting on."
     }
-   ]
+   ],
+   "pages": {
+    "d4fb04625492b7c6c53c9ebcfd625db011b49538855193b0aea843c1f0ecd63a": [
+     20
+    ]
+   }
   },
   "food-allergy-anaphylaxis": {
    "id": "food-allergy-anaphylaxis",
@@ -5711,6 +6628,18 @@
    "alzheimers-genetic-testing",
    "teenager-cannabis",
    "night-leg-cramps",
+   "diverticulitis-fear-of-bowel-cancer",
+   "blood-in-urine-8-year-old",
+   "suspected-osteoporosis-dexa",
+   "hypertension-not-taking-tablets",
+   "patellofemoral-pain-runner",
+   "olecranon-fracture-time-off",
+   "broken-little-toe-wants-cast",
+   "late-toilet-training",
+   "constipation-after-oxycodone",
+   "bakers-cyst-dancer",
+   "sleep-apnoea-father",
+   "heart-attack-risk-medication",
    "gastro-child-discharge",
    "tinnitus-journalist",
    "vegan-fainting",
@@ -5727,6 +6656,7 @@
    "waterhole-diarrhoea",
    "aspirin-stomach-pain",
    "meniscus-tear",
+   "sleeping-pills-benzodiazepine",
    "food-allergy-anaphylaxis",
    "conjunctivitis",
    "workplace-health-check",

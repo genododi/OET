@@ -116,7 +116,7 @@ D: Great. I'll write a letter for your coach as well.
 === sleeping-pills-benzodiazepine
 title: Requesting more sleeping pills — benzodiazepine dependence risk
 source: OET August 2014 · Candidate card 1 (Suburban Clinic)
-shas: 607bd2566b27
+shas: 607bd2566b27 d4fb0462@20
 phrases: How often have you been taking them? | They don't solve the underlying sleep problem | I'm not able to prescribe any more | Please don't stop them suddenly
 D: Hello. What can I do for you today?
 P: I've run out of the sleeping pills you prescribed, so I need another prescription.

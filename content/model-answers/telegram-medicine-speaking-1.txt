@@ -195,7 +195,7 @@ D: That's great. Let's book a review in a few weeks, and please contact me soone
 === diverticulitis-followup
 title: After an acute episode of diverticulitis — anxious elderly patient
 source: OET February 2015 · Candidate card 4 (Suburban Clinic)
-shas: 0452eaed2940 c30e68bc1472 d4fb0462@18
+shas: 0452eaed2940 c30e68bc1472 d4fb0462@47
 phrases: I've received the report from the hospital | There was no perforation or abscess | Fibre and fluids help prevent constipation | Please come back straight away if...
 D: Good morning. I've received your report from the hospital. How are you feeling now?
 P: Better, but I'm really frightened. Nobody explained anything. I've heard people can die from a burst bowel.
