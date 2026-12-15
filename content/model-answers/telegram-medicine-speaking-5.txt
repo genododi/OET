@@ -1,0 +1,563 @@
+# Drafted model answers for the Medicine cards in "Speaking tasks Doctor's guide" and the matching OET Online course cards, batch 5.
+
+=== adhd-ritalin-request
+title: Parent wants Ritalin for a restless 7-year-old — assess before prescribing
+source: Speaking tasks Doctor's guide · Sample test 1, pages 2–3 (Suburban General Practice)
+shas: 17f9d4e7@2-3 4198117a ba82c287
+phrases: What's been worrying you about …? | There may be another explanation | I wouldn't prescribe it unless … | Non-drug treatments can be very effective | Let's start with a full examination
+D: Good morning. It's nice to see you and Cody again. What's brought you in today?
+P: It's his behaviour. He can't sit still, he can't concentrate and he's always breaking things. Now he's getting into trouble at school. I'm sure he's got ADHD, and I'd like him to have Ritalin.
+D: That sounds stressful for both of you. ADHD is one possibility, but other things can cause similar behaviour. May I ask a few questions first? Does he have a regular routine for meals and bedtime?
+P: Not really. I'm on my own and I work shifts, so it changes a lot.
+D: That must be hard to manage alone. And what does he usually eat and drink?
+P: Whatever's quick. Cereal, chips and quite a lot of soft drink.
+D: Thank you, that's useful. An irregular routine, poor sleep, diet or a food allergy can all affect a child's behaviour. I'd like to look into these before we decide that it's ADHD.
+P: But my friends' children take Ritalin, and it worked straight away. They say that the other treatments are useless.
+D: I understand why that's appealing when you're so worried. However, it's a strong medicine that can affect appetite, sleep and growth. I wouldn't prescribe it for Cody unless it was absolutely necessary, and only after a complete assessment.
+P: So what happens if it is ADHD?
+D: Then we'd start with treatments such as behaviour therapy, which teaches you both practical strategies. Some families also try neurofeedback. Many children improve with support at home and school.
+P: And what about school? He's falling behind.
+D: With your permission, I can ask his teacher to describe what they're seeing. Today, I'd like to examine Cody and arrange a blood test. Then we'll meet again next week to go through everything. Would that be all right?
+P: I was hoping for something today, but okay. Let's do the examination first.
+D: Thank you. In the meantime, try a regular bedtime and swap the soft drink for water. Please write down when his behaviour is at its worst, because that will help us both.
+
+=== sti-screening-new-partner
+title: Itching and discharge after a new partner — sexual history and STI screening
+source: Speaking tasks Doctor's guide · Sample test 2, pages 4–5 (Sexual Health Clinic)
+shas: 17f9d4e7@4-5 e47a821f 3bdd17be
+phrases: Everything you tell me is confidential | I ask everyone these questions | So that I can give you the right treatment, … | It's important that your partner is tested too | Using condoms every time
+D: Hello. Thank you for coming in. Everything you tell me is confidential. What's been troubling you?
+P: I've had itching down below for about five days. I'm worried I've caught something from my new partner.
+D: I'm glad you've come to have it checked. Apart from the itching, have you noticed any discharge, pain or burning when you pass urine?
+P: Yes, there's some discharge, and it burns when I go to the toilet.
+D: Thank you. I need to ask some personal questions now. I ask everyone the same ones, so that I can arrange the right tests. When did you last have sex, and did you use a condom?
+P: Why do you need to know that? It was about two weeks ago. And no, we didn't.
+D: I understand that it feels intrusive. It simply helps me to know which infections to look for. Was it vaginal, oral or anal sex? And how many partners have you had in the past year?
+P: Vaginal and oral. Three partners, I suppose. The latest one was two months ago.
+D: Thank you for being open with me. Have you ever had a sexual infection before?
+P: Yes, chlamydia, a couple of years ago. Can't you just give me something for it?
+D: I'd like to, but different infections need different medicines. I'd recommend a full screen today, which means swabs, a urine test and a blood test. Once we have the results, I can prescribe the correct treatment.
+P: And until then? The itching's driving me mad.
+D: You can use an antifungal cream from the pharmacy, in case it's thrush. Wash with plain water rather than scented soap, and wear loose cotton underwear. Please avoid sex until we know the results. It's also important that your partner is tested.
+P: We're not together any more. I don't want to call him.
+D: That's understandable. If a test is positive, our clinic can contact him without giving your name. Would that be easier?
+P: Yes, I could agree to that.
+D: Good. In future, using condoms every time is the best way to protect yourself. Here's a leaflet about preventing infections. Do you have any questions before we do the tests?
+P: No. I'll be more careful from now on.
+
+=== asthma-matthew-new-diagnosis
+title: Follow-up after the Emergency Department — 5-year-old newly diagnosed with asthma
+source: Speaking tasks Doctor's guide · Sample test 4, page 8 (Suburban Clinic)
+shas: 17f9d4e7@8
+phrases: What have you been told so far? | The airways become narrow | Things that set off his asthma | Call an ambulance if … | We'll write an Asthma Action Plan together
+D: Hello. I heard that you and Matthew had a difficult night at the hospital. How is he now?
+P: He's better, thanks, but it was terrifying. He couldn't get his breath.
+D: That must have been very frightening, and you did exactly the right thing. What have you been told about asthma so far?
+P: Not much. What is it, exactly? Will he always have it?
+D: In asthma, the small airways in the lungs are sensitive. When something irritates them, they swell and become narrow, so it's harder for air to get through. That causes coughing, wheezing and shortness of breath. Many children improve as they get older, although we can't be sure with Matthew yet.
+P: He's been coughing at night for about a month, and when he runs around. Was that asthma too?
+D: It probably was. Those are typical signs. What would you most like to know today?
+P: What to do if he has another bad attack.
+D: Then let's start there. If he's wheezing or short of breath, sit him upright and give him his blue salbutamol puffer through a spacer. I'll show you how before you leave. If he isn't improving, can't speak in full sentences or his lips look blue, call an ambulance straight away and keep giving the puffer.
+P: All right. Can I stop it happening in the first place?
+D: Often, yes. We need to find out what sets it off. This time, it was a cold. Other common triggers are cigarette smoke, dust, pollen, pets and cold air. A simple diary of his symptoms will help us to spot them.
+P: And what about school?
+D: Please tell his teacher, and make sure the school has a labelled puffer and spacer. I'll write an Asthma Action Plan with you, which explains each step, and you can give them a copy.
+P: That would help a lot. I'm just scared of getting it wrong.
+D: That's natural. Once you know his triggers and what to do in an emergency, the outlook is very good. I'd like to see you both again in two weeks. Shall we practise with the spacer now?
+
+=== mi-ward-lifestyle-change
+title: Ten days after a heart attack — anxious 42-year-old businessman facing lifestyle changes
+source: Speaking tasks Doctor's guide · Task 12, pages 9–10 (Hospital Ward)
+shas: 17f9d4e7@9-10
+phrases: You're now in a stable condition | It's a gradual return, not a sudden one | Each tablet has a different job | Stopping smoking is the most important step | You don't have to do it all at once
+D: Good morning. How are you feeling today?
+P: Restless. I can't stop thinking about what happens next. Am I going to have another one?
+D: It's natural to feel anxious after a heart attack. The good news is that your condition is now stable. If you follow our advice, we expect you to recover well, and you can do a lot to lower the risk.
+P: They've given me so many tablets. Do I really need them all?
+D: Yes, I'd strongly advise you to take them all. Each one has a different job, such as preventing clots, controlling your blood pressure or lowering your cholesterol. Please don't stop any of them without speaking to us first.
+P: Okay. What about work? I run my own business and I've got five children to support.
+D: I understand the pressure you're under. Most people with an office job can return in about four to six weeks, starting with shorter days. Could someone help you to run things until then?
+P: My brother might. But you're going to tell me to change everything, aren't you?
+D: Not everything, and not all at once. The most important step is stopping smoking. How many do you smoke a day?
+P: About twenty. I've tried to stop before and it didn't last.
+D: Many people need more than one attempt. This time, you'd have help. We can offer nicotine patches, medication and a counsellor who'll phone you regularly. Would you be willing to try?
+P: I suppose I haven't got much choice. What about food and exercise?
+D: Choose more vegetables, fish and wholegrains, with less salt, fried food and red meat. That will help your weight and blood pressure. For exercise, start with short walks and build up slowly. A cardiac rehabilitation programme will guide you safely, and you should rest between activities.
+P: It's a lot to take in.
+D: It is, so I'll ask the dietitian and the rehabilitation nurse to see you before you go home, and I'll give it to you in writing. What worries you most at the moment?
+P: Letting my family down. But I feel better knowing there's a plan.
+
+=== eczema-5-year-old
+title: Itchy, cracked rash in a 5-year-old — explaining eczema to a parent
+source: Speaking tasks Doctor's guide · Task 13, pages 11–12 (Suburban General Practice)
+shas: 17f9d4e7@11-12
+phrases: The skin doesn't hold moisture well | It isn't contagious | We can't cure it, but we can control it | Things that may irritate his skin | Don't cut out foods without …
+D: Good morning. What can I do for you and your son today?
+P: He's got red, scaly patches on his hands, behind his knees and on his tummy. He won't stop scratching. The skin on his hands has started cracking and weeping. I've tried lots of creams, but nothing works.
+D: Poor thing, that does look sore. From what I can see, this is eczema.
+P: Eczema? Is that serious?
+D: It isn't dangerous, but it can be very uncomfortable. The skin doesn't hold moisture well, so it becomes dry, itchy and easily irritated. It's common in children, and it isn't contagious.
+P: How can we stop the itching?
+D: The most important step is keeping his skin moist. Use a thick, unperfumed moisturiser several times a day, especially after his bath. Because his hands are inflamed, I'll also prescribe a mild steroid cream to use for a short time, and I'll check them for infection.
+P: Aren't steroids bad for children?
+D: That's a common worry. Used in a thin layer for a limited time, a mild one is safe. I'll show you how much to apply.
+P: All right. What about his scratching?
+D: Keep his nails short, and try cotton gloves at night. It also helps to avoid things that irritate the skin, such as soap, woollen clothes, dust and pets. Do you have any animals at home?
+P: We've got a cat. And could it be something he's eating?
+D: Sometimes eggs, milk or wheat can be a trigger. Keep a diary of what he eats and when the rash gets worse. Please don't cut out any foods until we've looked at it together, because he needs a balanced diet.
+P: Will he grow out of it? And could my other children get it?
+D: Many children improve as they get older, although some continue to have dry skin. They can't catch it from him, but eczema does run in families, so look out for dry, itchy patches. Does that make sense?
+P: Yes, it does.
+D: Good. I'd like to see him again in two weeks. If the patches become hot, yellow and crusted, or he has a fever, please bring him back sooner.
+
+=== immunisation-hesitant-father
+title: Father doubtful about immunising his 6-week-old daughter
+source: Speaking tasks Doctor's guide · Task 14, pages 13–14 (Suburban General Practice)
+shas: 17f9d4e7@13-14
+phrases: What have you heard that worries you? | Most side effects are mild | Young babies are the most vulnerable | The risk from the disease is far greater than … | You don't have to decide alone
+D: Good morning, and congratulations on your daughter. What would you like to talk about today?
+P: My wife thinks it's time to start her vaccinations. She's going back to work in six months, and she says the childcare centre won't take her without them. To be honest, I'm not convinced.
+D: Thank you for telling me. It's clear that you want to do what's best for her. What have you heard that worries you?
+P: That babies can have terrible complications. Why take that risk when she's perfectly healthy?
+D: That's a reasonable question. Vaccines teach the body to recognise an infection before meeting it. We start at this age because young babies are the most vulnerable. Whooping cough, for example, can stop a baby breathing.
+P: But nobody gets those diseases any more.
+D: They're uncommon because most children are vaccinated. When fewer children are protected, the diseases come back. And once your daughter is in childcare, she'll be in close contact with many other children.
+P: What about the side effects, though?
+D: Most are mild. She may have a slight fever, be a bit irritable or have a sore, red area on her leg for a day or two. Serious reactions, such as a severe allergy, are very rare, and our staff are trained to treat them immediately.
+P: So there is a risk.
+D: There's a very small one, and I wouldn't hide that from you. However, the risk from the diseases themselves is far greater. They can cause pneumonia, brain damage or even death in a baby.
+P: I read that vaccines cause autism.
+D: Many parents have read that. It's been studied in very large numbers of children, and no link has been found.
+P: I'm still not sure. Can I think about it?
+D: Of course. I'll give you some reliable information to share with your wife, and you're both welcome to come back with questions. I'd recommend not waiting too long, because she isn't protected until she starts. Could we make an appointment for later this week?
+P: All right. We'll both come, and we'll talk about it then.
+
+=== type-1-diabetes-tom
+title: Mother of a 10-year-old newly diagnosed with type 1 diabetes
+source: Speaking tasks Doctor's guide · Task 16, page 15 (Suburban General Practice)
+shas: 17f9d4e7@15
+phrases: It wasn't caused by anything you did | His body no longer makes insulin | If he's unconscious, don't give him anything by mouth | He must never miss his insulin | With some planning, he can still …
+D: Hello. I understand that the specialist has told you Tom has type 1 diabetes. How are you both coping?
+P: It's been a shock. I don't really understand it. Did I give him too many sweets?
+D: No, it wasn't caused by anything you did. In type 1 diabetes, the body stops making insulin, the hormone that moves sugar from the blood into the cells. Without it, sugar builds up in the blood.
+P: So does he need tablets?
+D: Tablets don't work for this type. He'll need insulin injections twice a day, and regular blood sugar checks. They're quick, and the diabetes nurse will teach you both how to do them.
+P: What if we forget one?
+D: It's very important not to miss any, because his sugar could rise to a dangerous level. We call that a hyperglycaemic attack. He may be very thirsty, pass a lot of urine, feel sick or become drowsy. If that happens, check his sugar and get urgent medical help. Don't give an extra dose without advice.
+P: That's frightening. Can it go too low as well?
+D: Yes, that's called hypoglycaemia. He may look pale, sweaty, shaky or confused. It can happen if he misses a meal or does a lot of exercise. If he's awake, give him about six jelly beans or some juice straight away, followed by a snack.
+P: And if he passes out?
+D: Don't put anything in his mouth. Lay him on his side, give him the glucagon injection and call an ambulance. We'll make sure you've practised with it. Could you tell me what you'd do if he seemed shaky?
+P: Give him jelly beans, then something to eat. He's supposed to go on a school camp soon. I suppose that's out of the question?
+D: Not at all. Tom can still go to camps and sleepovers with some planning. The adults in charge need to know about his insulin, his meals and how to treat a low. I'll give you a written plan for them.
+P: He'll be so relieved. I thought he'd have to give everything up.
+D: He can lead a full, active life. Let's book you in with the diabetes nurse this week. What else would you like to ask?
+
+=== shift-worker-sleeping-tablets
+title: New patient on rotating night shifts demands sleeping tablets
+source: Speaking tasks Doctor's guide · Task 17, pages 16–17 (Suburban General Practice)
+shas: 17f9d4e7@16-17
+phrases: I can hear how desperate you are | I'm not comfortable prescribing … | They'd only be a short-term solution | Let's look at what's keeping you awake | If nothing has improved by then, …
+D: Good morning. I don't think we've met before. How can I help?
+P: I need some sleeping tablets. I've started working rotating shifts at an oil refinery, and I can't sleep after nights. My own doctor refused, so I've come here.
+D: That sounds exhausting. Could you tell me about your shifts?
+P: Twelve hours, with two nights a week. I can hardly stay awake at work. If I make a mistake, I'll lose my job, and I've got a family.
+D: I can hear how worried you are. What do you eat and drink during a night shift?
+P: Coffee, mainly. Six or seven cups. And something from the vending machine.
+D: Thank you. I don't think sleeping tablets are the right answer, and I'd like to explain why. People can quickly become dependent on them. They can also leave you drowsy the next day, which would be dangerous at a refinery or when you're driving. And they wouldn't solve the cause.
+P: I only want them for a few weeks. You don't know what this is like.
+D: You're right, and I'm not dismissing it. I do want to help you to sleep. What's your bedroom like during the day?
+P: Bright. And the kids are noisy when they get home.
+D: Then that's a good place to start. Heavy curtains, earplugs and a cool room can make a big difference. Could your family keep things quiet for those few hours?
+P: I could ask them. But I need something that works now.
+D: Coffee stays in your body for hours, so try to have none in the second half of your shift. A light meal will help more than snacks. Before bed, a warm shower, slow breathing or a caffeine-free herbal tea can help you to relax.
+P: Herbal tea? Seriously?
+D: I know it sounds simple. These steps work best together, and many shift workers find they help. Please try them for two weeks and keep a sleep diary. If things haven't improved, I can refer you to a sleep specialist. I could also write to your employer about your roster, if you'd like.
+P: The letter might help. All right, I'll give it two weeks. But I'll be back if it doesn't work.
+D: Please do come back. And if you feel sleepy, don't drive home. Ask someone to collect you.
+
+=== sprained-ankle-new-job
+title: Swollen ankle after tennis, X-ray normal — worried about starting a new job
+source: Speaking tasks Doctor's guide · Task 18, pages 18–19 (Suburban General Practice)
+shas: 17f9d4e7@18-19
+phrases: I have good news about your X-ray | Swelling doesn't always mean … | Keep it raised as much as possible | There's no reason why you can't … | Come back if …
+D: Hello again. I have your X-ray results, and it's good news. There's no fracture.
+P: Really? Are you sure? Look at the size of it. I was certain it was broken.
+D: I can see why. It does look dramatic, but swelling and bruising don't always mean a broken bone. You've stretched the ligaments, which are the bands that support the joint. That's called a sprain.
+P: So how long will it take to get better?
+D: It isn't a serious injury, so it should feel much better within a few days. How bad is the pain at the moment?
+P: It throbs, especially when I stand. The thing is, I start a new job next week and I can't miss it.
+D: Congratulations. What sort of work will you be doing?
+P: I'll be a clerk at a law firm. It's a job I really want. If I ask for time off in the first week, what will they think of me?
+D: I understand. It's important to make a good start. Fortunately, you'll be sitting for most of the day, so I don't see any reason why you can't go.
+P: But how will I manage with it like this?
+D: Let's use the next few days well. Rest it, and keep it raised on a pillow above the level of your hips. Put an ice pack wrapped in a towel on it for about 20 minutes, several times a day. You can take Panadol for the pain, following the instructions on the packet.
+P: And when I'm at work?
+D: Keep your foot up on a low stool under the desk, and get up to move it gently now and then. Wear flat, supportive shoes. If you explain it to your manager on the first day, I'm sure they'll understand.
+P: I suppose I could do that. I'm still a bit doubtful, though.
+D: That's fair. If the swelling isn't going down by the end of the week, or you can't put weight on it, please come back and I'll check it again. How does that sound?
+P: That makes me feel better. Thanks, Doctor.
+
+=== palliative-care-carer-john
+title: Exhausted husband caring for his dying wife — recommending hospice care
+source: Speaking tasks Doctor's guide · Task 19, pages 20–21 (Home visit)
+shas: 17f9d4e7@20-21
+phrases: How are you coping yourself? | You've done everything you could | It wouldn't mean breaking your promise | You could simply be her husband again | You don't have to decide today
+D: Hello, John. Thank you for letting me in. How was the weekend for Jill? Was she comfortable?
+P: Not really. She was in pain again, and the medicine takes so long to work. I couldn't get her comfortable.
+D: I'm sorry. I'll review her pain relief before I leave today. And how are the boys?
+P: They say I never play with them. I'm always telling them to be quiet. It isn't fair on them.
+D: That's very hard for all of you. Do you have any family who can help?
+P: No, no one nearby. The nurse is great, but she doesn't come at weekends.
+D: And how are you coping yourself, John? You look exhausted.
+P: I'm not managing well. I hardly sleep. I'm so busy with the house that I never just sit with Jill. I'm starting to wonder if I'm doing the right thing.
+D: Thank you for being so honest. You've cared for Jill with great love, and anyone would be worn out. Her illness has progressed quickly, and she now needs more care than one person can give at home.
+P: What are you saying?
+D: I'd recommend that Jill moves to the palliative care hospital nearby. The staff are there day and night, so her pain could be treated as soon as it starts.
+P: But I promised her that she could die at home. I can't break that promise.
+D: I can see how much that promise means. I think you made it because you wanted her to be comfortable and not alone. Those things can still be true there. You and the boys could visit at any time, and you could simply be her husband again.
+P: I hadn't thought of it like that. What would Jill say?
+D: Let's ask her together, when you feel ready. We could also begin with a short stay, to give you both some rest. There's a counsellor there who can support the boys too.
+P: A short stay might be easier for her to accept.
+D: Then shall I phone them today to see what's available? You don't have to decide anything now. Whatever you choose, I'll keep supporting you all.
+P: Yes, please call them. And then we'll talk to Jill.
+
+=== back-pain-after-aortic-surgery
+title: Back pain after open-chest surgery — safe use of Endone
+source: Speaking tasks Doctor's guide · Task 20, pages 22–23 (General Practice)
+shas: 17f9d4e7@22-23
+phrases: Can you show me where it hurts? | It's a common result of the operation | Take paracetamol regularly, not just when … | Go straight to hospital if … | I wouldn't want you to become dependent on it
+D: Good morning. I've received a letter from your surgeon about your operation. How have you been since you came home?
+P: The wound's fine, but my back's killing me. I can hardly sleep.
+D: I'm sorry to hear that. Can you show me where it hurts, and tell me what it feels like?
+P: It's up here, near my shoulders. It's a dull ache, and it's worse when I lie down. Is it serious? Should I go to hospital when it happens?
+D: Let me reassure you first. Pain in the upper back is common after this operation. To reach your heart, the surgeon had to open the breastbone and spread the ribs. That stretches the muscles and joints in your back, so they ache for several weeks.
+P: No one told me that. So when should I worry?
+D: Call an ambulance if you have sudden, severe or tearing pain in your chest or back, or if you're short of breath, feel faint or have weakness in your arms or legs. That's different from the ache you've described. Have you had anything like that?
+P: No, nothing like that. The only thing that helps is Endone. Can I take more of it?
+D: Please don't take more than the prescribed dose. It's a strong opioid, and too much can slow your breathing. It's also a Schedule 8 medicine. That means it's strictly controlled by law because people can become addicted to it.
+P: I'm not an addict. I'm just in pain.
+D: I know, and your pain needs to be treated properly. How are you taking your paracetamol?
+P: Only now and then. It doesn't do much.
+D: It works much better if you take it regularly. Take two tablets every six hours, and no more than eight in 24 hours. Use the Endone only if that isn't enough. Please avoid anti-inflammatory tablets such as ibuprofen, because they can be dangerous with the blood thinner for your new valve.
+P: How long will I need the Endone for?
+D: Usually only for a short time after surgery, and we'll reduce it as the pain settles. Gentle walking every day will loosen the muscles and help you to relax. An extra pillow may help at night too.
+P: All right, I'll try taking the paracetamol properly.
+D: Good. I'll examine you now, and then I'd like to see you again in a week. Is there anything else on your mind?
+
+=== collapse-supermarket-refuses-tests
+title: Collapse in a supermarket — 69-year-old who wants to go home without tests
+source: Speaking tasks Doctor's guide · Task 21, pages 24–25 (Hospital Emergency)
+shas: 17f9d4e7@24-25
+phrases: I know you'd rather be at home | The ambulance officer saw … | I'd like to find out why this keeps happening | The test itself is painless | Until we know the cause, please don't drive
+D: Hello. I'm one of the emergency doctors. How are you feeling now?
+P: I'm fine. It was hot and I fainted, that's all. How soon can I go home?
+D: I'm glad you're feeling better, and I know you'd rather be at home. I'd just like to understand what happened first. Do you remember anything before you fell?
+P: I was looking at the bread, and then I was on the floor. It's happened a few times. I'm always all right after a rest.
+D: How many times in the past few months? And do you ever bite your tongue, wet yourself or feel confused afterwards?
+P: Four or five, maybe. I'm a bit muddled for a while. But I'm healthy. I haven't needed a doctor for years.
+D: That's useful to know. The ambulance officer thought that you had some kind of fit. It may have been a simple faint, but when it keeps happening, we need to find out why.
+P: A fit? No. I told you, it was the heat.
+D: I understand that it isn't what you want to hear. I'm not saying that it's certain. I'd like to arrange two tests and ask a neurologist to see you. That's a specialist in the brain and nerves.
+P: I don't want a fuss, and I don't want to see another doctor. What are these tests?
+D: One is an EEG, which records the electrical activity in your brain through small sensors on your head. The other is a CT scan, which takes detailed pictures. Neither of them hurts.
+P: How long will it all take?
+D: The scan takes about ten minutes, and the EEG takes less than an hour, although there may be some waiting. Do you live with anyone?
+P: No, I'm on my own. My wife died.
+D: I'm sorry. That's one reason why I'm concerned. If this happened on the stairs or while you were cooking, no one would be there to help. If we find the cause, we may be able to treat it, and that will help you to stay independent.
+P: I suppose I am a little worried. All right, I'll have the tests. But I'm not staying for a week.
+D: That's fair. We'll keep it as short as we can. Until we know the cause, please don't drive, and avoid swimming or climbing ladders. Is there someone we can call for you?
+
+=== diverticular-disease-diet
+title: Diverticular disease — 45-year-old reluctant to change a takeaway diet
+source: Speaking tasks Doctor's guide · Tasks 22, 33 and 36; OET Online Diverticular Disease
+shas: 17f9d4e7@26-27 17f9d4e7@40 17f9d4e7@43 6b3ed8dc@1 6b3ed8dc@85
+phrases: There's no sign of cancer | Small pouches in the wall of the bowel | An operation isn't usually needed | If nothing changes, … | Could we start with one small change?
+D: Good afternoon. Thank you for coming in. I have the results of your colonoscopy. First of all, there's no sign of bowel cancer.
+P: Oh, thank goodness. I've been so worried since Dad was diagnosed. So why do I keep getting these cramps?
+D: The test showed diverticular disease. That means small pouches have formed in the wall of your bowel. They're common, and they can cause cramps and bloating.
+P: Can't you just operate and take them out?
+D: An operation isn't usually needed. We'd only consider it if there were serious complications. Most people can control the condition by changing what they eat.
+P: I knew you'd say that. You always tell me to lose weight.
+D: I know I've mentioned it before, and I realise that it may feel like criticism. I'm raising it today because it's the treatment for these cramps. What do you usually eat after work?
+P: A takeaway, in front of the TV. I'm on my feet for eight hours in that factory. I'm too tired to cook.
+D: That's understandable after such a long day. The difficulty is that takeaway food is often high in fat and low in fibre. Without enough fibre, the bowel has to work harder.
+P: And what if I don't do anything?
+D: The cramps are likely to continue. The pouches can also become infected or bleed, and occasionally the bowel can become blocked or burst. Those problems can mean going to hospital or having an operation.
+P: I didn't realise it could be that serious.
+D: I don't want to frighten you, but I do want you to have the full picture. You don't need to change everything at once. Could you start with wholegrain bread and a piece of fruit each day? Increase fibre slowly, and drink plenty of water.
+P: I could manage that. But I'm still not cooking every night.
+D: You could cook extra on your day off and freeze it. A 20-minute walk most days will also help your bowel and your weight. I can refer you to a dietitian for quick, easy meals.
+P: Quick and easy sounds better.
+D: Good. Let's meet again in a month. If you have severe pain, a fever or bleeding before then, please get help straight away. Does that sound manageable?
+
+=== alzheimers-community-support
+title: Mother with early Alzheimer's — arranging support at home
+source: Speaking tasks Doctor's guide · Task 23, pages 28–29 (GP Practice)
+shas: 17f9d4e7@28-29
+phrases: What concerns you most? | When did you first notice …? | Have you considered …? | Accepting help doesn't mean … | To summarise, …
+D: Good morning. Thank you for coming in to talk about your mother. What concerns you most at the moment?
+P: Whether she can manage on her own. I go over a couple of times a week, but with work, I can't do any more.
+D: It sounds as if you're doing a great deal already. How is she managing with washing and dressing?
+P: She can shower by herself, but it's a struggle. She can dress herself too, but she wears the same clothes every day. I think she forgets about the others.
+D: That's quite common. You could try leaving out clean clothes for her. And how is she eating?
+P: That's the other thing. She's lost about ten kilos. I don't think she's cooking properly.
+D: That's a significant amount. When did you first notice it? And is she eating smaller meals?
+P: Over the last six months. I often find food in the fridge that she hasn't touched.
+D: I'd like to examine her and look into the weight loss. I'd also suggest that she sees a dietitian. Have you considered Meals on Wheels, so that she has a hot meal every day?
+P: Aren't those meals awful? I don't think she'd like them.
+D: Many people worry about that. There's usually a choice of meals, so she could try it for a week or two. Are you using any other services at the moment?
+P: No. I didn't know there were any. I feel it's my responsibility to look after her.
+D: I understand that. Accepting help doesn't mean that you're letting her down. It leaves you more time to simply be with her. She's at an early stage, so she only needs a little support now. If it's in place early, it's easier to increase later.
+P: What will happen when she gets worse?
+D: Her memory will gradually decline, and she'll need more help with everyday tasks. The Aged Care Assessment Team would visit her at home, see what she needs and review her every year. That way, the help can change as she does.
+P: That would be a relief. Yes, let's do that.
+D: Good. So, to summarise, I'll refer your mother to the Aged Care Assessment Team and to a dietitian, and you'll bring her in so I can check her weight. Is there anything else you'd like to discuss?
+
+=== alcohol-single-father
+title: Weekend heavy drinking — single father who leaves his daughter alone
+source: Speaking tasks Doctor's guide · Tasks 24 and 28; OET Online Alcohol Dependence
+shas: 17f9d4e7@30 17f9d4e7@35 6b3ed8dc@81
+phrases: What's prompted you to come in today? | I'm not here to judge you | How much would you drink on a typical weekend? | I'm concerned about her safety | You don't have to do this alone
+D: Hello. It's good to see you. What's prompted you to come in today?
+P: I need some help with my daughter. I'm struggling to look after her at weekends.
+D: I'm glad you've come. You've been through a lot since your wife died. What happens at the weekends?
+P: During the week, she's at school and then the after-school centre. At weekends, I have a few drinks. Sometimes more than a few.
+D: Thank you for telling me. I'm not here to judge you. How much would you drink on a typical weekend?
+P: Maybe a case of beer, and some whisky on Saturday night. It helps me to forget.
+D: Grief can be very painful, and many people turn to alcohol to cope. The trouble is that it often makes people feel worse. It can also damage the liver, heart and brain. I believe you've had two car accidents. Had you been drinking?
+P: Yes, I had. I was lucky. If I lose my licence, I lose my job.
+D: And you or someone else could have been killed. That's why I'd recommend cutting down to a safer level straight away, and never drinking before you drive. Do you ever feel shaky or sweaty when you stop?
+P: No. I'm fine during the week. But I've tried to stop before, and I just can't.
+D: It's very difficult without support, so this time, let's do it differently. There are counsellors and local groups, and there's medication that can reduce cravings. I'd also like to refer you for grief counselling. Would you be open to that?
+P: Maybe. I've never really talked about her.
+D: When you're ready. May I ask about your daughter? Who looks after her while you're drinking?
+P: Sometimes she's on her own for a few hours. I know it's wrong.
+D: I can hear that you care about her. But she's eight, and I'm concerned about her safety. She mustn't be left alone. Is there a relative or friend who could have her this weekend?
+P: My sister, perhaps. You're not going to take her away, are you?
+D: My aim is to help you to look after her safely. A social worker can arrange weekend activities and practical support. I do have a duty to act if a child is at risk, so I'd like us to call them together today. Is that all right?
+P: Okay. I want to get this right for her.
+
+=== tuberculosis-returned-aid-worker
+title: Suspected tuberculosis after two years of aid work in Sierra Leone
+source: Speaking tasks Doctor's guide · Task 25, pages 31–32; OET Online Tuberculosis
+shas: 17f9d4e7@31-32 6b3ed8dc@90
+phrases: How long have you had the cough? | I'm concerned that it could be … | It can be cured with … | You must finish the whole course | The people you live with should be tested
+D: Good morning. What brings you in today?
+P: I've been feeling awful. I've lost weight, I'm always tired and I've got a cough that won't go away.
+D: I'm sorry to hear that. How long has this been going on, and how much weight have you lost?
+P: About eight kilos since I came back from Sierra Leone six months ago. I was working there with an aid agency.
+D: That must have been demanding work. Do you bring anything up when you cough? And have you had a fever or sweating?
+P: Yellowish mucus. I get a slight fever in the afternoons, and I wake up soaked at night. I think I picked up a bacterial infection there.
+D: You may be right. Were you in close contact with people who were unwell?
+P: I visited the refugee camps quite often and talked to a lot of people. Why?
+D: With your symptoms and your work there, I'm concerned that it could be tuberculosis, or TB.
+P: TB? Are you serious? People die from that!
+D: I can see that it's a shock. TB is a serious infection, but it can be cured with the right treatment. To confirm it, I'd like to arrange a chest X-ray and test some samples of your mucus today.
+P: And if it is TB, what's the treatment?
+D: You'd take a combination of antibiotics, including rifampicin and isoniazid, for between six and twelve months. You'll start to feel better quite soon, but you must finish the whole course. Otherwise, the infection can come back and be harder to treat.
+P: A whole year? Are there any side effects?
+D: They can affect the liver, so you mustn't drink any alcohol while you're taking them. We'll check your blood regularly. Rifampicin can also turn your urine orange, which is harmless. Do you take any other medicines, including the contraceptive pill?
+P: No, nothing. Am I contagious?
+D: You could be. TB spreads through the air when someone coughs. Please stay at home until we have the results, cover your mouth, wear a mask near other people and keep the windows open. If it's confirmed, the people you live with will need to be tested.
+P: I live with my sister. I'd better warn her.
+D: Yes, please do. I'll call you as soon as I have the results, and then we'll arrange regular visits to check your progress. What questions do you have?
+
+=== jaundiced-newborn-wants-discharge
+title: 18-year-old mother wants to take her jaundiced 3-day-old home
+source: Speaking tasks Doctor's guide · Tasks 26 and 34; OET Online Jaundice Baby
+shas: 17f9d4e7@33 17f9d4e7@41 6b3ed8dc@87
+phrases: You've done really well | I'd recommend that you both stay until … | It's very common in newborn babies | Light treatment | Let's see how we can make you more comfortable
+D: Good morning, and congratulations. How are you and your little boy today?
+P: Tired. I can't sleep in here. We're going home today, aren't we?
+D: I know that was the plan. However, his skin has become a little yellow, which is called jaundice. I'd recommend that you both stay until we've done a blood test.
+P: But I hate hospitals. My friend's baby was yellow, and she went home.
+D: I understand that it's disappointing. Every baby is different. Your son is also a bit small, and the nurses tell me that he hasn't been feeding well since yesterday. Is he sleepier than before?
+P: Yes, he keeps falling asleep when I feed him. Is it my fault? What's causing it?
+D: It's nothing you've done. Newborn babies have extra red blood cells. When these break down, they make a yellow substance called bilirubin. A young baby's liver is still learning to remove it, so it builds up in the skin. It's very common, and more than half of all babies have it.
+P: If it's so common, why does he need a blood test?
+D: Because we can't judge the level just by looking at him. It usually settles by itself, but a very high level can harm a baby's brain or hearing. That's rare, and we can prevent it if we find it early.
+P: That's scary. What will you do if it's high?
+D: We'd use light treatment. He'd lie under a special blue light, which helps his body to remove the bilirubin. It's painless, and we'd cover his eyes to protect them.
+P: Does it have any side effects?
+D: It can cause a mild rash or loose nappies, and he may need extra milk. These go away when the treatment stops, and it doesn't cause any long-term problems. You can still hold him and feed him.
+P: How long would we have to stay?
+D: The result should be back within a few hours. If he needs the light, it's often a day or two. Meanwhile, the midwife can help you with feeding, because frequent feeds bring the level down. And I'll ask about a quieter room so you can rest. Would that help?
+P: Yes, it would. Okay, we'll stay for the test.
+D: Thank you. You're doing the right thing for him. Is there someone who could come and keep you company?
+
+=== osteoarthritis-drug-withdrawn
+title: Osteoarthritis — 75-year-old afraid of medication after Drug X was withdrawn
+source: Speaking tasks Doctor's guide · Tasks 27 and 35; OET Online Medication Change
+shas: 17f9d4e7@34 17f9d4e7@42 6b3ed8dc@89
+phrases: How would you rate the pain from one to ten? | It's understandable that you've lost confidence | Not all painkillers carry that risk | There's a lot we can do without tablets | Let's review it in a month
+D: Good morning. How have your joints been since you stopped taking Drug X?
+P: Terrible. My knees and hands ache all the time, and I'm awake half the night. But I'm not taking anything else after what I read.
+D: It's understandable that you've lost confidence. Have you had any chest pain, weakness or problems with your speech?
+P: No, nothing like that. But it could have killed me!
+D: You were right to stop it. It was withdrawn to protect people like you. How would you rate your pain, from one to ten?
+P: About six in the day, and eight at night.
+D: That's a lot of pain to live with. What does it stop you from doing?
+P: Gardening, mainly. And the stairs are getting difficult. Isn't there something more natural I can try?
+D: Yes, there's a lot that we can do without tablets. Gentle exercise is one of the best treatments, because it strengthens the muscles around the joints. Swimming or water exercise is easy on the knees. A physiotherapist can show you what's safe.
+P: I used to enjoy swimming. What else?
+D: A warm shower or heat pack often eases stiffness, particularly in the morning and before bed. If you're carrying extra weight, losing even a little takes pressure off your knees. A walking stick and good shoes can help too.
+P: My neighbour swears by fish oil.
+D: Some people find that fish oil helps, although the evidence is limited. Please check with me before you start any supplement, because some of them affect other medicines. Are you taking anything else?
+P: Just something for my blood pressure.
+D: Thank you. I'd also like you to know that there are effective medicines which haven't been linked to strokes or heart attacks. Regular paracetamol is one, and there are creams that you rub into the joint.
+P: I don't know. They said that Drug X was safe.
+D: I understand, and it's your decision. We could start with exercise and heat, and keep the paracetamol or a cream in reserve for bad nights. Would you be comfortable with that?
+P: A cream doesn't sound so bad. Yes, I'll try that.
+D: Good. I'll refer you to the physiotherapist, and we'll review it in a month. If the pain gets worse before then, please don't wait.
+
+=== suspicious-of-helpers-79
+title: Forgetful, agitated 79-year-old who believes the helpers are stealing
+source: Speaking tasks Doctor's guide · Practice tests 29 and 37, pages 36 and 44 (Rural Community Health Clinic)
+shas: 17f9d4e7@36 17f9d4e7@44
+phrases: That sounds very distressing | Is anything else making life difficult? | Have you noticed any changes in your memory? | He would want to know | Would you give me permission to phone him?
+D: Hello. It's good to see you. You seem upset today. What's been happening?
+P: It's these people my son's paying to help me. They're taking advantage of me. I can't cope with it any more.
+D: That sounds very distressing. Please sit down and tell me about it. We've got plenty of time.
+P: The cleaning lady takes things, and puts other things in the wrong place. My neighbour says she's bought groceries, but I can never find them. And the gardener's stealing my tools.
+D: I can see why you're worried. Is anything else making life difficult at the moment?
+P: I don't like going out by myself now. Nothing looks the same. Sometimes I get lost.
+D: That must be frightening, especially when you've lived here for so long. Have you noticed any changes in your memory?
+P: I'm a bit forgetful, but who isn't at 79? That's not the problem. It's them.
+D: I understand. How are you managing with meals? Are you cooking for yourself?
+P: I have toast, mostly. I left a pan on the stove last week, so I don't bother now.
+D: Thank you for telling me. I'd like to find out why things have become so hard. An infection, a low vitamin level or some medicines can affect the memory, and many of these can be treated. Could I examine you and take a blood test today?
+P: If you think it'll help.
+D: I do. Have you told your son about any of this?
+P: No! He's done so much for me. I don't want him to think I'm complaining.
+D: That's very thoughtful. But I've known you both for years, and I know how much he cares about you. He'd want to know that you're unhappy. Would you give me permission to phone him?
+P: What would you say? I don't want him to put me in a home.
+D: I'd just explain that you're finding things difficult, and that we need his help to make your life easier. No one will make any decisions without you. You can sit beside me while I call, if you like.
+P: All right. If I can hear what you're saying.
+D: Of course. Let's do the blood test first, and then we'll phone him together. I'd also like to see you again next week. How does that sound?
+
+=== advanced-colon-cancer-news
+title: Breaking bad news — advanced colon cancer in a 66-year-old
+source: Speaking tasks Doctor's guide · Practice test 30, page 37 (Hospital Ward)
+shas: 17f9d4e7@37
+phrases: Would you like someone to be with you? | I'm afraid it isn't good news | Take all the time you need | We can't cure it, but we can … | What matters most to you now?
+D: Good morning. I'd like to talk to you about yesterday's tests. Would you like someone to be with you?
+P: Yes, please. My partner has just arrived. Could they come in?
+D: Of course. Please, both sit down. Before I begin, could you tell me what you've been thinking about your illness?
+P: I think it's cancer. I've been preparing myself for it. What did you find?
+D: I'm very sorry. I'm afraid it isn't good news. The tests show that you do have cancer in your bowel.
+P: I knew it. Has it spread?
+D: Yes, I'm afraid it has. The scan shows that it has spread widely to your liver and your lungs.
+P: Right. So what does that mean?
+D: Take all the time you need. It means that we can't cure the cancer. But there's still a lot we can do to control your pain and help you to feel as well as possible.
+P: What sort of treatment could I have?
+D: One option is an operation to remove the tumour in the bowel, which could relieve the pain and prevent a blockage. After that, chemotherapy may slow the cancer down, and radiation may help with pain. Some people choose to have comfort care without these treatments. Any of these is a reasonable choice.
+P: How long have I got? I want to know the truth.
+D: I'll be honest with you. No one can say exactly, but I think it's likely to be a matter of months, perhaps three to six. I wish I had better news.
+P: I just want to go home.
+D: We'll do everything we can to make that possible. Our palliative care coordinator can visit you both today. They can explain the nursing care, pain relief and other support that you can have at home.
+P: And I don't have to decide about the operation now?
+D: No, not today. Talk it over together first. I'd also be happy to refer you to an oncologist for a second opinion. What matters most to you at the moment?
+P: Being at home with my family. And not being in pain.
+D: Then that's what we'll plan around. I'll come back this afternoon, when you've had some time. The nurse can contact me if you have any questions before then.
+
+=== high-cholesterol-delay-treatment
+title: Sharp rise in cholesterol — 47-year-old who wants to delay medication
+source: Speaking tasks Doctor's guide · Task 31, page 38; OET Online Cholesterol
+shas: 17f9d4e7@38 6b3ed8dc@82
+phrases: Let me go through your results | It's a sharp rise since last year | Has anything changed in your life recently? | Taken together, these put you at higher risk | Diet alone is unlikely to be enough
+D: Good morning. Come in and take a seat.
+P: Morning, Doctor. Lovely weather at last, isn't it? Though I must admit I'm a bit nervous about these results.
+D: It is, finally! I understand, so let's go through them. Your blood pressure is normal at 120 over 80, which is good. However, your cholesterol has gone up quite sharply since last year. Your total is now 7.9.
+P: Oh no. I was afraid of that. Is that very high?
+D: It's well above the level we'd like. Most of the rise is in the LDL, often called bad cholesterol, which can build up in the blood vessels. Has anything changed in the past year, such as your diet, your work or stress at home?
+P: Work's been really busy. I've been eating a lot of takeaways, and I've stopped going to the gym.
+D: That could be part of the reason. Do you smoke or drink?
+P: I have the odd cigarette at a party, and a few glasses of wine a week. But my father had heart surgery when he was 60. Does that matter?
+D: Yes, it does. Your family history and these results together put you at higher risk of a heart attack or stroke. For that reason, I'd recommend starting a medicine called a statin, such as Lipitor or Crestor.
+P: How does it work?
+D: It reduces the amount of cholesterol that your liver makes. You'd take one tablet a day. It's been shown to lower the risk of heart attacks.
+P: What about side effects?
+D: Most people have none. Some have muscle aches or an upset stomach. If you had severe muscle pain or dark urine, you'd need to stop and call me. We'd check your liver with a blood test.
+P: Could I wait six months? I'd like to try improving my diet first.
+D: I'm pleased that you want to make changes, and they'll help. But with a rise like this and your father's history, diet alone is unlikely to be enough. While you wait, the cholesterol can continue to build up.
+P: So you think I should do both?
+D: Yes, I do. Start the tablet now, eat less fried and fatty food, go back to the gym and avoid those occasional cigarettes. We'll repeat the test in about three months and see how you're doing. What do you think?
+P: When you put it like that, it makes sense. I don't want to end up like Dad.
+D: That's a very good reason. I'll write the prescription and give you a diet sheet.
+
+=== pregnancy-result-confidentiality
+title: Husband asks for his wife's pregnancy test result — protecting confidentiality
+source: Speaking tasks Doctor's guide · Task 32, page 39; OET Online Confidentiality
+shas: 17f9d4e7@39 6b3ed8dc@84
+phrases: I'm sorry you've had a long journey | I'm not able to discuss … without … | It's the law, and it protects everyone | It's nothing to do with you personally | What I can do is …
+D: Good morning. How can I help you?
+P: Hi. Your receptionist rang my wife to say that her pregnancy test results are ready. I've come to collect them.
+D: Thank you for coming in. Is your wife with you today?
+P: No, she couldn't get away from work. So I said I'd pick them up.
+D: I see. I can confirm that the results are ready. Unfortunately, I'm not able to give them to you without your wife being here.
+P: What? I'm her husband! I've just driven two hours across town for this.
+D: I'm sorry. I can understand how frustrating that is after such a long journey.
+P: It's ridiculous. It's my baby too, if she is pregnant.
+D: I know how much this means to you both. But by law, a patient's results are private, even from close family. It's nothing to do with you personally. I'd have to say the same to anyone.
+P: She knows I'm here. She asked me to come! Let me call her on her mobile, and she can tell you herself.
+D: That's a helpful thought, but I can't be certain who I'm speaking to on the phone, so I couldn't accept that as permission.
+P: So I've wasted my whole morning?
+D: I'm sorry that this wasn't explained when we called. Let me tell you what we can do. If your wife writes a signed letter giving us permission, I can give the results to you. Or she can come in herself, and you'd be very welcome to come with her.
+P: She doesn't finish work until five.
+D: Then let me ask the reception staff for an appointment that fits around her work. Would early morning or late afternoon suit her better?
+P: Late afternoon, I suppose. Can't you at least tell me if it's good news?
+D: I'm afraid I can't give you any hint at all. I hope you understand that I'd protect your privacy in exactly the same way.
+P: I suppose that's fair. I'd just been looking forward to telling her.
+D: That's a lovely thought, and perhaps you can hear it together. I'll walk with you to reception, and we'll find a time that works.
+
+=== truck-driver-workplace-check
+title: Company health check — 45-year-old truck driver worried about having a stroke
+source: Speaking tasks Doctor's guide · Practice test 38, page 45; OET Online Workplace Health
+shas: 17f9d4e7@45 6b3ed8dc@92
+phrases: The results are confidential | When did you last see a doctor? | It's slightly higher than we'd like | The good news is that you can lower your risk | Small changes you can make on the road
+D: Good morning. Thanks for coming in for your check-up. Before we start, I'd like to assure you that your results are confidential. Your company won't see them. Do you have any health concerns?
+P: My blood pressure, really. My dad died of a stroke when he was 55, so I'd like it checked.
+D: I'm sorry to hear that. I can see why it's on your mind. When did you last see a doctor?
+P: It must be 15 years ago. I'm never ill.
+D: Then I'm glad you came today. Let me check your blood pressure now. It's 150 over 90, which is slightly higher than we'd like. We call that borderline hypertension.
+P: Is that bad? Am I going to have a stroke like Dad?
+D: One reading isn't enough to be sure, so we'll need to check it regularly. High blood pressure does increase the risk of a stroke, but the good news is that you can do a lot to lower it. Could you tell me what you eat on a working day?
+P: Hamburgers and chips, mostly. There isn't much else on the road.
+D: That must make it difficult. And do you get much exercise? Do you smoke or drink?
+P: I don't exercise, to be honest. I smoke about 15 a day, and I have a few beers after work and at weekends. I know I could be fitter.
+D: Thank you for being frank. You weigh 102 kilos, which is above the healthy range for your height. Your weight, smoking, alcohol and salty food can all raise your risk of a stroke.
+P: So what should I do?
+D: The most important thing is to stop smoking, and I can help you with that. Then try to eat less fat and salt. You could take sandwiches and fruit in the truck, and have grilled food instead of fried when you stop.
+P: I could take a cool box, I suppose.
+D: That's an excellent idea. Try to cut down on the beer too, and have some days without any. And aim for 30 minutes of exercise, four or five times a week. A brisk walk during your rest break counts.
+P: That doesn't sound too bad. Will I need tablets?
+D: Perhaps not, if these changes bring it down. It's important to see your own GP regularly from now on. I'd suggest having your blood pressure checked again in the next few weeks, along with your cholesterol and blood sugar. Do you have a GP?
+P: No, not any more. Could I come here?
+D: Of course. Let's book your next appointment before you leave. If you ever have sudden weakness, a drooping face or trouble speaking, call an ambulance straight away.
+
+=== gallstones-surgery-consent
+title: Gallstones causing a blockage — explaining keyhole surgery and consent
+source: Telegram · OET Online sample.pdf (Private Practice, consultant surgeon)
+shas: f324ce4b
+phrases: Your scan shows … | We'd use keyhole surgery | Occasionally, we need to change to … | If we leave it untreated, … | Your consent means that …
+D: Good morning. Your GP has referred you to me. How has the pain been lately?
+P: It comes and goes. It's under my ribs on the right, and it's been going on for two months. Have you got my scan results?
+D: Yes, I have. Your ultrasound shows three stones in your gall bladder. That's a small organ under the liver that stores bile, a fluid which helps you to digest fat. One of the stones is causing a blockage, and that's why you're in pain.
+P: I see. Can't I just take something to dissolve them?
+D: There are tablets, but they only work on certain small stones. They can take many months, and the stones often come back. Because one is causing a blockage, I'd recommend an operation to remove the gall bladder.
+P: Remove it? Don't I need it?
+D: You can live perfectly well without it. The liver still makes bile, and it flows straight into the bowel.
+P: What does the operation involve?
+D: We'd use keyhole surgery, which is called a laparoscopic cholecystectomy. While you're asleep, I'd make a few small cuts and use a tiny camera. Many people go home the same day or the next, and recover within a week or two.
+P: And does it always go to plan?
+D: Usually, yes. Occasionally, the anatomy is different from what we expect or we can't see clearly. Then it's safer to do an open operation through a larger cut. That would mean a longer stay and a slower recovery.
+P: What if I decide not to have it?
+D: The pain is likely to return. You could also develop a serious infection, jaundice or inflammation of the pancreas, which might need emergency surgery. A planned operation is much safer.
+P: What are the risks?
+D: As with any operation, there's a small risk of bleeding, infection, blood clots or a reaction to the anaesthetic. Rarely, the tube that carries bile can be injured, and that would need further treatment.
+P: And I have to sign something?
+D: Yes, a consent form. Signing it means that you understand the operation, its risks and the alternatives, and that you agree to it. It also covers changing to an open operation if necessary. You can change your mind at any time before surgery.
+P: That's clear. I'd like to talk to my wife first.
+D: Of course. Here's some written information. If you have severe pain, a fever or yellow skin in the meantime, go straight to hospital. What else would you like to ask?

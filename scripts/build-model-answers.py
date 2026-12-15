@@ -81,7 +81,8 @@ def parse(path, published):
 
 
 CANDIDATE = re.compile(r'candidate (card|cue)|role ?pl\w*\W{0,3}(card|yer)', re.I)
-NOT_CARD = re.compile(r'listening|reading sub|plab|correction feedback|ticket id|criteria score|yours (sincerely|faithfully)', re.I)
+NOT_CARD = re.compile(r'listening|reading sub|plab|correction feedback|ticket id|criteria score|yours (sincerely|faithfully)'
+                      r'|roleplay structure|roleplay preparation|sub-test overview|dos and don.?ts|overall communicative', re.I)
 
 
 def is_card(text):
@@ -118,7 +119,9 @@ def pending_cards(published, answers, by_sha):
         sha, skills = file['sha256'], set(file.get('skills', []))
         if sha not in telegram or sha not in published or file.get('duplicateOf') or not skills & {'speaking', 'writing'}:
             continue
-        if 'all' in covered.get(sha, ()) or ANSWERED.search(file['filename']):
+        if ANSWERED.search(file['filename']):
+            skills = skills - {'writing'}  # speaking cards still count: "guides" also print unanswered ones
+        if 'all' in covered.get(sha, ()) or not skills & {'speaking', 'writing'}:
             continue
         try:
             data = json.loads((ROOT / 'public' / file['textPath']).read_text())

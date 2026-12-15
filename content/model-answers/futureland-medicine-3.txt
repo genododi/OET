@@ -3,7 +3,7 @@
 === carer-stress-sleeping-pills
 title: Insomnia from caring for a mother-in-law with Alzheimer's — request for sleeping pills
 source: SPEAKING FUTURE LAND · Medicine card, page 9 (OET sample role-play)
-shas: d4fb0462@9 4001b042@3 6eaad48b@3
+shas: d4fb0462@9 4001b042@3 6eaad48b@3 3859d3d9@9 572ff286@38
 phrases: It sounds like you're carrying a lot | Sleeping pills can lose effect and cause dependence | I'm not suggesting you'd misuse them | Treating the cause of the stress | Carer support and respite care
 D: Good morning. What can I do for you today?
 P: I'm not sleeping. My mother-in-law was diagnosed with Alzheimer's three months ago and she lives with us now. Between my business, three teenagers and looking after her, I'm exhausted. I'd like some sleeping pills.
@@ -23,7 +23,7 @@ P: All right, that sounds reasonable.
 === otitis-media-perforation
 title: Ear infection with a perforated eardrum — 32-year-old afraid of deafness
 source: SPEAKING FUTURE LAND · Medicine card, page 10 (OET sample role-play)
-shas: d4fb0462@10 4001b042@4 6eaad48b@4
+shas: d4fb0462@10 4001b042@4 6eaad48b@4 3859d3d9@10 572ff286@39
 phrases: The pressure from the infection made a small hole in the eardrum | That's why the pain eased | Most small perforations heal on their own in a few weeks | Your hearing should return as it heals | Keep the ear dry
 D: Hello. I understand you've had trouble with your left ear. Can you tell me what happened?
 P: It started hurting three days ago, and paracetamol didn't help. Last night the pain was severe, and this morning there was pus on my pillow. The pain's a bit better now, but I can't hear properly.
@@ -41,7 +41,7 @@ P: That's a relief. Thank you.
 === infant-gastro-dehydration
 title: Diarrhoea and vomiting in a 10-month-old — panicky parent
 source: SPEAKING FUTURE LAND · Medicine card, page 11 (OET sample role-play)
-shas: d4fb0462@11
+shas: d4fb0462@11 3859d3d9@11 572ff286@42 5a964e9e@1 6eaad48b@5
 phrases: Let me ask a few questions | He isn't dehydrated at the moment | Small, frequent amounts of oral rehydration fluid | Let me say that another way | Signs to bring him back straight away
 D: Hello. I can see you're worried about your little boy. Can you tell me what's been happening?
 P: He's had diarrhoea for 24 hours, about eight to ten times, and he's vomited twice. He's crying more than usual, he's got a fever and a cough, and his nappy area looks sore.
@@ -61,7 +61,7 @@ P: Yes, please. Thank you for explaining it twice.
 === hypertension-travel-check
 title: Very high blood pressure found at a pre-travel check — 64-year-old opposed to medication
 source: SPEAKING FUTURE LAND · Medicine card, page 14
-shas: d4fb0462@14 4001b042@7 6eaad48b@8
+shas: d4fb0462@14 4001b042@7 6eaad48b@8 3859d3d9@14
 phrases: Your blood pressure is quite high today | High blood pressure often has no symptoms | Stress can raise it | Herbal remedies aren't proven to lower it | You should be able to travel once it's controlled
 D: Good morning. I understand you need a check-up before your trip. I've just measured your blood pressure, and it's quite high: 175 over 105.
 P: Really? That's surprising. I'm very active, I'm not overweight, I don't smoke and I only drink moderately.
@@ -79,7 +79,7 @@ P: All right. I'll do the tests and consider the tablets.
 === mouth-ulcers-salesperson
 title: Recurrent mouth ulcers — salesperson with an important meeting tomorrow
 source: SPEAKING FUTURE LAND · Medicine card, page 15
-shas: d4fb0462@15 088175ac@1 6eaad48b@9
+shas: d4fb0462@15 088175ac@1 6eaad48b@9 3859d3d9@15
 phrases: These are aphthous ulcers | Stress is a common trigger | There's no treatment that clears them overnight | A steroid paste can speed healing | I'd like to check for any underlying cause
 D: Hello. I understand you have some mouth ulcers. Can you tell me about them?
 P: They came up on my tongue last night. I've had them on and off since I was a child, but there have been several attacks recently. They're really painful when I talk or eat.
@@ -97,7 +97,7 @@ P: OK. As long as I can get through tomorrow.
 === returned-traveller-malaria
 title: Fever after tropical travel — possible malaria in the emergency department
 source: SPEAKING FUTURE LAND · Medicine card, page 59 (OET May 2015)
-shas: d4fb0462@59 088175ac@3 6eaad48b@53
+shas: d4fb0462@59 088175ac@3 6eaad48b@53 3859d3d9@59
 phrases: Where exactly did you travel? | Did you take malaria tablets? | Malaria must be ruled out urgently | A blood test can give us an answer within hours | Malaria can become serious quickly
 D: Hello. I understand your friend thinks you might have malaria. Can you tell me about your trip?
 P: I spent three weeks in a tropical area and got back three days ago. I was bitten by lots of mosquitoes.
@@ -115,7 +115,7 @@ P: That sounds sensible. Let's do the tests.
 === alzheimers-genetic-testing
 title: Request for genetic testing for Alzheimer's — 65-year-old with a strong family history
 source: SPEAKING FUTURE LAND · Medicine card, page 60 (OET May 2015)
-shas: d4fb0462@60 4001b042@35 6eaad48b@54
+shas: d4fb0462@60 4001b042@35 6eaad48b@54 3859d3d9@60
 phrases: I can see why this is on your mind | Genetic testing only applies to a small number of families | Memory problems can have several causes | Depression can affect concentration and memory | A neuropsychologist can assess your thinking in detail
 D: Hello. What would you like to discuss today?
 P: My father and my older sister both have early-onset Alzheimer's. I know the symptoms well, and I'd like to have genetic testing.
@@ -133,7 +133,7 @@ P: Very well. I'll see the neuropsychologist first.
 === teenager-cannabis
 title: Parent who suspects their 16-year-old son uses cannabis
 source: SPEAKING FUTURE LAND · Medicine card, page 70
-shas: d4fb0462@70 5a964e9e@7 6eaad48b@64
+shas: d4fb0462@70 5a964e9e@7 6eaad48b@64 3859d3d9@70
 phrases: It's clear how much you care about him | Can you tell me what changes you've noticed? | Cannabis can affect mood, motivation and memory | Keeping communication open | He can see me confidentially
 D: Hello. I understand you're worried about your son. Can you tell me what's been happening?
 P: I found marijuana equipment hidden in his room. He's sixteen. He denies there's a problem and won't see a counsellor. I'm desperate.
@@ -153,7 +153,7 @@ P: Yes, please. I'll try to get him to come in.
 === night-leg-cramps
 title: Night-time calf cramps — active 65-year-old
 source: SPEAKING FUTURE LAND · Medicine card, page 75
-shas: d4fb0462@75 6eaad48b@69
+shas: d4fb0462@75 6eaad48b@69 3859d3d9@75 556ed8dc@9
 phrases: Night cramps are very common as we get older | The exact cause often isn't clear | Vitamins and minerals are rarely the cause | Stretching before bed often helps | Quinine is no longer recommended
 D: Good morning. I understand you've been having cramps at night. Can you tell me more?
 P: Yes, in my calves. They're happening about twice a week now, always at night. They're getting worse and waking me up, and my spouse too.

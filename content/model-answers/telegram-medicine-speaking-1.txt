@@ -44,7 +44,7 @@ D: Thank you. Let's start the examination, and tell me straight away if anything
 === gastro-child-discharge
 title: Viral gastroenteritis — discharging a 4-year-old (talking to the parent)
 source: OET Sample Test · Candidate card 4 (Emergency Department)
-shas: c95d5850a483 8f96adc70404 03693b32e9af d4fb0462@77 088175ac@5 6eaad48b@71
+shas: c95d5850a483 8f96adc70404 03693b32e9af d4fb0462@77 088175ac@5 6eaad48b@71 3859d3d9@77
 phrases: He's well enough to go home today | It's an irritation of the stomach and bowel caused by a virus | Small, frequent sips are the key | Please bring him back straight away if...
 D: Hello, I'm Dr Ahmed. I've just reviewed your son, and I'm pleased to say he's tolerated the fluids well and is ready to go home. Before he does, do you have any questions or worries?
 P: To be honest, I still don't really understand what viral gastroenteritis is.
@@ -61,7 +61,7 @@ D: I'm glad. I'll give you a leaflet with this information as well. Is there any
 === tinnitus-journalist
 title: Tinnitus and a faint — music journalist
 source: OET May 2015 · Candidate card 3 (Suburban Clinic)
-shas: 09fe6f5076c1 d4fb0462@58
+shas: 09fe6f5076c1 d4fb0462@58 3859d3d9@58 4001b042@34 6eaad48b@52
 phrases: When did you first notice the ringing? | It may have been developing without you noticing | I'd like to refer you to an ENT specialist | Would you be willing to at least try ear plugs?
 D: Good afternoon. I understand you've been having some trouble with your ears. Could you tell me about it?
 P: I've had a loud ringing in my ears, and it's got worse over the past month. And yesterday I felt faint. I'm really worried.
@@ -78,7 +78,7 @@ D: That's great. I'll write the referral today. In the meantime, if you feel fai
 === vegan-fainting
 title: Fainting on the train — possible arrhythmia and malnutrition
 source: OET August 2015 · Candidate card 6 (Private Medical Clinic)
-shas: 5eea63391e19 d4fb0462@69 4001b042@39 6eaad48b@63
+shas: 5eea63391e19 d4fb0462@69 4001b042@39 6eaad48b@63 3859d3d9@69
 phrases: Could you talk me through what happened? | Have you noticed any palpitations? | I'd like to rule out a few things with a blood test | Good sources of protein include...
 D: Good morning. I understand you fainted on the train yesterday. Could you talk me through what happened?
 P: It was hot and crowded and I just passed out — only for a few seconds. I felt fine otherwise. My husband insisted I come.
@@ -98,7 +98,7 @@ P: Yes, I'll do that.
 === rowing-back-pain
 title: Lower back pain from overtraining — 29-year-old rower
 source: OET October 2015 · Candidate card 5 (Clinic)
-shas: 859d59112695 d4fb0462@80 4001b042@41 6eaad48b@74
+shas: 859d59112695 d4fb0462@80 4001b042@41 6eaad48b@74 3859d3d9@80
 phrases: Could you describe the pain for me? | Have there been any changes in your training? | It's most likely an overuse injury | A physiotherapist can design a balanced programme
 D: Good morning. What can I do for you today?
 P: I've got a tender spot in my lower back, especially when I'm sitting.
@@ -117,7 +117,7 @@ D: I think that's a very wise decision.
 === cricket-bursitis
 title: Shoulder bursitis — 41-year-old cricketer
 source: OET February 2015 · Candidate card 5 (Medical Clinic)
-shas: 3ed65885732f d4fb0462@48 4001b042@24 6eaad48b@42
+shas: 3ed65885732f d4fb0462@48 4001b042@24 6eaad48b@42 3859d3d9@48
 phrases: When did you first notice the pain? | It's unlikely that you injured it during the game | Bursitis is inflammation of a small fluid-filled sac | Resting it now will speed up your recovery
 D: Hello. I've examined your right shoulder. Before I explain what I found, can I ask when you first noticed the pain?
 P: The day after I played cricket. I think I injured it while playing.
@@ -137,7 +137,7 @@ P: Yes, please.
 === obesity-health-check
 title: Obesity and cardiovascular risk — 50-year-old at a routine health check
 source: OET Speaking · Medicine (Suburban Medical Practice)
-shas: ae5380ba9ae4 d4fb0462@50 4001b042@26 6eaad48b@44
+shas: ae5380ba9ae4 d4fb0462@50 4001b042@26 6eaad48b@44 3859d3d9@50
 phrases: Can you tell me about a typical day's eating? | Even small changes can make a big difference | I'm concerned about your risk of heart disease | A dietitian could tailor a plan to you
 D: Good morning. It's good to see you for your health check. I notice your weight has gone up quite a lot since your last visit. Could we talk about your diet and lifestyle?
 P: Sure. I work from home at a computer, long hours. It's boring, so I snack a lot — cakes, biscuits — and I eat takeaway often.
@@ -176,7 +176,7 @@ P: I'll come back in four weeks.
 === bipolar-stopping-medication
 title: Wanting to stop medication after a new diagnosis of bipolar disorder
 source: OET May 2015 · Candidate card 1 (Suburban Medical Clinic)
-shas: e6a1fee6bcf9 d4fb0462@56 4001b042@32 6eaad48b@50
+shas: e6a1fee6bcf9 d4fb0462@56 4001b042@32 6eaad48b@50 3859d3d9@56
 phrases: How have you been getting on with the medication? | Feeling well is a sign that it's working | Stopping suddenly can bring the symptoms back | Your health information is confidential
 D: Good to see you again. How have you been getting on with the medication since our last appointment?
 P: I feel great — so much better since I started the Zoloft.
@@ -195,7 +195,7 @@ D: That's great. Let's book a review in a few weeks, and please contact me soone
 === diverticulitis-followup
 title: After an acute episode of diverticulitis — anxious elderly patient
 source: OET February 2015 · Candidate card 4 (Suburban Clinic)
-shas: 0452eaed2940 c30e68bc1472 d4fb0462@47 4001b042@23 6eaad48b@41
+shas: 0452eaed2940 c30e68bc1472 d4fb0462@47 4001b042@23 6eaad48b@41 3859d3d9@47
 phrases: I've received the report from the hospital | There was no perforation or abscess | Fibre and fluids help prevent constipation | Please come back straight away if...
 D: Good morning. I've received your report from the hospital. How are you feeling now?
 P: Better, but I'm really frightened. Nobody explained anything. I've heard people can die from a burst bowel.
@@ -213,7 +213,7 @@ P: Yes, please. That would help.
 === rheumatoid-arthritis-flare
 title: Rheumatoid arthritis flare — 49-year-old accountant who smokes
 source: OET October 2014 · Candidate card 1 (Suburban Clinic)
-shas: 2590b8ae6a31 c9b7faa550d6 d4fb0462@32 4001b042@14 6eaad48b@26
+shas: 2590b8ae6a31 c9b7faa550d6 d4fb0462@32 4001b042@14 6eaad48b@26 3859d3d9@32
 phrases: RA is a long-term condition | It tends to come and go in flares | Early treatment improves the outlook | Stopping smoking is one of the most helpful things you can do
 D: Hello. I understand you've had a flare of your arthritis this week. How can I help today?
 P: I'm confused. Why won't it just go away? Is there a cure for RA?
@@ -231,7 +231,7 @@ P: All right, I'll see the specialist.
 === tetanus-garden-wound
 title: Tetanus booster after a garden nail wound — 63-year-old
 source: OET February 2015 · Candidate card 1 (Community Health Centre)
-shas: 08608b9aa3e7 22eb3a05e3e0 d4fb0462@44 4001b042@20 6eaad48b@38
+shas: 08608b9aa3e7 22eb3a05e3e0 d4fb0462@44 4001b042@20 6eaad48b@38 3859d3d9@44
 phrases: You're not bothering me at all | Have you noticed any stiffness in your jaw or neck? | Protection fades with time | Strong, closed shoes with thick soles
 D: Good morning. What brings you in today?
 P: I'm sorry to bother you, doctor. Six days ago a rusty nail went through my sandal into my foot while I was gardening. Then I read an article about people over 50 getting tetanus.

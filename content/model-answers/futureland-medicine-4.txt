@@ -3,7 +3,7 @@
 === diverticulitis-fear-of-bowel-cancer
 title: Admitted with diverticulitis — anxious 52-year-old whose mother died of bowel cancer
 source: SPEAKING FUTURE LAND · Medicine card, page 18 (OET June 2014, card 5)
-shas: d4fb0462@18 4001b042@9 6eaad48b@12
+shas: d4fb0462@18 4001b042@9 6eaad48b@12 3859d3d9@18
 phrases: The CT scan confirmed … | Small pouches in the wall of the bowel | Your family history is important | You're already doing the right things | Early detection makes a real difference
 D: Good morning. I'm Dr Ahmed, one of the doctors looking after you. How are you feeling today?
 P: Worried, to be honest. They keep saying diverticulitis, but I've never even heard of it. Are you sure that's what it is?
@@ -23,7 +23,7 @@ P: That's reassuring. Thank you for taking the time to explain it.
 === blood-in-urine-8-year-old
 title: Blood in the urine of a well 8-year-old — parent who becomes increasingly uneasy
 source: SPEAKING FUTURE LAND · Medicine card, page 24 (OET August 2014, card 5)
-shas: d4fb0462@24 5a964e9e@3 6eaad48b@18
+shas: d4fb0462@24 5a964e9e@3 6eaad48b@18 3859d3d9@24
 phrases: It isn't a common symptom in children | It may not be anything serious | It's too early to say | We'll start with a blood test today | Book an appointment as soon as the results are back
 D: Hello, please have a seat. What brings you in today?
 P: It's about my daughter, Emily. She's eight. I've noticed blood in her urine a few times. She seems perfectly fine, though, so I'm sure it's nothing.
@@ -43,7 +43,7 @@ P: Yes, I'll do that on the way out. Thank you, doctor.
 === suspected-osteoporosis-dexa
 title: Slow-healing arm fracture on corticosteroids — suspected osteoporosis and DEXA scan
 source: SPEAKING FUTURE LAND · Medicine card, page 54 (OET March 2015, card 5)
-shas: d4fb0462@54 4001b042@30 6eaad48b@48
+shas: d4fb0462@54 4001b042@30 6eaad48b@48 3859d3d9@54
 phrases: The bone is taking longer to heal than expected | Bones become thinner and more likely to break | A bone mineral density test | It's safe and painless | The only risk is a very small dose of radiation
 D: Hello again. I've looked at your latest X-ray. The fracture is healing, but more slowly than I'd expect after six weeks, so the cast needs to stay on a little longer.
 P: Oh no. Why is it so slow?
@@ -65,7 +65,7 @@ P: That doesn't sound too bad. Thank you.
 === hypertension-not-taking-tablets
 title: Uncontrolled hypertension — overweight 55-year-old who hasn't started the prescribed tablets
 source: SPEAKING FUTURE LAND · Medicine card, page 62 (OET July 2015, card 2)
-shas: d4fb0462@62 4001b042@37 6eaad48b@56
+shas: d4fb0462@62 4001b042@37 6eaad48b@56 3859d3d9@62
 phrases: I'm concerned about your reading today | Can you tell me how you've been getting on with the tablets? | I respect that you prefer natural approaches | Untreated high blood pressure can lead to … | Lifestyle changes and medication work best together
 D: Good morning. Thanks for coming back. Your blood pressure today is 160 over 100, which is still very high, and the nurse's last two readings were similar. I'm quite concerned. How have you been getting on with the atenolol I prescribed last month?
 P: To be honest, I haven't started it. I don't like the idea of relying on tablets.
@@ -85,7 +85,7 @@ P: All right. I'll start tonight.
 === patellofemoral-pain-runner
 title: Knee pain after running — patellofemoral pain syndrome in an active 25-year-old
 source: SPEAKING FUTURE LAND · Medicine card, page 64 (OET August 2015, card 1)
-shas: d4fb0462@64 6eaad48b@58
+shas: d4fb0462@64 6eaad48b@58 3859d3d9@64 556ed8dc@8
 phrases: Can you tell me about your exercise routine? | It's often called runner's knee | Muscle imbalance or misalignment | It should improve with physiotherapy | A temporary switch to low-impact exercise
 D: Hello, come in. I understand you've been having trouble with your right knee.
 P: Yes, it aches around the kneecap, especially after running or playing sport.
@@ -106,7 +106,7 @@ D: That sounds like a good plan. I'll write you a referral today.
 === olecranon-fracture-time-off
 title: Undisplaced elbow fracture — aged care assistant reluctant to take time off work
 source: SPEAKING FUTURE LAND · Medicine card, page 65 (OET August 2015, card 2)
-shas: d4fb0462@65 8e6c6fb5@4 6eaad48b@59
+shas: d4fb0462@65 8e6c6fb5@4 6eaad48b@59 3859d3d9@65
 phrases: The X-ray shows an undisplaced fracture | The bone hasn't moved out of place | I understand this is a worry for you financially | Alternative duties | I can provide a certificate and a review in two weeks
 D: Hello again. I have your X-ray results. Would you like me to go through them with you?
 P: Yes, please. What did it show?
@@ -126,7 +126,7 @@ P: All right. I'll book that on the way out.
 === broken-little-toe-wants-cast
 title: Broken little toe — patient who demands a cast for the whole foot
 source: SPEAKING FUTURE LAND · Medicine card, page 67 (OET August 2015, card 4)
-shas: d4fb0462@67 088175ac@4 6eaad48b@61
+shas: d4fb0462@67 088175ac@4 6eaad48b@61 3859d3d9@67
 phrases: Only your little toe is broken | It will heal by itself with proper care | A cast would make walking harder | Muscles in your leg can weaken | A splint is the better option
 D: Hello. I'm Dr Ahmed. I understand you dropped a weight on your foot this morning.
 P: Yes, at the gym. I lift every day, but I got distracted and dropped a 20-kilogram weight. It's definitely broken. I need a cast.
@@ -146,7 +146,7 @@ P: Okay, thank you.
 === late-toilet-training
 title: Toilet training a 3½-year-old — worried parent whose older children trained easily
 source: SPEAKING FUTURE LAND · Medicine card, page 68 (OET August 2015, card 5)
-shas: d4fb0462@68 5a964e9e@6 6eaad48b@62
+shas: d4fb0462@68 5a964e9e@6 6eaad48b@62 3859d3d9@68
 phrases: Every child develops at their own pace | Has he had any other symptoms? | Later toilet training is quite normal | You might try a reward chart | He'll get there when he's ready
 D: Hello. What can I help you with today?
 P: It's my youngest son. He's three and a half, and he's still not toilet trained. My other two children had no problems, so I'm worried something might be wrong.
@@ -166,7 +166,7 @@ P: Thank you. That makes me feel much better.
 === constipation-after-oxycodone
 title: Severe constipation from oxycodone after a child's tonsillectomy — parent who wants more pain relief
 source: SPEAKING FUTURE LAND · Medicine card, page 72 (OET September 2015, card 3)
-shas: d4fb0462@72 5a964e9e@9 6eaad48b@66
+shas: d4fb0462@72 5a964e9e@9 6eaad48b@66 3859d3d9@72
 phrases: Constipation is a common side effect of oxycodone | Plenty of fluids and fibre | A gentle laxative | Paracetamol and ibuprofen | Eating normally helps the throat heal
 D: I've finished examining your daughter. Her tummy is a bit full, but otherwise she's fine. The constipation is very likely caused by the oxycodone she's been taking for the pain.
 P: Really? She's never had problems like this before. What can we do about it?
@@ -184,7 +184,7 @@ P: That's good to know. Thank you.
 === bakers-cyst-dancer
 title: Baker's cyst in a 34-year-old dancer — continuing observation despite a busy schedule
 source: SPEAKING FUTURE LAND · Medicine card, page 74 (OET September 2015, card 5)
-shas: d4fb0462@74 7f0dbee9@3 6eaad48b@68
+shas: d4fb0462@74 7f0dbee9@3 6eaad48b@68 3859d3d9@74
 phrases: Have you noticed any new symptoms? | I'd like to keep observing it for now | Keep going with your current treatment | If it changes, there are further options | Let's review it again in three months
 D: Hello, it's good to see you again. You've come in a little earlier than planned. What's been happening?
 P: I'm convinced my Baker's cyst has got bigger. As a dancer, how I look and how I perform really matter.
@@ -203,7 +203,7 @@ D: Good. Let's review it again in three months.
 === sleep-apnoea-father
 title: Father who stops breathing at night — explaining sleep apnoea to a worried son or daughter
 source: SPEAKING FUTURE LAND · Medicine card, page 76 (OET October 2015, card 1)
-shas: d4fb0462@76 6eaad48b@70
+shas: d4fb0462@76 6eaad48b@70 3859d3d9@76 556ed8dc@10
 phrases: It sounds like sleep apnoea | A sleep study will confirm the diagnosis | Does he drink alcohol or take sedatives? | Effective treatment is available | Low mood can be a separate problem or a result of poor sleep
 D: Hello. What would you like to talk about today?
 P: It's my father. He's lived with us since my mother died two years ago. He's overweight and snores really loudly, and sometimes I hear him stop breathing. Then, after a long pause, he gasps. What if one night he doesn't start again?
@@ -223,7 +223,7 @@ P: Thank you. I'll bring him in next week.
 === heart-attack-risk-medication
 title: Family history of heart attack — 50-year-old reluctant to start medication
 source: SPEAKING FUTURE LAND · Medicine card, page 78 (OET October 2015, card 3)
-shas: d4fb0462@78 4001b042@40 6eaad48b@72
+shas: d4fb0462@78 4001b042@40 6eaad48b@72 3859d3d9@78
 phrases: What worries you most? | Your risk is higher than average | I'd strongly recommend starting medication | Side effects can usually be managed | Lifestyle changes remain crucial alongside medication
 D: Hello. I understand you'd like to talk about your heart health. What worries you most?
 P: My sister had a heart attack last month. She's only 61. Heart problems run in our family, and I'm desperate not to end up the same way.

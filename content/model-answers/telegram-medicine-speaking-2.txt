@@ -1,7 +1,7 @@
 === renal-colic-hospital
 title: Suspected kidney stone — elderly patient afraid of hospital
 source: OET July 2015 · Candidate card 4 (24-hour Clinic)
-shas: 54d6a66f5acd d4fb0462@63 4001b042@38 6eaad48b@57
+shas: 54d6a66f5acd d4fb0462@63 4001b042@38 6eaad48b@57 3859d3d9@63
 phrases: I'm afraid you need to go to hospital today | There's blood in your urine | Open surgery is very unlikely | I'll make sure the team knows about your allergy
 D: I've looked at your urine sample, and I'm afraid I need to send you to hospital straight away.
 P: Hospital? No, please. I just want something for the pain. Can't you treat me here?
@@ -21,7 +21,7 @@ P: All right. Call the ambulance.
 === syncope-real-estate
 title: Two blackouts — persuading a busy patient to see a neurologist and stop driving
 source: OET February 2015 · Candidate card 3 (Suburban Medical Clinic)
-shas: 2d3e5314c74a d4fb0462@46 4001b042@22 6eaad48b@40
+shas: 2d3e5314c74a d4fb0462@46 4001b042@22 6eaad48b@40 3859d3d9@46
 phrases: We need to find out what's causing these episodes | This is a precaution | I know the timing is difficult | Please don't drive until we know more
 D: Hello. Can you tell me about these episodes?
 P: Two days ago I fainted and blacked out for a couple of minutes. The same thing happened three months ago. What do you think is wrong with me?
@@ -42,7 +42,7 @@ D: Thank you. I'll arrange the ECG now and the referral today.
 === student-medical-certificate
 title: Normal blood tests — stressed student asking for a sick certificate
 source: OET June 2014 · Candidate card 6 (Suburban General Practice)
-shas: c656848dc8d5 e355a6d383e3 4ee4b204600e d4fb0462@19 4001b042@10 6eaad48b@13
+shas: c656848dc8d5 e355a6d383e3 4ee4b204600e d4fb0462@19 4001b042@10 6eaad48b@13 3859d3d9@19
 phrases: Your results are all normal | Stress and poor sleep are the most likely cause | I'm unable to write a certificate for a future date | How are you feeling about the exams?
 D: Hello again. I have your blood test results, and I'm pleased to say they're all completely normal.
 P: Then why do I feel so tired?
@@ -61,7 +61,7 @@ D: That sounds like a good plan.
 === waterhole-diarrhoea
 title: Persistent diarrhoea after swimming in a water hole
 source: OET March 2015 · Candidate card 6 (Suburban Clinic)
-shas: 66666b655ad8 d4fb0462@55 4001b042@31 6eaad48b@49
+shas: 66666b655ad8 d4fb0462@55 4001b042@31 6eaad48b@49 3859d3d9@55
 phrases: Did you swallow any water while swimming? | Contaminated water can carry germs from animal or human waste | A stool sample will tell us the cause | It's important not to stop the diarrhoea until we know it isn't an infection
 D: Good morning. I understand you've had stomach cramps, nausea and diarrhoea for two weeks. When did it start?
 P: After a hiking trip with friends. At first I thought it was the flu.
@@ -82,7 +82,7 @@ D: Thank you. The results should be back in a few days.
 === aspirin-stomach-pain
 title: Stomach pain on daily aspirin — worried 62-year-old
 source: OET Speaking · Medicine (Suburban Clinic)
-shas: c65e78377f8b d4fb0462@53 4001b042@29 6eaad48b@47
+shas: c65e78377f8b d4fb0462@53 4001b042@29 6eaad48b@47 3859d3d9@53
 phrases: Aspirin can irritate the stomach lining | I'd suggest a trial period without it | Blood pressure depends on many factors | A gastroscopy can exclude cancer if the symptoms persist
 D: Hello. How have you been since your last check-up?
 P: My blood pressure has never been better since I started aspirin three months ago. But I've been feeling tired and irritable, and for a month I've had stomach pains.
@@ -97,7 +97,7 @@ D: Absolutely. Let's book a review in four weeks.
 === meniscus-tear
 title: Meniscus tear — 18-year-old basketball player
 source: OET August 2014 · Candidate card 2 (General Practice)
-shas: b7401b20ee27 5ed312b3815c d4fb0462@21 8e6c6fb5@1 6eaad48b@15
+shas: b7401b20ee27 5ed312b3815c d4fb0462@21 8e6c6fb5@1 6eaad48b@15 3859d3d9@21
 phrases: How did the injury happen? | The cartilage cushion in your knee has torn | RICER: rest, ice, compression, elevation and referral | Returning too early could cause permanent damage
 D: Hi, I've examined your knee. Before I explain, can you tell me exactly how it happened?
 P: I was at practice and felt a sudden, severe pain at the front of my knee. It's been sore for a few days when I run.
@@ -116,7 +116,7 @@ D: Great. I'll write a letter for your coach as well.
 === sleeping-pills-benzodiazepine
 title: Requesting more sleeping pills — benzodiazepine dependence risk
 source: OET August 2014 · Candidate card 1 (Suburban Clinic)
-shas: 607bd2566b27 d4fb0462@20 4001b042@11 6eaad48b@14
+shas: 607bd2566b27 d4fb0462@20 4001b042@11 6eaad48b@14 3859d3d9@20
 phrases: How often have you been taking them? | They don't solve the underlying sleep problem | I'm not able to prescribe any more | Please don't stop them suddenly
 D: Hello. What can I do for you today?
 P: I've run out of the sleeping pills you prescribed, so I need another prescription.
@@ -135,7 +135,7 @@ D: Great. Let's make a plan for reducing the dose, and I'll see you in two weeks
 === food-allergy-anaphylaxis
 title: Possible food allergy after an emergency reaction — 3-year-old (talking to the parent)
 source: OET September 2014 · Candidate card 1
-shas: 8af77a4bb19c d4fb0462@26 088175ac@2 6eaad48b@20
+shas: 8af77a4bb19c d4fb0462@26 088175ac@2 6eaad48b@20 3859d3d9@26
 phrases: She's recovering well now | An allergy is when the immune system overreacts | We'll identify the cause with tests | An EpiPen and calling an ambulance
 D: Hello. Your daughter is recovering well after the adrenaline injection. I know this must have been very frightening for you.
 P: It was. Do you know what caused it?
@@ -153,7 +153,7 @@ P: Thank you. That makes me feel a lot more prepared.
 === conjunctivitis
 title: Red, itchy eyes — viral conjunctivitis
 source: OET September 2014 · Candidate card 3 (Suburban Clinic)
-shas: 943cf5c3da22 650827f44959 d4fb0462@28 6eaad48b@22
+shas: 943cf5c3da22 650827f44959 d4fb0462@28 6eaad48b@22 3859d3d9@28 556ed8dc@2
 phrases: Is the discharge clear or thick and yellow? | It's most likely caused by a virus | It should clear up within one to two weeks | It won't affect your vision permanently
 D: Good morning. I understand your eyes are red and itchy. How long have you had a discharge from your eyes?
 P: About three or four days.
@@ -174,7 +174,7 @@ D: One more thing: it's very contagious. Wash your hands often, avoid touching y
 === workplace-health-check
 title: Reluctant factory worker at a workplace health check
 source: OET September 2014 · Candidate card 6 (Workplace Health Check)
-shas: 5a98b3fcc7ee d4fb0462@31 6eaad48b@25
+shas: 5a98b3fcc7ee d4fb0462@31 6eaad48b@25 3859d3d9@31 556ed8dc@5
 phrases: Everything you tell me is confidential | You'll get your results straight away | Finding diabetes early makes it much easier to treat | Small changes can lower your risk
 D: Hello, I'm Dr Ahmed. I'm doing the 15-minute health checks today. I notice you seem a bit hesitant — is something worrying you?
 P: I don't want my boss getting my medical information.
@@ -191,7 +191,7 @@ D: That's great. Shall we do your blood pressure and weight now, while you're he
 === blurred-vision-diabetes
 title: Blurred vision, weight loss and tiredness — possible diabetes in a 58-year-old
 source: OET October 2014 · Candidate card 3 (Suburban Clinic)
-shas: b0f1cbe76f81 d4fb0462@34 4001b042@15 6eaad48b@28
+shas: b0f1cbe76f81 d4fb0462@34 4001b042@15 6eaad48b@28 3859d3d9@34
 phrases: Your symptoms could be caused by diabetes | A quick finger-prick test today | Several of your risk factors point that way | I'd also like an eye specialist to check your eyes
 D: Hello. Your wife asked you to come in about your eyes. Can you tell me what's been happening?
 P: My vision's been a bit blurry. I spend long hours on the computer, so I think it's eye strain and I need reading glasses.
@@ -209,7 +209,7 @@ P: All right, let's do it.
 === false-sick-certificate
 title: Refusing a false medical certificate after a stressful divorce
 source: OET October 2014 · Candidate card (Suburban Clinic)
-shas: d85cd3bfb511 d4fb0462@35 4001b042@16 6eaad48b@29
+shas: d85cd3bfb511 d4fb0462@35 4001b042@16 6eaad48b@29 3859d3d9@35
 phrases: I'm afraid I can't issue a certificate | That would be professional misconduct | Stress really does affect health | A psychologist can help with stress in the long term
 D: Hello. What can I do for you today?
 P: My divorce has been really stressful and I need a holiday, but my boss refused my leave. Could you give me a medical certificate for two weeks off?
@@ -228,7 +228,7 @@ D: That's all I ask. I can give you a referral today if you'd like.
 === croup-steroids
 title: Worsening croup — offering steroid treatment (talking to Linda's parent)
 source: OET October 2014 · Candidate card 6 (Suburban Clinic)
-shas: cd58ef7b6232 d4fb0462@37 5a964e9e@5 6eaad48b@31
+shas: cd58ef7b6232 d4fb0462@37 5a964e9e@5 6eaad48b@31 3859d3d9@37
 phrases: Tell me how Linda has been since yesterday | A single dose of steroid medicine | Antibiotics don't work against viruses | I'd like to see her again in 24 hours
 D: Hello again. I can see you're worried. Tell me how Linda has been since yesterday.
 P: Her barking cough seems worse, especially at night, and she still has a fever.
@@ -246,7 +246,7 @@ P: Thank you, doctor.
 === infected-thigh-wound
 title: Infected cut on the thigh — cleaning and a tetanus booster
 source: OET November 2014 · Candidate card 1 (Medical Clinic)
-shas: 37c85f125e2d d4fb0462@38 4001b042@17 6eaad48b@32
+shas: 37c85f125e2d d4fb0462@38 4001b042@17 6eaad48b@32 3859d3d9@38
 phrases: Have you put anything on the wound? | The cut has become infected | There may be small pieces of dirt or metal inside | I'd like to see you again tomorrow
 D: I've had a look at your cut. Before we talk about it, have you taken anything for it, or put any cream or medication on it?
 P: Just some paracetamol, and I put a plaster on it.
@@ -265,7 +265,7 @@ D: Great. If you develop a fever or the redness spreads quickly before then, ple
 === fish-bone-scratch
 title: Throat pain after eating fish — scratched oesophagus
 source: OET November 2014 · Candidate card 2 (Medical Clinic)
-shas: d2828ed8ba69 d4fb0462@39 4001b042@18 6eaad48b@33
+shas: d2828ed8ba69 d4fb0462@39 4001b042@18 6eaad48b@33 3859d3d9@39
 phrases: When did the pain start? | I couldn't see any bone | A scratch can be just as painful | If it hasn't settled in a few days, we can arrange an X-ray
 D: Hello. When did the pain in your throat start?
 P: Two days ago, when I ate a whole fish at a restaurant. I'm sure there's a bone stuck.
@@ -283,7 +283,7 @@ P: That's reassuring. Thank you.
 === mpoa-motor-neurone-disease
 title: Medical power of attorney — patient with motor neurone disease
 source: OET November 2014 · Candidate card 4 (Suburban Clinic)
-shas: 24f8e7801bbd d4fb0462@41 7f0dbee9@2 6eaad48b@35
+shas: 24f8e7801bbd d4fb0462@41 7f0dbee9@2 6eaad48b@35 3859d3d9@41
 phrases: You don't have to appoint anyone | The choice is entirely yours | No one can appoint themselves | An advance care plan records your wishes
 D: Hello. You mentioned you wanted some advice about your son and a medical power of attorney.
 P: Yes. My son wants to become my medical power of attorney, but we're not close, and I feel pressured.
