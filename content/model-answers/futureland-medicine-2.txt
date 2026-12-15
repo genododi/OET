@@ -3,7 +3,7 @@
 === warfarin-codeine-father
 title: Refusing a codeine prescription for an absent father on warfarin (talking to the son or daughter)
 source: SPEAKING FUTURE LAND · Medicine card, page 7 (OET sample role-play)
-shas: d4fb0462@7
+shas: d4fb0462@7 4001b042@1 6eaad48b@1
 phrases: I can see you want to help your father | I need to examine him before prescribing | A fall on warfarin can cause internal bleeding | Codeine can make him drowsy and more likely to fall | I can arrange a home visit today
 D: Good morning. I understand you've come about your father, Harry. How can I help?
 P: Dad fell at home two days ago. His right thigh is badly bruised and very painful. My sister gave him a couple of her Panadeine Forte yesterday and it really helped, so I've come to get a prescription for him.
@@ -23,7 +23,7 @@ P: Fine. This afternoon, then.
 === benign-mole-family-melanoma
 title: Benign skin lesion in a 34-year-old whose father died of melanoma
 source: SPEAKING FUTURE LAND · Medicine card, page 12 (OET sample role-play)
-shas: d4fb0462@12
+shas: d4fb0462@12 4001b042@5 6eaad48b@6
 phrases: I'm very sorry about your father | This looks like a seborrhoeic keratosis | It's harmless and doesn't turn into cancer | Given your family history, regular skin checks are wise | Come back straight away if it changes
 D: Hello. I understand your partner noticed a mark on your back. What worries you most about it?
 P: It's a small dark spot on my lower back. My father died of malignant melanoma, so I'm terrified it's the same thing.
@@ -42,7 +42,7 @@ D: That's perfectly reasonable. Let's book it for next week, and I'll call you w
 === reflux-gord
 title: Bitter taste and heartburn — reflux in a middle-aged smoker
 source: SPEAKING FUTURE LAND · Medicine card, page 13
-shas: d4fb0462@13
+shas: d4fb0462@13 7f0dbee9@1 4001b042@6 6eaad48b@7
 phrases: These symptoms suggest gastro-oesophageal reflux | Acid flows back up from the stomach | Barrett's oesophagus is uncommon and we can check for it | Lifestyle changes really do help | I take your concerns seriously
 D: Good morning. What can I do for you today?
 P: I've had a bitter taste in my mouth, worse when I wake up, and a burning at the back of my throat. Sometimes food comes back up, especially on my walk after breakfast.
@@ -61,7 +61,7 @@ D: That's a deal. I'll make a note of it today.
 === parkinsons-medication
 title: New Parkinson's disease — patient who wants to stop medication
 source: SPEAKING FUTURE LAND · Medicine card, page 27 (OET September 2014)
-shas: d4fb0462@27
+shas: d4fb0462@27 4001b042@13 6eaad48b@21
 phrases: Parkinson's affects the cells that make dopamine | The medicine replaces what the brain is missing | Exercise is one of the best things you can do | Complementary therapies can be used alongside, not instead | Let's review the dose together
 D: Hello. How have you been since starting the new medication?
 P: To be honest, I don't like taking drugs. I'd rather find alternatives so I can stop it.
@@ -81,7 +81,7 @@ P: Reluctantly, yes. I'll keep taking it.
 === emphysema-new-diagnosis
 title: New diagnosis of emphysema — guilty former smoker
 source: SPEAKING FUTURE LAND · Medicine card, page 29 (OET September 2014)
-shas: d4fb0462@29
+shas: d4fb0462@29 6eaad48b@23
 phrases: The air sacs in your lungs have lost their stretch | That's why breathing out is hard | Pulmonary rehabilitation can improve your breathing | Vaccinations help prevent chest infections | Blaming yourself won't help your lungs now
 D: Hello. Last time we confirmed that you have emphysema. How have you been feeling about it?
 P: Quite scared, to be honest. I don't really understand the disease, and I know it can't be cured.
@@ -101,7 +101,7 @@ P: Yes, please.
 === bee-sting-toddler
 title: Bee sting in a 3-year-old — parent requesting admission
 source: SPEAKING FUTURE LAND · Medicine card, page 36 (OET October 2014)
-shas: d4fb0462@36
+shas: d4fb0462@36 5a964e9e@4 6eaad48b@30
 phrases: This is a large local reaction, not anaphylaxis | Anaphylaxis affects breathing or the whole body | We'll observe him here for an hour | I'll give you a written action plan | Call 000 immediately if…
 D: Hello. I can see your son has been stung. Let me look at him while you tell me what happened.
 P: He was stung by a bee in the garden a few minutes ago. My sister's child had a severe reaction last year and ended up in hospital. I want him admitted for observation, just to be safe.
@@ -119,7 +119,7 @@ P: OK. I'll stay here and watch him.
 === bowel-cancer-results
 title: Breaking bad news — bowel cancer on colonoscopy in a 49-year-old
 source: SPEAKING FUTURE LAND · Medicine card, page 40 (OET November 2014)
-shas: d4fb0462@40
+shas: d4fb0462@40 8e6c6fb5@3 6eaad48b@34
 phrases: I'm afraid the results aren't what we hoped | Take your time | Treatment depends on the stage | Not everyone needs chemotherapy or a stoma | You won't go through this alone
 D: Hello. Thank you for coming in for your colonoscopy results. Is there anyone you'd like with you?
 P: No, I'm fine on my own. What did it show?
@@ -139,7 +139,7 @@ P: Yes, please. Thank you.
 === boostrix-grandparent
 title: Whooping cough vaccine for a grandparent-to-be
 source: SPEAKING FUTURE LAND · Medicine card, page 61 (OET May 2015)
-shas: d4fb0462@61
+shas: d4fb0462@61 4001b042@36 6eaad48b@55
 phrases: Whooping cough can be very dangerous for newborns | Babies can't be fully vaccinated until several months old | Adults often catch it without knowing | The vaccine is safe and side effects are usually mild | It's your decision
 D: Hello. I understand you'd like to talk about the Boostrix vaccine.
 P: Yes. My daughter's having a baby and she wants me to have it, but I think she's being overanxious.
@@ -158,7 +158,7 @@ D: That's a kind thing to do for your grandchild. I'll arrange it today.
 === moles-removal-request
 title: Anxious 25-year-old requesting removal of all moles
 source: SPEAKING FUTURE LAND · Medicine card, page 79
-shas: d4fb0462@79
+shas: d4fb0462@79 6eaad48b@73
 phrases: Removing all moles isn't necessary or helpful | Most melanomas start as new spots | Know your skin and watch for change | The ABCDE checklist | Sun protection is the best prevention
 D: Hello. What brings you in today?
 P: My friend was just diagnosed with melanoma after one of her moles changed. I spent so much time on the beach as a child and got sunburnt lots of times. I want you to remove all my moles.
@@ -177,7 +177,7 @@ D: That's an excellent plan. If you notice anything new or changing, book in str
 === recurrent-uti-elderly
 title: Recurrent urinary tract infections — active 88-year-old
 source: SPEAKING FUTURE LAND · Medicine card, page 81 (OET October 2015)
-shas: d4fb0462@81
+shas: d4fb0462@81 8e6c6fb5@5 6eaad48b@75
 phrases: Your urine test shows another infection | Older people are more prone to UTIs | Drinking more water really helps | Low-dose preventive antibiotics are an option | No treatment can promise it won't come back
 D: Good morning. Your urine test results are back and they show another urinary tract infection. How are you feeling?
 P: I'm sick of these infections. I want to take more precautions so they stop happening.

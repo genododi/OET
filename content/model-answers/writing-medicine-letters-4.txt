@@ -69,7 +69,7 @@ L: Doctor
 kind: letter
 title: Referral to a respiratory specialist — poorly controlled asthma in a young smoker
 source: WRITING TASKS_ · Medicine, OET October 2014, pages 35–36
-shas: a91ea113@35-36 ee2446e1
+shas: a91ea113@35-36 ee2446e1 c87f44dd
 phrases: I am writing to refer … for lung function testing and advice on … | His symptoms have worsened over … | Unfortunately, he remains non-compliant with … | I would value your advice on his ongoing management
 L: Dr Tanya Williams
 L: Respiratory Specialist
@@ -103,9 +103,9 @@ L: Dear Dr Clarke,
 L: Re: Mrs Maria Santini, DOB 08/01/1948
 L: I am writing to refer Mrs Santini, a 67-year-old widow, for assessment and management of worsening osteoarthritis in both knees and a Baker's cyst in her right knee.
 L: Mrs Santini has a six-week history of progressive pain in both knees, especially on flexion and extension, and has noticed a soft lump behind her right knee for four weeks. She has restricted joint mobility and persistent mild to moderate pain. This has significantly affected her daily activities: she has stopped walking to the local shops and visiting friends, and she now has difficulty climbing the stairs in her two-storey home, where she lives alone. She has also become withdrawn and irritable, suggesting depression.
-L: On examination, there was crepitus in both knees, with no swelling or deformity. An MRI showed degeneration consistent with osteoarthritis. Her blood tests were normal apart from a serum creatinine of 145 µmol/L.
+L: On examination, there was crepitus in both knees, with no swelling or deformity. An MRI showed degeneration consistent with osteoarthritis. Her blood tests were reported as normal, with a serum creatinine of 145 µmol/L.
 L: Her medical history is significant for a lumbar laminectomy in 2008, bilateral hip replacements in 2010, hypertension, hyperlipidaemia and paroxysmal atrial fibrillation, for which she takes flecainide and digoxin.
-L: I have referred her to a physiotherapist and will arrange a home assessment. I would appreciate your opinion on whether a steroid injection would be appropriate.
+L: I am also referring her to a physiotherapist and considering a home assessment. I would appreciate your opinion on whether a steroid injection would be appropriate.
 L: Yours sincerely,
 L: Doctor
 
@@ -113,7 +113,7 @@ L: Doctor
 kind: letter
 title: Referral to a psychiatrist — reactive depression and anxiety in a young woman under work stress
 source: WRITING TASKS_ · Medicine, OET November 2014, pages 39–40
-shas: a91ea113@39-40
+shas: a91ea113@39-40 e98dbad1
 phrases: I am writing to refer … for assessment and management of … | Over recent months, … | She was initially reluctant …, but has now agreed | I would be grateful for your assessment
 L: Dr John McLennan
 L: Psychiatrist
@@ -125,7 +125,7 @@ L: Dear Dr McLennan,
 L: Re: Ms Dolores Hoffmann, DOB 22/06/1986
 L: I am writing to refer Ms Hoffmann, a 28-year-old sales assistant, for assessment and management of reactive depression and anxiety.
 L: On 22 November, Ms Hoffmann described severe stress at work, which is causing low mood, nightmares, insomnia, difficulty getting up, loss of appetite and low libido. She also reported poor memory and concentration, loss of pleasure and loss of confidence. She has recently separated from her long-term boyfriend, now lives alone and has no family in Australia. She is considering leaving her job, as she wants a break from work.
-L: Over the past year, she has also had several stress-related presentations, including a faint after drinking alcohol in December 2013, a chest infection in September and, most recently, an outbreak of oral herpes. She smokes and now has a low tolerance for alcohol.
+L: Over the past year, she has also been seen for a faint after drinking alcohol in December 2013, a respiratory tract infection in September and, most recently, an outbreak of oral herpes. She smokes and now has a low tolerance for alcohol.
 L: I prescribed temazepam 20 mg at night, but she has not filled the prescription, as she prefers to avoid medication. She was initially reluctant to see a psychiatrist but has now agreed to a referral. Please note that she is allergic to penicillin.
 L: I would be grateful for your assessment and management.
 L: Yours sincerely,

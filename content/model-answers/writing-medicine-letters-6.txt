@@ -1,0 +1,132 @@
+# Drafted model letters for Medicine case notes shared as sets of photos in the Telegram groups, batch 6.
+
+=== letter-emma-johnson-severe-asthma
+kind: letter
+title: Urgent referral to the Emergency Department — 11-year-old with a severe asthma attack
+source: Telegram · case notes 1.jpeg and 2.jpeg (Emma Johnson)
+shas: c6123426 7855b874
+phrases: I am writing to refer … for urgent assessment of … | She was first diagnosed with … | Her asthma had been well controlled until … | She responded only minimally to … | Thank you for your urgent attention
+L: Dr B Townsend
+L: Emergency Department
+L: Newtown Children's Hospital
+L: Newtown
+L: 10 April 2010
+L: Dear Dr Townsend,
+L: Re: Emma Johnson, aged 11
+L: I am writing to refer Emma for urgent assessment and management of a severe asthma attack, which has been triggered by a viral upper respiratory tract infection.
+L: Emma presented today with a 48-hour history of worsening shortness of breath and wheezing, accompanied by a runny nose, fever and loss of appetite. On examination, she had obvious difficulty breathing and was using her accessory muscles. Her throat was red, and there was a widespread wheeze but no focal signs in her chest. Her peak expiratory flow rate was only 140 L/min, compared with an expected rate of 350 L/min. She was given nebulised Ventolin immediately, with minimal relief.
+L: Emma was first seen for a nocturnal cough late last year, and probable asthma was diagnosed in December. She was started on a Ventolin puffer, and inhaled Becotide was added in January. By February, her asthma was well controlled, with a peak flow of 340 L/min and minimal symptoms at night and on exercise.
+L: Emma has no other significant medical history and no known allergies. However, her mother and older sister both have asthma.
+L: Thank you for your urgent attention to Emma's condition.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-tom-cribb-renal-mass
+kind: letter
+title: Referral to a urologist — abdominal mass and severe hydronephrosis in a 28-year-old
+source: Telegram · notes 1.jpeg and 2.jpeg (Tom Cribb), Task 5
+shas: 22e7393f dd06be91
+phrases: I am writing to refer … for a CT scan and further assessment of … | He initially presented with … | Investigations revealed … | On examination today, … | He is anxious to return to work
+L: Dr B Comber
+L: Urologist
+L: Southport Hospital
+L: Gold Coast
+L: 1 June 2010
+L: Dear Dr Comber,
+L: Re: Mr Tom Cribb, DOB 23/05/1982
+L: I am writing to refer Mr Cribb, a 28-year-old builder's labourer, for a CT scan and further assessment of a right lower abdominal mass and severe hydronephrosis.
+L: Mr Cribb first presented on 12 May 2010 with a three-hour history of severe pain in his right lower abdomen, radiating to the groin and associated with nausea. Renal colic was suspected, and he was treated with diclofenac and advised to increase his fluid intake. When he was reviewed two days later, the pain had resolved. An intravenous pyelogram showed an enlarged, ectopic right kidney, with no evidence of stones, and his urine contained a few red cells.
+L: Five days ago, he had another episode of mild right-sided lower abdominal pain, which was relieved by Panadol. A subsequent ultrasound revealed severe hydronephrosis and a possible mass attached to the liver. On examination today, there was a hard mass in the right lower abdomen, and the kidney was felt below its normal position. His blood pressure was 140/90, and his pulse was 98 and regular.
+L: Mr Cribb smokes five to six cigarettes a day and drinks a small amount of alcohol. His father has hypertension. He is due to start a new job in two weeks and is keen to return to work.
+L: I would appreciate your early assessment.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-brendan-cross-rheumatic-fever
+kind: letter
+title: Urgent referral to a paediatric consultant — 8-year-old with suspected rheumatic fever
+source: Telegram · notes1.jpeg to notes4.jpeg (Brendan Cross), Task 6
+shas: 2ae1d7c9 dae6f9cc 2984f73c 27a2b200
+phrases: I am writing to refer … for urgent further investigation and treatment of … | He was initially treated for … | Five days later, he returned with … | Investigations showed … | Please note that he has a severe allergy to …
+L: Dr Alison Grey
+L: Paediatric Consultant
+L: Mater Paediatric Centre
+L: Vulture Street
+L: Brisbane 4101
+L: 21 January 2012
+L: Dear Dr Grey,
+L: Re: Brendan Cross, DOB 25/12/2003
+L: I am writing to refer Brendan, an eight-year-old boy, for urgent further investigation and treatment of suspected rheumatic fever. An urgent appointment has been requested through your centre.
+L: Brendan first presented on 14 January with a three-day history of fever, sore throat and lethargy. He had a temperature of 39.8°C, enlarged tonsils with exudate and enlarged cervical lymph nodes. Bacterial tonsillitis was diagnosed, and he was treated with penicillin 250 mg six-hourly for seven days and paracetamol.
+L: On 19 January, he returned with a two-day history of fever, right knee pain, tiredness and loss of appetite. His temperature was 39.2°C, his right knee was swollen but without an effusion, and he had a mid-systolic murmur. He was started on Brufen 100 mg three times daily.
+L: At review today, his symptoms had not changed. His ECG showed a prolonged PR interval, and both his ESR and ASOT were raised.
+L: Please note that Brendan has a severe peanut allergy and was hospitalised with anaphylaxis two years ago. His father is a naval officer on active duty in Indonesia, and his mother is finding it difficult to cope, although her mother-in-law is coming to help.
+L: Thank you for seeing Brendan so promptly.
+L: Yours sincerely,
+L: Dr Joseph Watkins
+L: Greenslopes Medical Clinic
+
+=== letter-sarah-day-headache
+kind: letter
+title: Referral to a neurologist — recurrent unilateral headaches with new paraesthesia after an undisclosed whiplash injury
+source: Telegram · notes 1.jpeg and 2.jpeg (Ms Sarah Day)
+shas: 4a5b3b2a 4cab72a6
+phrases: I am writing to refer … for further investigation and management of … | Despite treatment with …, her symptoms have worsened | Today, she presented alone and disclosed … | She has asked that this not be shared with her mother
+L: Dr Robert Edwards
+L: Neurologist
+L: Rushford Hospital
+L: 765 Long Gully Road
+L: Littletown
+L: 24 February 2018
+L: Dear Dr Edwards,
+L: Re: Ms Sarah Day, DOB 29/07/1997
+L: I am writing to refer Ms Day, a 20-year-old university student, for further investigation and management of recurrent headaches and new sensory symptoms.
+L: Ms Day initially presented with steady, unilateral occipital and temporal headaches lasting one to two days, with nausea, dizziness, visual disturbances and anxiety. There were no abnormal neurological signs, and no triggers were identified. Since January, the attacks have become more frequent, and she now has neck pain. Metoclopramide, paracetamol, ibuprofen and eletriptan have not helped, and eletriptan caused drowsiness and diarrhoea. On 31 January, she was started on amitriptyline 25 mg twice daily, as her anxiety had worsened and her mother was concerned that she was becoming depressed.
+L: Today, Ms Day presented alone with numbness and tingling in the fourth and fifth fingers of her left hand. She also disclosed that she sustained a whiplash injury in a car accident in June 2017, for which she did not seek treatment. Please note that she does not want her mother to know about this.
+L: Her history includes exam-related anxiety, and she takes a combined oral contraceptive pill. She has no family history of migraine.
+L: I would be grateful for your assessment and advice on further investigations.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-john-haywood-dvt
+kind: letter
+title: Letter to a patient's regular GP — calf deep vein thrombosis after a long flight, with follow-up advice
+source: Telegram · Notes 1.jpeg to 3.jpeg (John Haywood), Task 31
+shas: e31dcf53 e8b92640 ee276e0e
+phrases: I am writing to update you on … , who has been under my care while … | An ultrasound confirmed … | His treatment was changed because … | He has been advised to … | Please ensure he contacts you before …
+L: Dr Sue Cairns
+L: 291 Rae Street
+L: Fitzroy North
+L: Melbourne 3068
+L: 23 January 2008
+L: Dear Dr Cairns,
+L: Re: Mr John Haywood, DOB 23/05/1985
+L: I am writing to update you on your patient Mr Haywood, a 22-year-old student, who has been under my care for a deep vein thrombosis while visiting his parents in Brisbane.
+L: Mr Haywood presented on 7 January with increasing pain, tenderness and swelling in his right calf, which began after a flight from the UK. An ultrasound the next day confirmed a 4 cm thrombus in the right soleal vein. He was started on Clexane 40 mg twice daily. However, on 14 January, he developed a rash, bruising and welts at the injection site, so this was changed to Fragmin 5000 units twice daily.
+L: A repeat ultrasound showed that the thrombus persists but is slightly smaller. Today, his calf was less tender and swollen, his observations were normal, and the injection site was improving. I have advised him to stop Fragmin and take half an aspirin daily.
+L: Mr Haywood plans to fly back to Melbourne in early February to resume his studies. He has been advised to wear elastic stockings, exercise during the flight and have a Fragmin injection before and after it. Please ensure he contacts you before stopping aspirin.
+L: I am pleased to report that he has stopped smoking completely.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-carol-potter-knee-oa
+kind: letter
+title: Referral to a surgeon — severe osteoarthritis of the left knee, ?knee replacement
+source: Telegram · notes 1.jpeg and 2.jpeg (Mrs Carol Potter)
+shas: 0a562115 b9693826 45ad0089@3-4
+phrases: I am writing to refer … for a surgical consultation regarding … | Her pain is no longer relieved by … | An X-ray showed … | I would be grateful for your opinion on whether she is a suitable candidate for …
+L: Dr Leigh Waters
+L: Surgeon
+L: Stillwater Private Hospital
+L: 54 Main Street
+L: Stillwater
+L: 24 February 2018
+L: Dear Dr Waters,
+L: Re: Mrs Carol Potter, DOB 30/12/1947
+L: I am writing to refer Mrs Potter, a 70-year-old retired administrative assistant, for a surgical consultation regarding severe osteoarthritis of her left knee, including whether a knee replacement would be appropriate.
+L: Mrs Potter was diagnosed with osteoarthritis, mainly affecting her hands and knees, in 2008. Over the past 12 months, she has had increasing pain in her left knee when walking. This has become quite severe, is no longer relieved by regular Panadol Osteo and can occur even at rest after a long walk. She also has some pain in her right knee, but it is much milder. She has had no recent injury.
+L: On examination, the range of movement of her left knee was reduced by pain, and there was tenderness along the joint line but no swelling. An X-ray showed severe osteoarthritis with osteophytes and loss of joint space, but no fracture. Her blood tests were normal.
+L: I have prescribed naproxen 250 mg twice daily and arranged physiotherapy. Her other medications are ramipril 5 mg daily for well-controlled hypertension and temazepam 10 mg at night as required for insomnia. She also has a history of intermittent urinary tract infections, and a skin cancer was removed in 2016.
+L: I would be grateful for your opinion.
+L: Yours sincerely,
+L: Doctor

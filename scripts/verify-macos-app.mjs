@@ -49,7 +49,7 @@ try {
   await switchTo(first.id);
   await page.evaluate(() => { localStorage.setItem('oet-smoke-answer', 'First learner draft'); location.hash = '#jahshan/listening'; });
   const audio = page.locator('audio').first();
-  await audio.waitFor({ state: 'attached' });
+  await audio.waitFor({ state: 'attached', timeout: windowTimeout });
   await page.waitForFunction(() => document.querySelector('audio')?.duration > 0, null, { timeout: 60000 });
   const duration = await audio.evaluate(el => el.duration);
   assert(duration > 60);

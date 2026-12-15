@@ -1,0 +1,24 @@
+# Drafted model answers for further Medicine speaking cards shared in the Telegram groups, batch 4.
+
+=== covid-traveller-hospital
+title: Suspected COVID-19 after overseas travel — breathless patient who refuses hospital
+source: BPME Speaking COVID-19 Roleplays · Medicine card, page 1 (Outpatient Clinic)
+shas: 74730f4e@1
+phrases: Your breathing is my main concern | I'd like to confirm it with a swab | I understand you're needed at home | Antibiotics don't work against viruses | Do I have your permission to call an ambulance?
+D: Good morning. I can see you're a little short of breath, so take your time. Can you tell me what's been happening?
+P: I got back five days ago from a week overseas. There are a lot of COVID cases there. I was fine at first, then I got a cough, a runny nose and a sore throat. Now I've got fever, chills and aches, and it's getting harder to breathe.
+D: I'm sorry you're feeling so unwell. Are you bringing anything up when you cough? And have you had any vomiting, or taken anything for the fever today?
+P: Some green phlegm. I've felt sick and vomited, and I haven't taken anything today. Is it COVID? I've heard about people dying from it.
+D: I understand why you're frightened. Your symptoms and your recent travel do make COVID-19 the most likely cause. To confirm it, you'll need a nasal swab, some blood tests and a chest X-ray.
+P: Can't you just give me an antibiotic and let me go home?
+D: I can see why you'd ask, but antibiotics don't work against viruses. They'd only help if you also had a bacterial infection, and the tests will show us that. My main concern is your breathing. I'd strongly recommend that you go to hospital today.
+P: No, I can't. My family needs me at home.
+D: It's clear how much you care about them. May I explain why I'm worried? Your breathing is getting worse, and that can change quickly. In hospital, you can have oxygen, fluids through a drip and close monitoring, which we can't provide at home.
+P: But who's going to look after them?
+D: Is there a relative or friend who could help for a few days? Going home could also put your family at risk of catching it. Being in hospital protects them as well as you.
+P: I hadn't thought of it like that. I suppose my sister could help.
+D: That's a good idea. From now on, please wear this N95 mask and wash your hands often. You'll also need to isolate for 14 days. The hospital staff will be wearing protective equipment too, so please don't be alarmed.
+P: All right. Should I drive myself there?
+D: I'd rather you didn't. An ambulance is faster and safer, because the crew can give you oxygen on the way. Do I have your permission to call one now?
+P: Yes, go ahead. It's best for everyone.
+D: Thank you. I'll call them now and let the hospital know you're coming. Is there anything you'd like to ask while we wait?

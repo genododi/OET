@@ -13,10 +13,10 @@ L: Stillwater
 L: 23 May 2015
 L: Dear Dr Bradbury,
 L: Re: Ms Isabel Garcia, DOB 01/01/1995
-L: Thank you for referring Ms Garcia, a 20-year-old university student, whom we treated today in the Emergency Department for suspected meningitis. I am writing to update you on her diagnosis and to request your help with the follow-up of her close contacts.
+L: Thank you for referring Ms Garcia, a 20-year-old university student, whom we treated today in the Emergency Department for suspected meningitis. I am writing to update you on her condition and to request follow-up of her close contacts.
 L: Ms Garcia reported a one-week history of painful, stiff joints, together with headache, neck stiffness, photophobia and bruising. On examination, she was afebrile but had a petechial rash on her abdomen and legs, bruising on her left arm and marked neck stiffness.
 L: Her white cell count and C-reactive protein were raised at 14.0 × 10⁹/L and 150 respectively. A lumbar puncture showed a high white cell count with neutrophil predominance, low glucose and raised protein, and culture subsequently grew Neisseria meningitidis, confirming bacterial meningitis.
-L: She was given intravenous dexamethasone and ceftriaxone, and once the culture result was available, her antibiotic was changed to benzylpenicillin 1.8 g every four hours for five days. She is responding well to treatment. The Department of Human Services has been notified, and her family has been advised to make sure they are immunised.
+L: She was given intravenous dexamethasone and ceftriaxone, and once the culture result was available, her antibiotic was changed to benzylpenicillin 1.8 g every four hours for five days. She is responding well. The Department of Human Services has been notified, and her family has been advised about immunisation.
 L: I would be grateful if you could contact her close family and friends, advise them to seek medical attention promptly if they develop any unexplained illness, and consider chemoprophylaxis for anyone in recent close contact with her.
 L: Should you have any questions, please do not hesitate to contact me.
 L: Yours sincerely,
@@ -71,7 +71,7 @@ L: Doctor
 kind: letter
 title: Referral to a neurosurgeon — discogenic low back pain with worsening right-sided radiculopathy
 source: WRITING TASKS_ · Medicine, OET July 2014, pages 23–24
-shas: a91ea113@23-24 18e16178
+shas: a91ea113@23-24 18e16178 616290b7
 phrases: I am writing to refer … with … for an MRI and your opinion on surgery | Over the following two weeks, his condition deteriorated | Please note that he is allergic to … | I would appreciate your advice regarding …
 L: Dr B White
 L: Neurosurgeon

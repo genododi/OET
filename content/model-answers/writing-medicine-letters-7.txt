@@ -1,0 +1,182 @@
+# Drafted model letters for Medicine case notes shared as photos in the Telegram groups, batch 7.
+
+=== letter-cathy-jones-ectopic
+kind: letter
+title: Emergency referral to a gynaecology registrar — suspected ectopic pregnancy
+source: Telegram · case notes.jpeg (Miss Cathy Jones), Task 7
+shas: 1eac4713 dfb126d7@3-4
+phrases: Thank you for agreeing to see … urgently | Her pain has worsened overnight | A pregnancy test was positive | These findings strongly suggest … | I would be grateful if you could keep me informed of the outcome
+L: The Gynaecology Registrar
+L: Accident and Emergency Department
+L: Spirit Hospital
+L: South Brisbane
+L: 16 February 2013
+L: Dear Doctor,
+L: Re: Miss Cathy Jones, aged 25
+L: Thank you for agreeing to see Miss Jones, a 25-year-old receptionist, for urgent assessment of a suspected ectopic pregnancy, as we discussed by telephone.
+L: Miss Jones first presented yesterday evening with a one-day history of lower abdominal pain, worse in the right iliac fossa. At that time, she had only mild tenderness, with no guarding or rebound, and tenderness in the right fornix, so she was asked to return this morning.
+L: Her pain worsened overnight and is now severe and constant. She has had slight vaginal bleeding, left shoulder-tip pain and an episode of feeling faint in our waiting room. On examination, she is very tender in the right iliac fossa, with guarding and rebound tenderness. She also has cervical excitation and marked tenderness in the right fornix. She is afebrile, with a pulse of 96 and a blood pressure of 110/70. Her pregnancy test was positive, and her urine dipstick was clear.
+L: Miss Jones started the progesterone-only pill two months ago and has had irregular bleeding since then, so she is unsure of the date of her last period. She has had a new partner for two months and has not been pregnant before. Of note, she has a family history of deep vein thrombosis.
+L: I would be grateful if you could keep me informed of the outcome.
+L: Yours faithfully,
+L: Dr Sally Brown
+L: General Practitioner
+
+=== letter-derek-romano-inferior-mi
+kind: letter
+title: Emergency referral — acute inferior myocardial infarction in a hypertensive smoker
+source: Telegram · notes 1.jpeg and 2.jpeg (Mr Derek Romano)
+shas: 3a13cfcb eeaf5b0e
+phrases: I am writing to refer … by ambulance with … | He presented today with … lasting about one hour | His ECG showed … | He has been given … | His risk factors include …
+L: The Registrar
+L: Emergency Department
+L: Royal Melbourne Hospital
+L: Flemington Road
+L: Parkville 3052
+L: 30 April 1997
+L: Dear Doctor,
+L: Re: Mr Derek Romano, aged 46
+L: I am writing to refer Mr Romano, a 46-year-old insurance clerk, who is being sent by ambulance with an acute inferior myocardial infarction.
+L: Mr Romano presented today with crushing retrosternal chest pain, which began while he was walking and had lasted for about one hour. He was sweaty, mildly short of breath and in obvious distress. His blood pressure was 160/100, and his pulse was 64. A few crepitations were heard at both lung bases, and his ECG showed an inferior myocardial infarction.
+L: He has been given oxygen, sublingual Anginine, 2.5 mg of intravenous morphine and 10 mg of intravenous Maxolon.
+L: Mr Romano was diagnosed with hypertension earlier this month and prescribed nifedipine, but he has not taken it consistently. One week ago, when he complained of burning epigastric pain after eating and walking, gastric reflux was suspected. Mylanta was added, and his nifedipine was increased to 20 mg twice daily.
+L: His other risk factors include smoking a packet of cigarettes a day, obesity, a lack of regular exercise and a raised cholesterol of 6.4 mmol/L. His father died of a myocardial infarction at the age of 48. He has no known allergies.
+L: Thank you for your urgent assessment and management.
+L: Yours faithfully,
+L: Doctor
+
+=== letter-somarni-khaze-breast-cancer
+kind: letter
+title: Referral to a breast surgeon — newly diagnosed invasive ductal carcinoma
+source: Telegram · two photos (Ms Somarni Khaze), Task 21
+shas: b293b223 9998d406
+phrases: I am writing to refer … , who has recently been diagnosed with … | She first noticed … | A core biopsy confirmed … | She has specifically requested … | She would also like to discuss …
+L: Dr Alaa Omar
+L: Breast Surgeon
+L: 1414 Wickham Terrace
+L: Spring Hill 4004
+L: 9 November 2017
+L: Dear Dr Omar,
+L: Re: Ms Somarni Khaze, DOB 12/04/1971
+L: I am writing to refer Ms Khaze, a 46-year-old operating room nurse, who has been diagnosed with invasive ductal carcinoma of the left breast, for surgical management. She has asked to be treated by you, as you operated on her sister.
+L: Ms Khaze presented on 22 October with a painless lump in her left breast, which she had first noticed six weeks earlier. On examination, there was a hard, non-tender 2 x 2 cm lump with ill-defined margins, and mobile axillary lymph nodes were palpable. An ultrasound showed an 18 x 16 mm nodule, and a mammogram was highly suspicious of malignancy, with multiple axillary nodules. A core biopsy has now confirmed moderately differentiated invasive ductal carcinoma.
+L: Her history includes a lumpectomy for a benign lump in her right breast five years ago, and a mammogram two years ago showed no suspicious changes. Her sister was treated for breast cancer seven years ago. Ms Khaze has a BMI of 31, does not smoke or drink, and takes no regular medication.
+L: She is married with four children. She has been very anxious about her results, and I prescribed diazepam 10 mg at night. She would also like to discuss the possibility of immediate breast reconstruction.
+L: I would appreciate your early assessment.
+L: Yours sincerely,
+L: Dr Tin Aung
+L: Weller Park Medical Centre
+
+=== letter-constance-maxwell-eye-emergency
+kind: letter
+title: Emergency referral to an eye hospital — rapid loss of vision after treatment for conjunctivitis
+source: Telegram · two photos (Mrs Constance Maxwell)
+shas: a66124ac 069b2832
+phrases: I am writing to refer … for emergency assessment of … | Despite treatment, … | She can now only distinguish … | She is understandably very distressed | Her husband is driving her to your department
+L: The Registrar
+L: Emergency Department
+L: Royal Melbourne Eye Hospital
+L: Alexandra Terrace
+L: Fitzroy
+L: Melbourne 3051
+L: 5 June 2010
+L: Dear Doctor,
+L: Re: Mrs Constance Maxwell, DOB 08/08/1938
+L: I am writing to refer Mrs Maxwell, a 71-year-old married woman, for emergency assessment of a severe loss of vision in both eyes.
+L: Mrs Maxwell first presented on 21 February with inflamed, sticky and watery eyes, worse on the right. Viral conjunctivitis was suspected, and Chlorsig drops were prescribed every four hours. At review on 3 March, her eyes had not improved, and her vision was blurred. She had marked swelling of her eyelids and conjunctival congestion, so she was treated with chloramphenicol 0.5% drops three times a day and Bion Tears every four hours.
+L: Today, she attended with her husband and was very distressed, as she has lost most of the sight in both eyes. She can only make out light and dark shapes, and she is unable to read or watch television. On examination, there was marked swelling of her upper and lower eyelids and a white, sticky discharge, and she could not read the eye chart.
+L: Her medical history includes a thyroid disorder, diagnosed in 2007, hypertension, and a hip replacement in July 2009. Her regular medications are thyroxine, Atacand and Fosamax, and she has no known allergies.
+L: Her husband is driving her to your department now. Thank you for your urgent attention.
+L: Yours faithfully,
+L: Doctor
+
+=== letter-marcello-caprige-hypertension
+kind: letter
+title: Referral for stage 2 hypertension — headaches, breathlessness and nosebleeds in a patient with diabetes
+source: Telegram · notes.jpeg (Mr Marcello Caprige)
+shas: ed36028e
+phrases: I am writing to refer … for further assessment and treatment of … | His blood pressure today was … | He has also experienced … | His current medications are … | I would appreciate your assessment of …
+L: Dr Avelin Cooper
+L: MKZ Hospital
+L: 697 Beaufort Street
+L: Mount Lawley WA
+L: [Date]
+L: Dear Dr Cooper,
+L: Re: Mr Marcello Caprige, DOB 12/02/1979
+L: I am writing to refer Mr Caprige for further assessment and treatment of poorly controlled stage 2 hypertension.
+L: Mr Caprige presented with severe headaches, shortness of breath and severe anxiety. He has also had two nosebleeds in the past three days. On examination, his blood pressure was 170/110, compared with his last recorded reading of 150/100, despite his current treatment with lisinopril 20 mg and furosemide 20 mg daily.
+L: In addition to hypertension, his medical history includes type 2 diabetes, hyperlipoproteinaemia, depression and osteoarthritis. His other medications are metformin 1,000 mg twice daily, glimepiride 2 mg each morning, atorvastatin 20 mg at night, aspirin 81 mg daily, venlafaxine 75 mg three times daily and fish oil. He has no known allergies.
+L: Mr Caprige is married and lives with his wife and son. He does not drink alcohol; however, he smokes and chews tobacco, both of which increase his cardiovascular risk. His height is 168 cm, and he weighs 73 kg. There is no significant family history.
+L: In view of his symptoms and markedly raised blood pressure, I would appreciate it if you could see him as soon as possible.
+L: Please do not hesitate to contact me if you require any further information.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-katherine-topp-fibromyalgia
+kind: letter
+title: Referral to a rheumatologist — widespread pain, fatigue and poor sleep, ?fibromyalgia
+source: Telegram · two photos (Ms Katherine Topp)
+shas: 003a0187 3fdac548
+phrases: I am writing to refer … for assessment of possible … | She complains of … , which disturbs her sleep | Her blood tests … were all normal | She has experienced considerable stress … | A copy of her results is attached
+L: Dr Gloves
+L: Rheumatologist
+L: Bayview Private Hospital
+L: 81 Canyon Road
+L: Bayview
+L: 15 June 2019
+L: Dear Dr Gloves,
+L: Re: Ms Katherine Topp, aged 59
+L: I am writing to refer Ms Topp, a 59-year-old former librarian and my patient for the past 20 years, for assessment of possible fibromyalgia.
+L: Ms Topp presented today with generalised fatigue and weakness, which is worse on her right side, together with joint and bone pain that disturbs her sleep. She also reports morning stiffness, sensitivity to cold in her hands and feet, bloating and constipation. On examination, her joints were tender but not swollen, and she had some loss of balance.
+L: Blood tests in 2014, 2017 and 2019 were all normal, as was a colonoscopy in 2016. Copies of her laboratory results are attached.
+L: Ms Topp has had depression since her early twenties, which has been well controlled with citalopram 20 mg daily since 2017. She also has migraines, Raynaud's syndrome and irritable bowel syndrome. She has taken Migraleve, ginkgo biloba and Buscopan for these, but they are no longer effective. She went through menopause at 52.
+L: Ms Topp is single. She left her job in 2011 to care for her mother, who died of ovarian cancer in August 2017.
+L: I would be grateful for your assessment and advice on her management.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-maria-sorocco-venous-ulcer
+kind: letter
+title: Referral to a district nurse — infected, recurrent venous leg ulcer in a 75-year-old
+source: Telegram · case notes 1.jpeg and 2.jpeg (Ms Maria Sorocco)
+shas: 97847727 ce2943a9
+phrases: I am writing to request home visits for … | The ulcer initially responded to treatment; however, … | Her daughter is not confident in … | I would be grateful if you could visit her daily for the first week | I will review her in two weeks
+L: Mrs Gloves
+L: District Nurse
+L: Nurse Clinic
+L: 81 Canyon Road
+L: Bayview
+L: 15 June 2019
+L: Dear Mrs Gloves,
+L: Re: Ms Maria Sorocco, DOB 15/08/1943
+L: I am writing to request home visits for Ms Sorocco, a 75-year-old widow who has an infected venous ulcer on her right leg and needs regular wound care.
+L: Ms Sorocco first had a venous ulcer on this leg in 2015, and it recurred last month. It was treated conservatively with analgesia and initially healed well, with no swelling or redness. However, on 4 June, there was mild swelling and redness, and she mentioned that she had started going shopping almost every day.
+L: Today, the redness and swelling have increased, and the ulcer is producing a purulent discharge. I have prescribed antibiotics. Ms Sorocco lives with her daughter, who is supportive but not confident about reapplying the dressing.
+L: Her medical history includes hypertension, for which she has taken a beta-blocker since 2014, and surgery in 2015 to remove three skin cancers from her leg, which were treated with a skin graft.
+L: I would be grateful if you could visit her daily for the first week and then once or twice in the second week to clean and dress the ulcer. Please also take a wound swab and show her daughter how to change the dressing safely. A Doppler ultrasound will be arranged, and I will review her in two weeks.
+L: Please contact me if the infection worsens.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-tabitha-taborlin-diabetes
+kind: letter
+title: Referral to an endocrinologist — type 1 diabetes with repeated ketoacidosis and poor adherence
+source: Telegram · notes 1.jpeg and 2.jpeg (Ms Tabitha Taborlin), Task 3
+shas: 1df3c706 b3e0d1f1
+phrases: I am writing to refer … for specialist management of … | She was recently admitted with … | Despite having insulin available, … | She has been educated about … | I would appreciate your advice on whether an insulin pump would be suitable
+L: Dr Sharon Farquad
+L: Endocrinologist
+L: Endocrine Specialists and Associates
+L: 115 Burke Street
+L: Omaha
+L: 8 April 2018
+L: Dear Dr Farquad,
+L: Re: Ms Tabitha Taborlin, aged 45
+L: I am writing to refer Ms Taborlin, a 45-year-old schoolteacher with type 1 diabetes, for stricter glycaemic control and consideration of an insulin pump.
+L: Ms Taborlin was diagnosed with diabetes at the age of seven and has a long history of non-adherence to insulin, which has led to several episodes of diabetic ketoacidosis. She was most recently admitted on 2 April with ketoacidosis and a very high blood glucose level. She was treated with intravenous fluids and insulin and was discharged in a stable condition.
+L: At her appointment today, she reported feeling well since discharge. However, although she has insulin at home, she is still not using it, and she is not following the recommended diet. Her prescribed regimen is 45 units of Lantus at night and Humalog before meals, with a 12-unit baseline and a correctional scale.
+L: Ms Taborlin also has hypertension. She is underweight, with a BMI of 18.2, does not exercise and smokes two cigarettes a day. She lives alone; her next of kin is her father.
+L: We discussed the complications of diabetes, glucose testing, insulin administration and smoking cessation. She was given educational pamphlets and refills of her insulin, and I will review her in one month.
+L: I would appreciate your assessment and advice.
+L: Yours sincerely,
+L: Doctor

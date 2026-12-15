@@ -70,7 +70,7 @@ L: Doctor
 kind: letter
 title: Referral to a gastroenterologist — suspected inflammatory bowel disease in a 25-year-old
 source: WRITING TASKS_ · Medicine, OET February 2015, pages 7–8
-shas: a91ea113@7-8
+shas: a91ea113@7-8 65a6682d
 phrases: I am writing to seek your advice on … | He presented with a four-month history of … | Investigations revealed … | He has been counselled about …
 L: Dr Jack Thomas
 L: Department of Gastroenterology

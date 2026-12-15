@@ -4,7 +4,7 @@
 === new-diabetes-doubting
 title: New diagnosis of type 2 diabetes — 42-year-old who doubts the result
 source: SPEAKING FUTURE LAND · Medicine card, page 8 (OET sample role-play)
-shas: d4fb0462@8
+shas: d4fb0462@8 4001b042@2 6eaad48b@2
 phrases: I can see why that's surprising | Diabetes isn't only about eating sugar | Two fasting results above 7 confirm the diagnosis | Treating it early protects your eyes, kidneys and heart | What would make it easier for you to start?
 D: Good morning. I have the results of your second fasting blood glucose test here. Would you like me to go through them with you?
 P: Yes, please. Is everything all right?
@@ -24,7 +24,7 @@ P: No, I think I understand. I'll see the dietitian first.
 === tia-advertising-executive
 title: Sudden right-sided weakness and slurred speech — possible TIA
 source: SPEAKING FUTURE LAND · Medicine card, page 16
-shas: d4fb0462@16
+shas: d4fb0462@16 6eaad48b@10
 phrases: Can you describe exactly what happened? | This sounds like a transient ischaemic attack, a mini-stroke | It is a warning sign we must take seriously | The tests help us lower your risk of a major stroke | Call an ambulance immediately if it happens again
 D: Hello, I understand you had a frightening episode at work this morning. Could you tell me exactly what happened?
 P: I was giving a presentation and suddenly my right side felt weak, especially my arm. A colleague said my speech was slurred for about five minutes.
@@ -44,7 +44,7 @@ P: Yes. I'll have the tests today.
 === gout-attack-wedding
 title: Acute gout attack — 47-year-old worried about a wedding
 source: SPEAKING FUTURE LAND · Medicine card, page 30 (OET September 2014)
-shas: d4fb0462@30
+shas: d4fb0462@30 6eaad48b@24
 phrases: Gout happens when uric acid forms crystals in a joint | Aspirin can actually make gout worse | Anti-inflammatory tablets usually settle it within days | Rest, raise and ice the foot | Cutting down on alcohol and red meat helps prevent attacks
 D: Good afternoon. I can see you're in a lot of pain. Can you tell me about your toe?
 P: It's the joint of my big toe on the right. Since yesterday it's red, swollen and so tender I can't even put a sheet over it.
@@ -64,7 +64,7 @@ P: Yes, I'd like to stop this happening again.
 === tall-child-growth
 title: Fast-growing 8-year-old — explaining a specialist referral (talking to the parent)
 source: SPEAKING FUTURE LAND · Medicine card, page 49 (OET February 2015)
-shas: d4fb0462@49
+shas: d4fb0462@49 4001b042@25 6eaad48b@43
 phrases: His measurements are at the high end of normal | Children grow at different rates | It could be an early growth spurt or early puberty | A specialist can check this with simple tests | Early assessment gives us more options
 D: Hello, thank you for bringing your son in. You mentioned you're worried about his growth. What have you noticed?
 P: He's growing so much faster than his classmates. His older brother wasn't nearly that tall at eight. There must be something wrong.
@@ -84,7 +84,7 @@ P: Yes, please. Thank you for explaining.
 === neck-lymph-nodes
 title: Painless swollen neck glands with night sweats — 33-year-old
 source: SPEAKING FUTURE LAND · Medicine card, page 51
-shas: d4fb0462@51
+shas: d4fb0462@51 4001b042@27 6eaad48b@45 698f5f50@45
 phrases: Lymph nodes are part of your immune system | Most swollen glands are caused by infection | Some of your symptoms need careful checking | A biopsy is the only way to be certain | We'll do the tests quickly
 D: Good morning. You mentioned some swollen glands in your neck. Can you tell me more about them?
 P: Yes, they've been there for several months. They don't hurt, except when I drink alcohol, and then my armpits feel a bit sore too.
@@ -104,7 +104,7 @@ P: Thank you. That makes me feel a bit better.
 === post-herpetic-neuralgia
 title: Burning pain after facial shingles — post-herpetic neuralgia
 source: SPEAKING FUTURE LAND · Medicine card, page 52 (OET March 2015)
-shas: d4fb0462@52
+shas: d4fb0462@52 4001b042@28 6eaad48b@46
 phrases: This is called post-herpetic neuralgia | The virus has irritated the nerve | Standard painkillers often aren't enough on their own | These medicines calm the nerve signals | Surgery isn't needed and wouldn't help
 D: Hello, it's good to see you again. How have you been since the shingles cleared up?
 P: The rash has gone, but now I have a burning pain above my right eye. It's quite severe, and when I touch the skin it goes into a spasm.
@@ -124,7 +124,7 @@ P: Yes, that sounds sensible.
 === palpitations-lawyer
 title: Palpitations in a busy 29-year-old lawyer — stress, caffeine and lifestyle
 source: SPEAKING FUTURE LAND · Medicine card, page 57 (OET May 2015)
-shas: d4fb0462@57
+shas: d4fb0462@57 4001b042@33 6eaad48b@51
 phrases: Your ECG and examination are normal | Caffeine and stress are very common causes | I understand you're worried about your heart | Small changes can make a big difference | We can arrange a heart monitor to be sure
 D: Good afternoon. What brings you in today?
 P: I've been having heart palpitations, where my heart pounds or beats irregularly for a few minutes. It used to be three times a week, but now it's almost every night.
@@ -144,7 +144,7 @@ P: All right. I'll try cutting down on coffee first.
 === smoking-epilepsy-zyban
 title: Request for Zyban — smoker with epilepsy
 source: SPEAKING FUTURE LAND · Medicine card, page 66 (OET August 2015)
-shas: d4fb0462@66
+shas: d4fb0462@66 6ffc07b1@1 6eaad48b@60
 phrases: Thank you for wanting to quit | Bupropion can trigger seizures | I can't prescribe it safely for you | There are other effective options | Combining support with medication doubles your chances
 D: Hello. I understand you'd like some help to stop smoking. Can you tell me about your smoking?
 P: I've been a heavy smoker since I was eighteen. I've tried to quit many times using willpower alone. My friend stopped with Zyban, so I'd like a prescription.
@@ -182,7 +182,7 @@ P: No, thank you. That's much clearer.
 === angina-smoker
 title: Exertional chest pain in a 52-year-old smoker — likely angina
 source: SPEAKING FUTURE LAND · Medicine card, page 73 (OET September 2015)
-shas: d4fb0462@73
+shas: d4fb0462@73 6ffc07b1@2
 phrases: This pattern suggests angina | Angina is a warning that the heart isn't getting enough oxygen | Stopping smoking is the most important step | Keep active, but within your comfort | Call 000 if pain lasts more than 10 minutes
 D: Good morning. You mentioned some chest pain. Can you describe it for me?
 P: It's a heavy, central discomfort that comes on when I walk my dog up the steep hill near my house. It's happening more often, but it settles after a few minutes of rest.

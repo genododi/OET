@@ -4,7 +4,7 @@
 kind: letter
 title: Referral to an endocrinologist — suspected polycystic ovary syndrome and subfertility
 source: WRITING TASKS_ · Medicine, OET March 2014, pages 9–10
-shas: a91ea113@9-10 9082ae1c
+shas: a91ea113@9-10 9082ae1c 51df1b8b
 phrases: I am writing to refer … for assessment of possible … | Recent investigations revealed … | Of relevance, … | A pelvic ultrasound has been ordered and the results will be forwarded to you
 L: Dr Susan Clayton
 L: Endocrinologist

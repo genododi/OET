@@ -1,0 +1,222 @@
+# Drafted model letters for single Medicine case-note files shared in the Telegram groups, batch 5.
+
+=== letter-jacob-mccarthy-bka-discharge
+kind: letter
+title: Discharge to a skilled nursing facility — 82-year-old after a below-knee amputation
+source: Telegram · notes.pdf (Mr Jacob McCarthy), pages 1–2
+shas: 90842b9b@1-2
+phrases: I am writing to inform you of the discharge of … to your facility | His postoperative recovery has been uneventful | He will require assistance with … | Of note, his wife wished … ; however, … | I would be grateful if you could …
+L: Dr Shannon Meccam
+L: Medical Director
+L: Knox Skilled Nursing Facility
+L: 25 Harrowfield Avenue
+L: Knox
+L: 26 April 2018
+L: Dear Dr Meccam,
+L: Re: Mr Jacob McCarthy, aged 82
+L: I am writing to inform you of the discharge of Mr McCarthy to your facility today for continuing care and physiotherapy following a right below-knee amputation.
+L: Mr McCarthy, who has poorly controlled type 2 diabetes, was admitted on 6 April with an infected right foot ulcer of at least two weeks' duration, unnoticed because of neuropathy. He was febrile with gangrene and an abscess, and his blood cultures grew gram-positive cocci. After intravenous antibiotics, he underwent an uncomplicated below-knee amputation.
+L: He is now afebrile, his wound is clean and dry, his pain is controlled, and his blood cultures are negative. Please continue his oral antibiotics and opioid analgesia.
+L: He also has dementia with moderate cognitive impairment, hypertension and peripheral vascular disease. He now uses a wheelchair and needs help with medication and all daily activities. I would be grateful if you could arrange daily dressings, monitor the wound for infection and turn him frequently to prevent pressure sores.
+L: Of note, his wife wished to care for him at home; however, therapy assessments found this would not be safe. He may be reassessed later for home nursing or long-term care. He has a vascular surgery follow-up in two weeks.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-jane-browne-nipple-lesion
+kind: letter
+title: Referral to a dermatologist — non-healing, now warty nipple lesion in an 18-year-old with atopy
+source: Telegram · case notes.pdf (Browne, dermatology referral), pages 1–3
+shas: 5e047a56
+phrases: I am writing to refer … for assessment and diagnosis of … | Initially, … improved; however, … | On examination today, … | The differential diagnosis includes … | I would appreciate your assessment
+L: Dr Elizabeth Macnor
+L: Consultant Dermatologist
+L: Newtown Hospital
+L: 81 Canyon Road
+L: Newtown
+L: 21 September 2019
+L: Dear Dr Macnor,
+L: Re: Jane Browne, DOB 25/08/2001
+L: I am writing to refer this 18-year-old student for assessment and diagnosis of a persistent nipple lesion which has recently changed in appearance.
+L: The patient first presented on 1 September 2019 with a tender, weepy and crusted nipple, with surrounding inflammation caused by a plaster dressing. This was treated with hydrocortisone, a soap substitute and an emollient, and the plaster was replaced with a Mepore dressing, to be used only during sport. At review on 10 September, the lesion had improved.
+L: However, the nipple has never fully healed. Friction from T-shirts during sport has made a dressing necessary, and the patient has used the hydrocortisone only intermittently. They feel embarrassed in the changing room after sport and are keen for complete resolution.
+L: On examination today, the nipple was tender, and although there was no crusting, it had changed in appearance and become warty. The differential diagnosis includes seborrhoeic keratosis and eczema, but other causes need to be excluded.
+L: Of relevance, the patient has a history of facial eczema in infancy, flexural eczema in childhood and allergic rhinitis to pollen and cat hair, and their mother has asthma.
+L: I would appreciate your assessment and management.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-janet-pristiely-cabg-discharge
+kind: letter
+title: Discharge to a GP — bypass surgery postponed because of smoking; uncontrolled blood pressure and depression
+source: Telegram · Case notes_.pdf (Ms Janet Pristiely), pages 1–3
+shas: 60387549
+phrases: I am writing to inform you that … has been discharged | The procedure was postponed because … | Her medications on discharge are … | I would be grateful if you could monitor … | Please advise her to contact me if …
+L: Dr Peter Harvey
+L: Newtown Clinic
+L: 62 Ville Road
+L: Newtown
+L: 3 August 2019
+L: Dear Dr Harvey,
+L: Re: Ms Janet Pristiely, DOB 19/07/1947
+L: I am writing to inform you that Ms Pristiely, a 72-year-old retired accountant, has been discharged today after her planned non-urgent coronary artery bypass surgery was postponed, as she had continued to smoke before admission.
+L: Ms Pristiely has ischaemic heart disease and had a myocardial infarction in 2018. She also has type 2 diabetes with nephropathy, hypertension and depression, and she smokes 35 cigarettes a day. On admission on 2 August, her blood pressure was 180/100 and improved to 140/80 after a beta-blocker.
+L: She was seen by a psychiatrist, who diagnosed moderate depression, related in part to her social and financial situation as she cares for her five grandchildren, and counselled her about stopping smoking.
+L: Her discharge medications now include lisinopril 8 mg, nicotine patches 25 mg, citalopram increased to 20 mg and aspirin 150 mg, in addition to her beta-blocker, insulin and statin. The aspirin should be stopped on readmission.
+L: I would be grateful if you could monitor her blood pressure and electrolytes in one week, support her to stop smoking and help her arrange respite care for her grandchildren. She is due to be readmitted for surgery on 19 October. Please advise her to contact me if she develops shortness of breath or chest pain.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-doris-white-wound-care
+kind: letter
+title: Letter to a community nurse — wound and skin-graft dressings after a leg injury in a diabetic on dialysis
+source: Telegram · notes May_2019.pdf (Doris White), pages 1–3
+shas: d17f3afe
+phrases: I am writing to request your assistance with … | Despite …, the wound did not heal | The graft is now … healed | I would be grateful if you could … | A list of her current medications is attached
+L: Mrs Lucy Walters
+L: Community Nurse
+L: Newtown Nurse Clinic
+L: 10 Stillwater Street
+L: Newtown
+L: 18 May 2019
+L: Dear Mrs Walters,
+L: Re: Mrs Doris White, DOB 01/04/1955
+L: I am writing to request your assistance with the ongoing wound care of Mrs White, a 64-year-old woman who is being discharged home today after a skin graft to her leg.
+L: Mrs White was admitted on 25 March 2019 with a neglected traumatic leg wound after slipping in her bathroom. Despite analgesia, amoxicillin and topical pressure therapy, the wound did not heal, so she underwent surgical debridement on 10 April and a skin graft with a flap under general anaesthetic on 17 April. Healing was supported with hyperbaric oxygen and negative-pressure dressings, and the graft is now 70% healed. Her ankle-brachial index has improved from 0.6 to 0.7.
+L: Wound healing is likely to be slow, as she has type 2 diabetes, chronic renal failure on regular haemodialysis, peripheral vascular disease and ischaemic heart disease.
+L: Mrs White lives alone with her cat, walks with a frame and receives social services help with laundry and cleaning. Her mental health is good.
+L: I would be grateful if you could visit her regularly to dress the graft and monitor it for signs of infection or breakdown. A list of her current medications is attached.
+L: Please do not hesitate to contact me if you have any concerns.
+L: Yours sincerely,
+L: Plastic Surgeon
+
+=== letter-peter-sullivne-suspicious-moles
+kind: letter
+title: Urgent referral to a dermatologist — suspicious moles in a farmer with a past melanoma
+source: Telegram · case notes .pdf (Mr Peter Sullivne), pages 1–2
+shas: 82947354
+phrases: I am writing to refer … for urgent assessment and biopsy of … | While he was being treated for …, I noticed … | His history is significant for … | He has significant sun exposure | I would appreciate your urgent review
+L: Dr Patrick Silvester
+L: Consultant Dermatologist
+L: Newtown Hospital
+L: 81 Canyon Road
+L: Newtown
+L: 7 July 2019
+L: Dear Dr Silvester,
+L: Re: Mr Peter Sullivne, DOB 15/08/1963
+L: I am writing to refer Mr Sullivne, a 56-year-old livestock farmer, for urgent assessment and biopsy of two suspicious moles.
+L: Mr Sullivne presented to the Emergency Department today after being kicked by a horse. An X-ray confirmed an ulnar fracture, which has been treated with a sling, a splint and paracetamol, and he will be reviewed in two weeks.
+L: While examining him, I noticed a large mole on his right shoulder measuring 6 by 7 mm, with irregular edges, variable colour from light to dark brown and some irritation. He also has a raised, dark red mole on his neck, measuring 5 by 7 mm, with no oozing or bleeding.
+L: His history is significant for the excision of a malignant melanoma in 2006 and of a compound naevus in 2011. He works long hours in the sun. He also had two fractured ribs in 2015 and a forearm fracture in 2016. He takes no regular medication.
+L: Mr Sullivne is single and lives with his elderly parents, and his mother has moderate dementia.
+L: In view of his history and the appearance of these lesions, I would appreciate your urgent review.
+L: Yours sincerely,
+L: Emergency Physician
+
+=== letter-sarah-alexander-seizures
+kind: letter
+title: Referral to a paediatric neurologist — 10-year-old with recurrent seizures, ?epilepsy
+source: Telegram · 04-20July 2019(1).pdf (Ms Sarah Alexander), pages 1–3
+shas: bfa531cc
+phrases: I am writing to refer … for assessment of possible … | This morning, her mother noticed … | Her parents report similar episodes over … | Investigations have been ordered and the results will be forwarded | Her parents are understandably upset
+L: Dr Melania Jackson
+L: Consultant Paediatric Neurologist
+L: Newtown Hospital
+L: 81 Canyon Road
+L: Newtown
+L: 20 July 2019
+L: Dear Dr Jackson,
+L: Re: Sarah Alexander, DOB 15/11/2008
+L: I am writing to refer Sarah, a 10-year-old girl, for assessment of possible epilepsy.
+L: This morning at 5 am, Sarah's mother noticed twitching of her left eye, after which Sarah fell asleep. At 8 am, she had an episode of staring followed by generalised jerking for three to five minutes, with her neck turned to the left. Her mother placed her on her side. Her parents report that she has had similar episodes for several weeks.
+L: On examination, Sarah was alert and afebrile. There was no tongue biting or urinary incontinence. I have ordered an ECG and a full blood examination, and the results will be forwarded to you.
+L: Sarah was born preterm and had neonatal jaundice requiring a three-day hospital stay, but she has had no other medical problems and no head injury. She has had mild asthma since 2016, treated with salbutamol as required and a budesonide preventer, and she is allergic to dust, pollen and cats. There is no family history of seizures.
+L: Sarah is anxious and has said she wants to change schools, and her parents are understandably upset. I would be grateful for your assessment and management.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-john-elvin-anterior-ami
+kind: letter
+title: Emergency referral — likely anterior myocardial infarction with acute asthma in a 48-year-old
+source: Telegram · notes.pdf / notes3.jpeg (John Elvin), Medicine Letter 1
+shas: 57b7894e d43b9180
+phrases: I am writing to refer … with a likely … | He presented today with … | Treatment given before transfer: … | His background includes … | Thank you for your urgent assessment
+L: Dr Jeremy Barnett
+L: Emergency Registrar
+L: Maroubra Hospital
+L: Lakes Road
+L: Maroubra
+L: 1 June 2011
+L: Dear Dr Barnett,
+L: Re: Mr John Elvin, aged 48
+L: I am writing to refer Mr Elvin, who is being transferred by ambulance with a likely anterior myocardial infarction and an acute exacerbation of asthma.
+L: Mr Elvin presented today with sudden crushing central chest pain which was not relieved by Anginine. This followed a recent upper respiratory tract infection and worsening asthma. On examination, he had an audible wheeze, bilateral crackles and a third heart sound, and his oxygen saturation was 86% on room air. His ECG showed mild ST elevation in the anterior leads, with a heart rate of 120. Mild acute pulmonary oedema is also possible.
+L: Before transfer, he was given oxygen at 15 litres via a non-rebreather mask, as he does not retain carbon dioxide, a GTN patch, 5 mg of IV morphine, 40 mg of frusemide and 500 micrograms of nebulised ipratropium bromide, which was chosen because of his tachycardia.
+L: His background includes angina, diagnosed in May after a positive exercise stress test, for which he takes Lipitor, Imdur, aspirin and Anginine as needed. He also has mild asthma treated with Seretide and salbutamol, but his compliance is poor because of alcohol dependence. He smokes a pack a day and is under considerable stress at work.
+L: Thank you for your urgent assessment and management.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-adam-knowles-pancreatic
+kind: letter
+title: Urgent referral to a gastroenterologist — jaundice, weight loss and raised amylase, ?pancreatic malignancy
+source: Telegram · notes.pdf (OET Medicine sample 4, Mr Adam Knowles), pages 2–3
+shas: 39e26b08@2-3
+phrases: I am writing to refer … for urgent assessment and endoscopy | Initially, he presented with … | At review, … had not improved, and he had developed … | Blood tests showed … | He is aware that …
+L: Dr Dev Desai
+L: Gastroenterologist
+L: City Hospital
+L: Easton
+L: 30 August 2019
+L: Dear Dr Desai,
+L: Re: Mr Adam Knowles, DOB 22/08/1951
+L: I am writing to refer Mr Knowles, a 68-year-old retired management consultant, for urgent assessment and endoscopy, as I am concerned about a possible pancreatic malignancy.
+L: Mr Knowles first presented on 2 August with heartburn and indigestion which had not responded to antacids. His examination was normal, and he was started on omeprazole 20 mg twice daily.
+L: At review today, his reflux symptoms had not improved, and back pain had become his main concern. He has also developed diarrhoea, pale stools, abdominal pain after eating and fatigue, and he has lost 2 kg. On examination, he was jaundiced, and his abdomen was tender and slightly swollen.
+L: Blood tests showed a raised bilirubin of 9 mg/dL and a raised amylase of 400 U/L, with mildly elevated ALT and alkaline phosphatase.
+L: His medical history includes a cholecystectomy for gallstones in 2008 and depression, for which he has taken fluoxetine since 2016. He stopped smoking ten years ago, drinks socially and is usually physically active.
+L: I have discussed the findings with Mr Knowles, and he is aware of the possible diagnosis. I would be grateful if you could see him as soon as possible.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-anne-hall-dysphagia
+kind: letter
+title: Referral to a gastroenterologist — two weeks of dysphagia to solids with epigastric pain
+source: Telegram · letter.pdf (Ms Anne Hall), pages 2–3
+shas: 519b6c1d@2-3 4f872f3c
+phrases: I am writing to refer … for further investigation and a definitive diagnosis of … | The symptoms began … following … | She denies … | My provisional diagnosis is … | I would appreciate your opinion and an endoscopy if you consider it necessary
+L: Dr Jason Roberts
+L: Gastroenterologist
+L: Newtown Hospital
+L: 111 High Street
+L: Newtown
+L: 18 June 2010
+L: Dear Dr Roberts,
+L: Re: Ms Anne Hall, DOB 19/09/1965
+L: I am writing to refer Ms Hall, a 44-year-old secondary school teacher, for further investigation and a definitive diagnosis of dysphagia.
+L: Ms Hall presented today with a two-week history of difficulty swallowing solids, which began after an upper respiratory tract infection that she treated with an over-the-counter Chinese herbal product of unknown contents. The dysphagia has been constant rather than intermittent, and she does not feel a lump in her throat. She also has epigastric pain radiating to her back at the level of T12, and she has lost 1 to 2 kg.
+L: Of note, she has recently increased her coffee intake and takes aspirin occasionally, two or three times a month. She drinks spirits socially and stopped smoking many years ago. Her BMI is 28.2.
+L: Her past history includes dyspepsia in 2004, dermatitis treated with oral and topical corticosteroids in 2006, and depression in 1998. Her father has a history of peptic ulcer disease. She is allergic to codeine, dust mites and sulphur dioxide.
+L: My provisional diagnosis is gastro-oesophageal reflux, possibly with a stricture. I would appreciate your opinion and an endoscopy if you consider it necessary.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-jamie-brown-post-strep-nephritis
+kind: letter
+title: Referral to a paediatrician — 5-year-old with post-streptococcal nephritis and early renal impairment
+source: Telegram · notes and letter.pdf (Jamie Brown), pages 1–2
+shas: ac77fced@1-2
+phrases: I am writing to refer … with … for your assessment and management | He initially presented with … | His mother noticed … | Investigations showed … | I would be grateful if you could see him promptly
+L: Dr F Goldman
+L: Paediatrician
+L: 171 Victoria Street
+L: Northfield
+L: 20 March 2010
+L: Dear Dr Goldman,
+L: Re: Jamie Brown, aged 5
+L: I am writing to refer Jamie, a 5-year-old boy, with post-streptococcal glomerulonephritis and early signs of renal impairment, for your assessment and management.
+L: Jamie initially presented with his mother on 25 February with a sore throat, a husky voice and a temperature of 39°C. He had large, infected tonsils with exudate and tender, enlarged cervical lymph nodes, and he was treated for tonsillitis with penicillin V 250 mg four times daily for seven days.
+L: At review, his mother reported that she had noticed brown urine four days earlier and that he had been tired and lethargic. He had no urinary frequency, dysuria or history of trauma. Urinalysis showed macroscopic haematuria.
+L: Investigations showed a markedly elevated ASOT and a slightly raised urea and creatinine, and urine microscopy revealed red blood cells of renal origin. His full blood examination was normal. Although Jamie remains otherwise well, his blood pressure has risen from 90/60 to 110/90.
+L: In view of his rising blood pressure and early renal impairment, I would be grateful if you could see him promptly.
+L: Yours sincerely,
+L: Doctor
