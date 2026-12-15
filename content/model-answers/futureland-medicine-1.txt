@@ -84,7 +84,7 @@ P: Yes, please. Thank you for explaining.
 === neck-lymph-nodes
 title: Painless swollen neck glands with night sweats — 33-year-old
 source: SPEAKING FUTURE LAND · Medicine card, page 51
-shas: d4fb0462@51 4001b042@27 6eaad48b@45 698f5f50@45
+shas: d4fb0462@51 4001b042@27 6eaad48b@45
 phrases: Lymph nodes are part of your immune system | Most swollen glands are caused by infection | Some of your symptoms need careful checking | A biopsy is the only way to be certain | We'll do the tests quickly
 D: Good morning. You mentioned some swollen glands in your neck. Can you tell me more about them?
 P: Yes, they've been there for several months. They don't hurt, except when I drink alcohol, and then my armpits feel a bit sore too.

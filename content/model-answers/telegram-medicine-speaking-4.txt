@@ -22,3 +22,26 @@ P: All right. Should I drive myself there?
 D: I'd rather you didn't. An ambulance is faster and safer, because the crew can give you oxygen on the way. Do I have your permission to call one now?
 P: Yes, go ahead. It's best for everyone.
 D: Thank you. I'll call them now and let the hospital know you're coming. Is there anything you'd like to ask while we wait?
+
+=== neck-nodes-hodgkin-fear
+title: Swollen neck glands — 33-year-old convinced it is Hodgkin's lymphoma
+source: Telegram · Medicine card, page 45 (Suburban General Practice)
+shas: 698f5f50@45
+phrases: I can see how worried you are | Let me tell you what I found | Most swollen glands are caused by an infection | I can't rule it out completely today, but … | Let's agree on the next step together
+D: Good morning. I can see you're upset. What's worrying you most today?
+P: I've got swollen glands in my neck and armpits, and they get worse when I drink alcohol. I looked it up online. It's Hodgkin's lymphoma, I'm sure of it.
+D: That must have been frightening to read. I'd like to ask a few questions so that we can work out what's going on. Have you been unusually tired, lost any weight without trying, or had sweats at night?
+P: I've been a bit tired, but I haven't been sleeping because of the worry. No weight loss, and no night sweats.
+D: Thank you, that's useful. Have you had a sore throat, a cold or any other infection recently? And has anyone in your family had lymphoma or another blood disease?
+P: I had a sore throat a few weeks ago. No one in the family has had anything like that.
+D: Thank you. Let me tell you what I found when I examined you. Some of the glands in your neck are swollen, but I couldn't feel any in your armpits or above your collarbones. Your liver and spleen aren't enlarged either, which is reassuring.
+P: So what's wrong with my neck, then?
+D: We call it lymphadenopathy, which simply means swollen lymph nodes. These are small glands that help your body fight infection, so they often swell when you have one, such as a throat infection or glandular fever.
+P: But the website said that pain after alcohol means Hodgkin's.
+D: I understand why that alarmed you. It has been linked with Hodgkin's, but it's uncommon, and it isn't enough to make a diagnosis. I can't rule it out completely today, but from what you've told me and what I've found, something serious is unlikely.
+P: How can you find out for certain?
+D: I'd suggest starting with blood tests. A full blood count can show signs of infection and whether your blood cells look normal, and we can test for glandular fever too. How does that sound?
+P: All right, but I'd really like to see a specialist as well.
+D: That's a reasonable request. Let's get the results first, because they'll help the specialist. When they're back, we'll go through them together and I'll consider a referral then, particularly if the glands are still swollen. Would you be comfortable with that?
+P: Yes, I think so. I do feel a bit calmer now.
+D: I'm glad. If you develop a fever, night sweats or weight loss, or the glands get bigger, please come back straight away. Is there anything else you'd like to ask?
