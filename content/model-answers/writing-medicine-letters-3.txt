@@ -26,7 +26,7 @@ L: Doctor
 kind: letter
 title: Referral to a thyroid specialist — probable Graves' disease in a 24-year-old student
 source: WRITING TASKS_ · Medicine, OET June 2014, pages 19–20
-shas: a91ea113@19-20
+shas: a91ea113@19-20 02933fdb
 phrases: I am writing to refer … for further assessment and management of … | She presented with … | Her thyroid function tests confirmed … | As she is understandably anxious, I would appreciate an early appointment
 L: Dr Charles White
 L: Thyroid Specialist

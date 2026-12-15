@@ -35,6 +35,14 @@ class ModelAnswerTests(unittest.TestCase):
         self.assertFalse(answers_module.is_card('LISTENING SUB-TEST CANDIDATE NUMBER'))
         self.assertFalse(answers_module.is_card('Dr Smith ... setting ... task ... patient. Yours sincerely'))
 
+    def test_case_notes_count_even_with_a_sample_letter_or_unreadable_photo(self):
+        self.assertTrue(answers_module.CASE_TASK.search('Case Notes: Mr X\nPlan\nWriting Task\nWrite a letter\nYours sincerely'))
+        self.assertFalse(answers_module.CASE_TASK.search('Dear Dr X, thank you. Yours sincerely'))
+        for name in ('notes 1.jpeg', 'Case notes 2.jpeg', 'notes.pdf', 'letter & case notes.pdf'):
+            self.assertTrue(answers_module.NOTES_FILE.search(name), name)
+        for name in ('letter 1.jpeg', 'correction.jpeg', 'denoted.pdf'):
+            self.assertFalse(answers_module.NOTES_FILE.search(name), name)
+
 
 if __name__ == '__main__':
     unittest.main()

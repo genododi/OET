@@ -1,0 +1,200 @@
+# Drafted model letters for Medicine case notes that were shared together with a sample letter or as hard-to-read notes, batch 9.
+
+=== letter-darren-walker-prostate
+kind: letter
+title: Referral to a urologist — raised PSA and an enlarged, hard prostate, ?prostate cancer
+source: Darren Walker case notes (2012 version; the 2009 copy differs only in its dates)
+shas: f8951dec f2ef126c 46b8bc12
+phrases: … whose recent findings raise the possibility of … | On examination, his prostate was hard and enlarged | Of note, his father was diagnosed with … | He has since cut down to … | Please inform me of the outcome
+L: Dr David Booker
+L: Urologist
+L: 259 Wickham Terrace
+L: Brisbane 4001
+L: 15 August 2012
+L: Dear Dr Booker,
+L: Re: Mr Darren Walker, DOB 5 July 1972
+L: I am writing to refer Mr Walker, a 40-year-old married father of two, whose recent findings raise the possibility of prostate cancer. I would appreciate your assessment and consideration of a prostate biopsy.
+L: When Mr Walker attended yesterday, he complained of discomfort when passing urine. On digital rectal examination, his prostate was hard and enlarged, and his prostate-specific antigen level was 10. Of note, his father, now aged 71, was diagnosed with prostate cancer in 2002.
+L: Mr Walker had first attended for a routine check-up on 9 July. At that time, his cardiovascular and respiratory examinations and urinalysis were normal. However, his blood pressure was 165/90 and he weighed 85 kg at a height of 173 cm. He was smoking 20 cigarettes a day and did no regular exercise because of long working hours. I advised him to stop smoking and lose weight.
+L: He has responded well to this advice. He has since cut down to ten cigarettes a day, attends a gym twice a week and has lost 8 kg. Yesterday, his blood pressure had improved to 145/80. I will review this and his smoking in two months.
+L: Please inform me of the outcome of your assessment.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-dulcie-wood-palpitations
+kind: letter
+title: Referral to a cardiologist — worsening heart flutter in a 66-year-old despite treatment
+source: Dulcie Wood case notes (2012 version; the 2009 copy differs only in its dates)
+shas: f5c5868d e92f9b31 1b4ce623 46b8bc12
+phrases: As arranged with your receptionist, … | She initially improved; however, … | … now occur several times a day and at night | She specifically requested a referral to you because … | I would appreciate your assessment and advice on …
+L: Dr Vincent Raymond
+L: Cardiologist
+L: 422 Wickham Terrace
+L: Brisbane 4001
+L: 8 August 2012
+L: Dear Dr Raymond,
+L: Re: Mrs Dulcie Wood, DOB 15 July 1946
+L: Thank you for agreeing to see Mrs Wood, a 66-year-old widow with worsening episodes of heart flutter. As arranged with your receptionist, her appointment is at 8 am on 14 August 2012.
+L: Mrs Wood first attended on 3 July, having felt a fluttering sensation in her chest several times over the previous few weeks. Her blood pressure was 145/75 and her pulse was 80 and regular. Her cardiovascular and respiratory examinations and ECG were normal. I prescribed Noten, half a 50 mg tablet each morning.
+L: On 17 July, the sensations were less frequent, but they had woken her twice at night. I therefore increased the dose to half a tablet twice daily.
+L: Mrs Wood initially improved. However, over the last three days, the episodes have occurred several times a day and at night. Today, she was very anxious and upset. Her blood pressure had risen to 180/90, with a pulse of 70.
+L: Her mother died of an acute myocardial infarction at the age of 52. Mrs Wood asked to see you because you treated her sister for the same condition. She does not smoke, rarely drinks alcohol and has no known allergies. She also takes Zocor 20 mg and Caltrate daily.
+L: I would appreciate your assessment and advice on her ongoing management.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-james-warden-hernia
+kind: letter
+title: Referral to a surgeon — bilateral inguinal hernias; patient prefers a local anaesthetic
+source: Telegram · notes.docx (Mr James Warden)
+shas: a17c4baa
+phrases: I am writing to refer … for surgical assessment of … | He initially wished to avoid surgery | The swelling has increased markedly since … | He has now agreed to a referral but would prefer … | Please note that he is allergic to …
+L: Dr Glynn Howard
+L: Surgeon
+L: 249 Wickham Terrace
+L: Brisbane 4001
+L: 25 August 2012
+L: Dear Dr Howard,
+L: Re: Mr James Warden, DOB 5 July 1932
+L: I am writing to refer Mr Warden, an 80-year-old widower who lives alone, for surgical assessment of bilateral inguinal hernias.
+L: Mr Warden first mentioned a small swelling in his right groin at a check-up on 9 July. The findings were consistent with an inguinal hernia. We discussed the options, but he wished to avoid surgery, so I advised him not to lift anything heavy and planned a review in three months.
+L: Today, he returned early after having difficulty lifting a heavy wheelbarrow while gardening. He has a regular dull ache in his right groin and has noticed that the swelling is larger. On examination, the right-sided swelling had increased markedly, and there was a small swelling in the left groin.
+L: He has now agreed to a referral but would prefer a local anaesthetic, as a friend told him that it has fewer after-effects than a general anaesthetic.
+L: Mr Warden has had hypertension for five years. Today, his blood pressure was 140/80 and his pulse was 70 and regular. His medication consists of Noten 50 mg and half an aspirin daily, Normison 10 mg at night when required, and a multivitamin. He does not smoke and has reduced his alcohol intake as advised. Please note that he is allergic to penicillin.
+L: I would appreciate your assessment and management.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-allen-mathis-heart-failure
+kind: letter
+title: Urgent referral to an emergency cardiologist — acute heart failure with possible silent ischaemia
+source: Telegram · notes.pdf (Mr Allen Mathis, November 2018)
+shas: e86baab0
+phrases: I am writing to refer … urgently … | He is now unable to sleep lying flat | He has had no chest pain; however, … | These changes were not present six months ago | I would appreciate your urgent assessment and advice on …
+L: Cardiologist
+L: Emergency Department
+L: Central Hospital
+L: Stillwater
+L: 3 November 2018
+L: Dear Doctor,
+L: Re: Mr Allen Mathis, aged 61
+L: I am writing to refer Mr Mathis urgently with signs of biventricular heart failure and possible silent myocardial ischaemia.
+L: Over the past two months, Mr Mathis has had worsening breathlessness, reduced exercise tolerance and ankle swelling. For the past few days, he has been unable to sleep lying flat. He has had no chest pain.
+L: On examination today, his blood pressure was 148/98 and his temperature was 36.8°C. His apex beat was displaced laterally, with an ejection systolic murmur. There were crackles at both lung bases and swelling of both ankles. His ECG showed T-wave inversion in the anterolateral leads, without Q waves or ST elevation. This is a change from six months ago.
+L: Mr Mathis has ischaemic heart disease and had a coronary angioplasty after an acute myocardial infarction in 2011. He also has hypertension, obesity and poorly controlled diabetes, with an HbA1c of 10% and fasting glucose levels of between 5 and 25 mmol/L. He stopped smoking seven years ago after smoking for 35 years.
+L: His current medication consists of NovoRapid and Lantus insulin, metformin, metoprolol, aspirin, rosuvastatin, nifedipine and hydrochlorothiazide.
+L: I would appreciate your urgent assessment and advice on managing his acute heart failure and possible ischaemia.
+L: Yours faithfully,
+L: Doctor
+
+=== letter-bethany-tailor-schizophrenia-discharge
+kind: letter
+title: Discharge letter to a GP — 35-year-old recovering from a relapse of schizophrenia
+source: Telegram · case notes.pdf (Ms Bethany Tailor), Task 1
+shas: 005001a5
+phrases: … is being discharged today following … | She had not been taking her medication | Since 10 March, she has reported no … | She is at risk of relapse if … | I would be grateful if you could monitor …
+L: Dr Giovanni DiCoccio
+L: Proudhurst Family Practice
+L: 231 Brightfield Avenue
+L: Proudhurst
+L: 18 March 2018
+L: Dear Dr DiCoccio,
+L: Re: Ms Bethany Tailor, aged 35
+L: Ms Tailor is being discharged today following treatment for a relapse of schizophrenia. I would be grateful for your ongoing monitoring.
+L: Ms Tailor admitted herself to St Mary's Public Hospital on 1 March. She had not been taking her medication and had used cocaine the day before. She was agitated and aggressive, with disordered thinking. She was hearing voices telling her to harm herself, seeing shadowy figures and believed that she had personal connections to political leaders.
+L: Risperidone was started on admission, and she has made good progress. Since 10 March, she has reported no hallucinations and her thinking has been more organised. She is able to set aside her delusions and concentrate on her daily activities. Her insight is now good, although her judgement remains fair.
+L: Ms Tailor has been prescribed risperidone 4 mg nightly, with an additional 1 mg up to twice daily if required for agitation or psychosis. She will return to her apartment and be followed up at Proudhurst Mental Health Clinic.
+L: She is at risk of relapse if she stops her medication or returns to using cocaine or alcohol. Please encourage her to continue her treatment and avoid these substances. She also has hypertension secondary to fibromuscular dysplasia, and hypothyroidism, for which she takes levothyroxine 88 micrograms daily.
+L: Please contact me if you have any questions.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-sally-fletcher-endometriosis-discharge
+kind: letter
+title: Discharge letter to a GP — day of laparoscopic surgery for an endometriotic cyst
+source: Telegram · case notes.pdf (Mrs Sally Fletcher), Task 2
+shas: a81af6bf
+phrases: … is being discharged into your care following … | The procedure was completed without complications | She has been advised to … | She must not drive while taking … | It may be helpful to discuss …
+L: Dr Stevens
+L: Mill Street Surgery
+L: Farnham
+L: GU10 1HA
+L: 25 March 2018
+L: Dear Dr Stevens,
+L: Re: Mrs Sally Fletcher, DOB 3 October 1993
+L: Mrs Fletcher is being discharged into your care following laparoscopic surgery today for endometriosis.
+L: Mrs Fletcher had a three-year history of painful periods, with frequent acute pain in the lower left abdomen which persisted despite naproxen. She also had occasional constipation associated with the pain. A transvaginal ultrasound showed a 6 cm cyst, which was likely to be of endometrial origin.
+L: The surgery was completed without complications. Mrs Fletcher is now comfortable and alert. She has no fever, and her blood tests are all within normal limits. She will go home once she can eat, walk and pass urine independently, and someone must drive her home.
+L: She has been advised to keep her incisions clean and dry, and she may shower from tomorrow. She can return to her normal diet, and should drink plenty of fluids and walk as much as she can tolerate. She must not drive while taking her pain relief or for 24 to 48 hours after the final dose. Sexual activity can be resumed in two weeks.
+L: Please monitor her recovery and her need for pain relief. Mrs Fletcher has been trying to conceive for over a year, so it may be helpful to discuss this with her. Please note that she is shy about discussing her sexual history.
+L: Please contact me if you have any questions.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-margaret-leon-rectal-bleeding
+kind: letter
+title: Referral to a gastroenterologist — rectal bleeding and weight loss, father died of bowel cancer
+source: Margaret Leon case notes (Referral letter – bowel cancer)
+shas: d39a8c31 46b8bc12
+phrases: I am writing to refer … , who has noticed … | Of particular concern is … | Her father died of … at the age of … | Rectal examination revealed no obvious abnormality | I would appreciate your opinion and …
+L: Dr William Carlson
+L: Gastroenterologist
+L: First Floor, Ballow Chambers
+L: 56 Wickham Terrace
+L: Brisbane 4001
+L: 3 July 2009
+L: Dear Dr Carlson,
+L: Re: Ms Margaret Leon, DOB 1 August 1949
+L: I am writing to refer Ms Leon, a 59-year-old woman who has noticed blood in the toilet bowl on two occasions after opening her bowels. I would appreciate your assessment, including a colonoscopy, to investigate for bowel cancer.
+L: Of particular concern is her family history, as her father died of bowel cancer at the age of 50. Her own colonoscopy three years ago was clear.
+L: Today, Ms Leon was depressed, very anxious and convinced that she has bowel cancer. She has also been sleeping poorly. Her weight has fallen to 50 kg, from 61 kg in April. Rectal examination revealed no obvious abnormality, and her cardiovascular and respiratory examinations were normal. Her blood pressure was raised at 180/95, with a regular pulse of 88.
+L: In January, Ms Leon weighed 69 kg and had a blood pressure of 160/90. I advised her to exercise and lose weight, and by April her blood pressure had improved to 140/85. However, her further weight loss of 11 kg since then needs to be explained.
+L: Ms Leon does not smoke or drink alcohol and has no known allergies. I have prescribed Alepam 15 mg at night as a temporary measure. She is single and cares for her elderly mother.
+L: I look forward to receiving your opinion.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-amina-ahmed-meningitis
+kind: letter
+title: Emergency referral to a paediatric registrar — 8-year-old with suspected meningococcal meningitis
+source: Amina Ahmed case notes (Referral letter - meningitis)
+shas: 56adacdc 46b8bc12
+phrases: I am writing to refer … for urgent admission | Her condition has deteriorated since then | Today, she has developed … | I have given her a stat dose of … | Her mother understands only basic English, so …
+L: Duty Registrar
+L: Emergency Paediatric Unit
+L: Brisbane General Hospital
+L: 140 Grange Road
+L: Kelvin Grove, QLD 4222
+L: 14 October 2010
+L: Dear Doctor,
+L: Re: Amina Ahmed, aged 8
+L: I am writing to refer Amina for urgent admission with suspected meningococcal meningitis. I have given her a stat dose of intravenous penicillin.
+L: Today, Amina is lethargic and listless. Her headache has become worse, and she vomited twice last night. On examination, her temperature was 40.2°C and her pulse was 110. She has neck stiffness and a maculopapular rash on her legs. Her blood test showed a white cell count of 18,000 with a left shift, while her urine test was normal.
+L: Amina first presented on 9 October with a fever of 39.4°C, a runny nose, a mild cough and loss of appetite. She had no rash or neck stiffness, so I diagnosed a viral infection and advised rest and paracetamol. By 12 October, she had developed a continuous headache and lethargy, and her temperature was 39.8°C despite paracetamol. I therefore prescribed Brufen and ordered tests.
+L: Amina had an appendicectomy two years ago and has no known allergies. She has two brothers, aged four and two. Her parents are very worried. Amina and her father speak English well, but her mother understands only basic, slowly spoken English.
+L: I would be grateful for your urgent investigation and treatment.
+L: Yours faithfully,
+L: Dr Lucy Irving
+
+=== letter-jane-macintyre-antenatal
+kind: letter
+title: Antenatal referral to an obstetrician — previous severe pre-eclampsia and Factor V Leiden
+source: Jane MacIntyre case notes (Referral letter – pre-eclampsia), in the combined letters file
+shas: 46b8bc12
+phrases: I am writing to refer … for antenatal care and delivery | Her pregnancy is high risk because of … | Her first pregnancy was complicated by … | In view of her risk of thrombosis, I have prescribed … | The results will be forwarded to you
+L: Dr Anne Childers
+L: Consultant Obstetrician
+L: Spirit Mother's Hospital
+L: Stanley Street
+L: South Brisbane
+L: 24 August 2010
+L: Dear Dr Childers,
+L: Re: Mrs Jane MacIntyre, DOB 1 March 1971
+L: I am writing to refer Mrs MacIntyre, who is 39 and believes she is eight weeks pregnant, for antenatal care and delivery. Her pregnancy is high risk because of her age and her obstetric history.
+L: This is her fifth pregnancy, and she has had two miscarriages. Her first pregnancy was complicated by severe pre-eclampsia, which required magnesium sulphate, an emergency Caesarean section at 32 weeks and three days in intensive care. Her second child was born at full term, and her blood pressure remained normal.
+L: Mrs MacIntyre is heterozygous for Factor V Leiden and has a family history of thrombosis. She was given low molecular weight heparin in both of these pregnancies. I have therefore prescribed tinzaparin 3,500 units daily, together with folic acid 400 micrograms daily until 12 weeks.
+L: Today, her blood pressure was 120/80 and she weighed 60 kg. She has had painful urination for three days, and her urine contained protein, nitrites and blood. I have sent a urine specimen to the laboratory and prescribed cefalexin 250 mg six-hourly for five days for a suspected urinary tract infection.
+L: The results of her routine antenatal blood tests will be forwarded to you. She has also chosen to have a nuchal translucency scan between 11 and 13 weeks.
+L: I would appreciate your ongoing care.
+L: Yours sincerely,
+L: Dr Liz Kinder

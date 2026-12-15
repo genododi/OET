@@ -95,6 +95,10 @@ def is_card(text):
 SIGNED = re.compile(r'yours (sincerely|faithfully)', re.I)
 # Guides, courses and collections that already print sample letters or answered role-plays.
 ANSWERED = re.compile(r'sample|answer|model|grade ?a|corrected|benchmark|guide|advice|grammar|course|criteria|tips|vocab|phrases|recalls? with', re.I)
+# A file holding real case notes is a task even when a sample letter follows them.
+CASE_TASK = re.compile(r'case notes[\s\S]*writing task', re.I)
+# Notes photographed or scanned too poorly to read still show in the filename.
+NOTES_FILE = re.compile(r'(^|[\s_-])(case )?notes?([\s_.-]|$)', re.I)
 # Photos of a marked or handwritten reply, saved beside the case notes, are not tasks themselves.
 REPLY_PHOTO = re.compile(r'^(correction|suggestion|letter|score)\b', re.I)
 TASK = re.compile(r'case notes|writing task|write (a|an) (letter|referral|discharge)|letter of (referral|advice)', re.I)
@@ -124,15 +128,21 @@ def pending_cards(published, answers, by_sha):
         image = file['format'] in ('jpg', 'jpeg', 'png', 'heic', 'webp')
         if sum(len(SIGNED.findall(page.get('text') or '')) for page in pages) >= 3:
             skills = skills - {'writing'}  # the file already prints sample letters for its tasks
+        whole = '\n'.join(page.get('text') or '' for page in pages)
+        sampled = 'writing' in skills and len(pages) <= 4 and CASE_TASK.search(whole)
         found = []
         for page in pages:
             text = page.get('text') or ''
             kind = ('speaking' if 'speaking' in skills and is_card(text)
                     else 'writing' if 'writing' in skills and TASK.search(text) and not NOT_CARD.search(text) else None)
+            if kind is None and sampled and TASK.search(text) and 'yours' in text.lower():
+                kind = 'writing'
             if kind is None and image and len(text.strip()) < 80 and not REPLY_PHOTO.search(file['filename']):
                 kind = 'unreadable photo'
             if kind and page['number'] not in covered.get(sha, ()):
                 found.append({'page': page['number'], 'kind': kind, 'start': ' '.join(text.split())[:140]})
+        if not found and sha not in covered and 'writing' in skills and len(pages) <= 4 and NOTES_FILE.search(file['filename']):
+            found.append({'page': pages[0]['number'], 'kind': 'writing', 'start': 'Case notes by filename; read the original file'})
         if found:
             pending.append({'sha256': sha, 'filename': file['filename'], 'format': file['format'], 'pages': found})
     return pending

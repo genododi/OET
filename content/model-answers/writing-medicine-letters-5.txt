@@ -138,7 +138,7 @@ L: Doctor
 kind: letter
 title: Emergency referral — likely anterior myocardial infarction with acute asthma in a 48-year-old
 source: Telegram · notes.pdf / notes3.jpeg (John Elvin), Medicine Letter 1
-shas: 57b7894e d43b9180
+shas: 57b7894e d43b9180 4cc5d07b a99ff5fc
 phrases: I am writing to refer … with a likely … | He presented today with … | Treatment given before transfer: … | His background includes … | Thank you for your urgent assessment
 L: Dr Jeremy Barnett
 L: Emergency Registrar
@@ -182,7 +182,7 @@ L: Doctor
 kind: letter
 title: Referral to a gastroenterologist — two weeks of dysphagia to solids with epigastric pain
 source: Telegram · letter.pdf (Ms Anne Hall), pages 2–3
-shas: 519b6c1d@2-3 4f872f3c
+shas: 519b6c1d@2-3 4f872f3c 03abcdb7
 phrases: I am writing to refer … for further investigation and a definitive diagnosis of … | The symptoms began … following … | She denies … | My provisional diagnosis is … | I would appreciate your opinion and an endoscopy if you consider it necessary
 L: Dr Jason Roberts
 L: Gastroenterologist

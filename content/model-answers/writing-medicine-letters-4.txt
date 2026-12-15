@@ -91,7 +91,7 @@ L: Doctor
 kind: letter
 title: Referral to an orthopaedic surgeon — worsening bilateral knee osteoarthritis and a Baker's cyst
 source: WRITING TASKS_ · Medicine, OET October 2015, pages 37–38
-shas: a91ea113@37-38 53b57c42
+shas: a91ea113@37-38 53b57c42 5569501f
 phrases: I am writing to refer … for assessment and management of … | This has significantly affected her daily activities | Her medical history is significant for … | I would appreciate your opinion on whether …
 L: Dr Bronwyn Clarke
 L: Orthopaedic Surgeon

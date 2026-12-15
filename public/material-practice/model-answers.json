@@ -7803,14 +7803,294 @@
     "Yours sincerely,",
     "Doctor"
    ]
+  },
+  "letter-darren-walker-prostate": {
+   "id": "letter-darren-walker-prostate",
+   "kind": "letter",
+   "title": "Referral to a urologist — raised PSA and an enlarged, hard prostate, ?prostate cancer",
+   "source": "Darren Walker case notes (2012 version; the 2009 copy differs only in its dates)",
+   "phrases": [
+    "… whose recent findings raise the possibility of …",
+    "On examination, his prostate was hard and enlarged",
+    "Of note, his father was diagnosed with …",
+    "He has since cut down to …",
+    "Please inform me of the outcome"
+   ],
+   "letter": [
+    "Dr David Booker",
+    "Urologist",
+    "259 Wickham Terrace",
+    "Brisbane 4001",
+    "15 August 2012",
+    "Dear Dr Booker,",
+    "Re: Mr Darren Walker, DOB 5 July 1972",
+    "I am writing to refer Mr Walker, a 40-year-old married father of two, whose recent findings raise the possibility of prostate cancer. I would appreciate your assessment and consideration of a prostate biopsy.",
+    "When Mr Walker attended yesterday, he complained of discomfort when passing urine. On digital rectal examination, his prostate was hard and enlarged, and his prostate-specific antigen level was 10. Of note, his father, now aged 71, was diagnosed with prostate cancer in 2002.",
+    "Mr Walker had first attended for a routine check-up on 9 July. At that time, his cardiovascular and respiratory examinations and urinalysis were normal. However, his blood pressure was 165/90 and he weighed 85 kg at a height of 173 cm. He was smoking 20 cigarettes a day and did no regular exercise because of long working hours. I advised him to stop smoking and lose weight.",
+    "He has responded well to this advice. He has since cut down to ten cigarettes a day, attends a gym twice a week and has lost 8 kg. Yesterday, his blood pressure had improved to 145/80. I will review this and his smoking in two months.",
+    "Please inform me of the outcome of your assessment.",
+    "Yours sincerely,",
+    "Doctor"
+   ]
+  },
+  "letter-dulcie-wood-palpitations": {
+   "id": "letter-dulcie-wood-palpitations",
+   "kind": "letter",
+   "title": "Referral to a cardiologist — worsening heart flutter in a 66-year-old despite treatment",
+   "source": "Dulcie Wood case notes (2012 version; the 2009 copy differs only in its dates)",
+   "phrases": [
+    "As arranged with your receptionist, …",
+    "She initially improved; however, …",
+    "… now occur several times a day and at night",
+    "She specifically requested a referral to you because …",
+    "I would appreciate your assessment and advice on …"
+   ],
+   "letter": [
+    "Dr Vincent Raymond",
+    "Cardiologist",
+    "422 Wickham Terrace",
+    "Brisbane 4001",
+    "8 August 2012",
+    "Dear Dr Raymond,",
+    "Re: Mrs Dulcie Wood, DOB 15 July 1946",
+    "Thank you for agreeing to see Mrs Wood, a 66-year-old widow with worsening episodes of heart flutter. As arranged with your receptionist, her appointment is at 8 am on 14 August 2012.",
+    "Mrs Wood first attended on 3 July, having felt a fluttering sensation in her chest several times over the previous few weeks. Her blood pressure was 145/75 and her pulse was 80 and regular. Her cardiovascular and respiratory examinations and ECG were normal. I prescribed Noten, half a 50 mg tablet each morning.",
+    "On 17 July, the sensations were less frequent, but they had woken her twice at night. I therefore increased the dose to half a tablet twice daily.",
+    "Mrs Wood initially improved. However, over the last three days, the episodes have occurred several times a day and at night. Today, she was very anxious and upset. Her blood pressure had risen to 180/90, with a pulse of 70.",
+    "Her mother died of an acute myocardial infarction at the age of 52. Mrs Wood asked to see you because you treated her sister for the same condition. She does not smoke, rarely drinks alcohol and has no known allergies. She also takes Zocor 20 mg and Caltrate daily.",
+    "I would appreciate your assessment and advice on her ongoing management.",
+    "Yours sincerely,",
+    "Doctor"
+   ]
+  },
+  "letter-james-warden-hernia": {
+   "id": "letter-james-warden-hernia",
+   "kind": "letter",
+   "title": "Referral to a surgeon — bilateral inguinal hernias; patient prefers a local anaesthetic",
+   "source": "Telegram · notes.docx (Mr James Warden)",
+   "phrases": [
+    "I am writing to refer … for surgical assessment of …",
+    "He initially wished to avoid surgery",
+    "The swelling has increased markedly since …",
+    "He has now agreed to a referral but would prefer …",
+    "Please note that he is allergic to …"
+   ],
+   "letter": [
+    "Dr Glynn Howard",
+    "Surgeon",
+    "249 Wickham Terrace",
+    "Brisbane 4001",
+    "25 August 2012",
+    "Dear Dr Howard,",
+    "Re: Mr James Warden, DOB 5 July 1932",
+    "I am writing to refer Mr Warden, an 80-year-old widower who lives alone, for surgical assessment of bilateral inguinal hernias.",
+    "Mr Warden first mentioned a small swelling in his right groin at a check-up on 9 July. The findings were consistent with an inguinal hernia. We discussed the options, but he wished to avoid surgery, so I advised him not to lift anything heavy and planned a review in three months.",
+    "Today, he returned early after having difficulty lifting a heavy wheelbarrow while gardening. He has a regular dull ache in his right groin and has noticed that the swelling is larger. On examination, the right-sided swelling had increased markedly, and there was a small swelling in the left groin.",
+    "He has now agreed to a referral but would prefer a local anaesthetic, as a friend told him that it has fewer after-effects than a general anaesthetic.",
+    "Mr Warden has had hypertension for five years. Today, his blood pressure was 140/80 and his pulse was 70 and regular. His medication consists of Noten 50 mg and half an aspirin daily, Normison 10 mg at night when required, and a multivitamin. He does not smoke and has reduced his alcohol intake as advised. Please note that he is allergic to penicillin.",
+    "I would appreciate your assessment and management.",
+    "Yours sincerely,",
+    "Doctor"
+   ]
+  },
+  "letter-allen-mathis-heart-failure": {
+   "id": "letter-allen-mathis-heart-failure",
+   "kind": "letter",
+   "title": "Urgent referral to an emergency cardiologist — acute heart failure with possible silent ischaemia",
+   "source": "Telegram · notes.pdf (Mr Allen Mathis, November 2018)",
+   "phrases": [
+    "I am writing to refer … urgently …",
+    "He is now unable to sleep lying flat",
+    "He has had no chest pain; however, …",
+    "These changes were not present six months ago",
+    "I would appreciate your urgent assessment and advice on …"
+   ],
+   "letter": [
+    "Cardiologist",
+    "Emergency Department",
+    "Central Hospital",
+    "Stillwater",
+    "3 November 2018",
+    "Dear Doctor,",
+    "Re: Mr Allen Mathis, aged 61",
+    "I am writing to refer Mr Mathis urgently with signs of biventricular heart failure and possible silent myocardial ischaemia.",
+    "Over the past two months, Mr Mathis has had worsening breathlessness, reduced exercise tolerance and ankle swelling. For the past few days, he has been unable to sleep lying flat. He has had no chest pain.",
+    "On examination today, his blood pressure was 148/98 and his temperature was 36.8°C. His apex beat was displaced laterally, with an ejection systolic murmur. There were crackles at both lung bases and swelling of both ankles. His ECG showed T-wave inversion in the anterolateral leads, without Q waves or ST elevation. This is a change from six months ago.",
+    "Mr Mathis has ischaemic heart disease and had a coronary angioplasty after an acute myocardial infarction in 2011. He also has hypertension, obesity and poorly controlled diabetes, with an HbA1c of 10% and fasting glucose levels of between 5 and 25 mmol/L. He stopped smoking seven years ago after smoking for 35 years.",
+    "His current medication consists of NovoRapid and Lantus insulin, metformin, metoprolol, aspirin, rosuvastatin, nifedipine and hydrochlorothiazide.",
+    "I would appreciate your urgent assessment and advice on managing his acute heart failure and possible ischaemia.",
+    "Yours faithfully,",
+    "Doctor"
+   ]
+  },
+  "letter-bethany-tailor-schizophrenia-discharge": {
+   "id": "letter-bethany-tailor-schizophrenia-discharge",
+   "kind": "letter",
+   "title": "Discharge letter to a GP — 35-year-old recovering from a relapse of schizophrenia",
+   "source": "Telegram · case notes.pdf (Ms Bethany Tailor), Task 1",
+   "phrases": [
+    "… is being discharged today following …",
+    "She had not been taking her medication",
+    "Since 10 March, she has reported no …",
+    "She is at risk of relapse if …",
+    "I would be grateful if you could monitor …"
+   ],
+   "letter": [
+    "Dr Giovanni DiCoccio",
+    "Proudhurst Family Practice",
+    "231 Brightfield Avenue",
+    "Proudhurst",
+    "18 March 2018",
+    "Dear Dr DiCoccio,",
+    "Re: Ms Bethany Tailor, aged 35",
+    "Ms Tailor is being discharged today following treatment for a relapse of schizophrenia. I would be grateful for your ongoing monitoring.",
+    "Ms Tailor admitted herself to St Mary's Public Hospital on 1 March. She had not been taking her medication and had used cocaine the day before. She was agitated and aggressive, with disordered thinking. She was hearing voices telling her to harm herself, seeing shadowy figures and believed that she had personal connections to political leaders.",
+    "Risperidone was started on admission, and she has made good progress. Since 10 March, she has reported no hallucinations and her thinking has been more organised. She is able to set aside her delusions and concentrate on her daily activities. Her insight is now good, although her judgement remains fair.",
+    "Ms Tailor has been prescribed risperidone 4 mg nightly, with an additional 1 mg up to twice daily if required for agitation or psychosis. She will return to her apartment and be followed up at Proudhurst Mental Health Clinic.",
+    "She is at risk of relapse if she stops her medication or returns to using cocaine or alcohol. Please encourage her to continue her treatment and avoid these substances. She also has hypertension secondary to fibromuscular dysplasia, and hypothyroidism, for which she takes levothyroxine 88 micrograms daily.",
+    "Please contact me if you have any questions.",
+    "Yours sincerely,",
+    "Doctor"
+   ]
+  },
+  "letter-sally-fletcher-endometriosis-discharge": {
+   "id": "letter-sally-fletcher-endometriosis-discharge",
+   "kind": "letter",
+   "title": "Discharge letter to a GP — day of laparoscopic surgery for an endometriotic cyst",
+   "source": "Telegram · case notes.pdf (Mrs Sally Fletcher), Task 2",
+   "phrases": [
+    "… is being discharged into your care following …",
+    "The procedure was completed without complications",
+    "She has been advised to …",
+    "She must not drive while taking …",
+    "It may be helpful to discuss …"
+   ],
+   "letter": [
+    "Dr Stevens",
+    "Mill Street Surgery",
+    "Farnham",
+    "GU10 1HA",
+    "25 March 2018",
+    "Dear Dr Stevens,",
+    "Re: Mrs Sally Fletcher, DOB 3 October 1993",
+    "Mrs Fletcher is being discharged into your care following laparoscopic surgery today for endometriosis.",
+    "Mrs Fletcher had a three-year history of painful periods, with frequent acute pain in the lower left abdomen which persisted despite naproxen. She also had occasional constipation associated with the pain. A transvaginal ultrasound showed a 6 cm cyst, which was likely to be of endometrial origin.",
+    "The surgery was completed without complications. Mrs Fletcher is now comfortable and alert. She has no fever, and her blood tests are all within normal limits. She will go home once she can eat, walk and pass urine independently, and someone must drive her home.",
+    "She has been advised to keep her incisions clean and dry, and she may shower from tomorrow. She can return to her normal diet, and should drink plenty of fluids and walk as much as she can tolerate. She must not drive while taking her pain relief or for 24 to 48 hours after the final dose. Sexual activity can be resumed in two weeks.",
+    "Please monitor her recovery and her need for pain relief. Mrs Fletcher has been trying to conceive for over a year, so it may be helpful to discuss this with her. Please note that she is shy about discussing her sexual history.",
+    "Please contact me if you have any questions.",
+    "Yours sincerely,",
+    "Doctor"
+   ]
+  },
+  "letter-margaret-leon-rectal-bleeding": {
+   "id": "letter-margaret-leon-rectal-bleeding",
+   "kind": "letter",
+   "title": "Referral to a gastroenterologist — rectal bleeding and weight loss, father died of bowel cancer",
+   "source": "Margaret Leon case notes (Referral letter – bowel cancer)",
+   "phrases": [
+    "I am writing to refer … , who has noticed …",
+    "Of particular concern is …",
+    "Her father died of … at the age of …",
+    "Rectal examination revealed no obvious abnormality",
+    "I would appreciate your opinion and …"
+   ],
+   "letter": [
+    "Dr William Carlson",
+    "Gastroenterologist",
+    "First Floor, Ballow Chambers",
+    "56 Wickham Terrace",
+    "Brisbane 4001",
+    "3 July 2009",
+    "Dear Dr Carlson,",
+    "Re: Ms Margaret Leon, DOB 1 August 1949",
+    "I am writing to refer Ms Leon, a 59-year-old woman who has noticed blood in the toilet bowl on two occasions after opening her bowels. I would appreciate your assessment, including a colonoscopy, to investigate for bowel cancer.",
+    "Of particular concern is her family history, as her father died of bowel cancer at the age of 50. Her own colonoscopy three years ago was clear.",
+    "Today, Ms Leon was depressed, very anxious and convinced that she has bowel cancer. She has also been sleeping poorly. Her weight has fallen to 50 kg, from 61 kg in April. Rectal examination revealed no obvious abnormality, and her cardiovascular and respiratory examinations were normal. Her blood pressure was raised at 180/95, with a regular pulse of 88.",
+    "In January, Ms Leon weighed 69 kg and had a blood pressure of 160/90. I advised her to exercise and lose weight, and by April her blood pressure had improved to 140/85. However, her further weight loss of 11 kg since then needs to be explained.",
+    "Ms Leon does not smoke or drink alcohol and has no known allergies. I have prescribed Alepam 15 mg at night as a temporary measure. She is single and cares for her elderly mother.",
+    "I look forward to receiving your opinion.",
+    "Yours sincerely,",
+    "Doctor"
+   ]
+  },
+  "letter-amina-ahmed-meningitis": {
+   "id": "letter-amina-ahmed-meningitis",
+   "kind": "letter",
+   "title": "Emergency referral to a paediatric registrar — 8-year-old with suspected meningococcal meningitis",
+   "source": "Amina Ahmed case notes (Referral letter - meningitis)",
+   "phrases": [
+    "I am writing to refer … for urgent admission",
+    "Her condition has deteriorated since then",
+    "Today, she has developed …",
+    "I have given her a stat dose of …",
+    "Her mother understands only basic English, so …"
+   ],
+   "letter": [
+    "Duty Registrar",
+    "Emergency Paediatric Unit",
+    "Brisbane General Hospital",
+    "140 Grange Road",
+    "Kelvin Grove, QLD 4222",
+    "14 October 2010",
+    "Dear Doctor,",
+    "Re: Amina Ahmed, aged 8",
+    "I am writing to refer Amina for urgent admission with suspected meningococcal meningitis. I have given her a stat dose of intravenous penicillin.",
+    "Today, Amina is lethargic and listless. Her headache has become worse, and she vomited twice last night. On examination, her temperature was 40.2°C and her pulse was 110. She has neck stiffness and a maculopapular rash on her legs. Her blood test showed a white cell count of 18,000 with a left shift, while her urine test was normal.",
+    "Amina first presented on 9 October with a fever of 39.4°C, a runny nose, a mild cough and loss of appetite. She had no rash or neck stiffness, so I diagnosed a viral infection and advised rest and paracetamol. By 12 October, she had developed a continuous headache and lethargy, and her temperature was 39.8°C despite paracetamol. I therefore prescribed Brufen and ordered tests.",
+    "Amina had an appendicectomy two years ago and has no known allergies. She has two brothers, aged four and two. Her parents are very worried. Amina and her father speak English well, but her mother understands only basic, slowly spoken English.",
+    "I would be grateful for your urgent investigation and treatment.",
+    "Yours faithfully,",
+    "Dr Lucy Irving"
+   ]
+  },
+  "letter-jane-macintyre-antenatal": {
+   "id": "letter-jane-macintyre-antenatal",
+   "kind": "letter",
+   "title": "Antenatal referral to an obstetrician — previous severe pre-eclampsia and Factor V Leiden",
+   "source": "Jane MacIntyre case notes (Referral letter – pre-eclampsia), in the combined letters file",
+   "phrases": [
+    "I am writing to refer … for antenatal care and delivery",
+    "Her pregnancy is high risk because of …",
+    "Her first pregnancy was complicated by …",
+    "In view of her risk of thrombosis, I have prescribed …",
+    "The results will be forwarded to you"
+   ],
+   "letter": [
+    "Dr Anne Childers",
+    "Consultant Obstetrician",
+    "Spirit Mother's Hospital",
+    "Stanley Street",
+    "South Brisbane",
+    "24 August 2010",
+    "Dear Dr Childers,",
+    "Re: Mrs Jane MacIntyre, DOB 1 March 1971",
+    "I am writing to refer Mrs MacIntyre, who is 39 and believes she is eight weeks pregnant, for antenatal care and delivery. Her pregnancy is high risk because of her age and her obstetric history.",
+    "This is her fifth pregnancy, and she has had two miscarriages. Her first pregnancy was complicated by severe pre-eclampsia, which required magnesium sulphate, an emergency Caesarean section at 32 weeks and three days in intensive care. Her second child was born at full term, and her blood pressure remained normal.",
+    "Mrs MacIntyre is heterozygous for Factor V Leiden and has a family history of thrombosis. She was given low molecular weight heparin in both of these pregnancies. I have therefore prescribed tinzaparin 3,500 units daily, together with folic acid 400 micrograms daily until 12 weeks.",
+    "Today, her blood pressure was 120/80 and she weighed 60 kg. She has had painful urination for three days, and her urine contained protein, nitrites and blood. I have sent a urine specimen to the laboratory and prescribed cefalexin 250 mg six-hourly for five days for a suspected urinary tract infection.",
+    "The results of her routine antenatal blood tests will be forwarded to you. She has also chosen to have a nuchal translucency scan between 11 and 13 weeks.",
+    "I would appreciate your ongoing care.",
+    "Yours sincerely,",
+    "Dr Liz Kinder"
+   ]
   }
  },
  "bySha": {
   "003a0187fa0b3abc8ff62ac2cb8da561529fff1fd803a0db1e891ba401a1c320": [
    "letter-katherine-topp-fibromyalgia"
   ],
+  "005001a5e748b3d38f5cf7eaa9c6a79d3a72a262da0a89a04830337d1d24870f": [
+   "letter-bethany-tailor-schizophrenia-discharge"
+  ],
+  "02933fdb870a45a4b964e6be6d90de2f5569f4cd29a78ca091471463cd5654ae": [
+   "letter-lola-duval-graves"
+  ],
   "03693b32e9af9ab13ebcb9c8a79f7e15a82430f9f080179d553f4fa5af2b03a5": [
    "gastro-child-discharge"
+  ],
+  "03abcdb76df24d0ba2c0d6c320f51d6238e9ec24f059e31d390779f1410596d3": [
+   "letter-anne-hall-dysphagia"
   ],
   "0452eaed29404355b55f8bf201d5f9ab9204d5fb4db67d82345103ac59d44ae8": [
    "diverticulitis-followup"
@@ -7840,11 +8120,17 @@
   "0a562115acbac2fdcb9fab3a4e8bce5898f0d4ad18f7da131711732c48f19add": [
    "letter-carol-potter-knee-oa"
   ],
+  "0aa8d076032fcfde1f9aa7f083ae8c817aeb744510de520db6ebee5f9f9b3266": [
+   "letter-patrick-newton-ibd"
+  ],
   "16479bcf736dbc10fbcfbf608316765a75cc1f4d9c1576115268728ae429e6d8": [
    "hip-pain-76"
   ],
   "18e16178c0198b092ad94e819265f36aee355ed281bcf04226493cd7b1b7663b": [
    "letter-george-poulos-radiculopathy"
+  ],
+  "1b4ce6239f2856daccb6d3c62ba1f4e42a08ed65d958c36eb22c53ade8f0aefe": [
+   "letter-dulcie-wood-palpitations"
   ],
   "1df3c706e611a4e6b2ed2a8206054cddb86735fa16994e02c64c6568e799651d": [
    "letter-tabitha-taborlin-diabetes"
@@ -7878,6 +8164,9 @@
   ],
   "2d3e5314c74a8e98ced3075f8b894fc5117bd2440ab85bf203d0afb843f29c29": [
    "syncope-real-estate"
+  ],
+  "2e90195c0e4d1259c688a3198c7b61da009eefd3a8de47088af4dfeed9c06bd0": [
+   "letter-joshua-vance-constipation"
   ],
   "37c85f125e2d99438e227cd0242a0fb6fa1018507a73f3dbc51722fda7cc3093": [
    "infected-thigh-wound"
@@ -7945,11 +8234,21 @@
   "45ad0089b3bea448b90f253e2656e51988db3152534ae024b36aa4e2f5e61438": [
    "letter-carol-potter-knee-oa"
   ],
+  "46b8bc12ef58d73293c8444c06d1663c901f871969fbf8ea4df6e05ddac99b38": [
+   "letter-darren-walker-prostate",
+   "letter-dulcie-wood-palpitations",
+   "letter-margaret-leon-rectal-bleeding",
+   "letter-amina-ahmed-meningitis",
+   "letter-jane-macintyre-antenatal"
+  ],
   "4a5b3b2a00da70f802213c13ebd19c218eb9d4267d8a2d7b96694578ee6ccd49": [
    "letter-sarah-day-headache"
   ],
   "4cab72a628b8bc29ed5efc17c0228ec9ca5343dc6cc224aafe6939e9344e0f56": [
    "letter-sarah-day-headache"
+  ],
+  "4cc5d07b9d47d150798c07d7bcef7349c5cddebfdb49afef98dfde0588d0898e": [
+   "letter-john-elvin-anterior-ami"
   ],
   "4ee4b204600e04a48c526f31958cc4b2b33626204eaaafb0c565998928186582": [
    "student-medical-certificate"
@@ -7959,6 +8258,9 @@
   ],
   "4fbf7cde85ebb010d3667434f6c2590a0efe8b8979f0a43c3be5524262213050": [
    "letter-betty-johnson-knee-replacement"
+  ],
+  "50d5406e57f4b9ec12e4325bad5b67c957e7c2f2e771ea73c8bbc6a469171162": [
+   "letter-patricia-welshman-memory"
   ],
   "519b6c1da52338efdf39f06dc4750e8dfdfb2189063fd556673ef6a9a896ca1a": [
    "letter-anne-hall-dysphagia"
@@ -7972,8 +8274,20 @@
   "54d6a66f5acd2beb669d1aa7b7ea0b7643c78bd87f55610a3f4359ecd8a58d2d": [
    "renal-colic-hospital"
   ],
+  "5569501f276a829a1d5455df62b1bfbb065e1eff73f4f31afa5a7ae471578ea6": [
+   "letter-maria-santini-knee-oa"
+  ],
+  "55d308fa01aaf34d144cc2deb54d6cf260af66ad610a1062b79a5df0004b27a9": [
+   "letter-james-seymour-gout"
+  ],
+  "56adacdcaf1ffeb992987abd5a37303461c809fbb46489f939c88453116e65b6": [
+   "letter-amina-ahmed-meningitis"
+  ],
   "57b7894e24edcf6d07c99db80018db61bfd7b07ee2650aba8388046fbc66fcf8": [
    "letter-john-elvin-anterior-ami"
+  ],
+  "5801d48eb4d45336b7a62dfc00c7235fa2eb9a3b775b0367537c5beec75b6def": [
+   "letter-patrick-newton-ibd"
   ],
   "5a964e9e919ee3028fe74db6e80f00040c75a961a7b411779e109877a72927e7": [
    "bee-sting-toddler",
@@ -8163,6 +8477,9 @@
   "9998d406b6058d3a68c1c2a0f211c84d82eaddafc2c2d8f2a24d605b1216db92": [
    "letter-somarni-khaze-breast-cancer"
   ],
+  "a17c4baa6aded731977f4d6c3e8bf03f8c26fffdfb361b70ffc1f3c73e3614b7": [
+   "letter-james-warden-hernia"
+  ],
   "a66124ac36041d351b3b2e2be40eadc934c281e867513c05238ca417b561f7fa": [
    "letter-constance-maxwell-eye-emergency"
   ],
@@ -8171,6 +8488,9 @@
   ],
   "a7dba7b779a1e628c71c36627e778486d61a1dfd37c53bc1220407c3bd24535b": [
    "lipoma-pre-op"
+  ],
+  "a81af6bfd44fc490c03bb2ada48e1150b2ce96d729e50c4234e625427e8d4711": [
+   "letter-sally-fletcher-endometriosis-discharge"
   ],
   "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
    "letter-joshua-vance-constipation",
@@ -8193,6 +8513,9 @@
    "letter-zach-foster-asthma",
    "letter-maria-santini-knee-oa",
    "letter-dolores-hoffmann-depression"
+  ],
+  "a99ff5fcc88e39693d1a34b08ca63b1791995567271a79d4d314323ba0821d1c": [
+   "letter-john-elvin-anterior-ami"
   ],
   "aba286168546903058b5663e52b9b88044968306f3b90a5cb069816356f0256b": [
    "letter-katherine-walter-depression"
@@ -8236,6 +8559,9 @@
   "c30e68bc14720707fe2c5a93af2826b9b582ba02b14f1cbca15ca2ef7de657e5": [
    "diverticulitis-followup"
   ],
+  "c5a5b2160d43b54806baad0a3679cdf0c3eada1747a893ea65eaa71208e7aafe": [
+   "letter-joshua-vance-constipation"
+  ],
   "c6123426713dedc18b2edffc6b940729aea7b60a9e31ec6f3ff9a4fcdf235071": [
    "letter-emma-johnson-severe-asthma"
   ],
@@ -8265,6 +8591,9 @@
   ],
   "d2828ed8ba6954860886e76840b75549cc8a495379f4aedd5b6679faf6d2ed52": [
    "fish-bone-scratch"
+  ],
+  "d39a8c31c8db17f0100cfc9c9f774458db85627f7650958cebb001a006187c78": [
+   "letter-margaret-leon-rectal-bleeding"
   ],
   "d43b91802084e612ceb46b5c02148ee8d3e98797c0d02cdddf1eecbe4161e2eb": [
    "letter-john-elvin-anterior-ami"
@@ -8355,6 +8684,9 @@
   "d85cd3bfb511e405241265649efcddf43dfc02b195de8b706cb7268e22de92bf": [
    "false-sick-certificate"
   ],
+  "d9af870a746ee59afd5c96a2a6e3f8b18b913a3e689ba9add162ae6e2678e3df": [
+   "letter-james-seymour-gout"
+  ],
   "dae6f9ccf3a10337310d9334c66c8e89a98242c9350bc98d5ae4931b561a0595": [
    "letter-brendan-cross-rheumatic-fever"
   ],
@@ -8388,8 +8720,14 @@
   "e6a1fee6bcf965d268ccc86de3672f5e1b3f830b060837c6b0926ebd6bea6723": [
    "bipolar-stopping-medication"
   ],
+  "e86baab01a75c09739c8e0d3d4de6c5bc8d51fe0f82998cca7e708cda51f128d": [
+   "letter-allen-mathis-heart-failure"
+  ],
   "e8b926401ba126707de643f4b2f3491a393bd8d1183090e609f98373ed94a544": [
    "letter-john-haywood-dvt"
+  ],
+  "e92f9b316d397c5cfc06da64a0f38fd35c15b0027c2876b2c43f7573b485b43d": [
+   "letter-dulcie-wood-palpitations"
   ],
   "e98dbad17fdf9b62f5ec97f24ad0fa65e6e40359586727884c6a6d8895464c02": [
    "letter-dolores-hoffmann-depression"
@@ -8408,6 +8746,15 @@
   ],
   "eeaf5b0e9dc9cc5d4147623cf433e8b2153fa49dc0482b258400ba8cb793890f": [
    "letter-derek-romano-inferior-mi"
+  ],
+  "f2ef126cd1e7da4b3010a8f3d7bb61d0247f1fe750adb81152168e8c44e4fdfc": [
+   "letter-darren-walker-prostate"
+  ],
+  "f5c5868dca22b953e8bb85a68f770c8bbf96672dc8cd387168130ccbfd5ca99f": [
+   "letter-dulcie-wood-palpitations"
+  ],
+  "f8951dec174f072dd1d6a8dae24c89653418fb427b6acefc1d5244ad8b45a7cb": [
+   "letter-darren-walker-prostate"
   ],
   "feeb8f735c351338e77663eabc5c8305f194f63d99ccf1f3f5f0c599db926057": [
    "letter-lucy-clarke-unstable-angina"

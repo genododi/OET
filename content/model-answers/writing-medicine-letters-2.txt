@@ -48,7 +48,7 @@ L: Doctor
 kind: letter
 title: Referral to a memory clinic — 85-year-old with progressive memory loss
 source: WRITING TASKS_ · Medicine, OET April 2015, pages 13–14
-shas: a91ea113@13-14 e1641498 7238a700
+shas: a91ea113@13-14 e1641498 7238a700 50d5406e
 phrases: I am writing to request a full memory assessment and diagnosis for … | Her family has noticed … | A brief cognitive assessment showed … | Thank you for your assistance
 L: Dr Jones
 L: Newton Memory Clinic
@@ -70,7 +70,7 @@ L: Doctor
 kind: letter
 title: Referral to a rheumatologist — recurrent gout in a patient worried about rheumatoid arthritis
 source: WRITING TASKS_ · Medicine, OET May 2014, pages 15–16
-shas: a91ea113@15-16
+shas: a91ea113@15-16 55d308fa d9af870a
 phrases: I am writing to refer … at his request | In my opinion, … is the more likely explanation | Investigations showed … | I have enclosed a copy of his pathology results
 L: Dr Malcolm Still
 L: Rheumatologist
