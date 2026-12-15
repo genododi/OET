@@ -1,0 +1,382 @@
+=== letter-john-aloisius-tuberculosis-discharge
+kind: letter
+title: Discharge letter to a GP — pulmonary tuberculosis, with the drug regimen and monitoring plan
+source: John Aloisius case notes (the notes also contain a stray June 2018 entry from another patient's coeliac case, which is left out)
+shas: 34eefc2d
+phrases: … who is being discharged today after treatment for … | His sputum is now clear of acid-fast bacilli | He should continue the four-drug regimen for two months | I recommend directly observed therapy | Please monitor him for drug toxicity
+L: Dr Christine Hodges
+L: 2 Hill Forest Road
+L: Newtown
+L: 11 February 2019
+L: Dear Dr Hodges,
+L: Re: Mr John Aloisius, DOB 4 September 1985
+L: I am writing to update you on Mr Aloisius, an archaeologist who is being discharged today after treatment for pulmonary tuberculosis. He will need ongoing treatment and close monitoring.
+L: Mr Aloisius, who recently returned from a year in a remote region of Latin America, was admitted on 1 February. He had had night sweats, fevers and a productive cough with some blood for several weeks. A chest X-ray showed an apical infiltrate, and his sputum tested positive for tuberculosis. His liver function was normal and his HIV test was negative.
+L: He was isolated and started on isoniazid, rifampicin, pyrazinamide, ethambutol and vitamin B6. He has made good progress, and his sputum stain is now negative. However, he felt lonely and depressed while in isolation.
+L: He should continue all four drugs for two months, followed by isoniazid and rifampicin alone for a further four months. Vitamin B6 should also continue. I recommend that a nurse directly observes his treatment to ensure compliance.
+L: Please monitor him for drug toxicity with regular blood counts and tests of creatinine, liver enzymes and uric acid. His visual acuity and red-green colour perception should also be checked periodically.
+L: Please note that Mr Aloisius is allergic to NSAIDs.
+L: Yours sincerely,
+L: Doctor
+L: Newtown Hospital
+
+=== letter-kenneth-phillips-lung-transplant
+kind: letter
+title: Referral to a regional GP — ongoing support after a bilateral lung transplant
+source: Kenneth Phillips case notes (immunosuppressant doses are printed implausibly high in the notes, so the letter refers to the enclosed list)
+shas: 3555d642
+phrases: … requesting ongoing support for … | He will be staying with his sister while he recovers | He no longer needs supplementary oxygen | His immunosuppressants must be continued without interruption | The wound requires dressing every second day
+L: Dr Maureen Martinson
+L: Tambo Medical Centre
+L: 18 Tamborine Drive
+L: Mt Tamborine QLD 4273
+L: 28 February 2020
+L: Dear Dr Martinson,
+L: Re: Mr Kenneth Phillips, DOB 5 May 1974
+L: I am writing to request your ongoing support for Mr Phillips, a builder who is recovering from a bilateral lung transplant. He will be discharged on 1 March to live near your practice with his sister, who is a nurse.
+L: Mr Phillips has had interstitial lung disease since 2012. He had his transplant on 10 January and was transferred to our rehabilitation ward on 15 February. At first, he was anxious, breathless on walking and reluctant to reduce his oxygen. With education and support, he has made good progress. Today, his oxygen saturation was 94% on room air, and he was walking without aids under supervision. He has agreed to go home without oxygen.
+L: He has a stage 2 pressure ulcer over the coccyx, which needs dressing every second day. He uses a pressure-relieving mattress and cushion, and regular Panadol controls the pain. His sister has offered to help with his dressings and medication.
+L: Mr Phillips is now managing his own medication under supervision. It is essential that his immunosuppressants, cyclosporin, tacrolimus and prednisone, are continued. He also takes preventive antimicrobials. A full list is enclosed. He should remain on a low-listeria diet.
+L: I would be grateful if you could monitor his breathing, wound and medication.
+L: Yours sincerely,
+L: Doctor
+L: Registrar, Rehabilitation Ward, Spirit Hospital
+
+=== letter-betty-weston-carpal-tunnel
+kind: letter
+title: Referral to an occupational therapist — carpal tunnel syndrome, for a wrist splint and ergonomics assessment
+source: Betty Weston case notes (the printed age does not match the clinic dates, so only the date of birth is used)
+shas: b71538bf
+phrases: … for a custom-made wrist splint and an ergonomics assessment | She has difficulty gripping a glass or unscrewing jars | The pain disturbs her sleep | We are managing this conservatively | … to be worn at night, in a neutral position
+L: Ms Alison Goody
+L: Occupational Therapist
+L: Northwood Community Health Centre
+L: Northwood
+L: 12 June 2018
+L: Dear Ms Goody,
+L: Re: Ms Betty Weston, DOB 12 February 1964
+L: I am writing to refer Ms Weston, a supermarket manager with carpal tunnel syndrome of the right hand. She requires a custom-made wrist splint and an ergonomics assessment.
+L: Ms Weston attended our clinic on 10 June with a three-week history of numbness and tingling in her right thumb, index and middle fingers. The pain disturbs her sleep and is relieved by moving her fingers. She has difficulty unscrewing jars and gripping a glass, and objects slip from her hand. There was no history of injury and no swelling, but tests for carpal tunnel syndrome were positive.
+L: We are managing her condition conservatively. I would be grateful if you could provide a splint that holds her wrist in a neutral position, to be worn at night for at least three weeks. Please also assess her daily activities and advise her on how to avoid straining her wrist. She works long hours on her feet and also cares for her 80-year-old mother.
+L: Ms Weston has type 2 diabetes, hypothyroidism and obesity, with a BMI of 32. She is being referred to a physical therapist for a fitness and weight-loss programme that avoids wrist strain. Nerve conduction studies and electromyography are also planned to assess the severity of the condition.
+L: Please contact me if you have any questions.
+L: Yours sincerely,
+L: Doctor
+L: Outpatients Clinic, Northwood Hospital
+
+=== letter-rosemary-mcqueen-coeliac-disease
+kind: letter
+title: Referral to a dietitian — teenager newly diagnosed with coeliac disease, for a gluten-free diet
+source: Rosemary McQueen case notes (the printed age does not match the admission date, so only the date of birth is used)
+shas: 6afe8541
+phrases: … for advice on a strict gluten-free diet | She presented with persistent, greasy diarrhoea | A small bowel biopsy confirmed the diagnosis | She is also anaemic and has a low calcium level | Her blood tests will be repeated in six weeks
+L: Dr Barbara Jones
+L: Dietitian
+L: Brightford General Hospital
+L: Brightford
+L: 8 June 2018
+L: Dear Dr Jones,
+L: Re: Miss Rosemary McQueen, DOB 15 February 2004
+L: I am writing to refer Rosemary, a high school student who has just been diagnosed with coeliac disease. I would appreciate your help in managing her gluten-free diet.
+L: Rosemary was admitted on 6 June with abdominal pain, persistent greasy diarrhoea and a blistering rash over her elbows, knees and buttocks. She had lost 2.5 kg in two weeks and was bruising easily. Stool testing showed fat malabsorption, and all her coeliac antibody tests were positive. A small bowel biopsy today showed flattened villi, which supports the diagnosis.
+L: Blood tests showed that she is anaemic, with a haematocrit of 25%, and has a low calcium level of 6.6 mg/dL. She has been started on ferrous sulphate 200 mg every 12 hours, which she will take for up to six months. Please consider her iron and calcium needs when planning her diet.
+L: Rosemary is ready for discharge today. All gluten must be eliminated from her diet, and her symptoms should then resolve gradually. Her antibodies, blood count and calcium will be repeated in six weeks.
+L: She has intermittent asthma but no known allergies. She lives with her parents and two younger sisters. She enjoyed basketball and swimming until May, when she became too tired. Her father has Crohn's disease and her mother has type 2 diabetes.
+L: Thank you for your assistance with Rosemary's care.
+L: Yours sincerely,
+L: Doctor
+L: Paediatrics, Brightford Hospital
+
+=== letter-sandra-peterson-polypharmacy
+kind: letter
+title: Letter introducing a patient to a new GP — 91-year-old after dehydration and falls, with rationalised medication
+source: Sandra Peterson case notes
+shas: 1d84f4d6
+phrases: As she does not have a regular GP, … | On admission, she was taking 24 medications, including … | We have rationalised her medication as follows | Her daughter, who is very supportive but anxious, … | Her medication will need to be monitored
+L: Dr Diane Dutz
+L: General Practitioner
+L: Spirit Community Health Centre
+L: Cnr Campbell and Goulburn Streets
+L: Liverpool NSW 2170
+L: 22 March 2020
+L: Dear Dr Dutz,
+L: Re: Mrs Sandra Peterson, DOB 1 January 1929
+L: I am writing to introduce Mrs Peterson, a 91-year-old widow who is being discharged today after treatment for dehydration caused by a viral respiratory infection. She has no regular GP and needs ongoing supervision of her medication.
+L: Mrs Peterson was admitted on 20 March after a week of coughing, increasing confusion and three falls, none of which caused injury. Her chest X-ray was normal, and a CT scan of her brain showed no acute changes. She was given intravenous fluids and Augmentin. She now has only an intermittent dry cough and mild confusion, and her blood pressure has improved from 180/75 to 150/70.
+L: On admission, she was taking 24 medications, including six antihypertensives. We have increased metoprolol to 25 mg twice daily and candesartan to 16 mg each morning. We have stopped frusemide, prazosin, amlodipine, her glyceryl trinitrate patch, regular paracetamol, Metamucil and Movicol. She should continue Augmentin 500 mg twice daily for five days.
+L: Mrs Peterson has Alzheimer's dementia, osteoporosis, hypertension and hypercholesterolaemia. She lives with her daughter and son-in-law, and a care worker helps her with bathing every two days. Her daughter is anxious about her health and has requested additional medication in the past. She would therefore benefit from education about the risks of polypharmacy.
+L: Thank you for taking over Mrs Peterson's care.
+L: Yours sincerely,
+L: Doctor
+L: Medical Assessment Unit, Liverpool Hospital
+
+=== letter-monica-fisher-cushing
+kind: letter
+title: Referral to an endocrinologist — rapid weight gain, hirsutism and poor wound healing, ?Cushing's syndrome
+source: Monica Fisher case notes (Writing Test 1)
+shas: 20ff5c77 1ad5d314@10-12
+phrases: … whose symptoms suggest Cushing's syndrome | She has gained 10 kg in three months | She has wounds that are not healing | She has used an inhaled corticosteroid since … | I would appreciate your assessment and advice
+L: Dr David Torpy
+L: Endocrinologist
+L: Royal Adelaide Hospital
+L: Adelaide SA
+L: 8 January 2018
+L: Dear Dr Torpy,
+L: Re: Mrs Monica Fisher, DOB 12 April 1965
+L: I am writing to refer Mrs Fisher, a 52-year-old accountant whose symptoms suggest Cushing's syndrome. I would be grateful for your assessment and further management.
+L: Mrs Fisher presented today with severe tiredness, sudden mood changes and episodes of depression. She has gained 10 kg in the past three months, mainly around her abdomen. She now weighs 85 kg and has a BMI of 34. On examination, she had a red face, hirsutism, and non-healing wounds on her left leg and right forearm. She has also had insomnia since August 2017, for which she was prescribed Stilnox 5 mg for one month.
+L: Mrs Fisher has mild asthma. She has been treated with Serevent and Pulmicort, an inhaled corticosteroid, since December 2007, because Ventolin caused adverse effects. She also has allergic rhinitis, which worsened in 2014 through contact with cats. Immunotherapy was unsuccessful, and her symptoms persist.
+L: Her past history includes an appendicectomy and the removal of a lump from her left breast. She is allergic to dust mites, animal fur and seafood. Her mother has diabetes, asthma and high cholesterol, and her father has had a stroke and has hypertension. Mrs Fisher is married with three children, does not smoke and drinks alcohol socially.
+L: Please contact me if you require any further information.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-john-perrie-nerve-compression
+kind: letter
+title: Referral to an orthopaedic specialist — severe scapular pain with hand numbness, ?nerve compression
+source: John Perrie case notes
+shas: 8066cb10 1ad5d314@28-30
+phrases: … with suspected nerve compression in the left shoulder region | The pain is now constant and radiates down his left arm | It is no longer relieved by … | He initially made a full recovery | Of note, he injured his neck and lower back in …
+L: Dr Merinda Campell
+L: Orthopaedic Specialist
+L: Trauma Department
+L: University College Hospital
+L: 16–18 Westmoreland Street
+L: Marylebone
+L: London W1G 8PH
+L: 2 February 2018
+L: Dear Dr Campell,
+L: Re: Mr John Perrie, aged 48
+L: I am writing to refer Mr Perrie, a janitor with severe pain in the left shoulder blade and numbness in his left hand. I suspect a compressed nerve and would appreciate your assessment.
+L: Mr Perrie attended today with severe, constant scapular pain radiating down his left arm. It is not relieved by over-the-counter painkillers, which is significant because he has a high pain tolerance. He has also had migraines during the past week. On examination, the area was inflamed. X-rays showed no fracture.
+L: He first presented on 11 December 2017 with a two-week history of tingling in the left arm and hand and occasional pain in the left shoulder blade. He had a slouched posture and muscle inflammation, and I diagnosed a muscle strain. I advised him to rest and avoid repetitive physical activity, and prescribed ibuprofen 400 mg as needed. By 6 January, the pain and inflammation had resolved and he was able to return to his usual activities.
+L: Of note, Mr Perrie injured his neck and lower back in a car accident in 2015. He also broke a clavicle in 2012 and had knee ligament surgery in 2007. He plays tennis every two weeks. He takes iron, multivitamins and caffeine pills, and is allergic to penicillin.
+L: I look forward to your opinion.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-chadwick-hooper-space-occupying-lesion
+kind: letter
+title: Emergency referral to a neurologist — worsening headaches with new neurological signs, ?space-occupying lesion
+source: Chadwick Hooper case notes (Writing Test 4)
+shas: 3b836b2d 1ad5d314@19-21
+phrases: … who requires emergency admission | He collapsed at home today after … | He has slurred speech and an impaired level of consciousness | His headaches have progressively worsened since … | I suspect an intracranial space-occupying lesion
+L: Dr Michael Biggs
+L: Neurologist
+L: North Shore Private Hospital
+L: 3 Westbourne Street
+L: St Leonards NSW
+L: 6 April 2018
+L: Dear Dr Biggs,
+L: Re: Mr Chadwick Hooper, DOB 26 January 1993
+L: Thank you for seeing Mr Hooper, a 25-year-old bartender with worsening headaches and new neurological signs. I suspect a space-occupying lesion. He requires emergency admission and urgent investigation.
+L: I visited Mr Hooper at home today after he collapsed following three hours of excruciating left-sided headache. He had an impaired level of consciousness, slurred speech, and altered sensation in his right arm and leg. The right knee jerk was increased. His pulse was 100 and his blood pressure was 155/90.
+L: Mr Hooper first presented on 13 February with a persistent frontal headache, nausea and blurred vision of six hours' duration. There was no photophobia or neck stiffness, his visual acuity was normal, and he was treated with paracetamol. On 26 February, he returned with a severe, throbbing left-sided headache, blurred vision, three episodes of vomiting and altered sensation on the right side. His pulse was 112 and his blood pressure was 160/95. He was given intramuscular pethidine 100 mg and Maxolon 10 mg.
+L: He has no family history of headache. He is alcohol dependent and smokes two to three cigarettes a day. He was involved in a road traffic accident in 2005. He takes no regular medication and is allergic to peanuts and seafood.
+L: I would be grateful for your immediate attention to this patient.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-rachel-johnson-myeloma-home-care
+kind: letter
+title: Letter to a GP — home visits for diet and medication support in a patient with probable multiple myeloma
+source: Rachel Johnson case notes (Writing Test 3)
+shas: 6486b0e0 1ad5d314@16-18
+phrases: … who would benefit from home visits twice a week | She lives alone and has become very depressed | She has been drinking heavily to relieve the pain | Investigations suggest multiple myeloma | Please ensure that she takes her medication as prescribed
+L: Dr Karin Schachinger
+L: General Practitioner
+L: Healthclic Concierge Medicine
+L: 57 Berkeley Square
+L: London
+L: 10 April 2018
+L: Dear Dr Schachinger,
+L: Re: Mrs Rachel Johnson, DOB 25 November 1948
+L: I am writing to request home visits twice a week for Mrs Johnson, a 69-year-old retired teacher with a provisional diagnosis of multiple myeloma. She needs help with her diet and medication.
+L: Mrs Johnson first presented on 18 March with a six-week history of muscle pain. I prescribed ibuprofen and advised her to stop taking simvastatin. However, the pain has continued all day and is worst at night. X-rays today showed multiple destructive bone lesions, and her urine was positive for Bence-Jones protein.
+L: She has lost 6 kg in two months and is very depressed about her life. She has been drinking heavily to relieve the pain and has a history of alcohol dependence since 2000. She is divorced, has no children and lives alone.
+L: I would be grateful if you could monitor her nutrition and weight, and help her to follow a suitable diet plan. Please also ensure that she takes her amitriptyline 25 mg three times daily as prescribed, and encourage her to reduce her alcohol intake. I would also appreciate your monitoring her pain, mood and blood pressure, which was 160/90 today.
+L: Mrs Johnson has also had a herniated disc and high cholesterol. She has no allergies.
+L: Thank you for your assistance with her care.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-edward-miller-cirrhosis
+kind: letter
+title: Referral to a gastroenterologist — ascites and abnormal liver function in a man with alcohol dependence, ?cirrhosis
+source: Edward Miller case notes
+shas: 0714c9a6 1ad5d314@25-27
+phrases: … with a provisional diagnosis of liver cirrhosis | His condition has deteriorated over the past four days | Examination revealed ascites | His liver enzymes were elevated | He lives alone and is dependent on alcohol
+L: Dr Jason Roberts
+L: Gastroenterologist
+L: Newton Hospital
+L: 111 High Street
+L: Newton
+L: 14 April 2018
+L: Dear Dr Roberts,
+L: Re: Mr Edward Miller, DOB 21 October 1950
+L: I am writing to refer Mr Miller, a 67-year-old retired army officer with a provisional diagnosis of liver cirrhosis, for urgent assessment and management.
+L: Mr Miller presented today in great distress, with severe vomiting, fatigue, itching and shortness of breath. He also had persistent pain in the right side of his abdomen. On examination, he had ascites. His temperature was 38.2°C, his respiratory rate was 28, his pulse was 88 and his blood pressure was 150/90. Blood tests showed raised levels of alkaline phosphatase, LDH, AST and ALT.
+L: He had first attended on 10 April with a five-day history of nausea, vomiting and right-sided abdominal pain, which had begun after he drank vodka. He had also lost 5 kg. He had a temperature of 38.2°C, but there were no other abnormal findings. His symptoms settled after an injection of pantoprazole and domperidone.
+L: Mr Miller is dependent on alcohol and smokes a packet of cigarettes a day. He has had diabetes and hypertension since 2012, for which he uses insulin and takes amlodipine 5 mg daily. He had jaundice in childhood and meningitis in 1970. He is allergic to peanuts. He is a widower and lives alone.
+L: I would appreciate your seeing Mr Miller as soon as possible.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-lisa-hilton-varicose-veins
+kind: letter
+title: Referral to a surgeon — varicose veins with a recent episode of thrombophlebitis
+source: Lisa Hilton case notes (Writing Test 2; the notes prescribe flucloxacillin to a patient allergic to penicillin, so the letter says "antibiotics" and states the allergy)
+shas: 5c44bb37 1ad5d314@13-14
+phrases: … for surgical management of her varicose veins | She has since improved with treatment | The redness in the affected leg has decreased | She has consented to surgery | Please note that she is allergic to penicillin
+L: Dr Greg Boyle
+L: Surgeon
+L: Surgical Outpatient Clinic
+L: Newton Hospital
+L: 23 March 2018
+L: Dear Dr Boyle,
+L: Re: Mrs Lisa Hilton, DOB 11 September 1961
+L: I am writing to refer Mrs Hilton, a 56-year-old housewife with varicose veins complicated by acute thrombophlebitis, for assessment and surgical management.
+L: Mrs Hilton presented on 16 March with worsening leg pain and swelling in both legs, particularly when walking. She had also noticed occasional redness over the veins since pregnancy. Examination revealed multiple varicose veins, unhealthy skin and a positive cough impulse test. I recommended support stockings and discussed the possibility of surgery if her condition worsened.
+L: On 20 March, she returned in great distress with severe pain in her right leg, which was not relieved by analgesics. Her temperature was 38.2°C, her pulse was 100 and her blood pressure was 140/80. The left leg was unchanged. I prescribed a ten-day course of antibiotics, and Panadeine Forte for the pain.
+L: Today, her condition has improved, and the redness in the affected leg has decreased. We discussed her options, and she has consented to surgical removal of the veins.
+L: Mrs Hilton is a non-smoker with a BMI of 25.3. She had a hysterectomy for a uterine fibroid in 2013 and jaundice in 1970. Please note that she is allergic to penicillin. Both of her parents have hypertension, and her mother also has diabetes.
+L: Thank you for seeing Mrs Hilton. I look forward to your report.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-jennifer-haydon-spinal-metastases
+kind: letter
+title: Referral to an oncologist — back pain and nerve signs after breast cancer, ?lumbar spine metastases
+source: Jennifer Haydon case notes
+shas: 372bc397 1ad5d314@34-36
+phrases: … for assessment and palliative care | She now has severe, constant low back pain | Examination revealed sensory loss and an absent knee jerk | I suspect that the tumour has spread to her lumbar spine | She was treated last year for …
+L: Dr George Thomas
+L: Oncologist
+L: Middlemore Hospital
+L: 100 Hospital Road
+L: Otahuhu
+L: Auckland 2025
+L: 12 January 2018
+L: Dear Dr Thomas,
+L: Re: Mrs Jennifer Haydon, DOB 20 August 1960
+L: I am writing to refer Mrs Haydon, a 57-year-old woman who was treated for breast cancer last year and now has signs of spread to the lumbar spine. I would be grateful for your urgent assessment and palliative care.
+L: Today, Mrs Haydon reported the sudden onset of severe low back pain. It had begun as mild pain five weeks ago. The pain is constant, radiates down the back of her left leg, is worse on movement and keeps her awake at night. She has lost her appetite and 5 kg in weight. On examination, there was sensory loss over the front of the thigh and the knee jerk was absent.
+L: She first attended in June 2017 with a 1.5 cm lump in her right breast. Although her mammogram was normal, a biopsy confirmed adenocarcinoma. She had a local excision and axillary clearance, followed by radiotherapy. The tumour was grade 2 and hormone receptor negative. At her review on 7 July, there was no evidence of metastases and chemotherapy was planned.
+L: Mrs Haydon was very anxious when she was first diagnosed and will need support. She is married with two children, smokes heavily and has no family history of breast disease.
+L: I suggest a bone scan, CT scans of her chest and abdomen, and radiotherapy for pain control.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-elizabeth-miro-inflammatory-breast-cancer
+kind: letter
+title: Urgent referral to a breast oncologist — inflammatory breast cancer with recurrent depression
+source: Elizabeth Miro case notes
+shas: 9f352211
+phrases: … with newly diagnosed inflammatory breast cancer | There was no improvement after a course of antibiotics | A core biopsy confirmed … | She is shocked by the diagnosis and finding it difficult to accept | Her blood results will be forwarded to you
+L: Dr Emma Smiley
+L: Breast Cancer Oncologist
+L: Spirit Breast Clinic
+L: Suite 303, Bullhead Street
+L: Bulla NSW 2898
+L: 20 May 2019
+L: Dear Dr Smiley,
+L: Re: Mrs Elizabeth Miro, DOB 23 October 1970
+L: I am writing to refer Mrs Miro, a 48-year-old laboratory technician with newly diagnosed inflammatory breast cancer, for urgent evaluation, staging and treatment.
+L: Mrs Miro first presented on 19 April with three weeks of worsening pain, swelling, redness and warmth in her right breast. Non-tender lymph nodes were palpable in the right axilla. I prescribed flucloxacillin for possible mastitis and arranged imaging, but she postponed her follow-up.
+L: When she returned yesterday, there had been no improvement. The breast was swollen and tender, with diffuse redness, peau d'orange and nipple retraction. A mammogram and an ultrasound showed skin thickening, a deep, spiculated mass about 4 mm in diameter and two enlarged axillary nodes. A core biopsy has confirmed infiltrating ductal carcinoma.
+L: Mrs Miro is shocked and finding the diagnosis difficult to accept. She has been tearful and lacking in energy for three months. She feels hopeless, and also guilty because she supports her husband and three children. She had depression in 2015, so I have restarted fluoxetine 20 mg daily and referred her to her psychiatrist, Dr Sara Anderson.
+L: Her mother had ovarian cancer and a maternal aunt died of breast cancer. Mrs Miro had mastitis in the same breast in 2017, and her last normal mammogram was in 2015.
+L: I have ordered baseline blood tests and will forward the results to you.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-jennifer-harley-palliative-care
+kind: letter
+title: Referral to a palliative care nurse — terminal breast cancer, patient wishes to die at home
+source: Jennifer Harley case notes (Writing Test 5; the notes give no date and word the 2016 recurrence unclearly)
+shas: d7571e17 1ad5d314@22-23
+phrases: … who has terminal cancer and wishes to die at home | She requires regular pressure-area care | Please support both her and her family | Her faith is very important to her | She would welcome visits from her local priest
+L: Palliative Care Nurse
+L: District Nursing Centre
+L: Coburg VIC 3058
+L: [Today's date]
+L: Dear Nurse,
+L: Re: Mrs Jennifer Harley, DOB 22 September 1950
+L: I am writing to refer Mrs Harley, a retired teacher with terminal cancer, for palliative care at home. She wishes to die at home with her family beside her.
+L: Mrs Harley was diagnosed with cancer of the left breast in 2012 and was treated with radiotherapy and a mastectomy. After a period of remission, she now has cancer in the right breast with secondaries in the lungs. She also has diabetes, which was diagnosed in 2004, and is allergic to seafood. Her BMI is 33.75.
+L: I would be grateful if you could visit Mrs Harley at home. She will need a daily sponge bath and pressure-area care every four hours. She has a pressure sore on her right buttock, which should be dressed with DuoDERM. She takes morphine tablets for pain, so please monitor how well this is controlled.
+L: Mrs Harley should have fluids and semi-solid food, such as mashed meals. Please advise her family on how to prepare these, bearing in mind her diabetes.
+L: She lives with her husband and has three children and eight grandchildren. They will all need psychological support at this difficult time. Mrs Harley has a strong faith and is active in her church. Please arrange pastoral care from her local priest and, if she wishes, prayer gatherings at home.
+L: Thank you for your care of Mrs Harley and her family. Please contact me if her condition changes.
+L: Yours faithfully,
+L: Doctor
+
+=== letter-james-smith-lung-transplant
+kind: letter
+title: Referral to a thoracic surgeon — 14-year-old with cystic fibrosis, to assess suitability for a double lung transplant
+source: James Smith case notes (cystic fibrosis)
+shas: c820bfc4
+phrases: … to assess his suitability for a double lung transplant | He was admitted with severe breathlessness and … | He has made a satisfactory recovery | His lung infections are becoming more frequent | His illness is also affecting his education
+L: Dr G Stark
+L: Surgeon
+L: Department of Thoracic Medicine
+L: Smithtown Hospital
+L: Smithtown
+L: 17 February 2019
+L: Dear Dr Stark,
+L: Re: James Smith, DOB 26 October 2004
+L: I am writing to refer James, a 14-year-old student with cystic fibrosis and frequent lung infections. I would be grateful if you could review him and assess his suitability for a double lung transplant.
+L: James was admitted on 2 February with severe shortness of breath, a cough with blood-stained sputum, fever and facial pain. His oxygen saturation was 80%, and his respiratory rate rose to 30. A wheeze and crackles were heard at the bases of both lungs. A chest X-ray showed pneumonia and a pleural effusion, and a CT scan confirmed chronic sinusitis.
+L: He was given oxygen and ampicillin-sulbactam, followed by azithromycin and ciprofloxacin. He has now completed the antibiotics and made a satisfactory recovery. However, his lung infections are likely to become more frequent. He is also missing school because of hospital visits, and we have discussed home-schooling.
+L: James was diagnosed with cystic fibrosis in 2006. He also has focal epilepsy and chronic sinus infections. He takes Pulmozyme, Creon, phenytoin 100 mg three times daily and paracetamol, and has no allergies. He is inactive and has a BMI of 28.5. He will therefore see a dietitian, as well as a physiotherapist for airway clearance.
+L: He lives with his mother, Bridget. His father died of lung cancer.
+L: I look forward to your opinion.
+L: Yours sincerely,
+L: Doctor
+L: Respiratory Unit, Bridgeford General Hospital
+
+=== letter-eleanor-holmes-transfer
+kind: letter
+title: Transfer letter to a paediatric ward in the UK — 8-year-old recovering from near drowning
+source: Eleanor Holmes case notes, Spain version (transfer to East Hospital, UK)
+shas: 82af1f06
+phrases: … who is being transferred to your ward today | She was found face down after 15 to 20 minutes | She required mechanical ventilation until … | She may have difficulty articulating her speech | Please also discuss … with her parents
+L: Dr Patricia Jones
+L: Ward Doctor
+L: Paediatrics Ward
+L: East Hospital
+L: United Kingdom
+L: 26 September 2019
+L: Dear Dr Jones,
+L: Re: Miss Eleanor Holmes, DOB 11 January 2011
+L: Thank you for accepting Eleanor, an eight-year-old girl who is recovering from a near drowning with possible hypoxic brain injury. She is being transferred to you today for continuing care and neurological assessment.
+L: On 24 August, Eleanor fell into a lake while on holiday in Barcelona. She was found face down 15 to 20 minutes later, and paramedics arrived ten minutes after that. On admission, she had no pulse, was not breathing and had fixed, dilated pupils. Her temperature was 27.7°C. She was resuscitated, ventilated and gradually rewarmed.
+L: By 28 August, she was stable and was transferred from intensive care to our general ward. Her ventilation was gradually withdrawn and was stopped on 5 September. By then, she was responding to commands and communicating at a basic level. However, she had difficulty concentrating, possible dysarthria, headaches and a cough with pink sputum. She has been receiving speech therapy, and paracetamol three times daily.
+L: Please continue her speech therapy and monitor her cough, headaches and speech. I would also be grateful if you could arrange neuropsychological, visual-spatial and IQ tests, as problems may appear later. Please also discuss the possible long-term effects of hypoxia with her parents, Philippa and James.
+L: Before the accident, Eleanor was an active child who enjoyed sport and dancing. Her only ongoing condition is mild eczema.
+L: Yours sincerely,
+L: Doctor
+L: Southwick Park Hospital
+
+=== letter-eleanor-holmes-discharge
+kind: letter
+title: Discharge letter to a GP — 8-year-old recovering from near drowning
+source: Eleanor Holmes case notes, discharge version (letter to Dr McAndrews)
+shas: 8fe05920
+phrases: … who is being discharged today following … | She has made good progress | Her neurological examination was clear, but … | Her parents are concerned about the long-term effects | They have been advised to bring her to A&E if …
+L: Dr Fiona McAndrews
+L: Bennett's Hill Medical Group
+L: 59 Embankment Street
+L: Mitchelstown
+L: 26 September 2019
+L: Dear Dr McAndrews,
+L: Re: Miss Eleanor Holmes, aged 8
+L: I am writing to update you on Eleanor, who is being discharged today after treatment for a near drowning with possible hypoxic brain injury. I would be grateful for your follow-up of her cough and headaches.
+L: On 24 August, Eleanor fell into a lake and was found face down 15 to 20 minutes later. On arrival, she had no pulse, was not breathing and had a temperature of 27.7°C. She was resuscitated, rewarmed and ventilated. Four days later, she was stable enough to leave intensive care.
+L: Mechanical ventilation was stopped in early September, when Eleanor began to respond to commands. At that time, she had headaches, poor concentration, unclear speech and a cough with pink sputum. Since then, her communication and concentration have improved. She still has some dysarthria and an occasional cough, and takes paracetamol for headaches when needed.
+L: Her neurological examination was clear. As a precaution, she will see a neurologist in one week for neuropsychological, visual-spatial and IQ tests. Her speech therapy will continue.
+L: Eleanor's parents are worried about the long-term effects of hypoxia and would appreciate your reassurance. They have been asked to watch her cough, headaches and concentration, to contact you about minor problems, and to bring her to A&E immediately if her cough worsens, because of the risk of pulmonary oedema.
+L: Please contact me if you have any questions.
+L: Yours sincerely,
+L: Doctor
+L: Southwick Park Hospital

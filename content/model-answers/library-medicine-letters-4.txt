@@ -1,0 +1,389 @@
+# Drafted model letters for Medicine case notes in the study library, batch 4.
+
+=== letter-larry-bukowski-stroke
+kind: letter
+title: Referral to hospital — stroke with persistent loss of speech and refusal of medication
+source: Larry Buskowski facial paralysis.pdf (Writing Test – Doctors). The notes plan aspirin together with garlic tablets; both are reported as written.
+shas: 08733436
+phrases: I am writing to refer … following a stroke | Despite …, he remains unable to … | Of note, he had a previous … | I would be grateful if you could admit …
+L: Dr Clooney
+L: The Royal Melbourne Hospital
+L: Flemington Road
+L: Parkville 3052
+L: 2 April 2004
+L: Dear Dr Clooney,
+L: Re: Mr Larry Bukowski, aged 68
+L: I am writing to refer Mr Bukowski, who had a stroke two weeks ago and still cannot speak, for admission and further management.
+L: On 20 March, Mr Bukowski suddenly dropped a cup of tea at home, developed a right facial droop and lost his speech, apart from grunting and saying "hello". His blood pressure was 170/100 and his pulse 88. A mild stroke was diagnosed, and he was advised to stop smoking, avoid beer and have constant supervision.
+L: One week later, his condition had not worsened, and he was referred to a speech pathologist and a physiotherapist. However, both now report that he lacks motivation. Today, he can communicate only by grunting and gesturing. He is frustrated by his condition and angry with his wife, Ruth, with whom he lives. His blood pressure is unchanged.
+L: Of note, he had a "mini stroke" a year ago, with loss of vision in one eye for 15 minutes. He smoked a packet of cigarettes a day until recently, but he has now stopped both smoking and drinking. He has always refused medication and continues to do so.
+L: I would be grateful if you could admit Mr Bukowski to your general medical ward. The current plan is aspirin twice daily and garlic tablets three times daily to prevent clots. He will also need continued speech therapy and physiotherapy, and encouragement to accept treatment.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-pauline-dobson-dementia
+kind: letter
+title: Referral to hospital — severe dementia with poor intake, infected skin and a chest infection
+source: Pauline Dobson dementia.pdf (Writing Test – Doctors). The medicine is named "Dementialoss" in the notes and is given as printed.
+shas: 7c306c33
+phrases: I am writing to refer … whose condition has deteriorated | Over the past month, … | She is now unable to … | It would be appreciated if …
+L: Dr Clooney
+L: The Royal Melbourne Hospital
+L: Flemington Road
+L: Parkville 3052
+L: 23 April 2005
+L: Dear Dr Clooney,
+L: Re: Mrs Pauline Dobson, aged 72
+L: I am writing to refer Mrs Dobson, a nursing home resident with severe dementia, who has developed a chest infection and can no longer feed herself.
+L: Mrs Dobson has lived in a nursing home since her husband died two years ago. When she first attended on 20 March with her daughter, Mary, she had almost no short-term memory, was disorientated in time and place, and had difficulty washing and dressing. Her mood swung rapidly between overactivity and drowsiness. Her blood pressure was 140/90 and her pulse 80. Constant supervision and a diet and fluid plan were arranged.
+L: The following day, she was drowsy and bewildered, with a dry mouth and broken, infected areas of skin on her right ankle and neck. Daily saline baths and dry Telfa dressings were recommended.
+L: Over the past month, her condition has deteriorated. She still alternates between drowsiness and overactivity, her mouth is dry and her fluid intake is poor.
+L: It would be appreciated if you could admit Mrs Dobson for further management. She has been prescribed Dementialoss three times daily. She needs 200 ml of fluid every hour, mouth care every four hours, and her temperature, pulse and respiration recorded twice daily. She would also benefit from one nurse on each shift being allocated to talk with her.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-sydney-cherry-knee-replacement
+kind: letter
+title: Transfer letter to the orthopaedic ward — elective right knee arthroplasty
+source: Sydney Cherry.pdf. The notes give his age as 73, but his date of birth makes him 72 on 25 October 2019, so only the date of birth is used.
+shas: 2f7be2a0
+phrases: … is being admitted under your care on … for … | His pain is no longer relieved by … | He is understandably worried about … | Please do not hesitate to contact me
+L: Dr James Robins
+L: Head of Orthopaedic Ward
+L: St Peter's Hospital
+L: Birmingham
+L: 25 October 2019
+L: Dear Dr Robins,
+L: Re: Mr Sydney Cherry, DOB 17/04/1947
+L: Mr Cherry, who has severe osteoarthritis of the right knee, is being admitted to your ward on 19 November 2019 for an arthroplasty the following day.
+L: Mr Cherry was diagnosed with osteoarthritis in 2007, mostly affecting his shoulder and fingers. In March 2019, he presented with increasing knee pain on walking, worse on the right, and some imbalance. An X-ray showed severe osteoarthritis of the right knee, with osteophytes and loss of joint space, but no fracture. Routine blood tests were normal.
+L: Despite physiotherapy, exercises and regular analgesia, his pain had become severe by July and sometimes occurred at rest after a long walk. He was therefore referred to the consultant, Mrs Antonia Guardia, and has now agreed to surgery after discussing it with his family and friends.
+L: His medical history includes well-controlled hypertension, intermittent irritable bowel syndrome and sciatica. His current medications are co-tenidone 12.5 mg daily, Panadol Osteo two tablets three times daily and naproxen 250 mg twice daily.
+L: Mr Cherry is a retired civil engineer who lives in his own flat in an assisted-living complex with an on-call nurse. He plays tennis, gardens and walks his dog for at least 45 minutes regularly, and he is worried about losing this active lifestyle. He would therefore benefit from reassurance and early rehabilitation.
+L: Please do not hesitate to contact me if you require further information.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-julian-mcdonald-knee-rehabilitation
+kind: letter
+title: Transfer letter to rehabilitation — slow recovery after a left total knee replacement
+source: Julian McDonald.pdf, Task 55. The file prints its own answer on page 4; this is a separate version. The notes spell one drug "Karvina" (probably Karvea) and one organism "saphrolyticus" (probably saprophyticus).
+shas: 0cba0cb8@1-3 8f0905e0
+phrases: I am writing to transfer … into your care | His recovery was complicated by … | Please arrange … | An appointment has been made with …
+L: Admissions Officer
+L: Cabrini Hopetoun Rehabilitation
+L: 2–6 Hopetoun Street
+L: Elsternwick, Vic 3185
+L: 24 July 2018
+L: Dear Admissions Officer,
+L: Re: Mr Julian McDonald, DOB 12/01/1950
+L: I am writing to transfer Mr McDonald into your care for rehabilitation following an elective left total knee replacement, performed by Mr B Mossley on 20 July 2018.
+L: Mr McDonald's recovery was complicated by significant pain, which was not controlled by morphine but improved with a 48-hour ketamine infusion. Amitriptyline was stopped because it caused difficulty urinating. A urine culture grew a staphylococcus, probably a contaminant, and he completed five days of Keflex. He has been slow to mobilise, partly because of pain. Marked sleepiness and snoring were also noted, so he needs formal sleep studies for possible sleep apnoea.
+L: His history includes osteoarthritis, gout, hypertension, obesity and post-traumatic stress disorder. He smokes 20 cigarettes a day, for which he uses a nicotine patch, and drinks more than six standard drinks daily. He developed a rash with penicillin as a child. A list of his discharge medications, which include Targin and oxycodone, is enclosed.
+L: Mr McDonald is divorced and lives alone in a caravan with an outdoor shower. Please arrange intensive physiotherapy and an occupational therapy home visit to assess whether he can safely return there. Social work and drug and alcohol support would also be appreciated.
+L: His sutures should be removed on day ten, 30 July, and an appointment has been made with Mr Mossley for 7 September.
+L: Yours faithfully,
+L: Doctor
+
+=== letter-priya-sharma-diabetes
+kind: letter
+title: Referral to an endocrinologist — type 2 diabetes with high fasting glucose
+source: Official OET Medicine sample (Mrs Priya Sharma). Written to the 2018–19 version (DOB 1958, letter dated 10 February 2019); the older copies of the same task use DOB 1953 and 2013–14 dates.
+shas: 0972f123 96e9c820 3a7591e8 5201a95d 5d6240b6 9441937a@2-3 2805d2ca e163a763 c1a7c15b 36fca3b9@19-20
+phrases: I am writing to refer … whose … remains poorly controlled | Her … was increased to … | Although …, her fasting levels remain … | I would appreciate your advice on …
+L: Dr Lisa Smith
+L: Endocrinologist
+L: City Hospital
+L: Newtown
+L: 10 February 2019
+L: Dear Dr Smith,
+L: Re: Mrs Priya Sharma, DOB 08/05/1958
+L: I am writing to refer Mrs Sharma, who has had type 2 diabetes since 1999, for further management of her blood sugar levels.
+L: On 29 December 2018, Mrs Sharma presented with concerns about her glucose control. Her recent readings had ranged from 6 to 18 mmol/L while she was taking metformin 500 mg twice daily and glipizide 10 mg each morning. Her blood pressure was 155/100, so candesartan 4 mg daily was started. The rest of her examination was normal, with no peripheral neuropathy.
+L: Subsequent tests showed an HbA1c of 10%, a total cholesterol of 6.2 and an LDL cholesterol of 3.7. Her kidney and liver function were normal. Metformin was therefore increased to 750 mg twice daily, and atorvastatin 20 mg daily was added.
+L: When she was reviewed on 30 January, her home blood pressure readings were within range and her cholesterol had fallen to 3.2. Although her other blood sugar levels have improved to 7–8 mmol/L, her fasting levels usually remain above 16 mmol/L.
+L: Mrs Sharma has a strong family history of type 2 diabetes. She is allergic to penicillin and has never smoked or drunk alcohol. Her weight is steady, with a BMI of 24, and she eats well but does no formal exercise. Her last eye check, in October 2017, was normal.
+L: I would appreciate your advice on controlling her fasting blood sugar levels.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-marjorie-jackson-depressive-psychosis
+kind: letter
+title: Urgent referral for psychiatric admission — depressive psychosis
+source: Official OET practice test 3 (Marjorie Jackson)
+shas: 36fca3b9@28-29 636405d0 7c4ac49b
+phrases: Thank you for agreeing to admit … | Following the death of … | Despite …, her condition has worsened | I feel she warrants urgent admission
+L: Dr J Blackthorne
+L: Admitting Officer
+L: Newtown Psychiatric Hospital
+L: Main Road
+L: Newtown
+L: 16 March 2010
+L: Dear Dr Blackthorne,
+L: Re: Mrs Marjorie Jackson, DOB 22/07/1969
+L: Thank you for agreeing to admit Mrs Jackson, whom we discussed by telephone today. She has symptoms and signs of a depressive psychosis and needs urgent inpatient care.
+L: Mrs Jackson first presented on 13 January with poor sleep, lack of energy and weight loss following the death of her older sister from a heart attack six weeks earlier. She was tearful and depressed, but there was no physical abnormality. Reactive depression was diagnosed, and bereavement counselling was arranged with a local social worker.
+L: By 22 February, despite weekly counselling, she was still very tearful, increasingly withdrawn and struggling with normal daily activities. Doxepin was therefore started at 25 mg at night, increasing to 100 mg over ten days.
+L: Today, her family brought her in because her condition has worsened. They report that she has refused food for the last few days, has not taken her medication for six days and has been muttering to herself without making sense. On examination, she was very withdrawn, answered few questions and was mildly dehydrated. Her weight has fallen from 62 kg to 56 kg in two months.
+L: Of note, she has had postnatal depression, and her mother had a depressive illness.
+L: I would be grateful for your urgent assessment and treatment.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-yuxiang-meng-acute-mania
+kind: letter
+title: Urgent referral to a psychiatry registrar — first episode of acute mania
+source: Medicine Letter 2 / Task 30 (Yuxiang Meng). The plan names the RNSH emergency department, but the task addresses Maroubra Hospital, which is used here.
+shas: 39329371 1ad5d314@3-4
+phrases: I am writing to refer … under the Mental Health Act | An organic cause was excluded by … | His uncle suspects that … | An interpreter will be needed
+L: Dr Ben Hinds
+L: Psychiatry Registrar
+L: Maroubra Hospital
+L: Lakes Road
+L: Maroubra
+L: 7 March 2011
+L: Dear Dr Hinds,
+L: Re: Mr Yuxiang Meng, aged 21
+L: I am writing to refer Mr Meng, a student chef from China, for urgent assessment of an acute manic episode. He has been scheduled under the Mental Health Act and is being brought to you by ambulance and police, accompanied by his uncle.
+L: Mr Meng first presented on 2 March with a mild viral illness and chronic insomnia. His mood was elevated, and he appeared deluded about solving the world's nuclear waste problem. Diazepam was prescribed, and the community mental health team, who assessed him through an interpreter, agreed that this was likely mania. Blood tests and a CT scan showed no organic cause, apart from mild hypokalaemia. Quetiapine 50 mg twice daily and potassium tablets were started on 3 March.
+L: He was relatively settled for three days, but his uncle suspects that he has been hiding and discarding his medication. Last night, he stayed awake singing and ran naked down his street. Today, his speech is pressured, his associations are loose and his delusions are fixed. He undressed during the consultation and refused both quetiapine 100 mg and diazepam 20 mg.
+L: Mr Meng speaks only basic English, so he will need a Mandarin interpreter. He is also very afraid of psychiatric wards because of the stigma in China. In the long term, a Chinese-speaking psychiatrist would be ideal.
+L: Thank you for your urgent assessment and management.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-jack-wojovski-back-injury
+kind: letter
+title: Referral to a rehabilitation specialist — work-related back injury not improving
+source: Medicine Letter 4 (Jack Wojovski)
+shas: 9ad7756b 1ad5d314@7-9
+phrases: I am writing to refer … whose … has not responded to treatment as expected | He initially improved with … | However, his pain was aggravated by … | I would appreciate your assessment
+L: Dr Helen Wu
+L: South Melbourne Rehabilitation Services
+L: 123 Emerald Street
+L: South Melbourne 3205
+L: 20 January 2007
+L: Dear Dr Wu,
+L: Re: Mr Jack Wojovski, aged 43
+L: I am writing to refer Mr Wojovski, a factory worker, whose work-related back injury has not responded to treatment as expected.
+L: Mr Wojovski first presented on 28 December 2006 with painful spasm in his lower back after lifting a heavy object at work. He was tender over the L4 and L5 paralumbar area, his range of movement was limited and straight leg raising was restricted to 45 degrees. There were no neurological signs. Lower back strain was diagnosed, and he was advised to rest and was given analgesia, heat treatment and a WorkCover certificate.
+L: Five days later, the pain was worse, and he was unable to drive or bend. He was therefore started on Naprosyn and physiotherapy. By 12 January, after four physiotherapy sessions, his pain had eased and he had regained full lumbar movement, so he returned to work on light duties.
+L: However, this aggravated his pain. On 17 January, his forward flexion and extension were reduced, and straight leg raising was again limited to 45 degrees. A lumbar spine X-ray was requested. Today, there is no improvement. He cannot manage even light duties, and physiotherapy gives only temporary relief.
+L: The injury has also put a strain on his marriage, as his wife feels that he is over-reacting.
+L: I would appreciate your assessment and advice on his rehabilitation and return to work.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-julia-smith-preterm-delivery
+kind: letter
+title: Urgent transfer of a mother and premature newborn to hospital
+source: Benchmark Medicine case notes, study 1 (pages 3–5). The notes give a birth weight of 4.1 kg at 30 weeks, which is reported as written.
+shas: a6ce3783@3-5
+phrases: I am writing to request the urgent transfer of … | She had received no hospital antenatal care | At birth, … | Please arrange for …
+L: The Admission Officer
+L: Queensland Royal Hospital
+L: 5 December 2021
+L: Dear Admission Officer,
+L: Re: Mrs Julia Smith, aged 21, and her newborn son
+L: I am writing to request the urgent transfer of Mrs Smith and her premature baby, who was born at our clinic this morning at 30 weeks' gestation and needs neonatal intensive care.
+L: Mrs Smith presented in active labour with severe episodic abdominal and back pain, slight vaginal bleeding and a six-hour history of ruptured membranes. At 8.04 am, her cervix was 6 cm dilated and her blood pressure was 140/90. She was given intravenous hydralazine until her blood pressure had settled to 130/90, and she declined an epidural. She delivered a boy at 9.10 am without vaginal lacerations and is now stable.
+L: At birth, the baby was cyanosed and not crying, with an Apgar score of 5. After stimulation, warming and nasal suctioning, his score improved to 7 at five minutes. However, he remains hypothermic and cyanosed. His weight is 4.1 kg.
+L: This was Mrs Smith's first pregnancy. She is visiting Australia from Cyprus, where she saw a midwife monthly but never attended a hospital. She has had no vaccinations, her allergies are unknown, and there is a strong family history of diabetes and hypertension.
+L: Please arrange for a paediatrician to resuscitate and fully examine the baby. Mrs Smith requires an obstetrician to manage her risk factors and counsel her about future pregnancies.
+L: Yours faithfully,
+L: Doctor
+
+=== letter-kathy-shawn-pre-eclampsia
+kind: letter
+title: Urgent referral to an obstetrician — pre-eclampsia at 20 weeks with antiphospholipid syndrome
+source: Benchmark Medicine case notes, study 2 (pages 6–8)
+shas: a6ce3783@6-8
+phrases: I am writing to refer … for urgent management of … | Her obstetric history is significant for … | She was then lost to follow-up | … to prevent progression to eclampsia
+L: Dr Anita Arora
+L: Obstetrician
+L: Melbourne Maternity Centre
+L: East Melbourne 3007
+L: 19 January 2022
+L: Dear Dr Arora,
+L: Re: Mrs Kathy Jonnas Shawn, aged 26
+L: I am writing to refer Mrs Shawn, who is 20 weeks pregnant, for urgent management of suspected pre-eclampsia.
+L: Mrs Shawn presented today with a 24-hour history of headache, dizziness, blurred vision, nausea, vomiting, abdominal pain and vaginal spotting. On examination, she was confused but oriented. Her blood pressure was 152/90, her pulse 90 and her respiratory rate 22. She had pitting oedema of both legs, facial puffiness and mild right upper quadrant tenderness. The fundal height was 23 cm, the uterus was tender, and the fetal heart sounds were audible but faint.
+L: Her obstetric history is significant for pre-eclampsia in her first pregnancy, which ended in miscarriage at 12 weeks in July 2019. Antiphospholipid syndrome was diagnosed afterwards but was not treated because she had no symptoms. In this pregnancy, she was prescribed aspirin 100 mg daily at five weeks and advised to attend weekly, but she was lost to follow-up.
+L: Mrs Shawn also has intermittent asthma, for which she uses albuterol when needed, and she is allergic to penicillin. Her BMI is 31. She smokes ten cigarettes a day and occasionally uses alcohol and crack cocaine. Her mother has diabetes and hypertension.
+L: I would be grateful if you could monitor her closely and control her blood pressure to prevent progression to eclampsia.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-peter-berry-head-injury-rehabilitation
+kind: letter
+title: Transfer to rehabilitation — traumatic head injury with low mood and suicidal thoughts
+source: Benchmark Medicine case notes, study 3 (pages 10–11)
+shas: a6ce3783@10-11
+phrases: I am writing to transfer … into your care | He remained in a coma until … | Of concern, he has recently … | He requires continued …
+L: Mr Edward Collins
+L: Director
+L: Mary Curie Physical and Mental Health Rehabilitation Center
+L: 24 December 2021
+L: Dear Mr Collins,
+L: Re: Mr Peter Berry, DOB 26/03/1991
+L: I am writing to transfer Mr Berry, an accountant who is recovering from a severe head injury and now has suicidal thoughts, into your care for physical and mental health rehabilitation.
+L: Mr Berry was admitted to our hospital on 26 June 2021 after a serious car accident, in which he sustained a subdural haematoma and a fractured right femur. Two days later, he underwent a craniotomy and repair of the fracture. He did not regain consciousness after surgery and was treated in intensive care until early September, when he emerged from his coma with delirium and speech problems.
+L: By 11 October, he was alert and oriented, with a Glasgow Coma Scale score of 13, and physical rehabilitation and speech therapy were started. His speech has since improved, but he still needs a wheelchair and assistance.
+L: Of concern, Mr Berry has become socially withdrawn and hopeless, and he has expressed suicidal ideation. His mother, Ms Amelia Andy, has therefore requested his transfer.
+L: He requires an urgent psychiatric assessment for depression, with close supervision until this has been completed. Please also continue his speech therapy and physical rehabilitation. In addition, he would benefit from counselling about speeding, for which he has often been fined, as well as about smoking and alcohol.
+L: Please contact me if you need any further information.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-henry-mathews-secondary-syphilis
+kind: letter
+title: Update to a GP — secondary syphilis in a patient allergic to penicillin
+source: Benchmark Medicine case notes, study 4 (pages 12–14)
+shas: a6ce3783@12-14
+phrases: Thank you for referring … | Tests confirmed … | Because he is allergic to penicillin, … | I would be grateful if you could …
+L: Dr Aneel Kumar
+L: Melbourne City Clinic
+L: 98 Brick Road
+L: West Melbourne 3007
+L: 25 January 2022
+L: Dear Dr Kumar,
+L: Re: Mr Henry Mathews, aged 24
+L: Thank you for referring Mr Mathews, who was seen today and has been diagnosed with secondary syphilis. He now needs follow-up in your practice.
+L: Mr Mathews presented with a rash, fever, sore throat, headache, malaise and joint pain. On examination, his temperature was 101°F. He had a symmetrical, non-itchy maculopapular rash on his trunk and limbs, including his palms and soles, as well as flat, painless genital lesions and swollen, tender knuckles.
+L: The diagnosis was confirmed by a positive RPR and TPPA and by dark-field microscopy. Tests for HIV, hepatitis B and C, and glandular fever were negative. His haemoglobin was low, at 10.5 g/dL, as was his platelet count, at 103,000/mm³.
+L: Because he is allergic to penicillin, he was prescribed doxycycline 100 mg twice daily for 14 days, with paracetamol for fever and joint pain. He was advised to avoid sexual contact until the rash has healed completely and to report any severe new symptoms immediately. The local health department will be notified.
+L: I would be grateful if you could monitor his response and his compliance with treatment, and explain the long-term complications of syphilis. Please also reinforce safe sexual practices, as he has a new partner and occasional casual partners. All possible contacts need to be informed and assessed confidentially. Finally, please arrange his hepatitis vaccination.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-ruth-james-maxillary-fracture
+kind: letter
+title: Urgent referral to a maxillofacial surgeon — displaced maxillary fracture after a fall
+source: Benchmark Medicine case notes, study 5 (pages 15–16)
+shas: a6ce3783@15-16
+phrases: I am writing to refer … for urgent surgical management of … | She lost consciousness for … | CT scans revealed … | Her airway has been secured by …
+L: Dr Thomas John Perkins
+L: Maxillofacial Surgeon
+L: New York Medical Center
+L: Queens, NY
+L: 25 July 2021
+L: Dear Dr Perkins,
+L: Re: Mrs Ruth James, DOB 12/02/1986
+L: I am writing to refer Mrs James, a computer programmer who sustained a maxillary fracture today, for urgent surgical management.
+L: Mrs James fell from a ladder while cleaning a ceiling and injured her face. She lost consciousness for five minutes but was fully oriented on arrival. She had a dish-face deformity with a floating maxilla, and she was bleeding heavily from her nose and mouth. Both nostrils were blocked, and she was breathing through her mouth with difficulty. Her oxygen saturation was 80%, her blood pressure 130/100 and her pulse 86.
+L: Further examination revealed periorbital swelling, malocclusion and displacement of both central incisors. She had a 3 cm laceration on the nasal bridge and a 4 cm laceration extending from her upper lip. Her vision and eye movements were normal.
+L: CT scans revealed fractures of the pterygoid plate and orbital floor, as well as a frontal contusion and haemorrhage. Her blood tests were normal.
+L: The plan is to secure her airway by nasotracheal intubation over a flexible bronchoscope and to control the bleeding. She is also receiving Ringer's lactate and intravenous Augmentin 1.2 g every eight hours. Mrs James has asthma, for which she uses salmeterol twice daily, and she has no known drug allergies.
+L: I would be grateful if you could restore her occlusion and facial contour, with intermaxillary followed by rigid fixation.
+L: Yours sincerely,
+L: Emergency Registrar
+
+=== letter-sabrina-jagosh-mi-discharge
+kind: letter
+title: Discharge letter to a GP — myocardial infarction treated with thrombolysis
+source: Benchmark Medicine case notes, study 6 (pages 18–20). The notes call this an anterior wall MI, although the ECG leads listed are lateral; the diagnosis is given as written.
+shas: a6ce3783@18-20
+phrases: … is being discharged today following … | She was treated with … | She should continue … for life | Please review her in one week with …
+L: Mr Qalab Abbas
+L: General Practitioner
+L: Private Clinic
+L: Debarr Road
+L: Anchorage, Alaska
+L: 18 November 2021
+L: Dear Mr Abbas,
+L: Re: Mrs Sabrina Jagosh, aged 53
+L: Mrs Jagosh is being discharged into your care today following an anterior wall myocardial infarction.
+L: Mrs Jagosh was admitted on 14 November with sudden left-sided chest heaviness radiating to her left arm, jaw and upper abdomen, accompanied by sweating, vomiting and breathlessness. She was given oxygen and morphine and was transferred to the Coronary Care Unit. The next day, her chest pain increased and her speech became slurred. A repeat ECG showed ST elevation, so she was treated with thrombolysis, clopidogrel and aspirin 150 mg.
+L: By 17 November, her speech was normal and her symptoms had improved. An echocardiogram showed an anterior wall motion abnormality, but her chest X-ray was clear. She is now stable, with an ejection fraction above 50%, and has asked to go home.
+L: She should continue aspirin and clopidogrel for life, in addition to her usual Rovista 20 mg at night and Atacand 10 mg daily. She is allergic to penicillin.
+L: Mrs Jagosh has had hypertension and hyperlipidaemia for ten years. She smokes 14 cigarettes a day and drinks 17 units of alcohol a week, so please support her in stopping both. She has also been advised to follow the DASH diet and walk for 15 to 30 minutes daily. As she is widowed and her only son lives abroad, she may need extra support.
+L: Please review her in one week with a repeat ECG.
+L: Yours sincerely,
+L: Cardiologist
+
+=== letter-olivia-grace-schizophrenia-discharge
+kind: letter
+title: Discharge letter to a psychiatrist — relapse of schizophrenia due to non-compliance
+source: Benchmark Medicine case notes, study 7 (pages 21–23)
+shas: a6ce3783@21-23
+phrases: … is being discharged today after … | This relapse was due to … | Because of her history of non-compliance, … | Her next injection is due on …
+L: Dr Mark Gregory
+L: 127/55 Modbury Road
+L: North Eastern Adelaide 6007, SA
+L: 27 December 2021
+L: Dear Dr Gregory,
+L: Re: Ms Olivia Grace, DOB 17/09/1988
+L: Your patient, Ms Grace, is being discharged today after a ten-day admission for decompensated schizophrenia. This was her seventh admission since her diagnosis in 2015, and she now needs your ongoing care.
+L: Ms Grace was brought to the emergency department on 17 December in a combative state. She was hallucinating, hostile towards staff and her brother, and refusing food and drink. Her brother reported that she had not been taking her treatment. She was given intramuscular diazepam and haloperidol, together with intravenous fluids.
+L: Risperidone 2 mg twice daily, procyclidine and lorazepam were started the next day. As there was no improvement, risperidone was increased to three times daily on 20 December. Her paranoia and hallucinations then gradually subsided, and she began to eat, drink and sleep well.
+L: Because of her history of non-compliance, she was started on Clopixol depot 200 mg on 25 December, to be given intramuscularly every two weeks. Her next injection is due on 9 January 2022. She should also continue procyclidine 5 mg twice daily, as she has previously had a drug-induced movement disorder.
+L: At discharge, she can follow commands and denies delusions and hallucinations, but her speech is still irrelevant at times. She lives with her brother and has little other support.
+L: I would be grateful if you could arrange rehabilitation and psychosocial skills training, and reinforce the importance of compliance.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-bisma-saleem-lupus
+kind: letter
+title: Update to a GP — suspected systemic lupus erythematosus in a 17-year-old
+source: Benchmark Medicine case notes, study 8 (pages 25–27)
+shas: a6ce3783@25-27
+phrases: Thank you for referring … | Her presentation is consistent with … | Results are awaited for … | She will be reviewed in …
+L: Dr Marry Elsworth
+L: New Century Medical Surgery
+L: 94 Clemency Road
+L: East Melbourne
+L: 14 January 2022
+L: Dear Dr Elsworth,
+L: Re: Ms Bisma Saleem, aged 17
+L: Thank you for referring Ms Saleem, a high school student, whom I saw today. Her presentation is consistent with systemic lupus erythematosus.
+L: Ms Saleem reported a facial rash, recurrent mouth ulcers, a persistent low-grade fever, fatigue, body aches and frothy urine. She has lost 4 kg in two months and has had two tonic-clonic seizures in the last 24 hours. On examination, she had a butterfly rash, hair loss at the temples, multiple oral ulcers, and cold extremities with bluish fingers. Her wrists and finger joints were mildly swollen, red and tender. Her blood pressure was 97/74 and her BMI 18.
+L: Investigations showed anaemia and a low platelet count. Her ANA, anti-dsDNA and direct Coombs tests were positive. Her creatinine was 1.3 mg/dL, and proteinuria and white cell casts suggest kidney involvement. The results of her brain MRI and EEG are awaited.
+L: She has been started on hydroxychloroquine 200 mg daily, prednisone 10 mg daily and ibuprofen 400 mg three times daily. I will review her response in seven days. An echocardiogram and arthrocentesis are being arranged, and a lumbar puncture may be needed.
+L: Her history includes chronic anaemia, for which she received transfusions in 2014 and 2016, and her mother and sister have thyroid disease.
+L: Please monitor her electrolytes and any further seizures, and support her family, who will need counselling about this diagnosis.
+L: Yours sincerely,
+L: Consultant Rheumatologist
+
+=== letter-aron-steve-ocd-cbt
+kind: letter
+title: Referral to a psychologist — obsessive compulsive disorder needing CBT
+source: Benchmark Medicine case notes, study 9 (pages 29–30)
+shas: a6ce3783@29-30
+phrases: I am writing to refer … for cognitive behavioural therapy | His obsessions are slightly better controlled, but … | His psychiatric history includes … | … may be contributing to …
+L: Ms Julia Wilson
+L: New Horizon Counselling
+L: 288 Herston Road
+L: QLD
+L: 2 August 2021
+L: Dear Ms Wilson,
+L: Re: Mr Aron Steve, DOB 07/10/1996
+L: I am writing to refer Mr Steve, a chemistry laboratory assistant with obsessive compulsive disorder, for cognitive behavioural therapy.
+L: Mr Steve presented on 16 June with frequent, unavoidable thoughts about contamination, washing his hands 20 to 30 times a day. He was also severely anxious and having problems at work. He was started on sertraline 25 mg daily, which was increased to 50 mg two weeks later. Today, his obsessions are slightly better controlled, but his compulsions are just as intense, his anxiety remains severe and he is functioning less well at work. Sertraline has therefore been increased to 100 mg daily, and alprazolam 0.5 mg at night has been added.
+L: His psychiatric history includes dyslexia, diagnosed in childhood, and moderate depression, diagnosed in 2016. He responded well to escitalopram, but in September 2017 he was admitted with a high risk of suicide. He was discharged in a stable condition after nine days.
+L: Mr Steve is single and was raised by his mother, who is hemiplegic and has struggled with heroin addiction. His father left before he was born. He smokes and drinks four to five cans of beer a day.
+L: As therapy combined with medication is more effective than medication alone, I would be grateful if you could provide CBT and address any underlying psychological conflicts. Please contact me promptly if his mood deteriorates. I will review him in one month.
+L: Yours sincerely,
+L: Psychiatrist
+
+=== letter-beatrice-angel-diabetes
+kind: letter
+title: Referral to an endocrinologist — poorly controlled type 2 diabetes with an early foot infection
+source: Benchmark Medicine case notes, study 10 (pages 32–33) and the longer version of the same case (pages 60–61)
+shas: a6ce3783@32-33 a6ce3783@60-61
+phrases: I am writing to refer … for management of poorly controlled … | Despite repeated advice, … | She declined insulin, so … | Today, she has signs of …
+L: Mr Jack Stevens
+L: Endocrinologist
+L: New Horizon Medical Centre
+L: 288 Herston Road
+L: QLD
+L: 21 December 2021
+L: Dear Mr Stevens,
+L: Re: Ms Beatrice Angel, aged 60
+L: I am writing to refer Ms Angel for management of poorly controlled type 2 diabetes and its complications.
+L: Ms Angel was diagnosed in November 2019, when she presented with increased appetite, polyuria and fatigue. Her fasting blood sugar was 7.2 mmol/L and her HbA1c 7%. She was advised to change her lifestyle and monitor her blood sugar, and metformin 500 mg twice daily was started soon afterwards. Despite repeated advice, she has not complied with her medication or the recommended lifestyle changes.
+L: On 11 December 2021, she was admitted in a hyperosmolar hyperglycaemic state, with a glucose level of 30 mmol/L. She was treated with intravenous fluids, electrolytes and insulin, and was discharged on 17 December with an HbA1c of 6.1%. She declined insulin, so her metformin was increased to three times daily.
+L: Today, she has signs of an early infection in her right foot, with fever, swelling, redness and pain. Cephalexin 500 mg twice daily and paracetamol have been prescribed.
+L: Ms Angel also has hypertension and hypercholesterolaemia, treated with losartan 50 mg and atorvastatin 10 mg daily, and she had a myocardial infarction in October 2020. She is obese, inactive and smokes 20 cigarettes a day. She is widowed and lives in an old age home with little social support.
+L: I would be grateful for your assessment and advice on her treatment. I will review her in one month.
+L: Yours sincerely,
+L: Doctor

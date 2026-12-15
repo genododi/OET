@@ -4,7 +4,7 @@
 kind: letter
 title: Referral to a psychiatrist — 16-year-old with anorexia nervosa
 source: Telegram · case notes.pdf (Ms Janet Bird), Medicine Letter 7
-shas: 636699cd
+shas: 636699cd 91b62a14
 phrases: I am writing to refer … , who has features consistent with … | She initially presented alone, complaining of … | Her mother is concerned about … | She believes that her ideal weight is … | I would appreciate your assessment and ongoing management
 L: Dr Suzanne O'Brien
 L: Psychiatrist
@@ -26,7 +26,7 @@ L: Doctor
 kind: letter
 title: Referral to a general surgeon — symptomatic gallstones, ?cholecystectomy
 source: Telegram · notes.pdf (Mrs Daniela Starkovic), Medicine Letter 3
-shas: 292b30ec
+shas: 292b30ec 1ad5d314@5-6
 phrases: I am writing to refer … for assessment and possible … | She has had two episodes of … | An ultrasound revealed … | Her liver function tests were normal apart from … | She has been reassured that …
 L: Dr Andrew McDonald
 L: General Surgeon

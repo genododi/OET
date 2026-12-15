@@ -4,7 +4,7 @@
 kind: letter
 title: Urgent referral to the Emergency Department — 11-year-old with a severe asthma attack
 source: Telegram · case notes 1.jpeg and 2.jpeg (Emma Johnson)
-shas: c6123426 7855b874
+shas: c6123426 7855b874 36fca3b9@25-26
 phrases: I am writing to refer … for urgent assessment of … | She was first diagnosed with … | Her asthma had been well controlled until … | She responded only minimally to … | Thank you for your urgent attention
 L: Dr B Townsend
 L: Emergency Department
@@ -113,7 +113,7 @@ L: Doctor
 kind: letter
 title: Referral to a surgeon — severe osteoarthritis of the left knee, ?knee replacement
 source: Telegram · notes 1.jpeg and 2.jpeg (Mrs Carol Potter)
-shas: 0a562115 b9693826 45ad0089@3-4
+shas: 0a562115 b9693826 45ad0089@3-4 543b37e4
 phrases: I am writing to refer … for a surgical consultation regarding … | Her pain is no longer relieved by … | An X-ray showed … | I would be grateful for your opinion on whether she is a suitable candidate for …
 L: Dr Leigh Waters
 L: Surgeon

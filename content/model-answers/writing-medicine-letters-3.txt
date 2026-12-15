@@ -4,7 +4,7 @@
 kind: letter
 title: Update to a referring GP — bacterial meningitis and follow-up of close contacts
 source: WRITING TASKS_ · Medicine, OET May 2015, pages 17–18
-shas: a91ea113@17-18 dcf44b70 44b5ecba
+shas: a91ea113@17-18 dcf44b70 44b5ecba d24cbf90
 phrases: Thank you for referring … | I am writing to update you on … | Culture subsequently grew … | I would be grateful if you could contact … | Should you have any questions, please do not hesitate to contact me
 L: Dr Lorna Bradbury
 L: Stillwater Medical Clinic
@@ -49,7 +49,7 @@ L: Doctor
 kind: letter
 title: Letter to an occupational therapist — workplace assessment for return to work after a back strain
 source: WRITING TASKS_ · Medicine, OET June 2015, pages 21–22
-shas: a91ea113@21-22
+shas: a91ea113@21-22 51278f99
 phrases: I am writing to request an assessment of … | He has made slow but steady progress | He is keen to return to work | I would be grateful if you could advise on the duties he can safely perform
 L: Ms Jane Graham
 L: Occupational Therapist
@@ -71,7 +71,7 @@ L: Doctor
 kind: letter
 title: Referral to a neurosurgeon — discogenic low back pain with worsening right-sided radiculopathy
 source: WRITING TASKS_ · Medicine, OET July 2014, pages 23–24
-shas: a91ea113@23-24 18e16178 616290b7
+shas: a91ea113@23-24 18e16178 616290b7 827ab4ab
 phrases: I am writing to refer … with … for an MRI and your opinion on surgery | Over the following two weeks, his condition deteriorated | Please note that he is allergic to … | I would appreciate your advice regarding …
 L: Dr B White
 L: Neurosurgeon
@@ -92,7 +92,7 @@ L: Doctor
 kind: letter
 title: Urgent referral to a psychiatrist — severe depression with suicidal thoughts, ?bipolar disorder
 source: WRITING TASKS_ · Medicine, OET July 2015, pages 25–26
-shas: a91ea113@25-26 aba28616
+shas: a91ea113@25-26 aba28616 f1d2fc9a
 phrases: I am writing to refer … for urgent assessment and treatment of … | She reports feelings of … | In retrospect, … | I have contacted her husband to …
 L: Dr M Jones
 L: Psychiatrist
@@ -113,7 +113,7 @@ L: Doctor
 kind: letter
 title: Referral to a neurologist — leg weakness, sensory loss and blackouts, ?multiple sclerosis
 source: WRITING TASKS_ · Medicine, OET August 2014, pages 27–28
-shas: a91ea113@27-28 e6790b56
+shas: a91ea113@27-28 e6790b56 2c43ee95
 phrases: I am writing to refer … for a full neurological assessment | Since then, he has developed … | I have ordered … and the results will be forwarded to you | I would appreciate your opinion on whether an MRI is indicated
 L: Dr M McLaren
 L: Neurologist

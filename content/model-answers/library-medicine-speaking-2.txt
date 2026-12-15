@@ -1,0 +1,143 @@
+# Drafted role-play answers for the Medicine speaking cards in the Kaplan OET guide (f9276738).
+# The book prints the cards without sample conversations.
+
+=== kaplan-cholesterol-blood-pressure
+title: High cholesterol and blood pressure — a reluctant 44-year-old who feels fine
+source: Kaplan OET guide · Medicine card 1 (roleplayer card 2), pages 308–309 and 331–332 (General Practice)
+shas: f9276738@308-309 f9276738@331-332
+phrases: What's your understanding of why you're here? | I can see this feels like a waste of time | That's why it's called a silent problem | Would you be willing to … ? | How does that sound as a first step?
+D: Good morning. I'm one of the doctors here. Before we start, could you tell me what you understand about today's visit?
+P: The nurse sent me. She said my cholesterol and blood pressure are high. To be honest, I think we're wasting everybody's time. I feel fine.
+D: I can see why it feels that way, and thank you for coming in anyway. The difficulty is that neither problem causes symptoms at first. You can feel perfectly well while damage is slowly building up.
+P: What sort of damage? My friend has both, and he's fine.
+D: I'm glad he's well. However, over the years, high pressure and cholesterol narrow and harden the blood vessels. That raises the risk of a heart attack, a stroke and kidney damage. We can't tell who will be affected, but we can lower the risk.
+P: I suppose so. But I don't want to be on tablets.
+D: That's understandable. May I ask what worries you about them?
+P: I've heard that statins ruin your joints.
+D: A lot of people have heard that. Statins lower cholesterol, and they can cause muscle aches in some people, but most take them without any trouble. If you had a problem, we could lower the dose or change the medicine. Blood pressure tablets relax the blood vessels, so the heart doesn't have to work so hard.
+P: Right. And if I say no?
+D: It's your decision, and we'd still work on the rest together. Could I ask a little about your lifestyle? Do you smoke?
+P: About ten a day. I've done that for 25 years.
+D: Thank you for being honest. And how about alcohol?
+P: A couple of pints of beer each night. It's how I relax.
+D: I see. Both of those are pushing up your risk, so cutting down could make a real difference. Stopping smoking is probably the best single thing you could do for your heart. Would you be willing to try?
+P: I could cut down. I'm not promising to stop.
+D: Cutting down is a good start. We have a stop-smoking group, and nicotine patches can ease the cravings. With beer, could you manage a few alcohol-free days each week?
+P: A few days, maybe.
+D: That's great. A brisk 30-minute walk on most days and less salty, fatty food would help too. I suggest that you try these changes, and we repeat your blood pressure and cholesterol. Then we can decide about tablets together. How does that sound?
+P: That's fair. I can live with that.
+D: Good. So, you'll cut down on smoking and beer, walk more, and see me again in four weeks. If you get chest pain, sudden weakness or trouble speaking before then, call an ambulance straight away. Is there anything else you'd like to ask?
+
+=== kaplan-stolen-opioids-early-refill
+title: Stolen painkillers — explaining why an early opioid refill is not possible
+source: Kaplan OET guide · Medicine card 3, pages 333–334 (Pain Medicine Clinic)
+shas: f9276738@333-334
+phrases: I'm sorry that happened to you | I'm not doubting what you've told me | I'm not able to …, but what I can do is … | You won't be left without help | If the pain becomes unbearable, …
+D: Hello, it's good to see you again. I understand you'd like your prescription early. Could you tell me what's happened?
+P: Someone stole my tablets at the weekend, both the short-acting and the long-acting ones. I've got nothing left, and my refill isn't for two weeks.
+D: I'm so sorry. That must have been very upsetting. Have you been able to report it to the police?
+P: Not yet. I was too worried about the pain. I need a refill today.
+D: I understand. I do need to tell you, though, that our clinic can't replace these medicines early, even when they've been stolen.
+P: I know about the policy. But this has never happened before. Surely you can make an exception?
+D: You've always been very reliable, and I'm not doubting what you've told me. The rule is the same for everyone because these medicines can cause dependence, and they're dangerous if they reach the wrong people. Making exceptions would make it hard to keep all our patients safe.
+P: So I'm just supposed to be in agony for two weeks?
+D: Not at all. I can't write that prescription, but you won't be left without help. First, may I ask when you took your last dose, and how you're feeling now?
+P: On Saturday. My back is aching, and I'm sweaty and can't sleep.
+D: Thank you for telling me. Some of that may be withdrawal, because your body is used to the medicine. It's very unpleasant, but we can treat the symptoms, and I'd like to examine you today to make sure you're safe.
+P: And what about the pain itself?
+D: There are several things we can combine. You could use an anti-inflammatory gel on the sore area, with paracetamol regularly. There's also a medicine called Cymbalta. It's an antidepressant, but it also calms pain signals in the nerves. It takes a couple of weeks to work fully.
+P: Those won't be strong enough. I'm really scared of going back to how I was.
+D: I can hear how frightened you are. They may not remove all the pain, but together with heat, gentle stretching and physiotherapy, they should make it more manageable. Our nurse will also phone you in two days to see how you're coping.
+P: What if it's unbearable at night?
+D: If it becomes unbearable, please go to the Emergency Department at any time. I'll give you a letter that explains your situation. And please don't take anyone else's tablets, as that could be very dangerous.
+P: Okay. I'm still not happy, but I understand.
+D: That's completely reasonable. Once your next prescription is due, a locked box at home would help to keep it safe. Let me check that I've been clear. What will you do if the pain gets worse?
+P: Use the gel and paracetamol, and go to Emergency if I can't bear it.
+D: Exactly. Is there anything else that's worrying you before I examine you?
+
+=== kaplan-lung-cancer-breathlessness
+title: Breathlessness in newly diagnosed lung cancer — possible fluid around the lung
+source: Kaplan OET guide · Medicine card 4, pages 335–336 (Emergency Department)
+shas: f9276738@335-336
+phrases: What's worrying you most at the moment? | The X-ray shows … | I can't be certain until … | You're in control of these decisions | Would it help to talk to … ?
+D: Hello, I'm the doctor looking after you today. I know breathing is difficult, so please take your time. What's worrying you most at the moment?
+P: I can't catch my breath, and my chest feels tight when I breathe in. I've just been told I have lung cancer. Is this the cancer?
+D: I'm sorry. That's a lot to face at once. Your breathlessness may well be related to it, yes. Would you like me to explain what your X-ray shows?
+P: Yes, please. I want to know.
+D: The X-ray shows cloudy areas on both sides. Something is stopping the air from filling your lungs properly. It could be an infection, but I'm concerned that fluid may have collected around your lungs. We call that a pleural effusion, and it can happen with lung cancer.
+P: How do you find out?
+D: With an ultrasound scan. It's painless and can be done at your bedside. I can't be certain until we've done that.
+P: And if there is fluid?
+D: There are a few options. We could drain it with a thin needle through the back, after numbing the skin. That often eases the breathing quickly. In some cases, water tablets help, but they're less useful when cancer is the cause. We could also choose to do nothing except keep you comfortable.
+P: I don't really want more procedures. I just want to go home.
+D: I understand, and nothing will happen without your agreement. Could I ask what makes you feel that way?
+P: I had lymphoma before. The chemotherapy and radiation were awful. I don't think I could go through that again.
+D: Thank you for telling me. It makes sense that you're frightened after that. We wouldn't start chemotherapy now. The first step is to help you breathe more easily. Your cancer specialist would discuss it once these symptoms have settled.
+P: Is it really necessary? What would it be like?
+D: It's one option for controlling the cancer, not something you must have. It's usually given through a drip over several weeks. It can cause tiredness, sickness and a higher risk of infection, but the treatments for sickness are better than they used to be. The team will also take your earlier treatment into account.
+P: I see. I think I'd like to talk to someone about all this.
+D: Of course. I can refer you to our counsellor, who supports people with cancer and their families. Is there anyone you'd like us to call now?
+P: My sister, maybe.
+D: We'll do that. So, would you be happy for me to arrange the ultrasound, and then we can decide together about draining any fluid?
+P: All right. Just the scan for now.
+D: That's absolutely fine. Meanwhile, we'll give you some oxygen if you need it and help you to sit upright. Please tell us straight away if your breathing gets worse. What else would you like to know?
+
+=== kaplan-hodgkin-biopsy-result
+title: Breaking bad news — a biopsy shows Hodgkin lymphoma after earlier thyroid cancer
+source: Kaplan OET guide · Practice test, Medicine card 1, pages 403–404 (Suburban Clinic)
+shas: f9276738@403-404
+phrases: Were you expecting any particular result? | How much would you like to know today? | I'm afraid it's not the news we were hoping for | I can't give you an accurate answer until … | Nothing you did caused this
+D: Hello, please have a seat. Is anyone with you today?
+P: No, I came alone. I'm here for my results.
+D: Thank you for coming in. Before I go through them, could you tell me what you were expecting?
+P: I'm not sure. I'm worried that the lump is cancer. I've had thyroid cancer before, and I've been in remission for two years.
+D: I understand why you've been worrying. Some people want every detail, while others prefer to take it slowly. How much would you like to know today?
+P: Everything, please. If it's cancer, I want all the information.
+D: All right. I'm afraid it's not the news we were hoping for. The biopsy shows that the lump is a type of cancer called Hodgkin lymphoma.
+P: Oh no. I can't believe it. Not again.
+D: I'm so sorry. Please take all the time you need.
+P: Has the thyroid cancer come back, then?
+D: No, this is a different illness. It starts in the lymph nodes, which are small glands that help the body to fight infection. The lump in your armpit is one of them.
+P: Why me? Did I do something wrong?
+D: Nothing you did caused this. In most cases, we never find a clear reason.
+P: Am I going to die?
+D: It's natural to ask that. Hodgkin lymphoma often responds very well to treatment, and many people are cured. However, I can't give you an accurate answer about your own case until we know the stage, which means how far it has spread.
+P: How do you find that out?
+D: With further tests. You'll need some blood tests and a CT scan, and perhaps another type of scan. I'll refer you urgently to a blood cancer specialist, who will explain the results and your treatment options.
+P: Will I have to stop working?
+D: Not straight away, if you feel well enough. Treatment can make people very tired, so you may need time off later. I can give you a letter for your employer whenever you need one.
+P: Okay. It's a lot to take in. Could I have something to read?
+D: Of course. Here's a booklet from a reliable cancer charity, with the number of a support line. Just to check that I've explained things clearly, could you tell me what you've understood?
+P: It's Hodgkin lymphoma, it's not my old cancer, and I need scans to see if it has spread.
+D: That's right. I'll phone you when the appointments are confirmed. If you have a fever, trouble breathing or rapid swelling before then, contact us immediately. Who could be with you this evening?
+P: I'll call my partner.
+D: I'm glad. Please write down any questions, and we'll go through them when you come back next week. Is there anything else you'd like to ask now?
+
+=== kaplan-recovery-after-open-cholecystectomy
+title: Recovery after an open gall bladder operation — activity, diet and warning signs
+source: Kaplan OET guide · Practice test, Medicine card 2, pages 405–406 (General Surgery Practice)
+shas: f9276738@405-406
+phrases: How have you been getting on since … ? | It usually takes … to recover fully | The good news is that … | Go to the Emergency Department if … | Shall we go over the main points?
+D: Good morning. It's five days since your operation. How have you been getting on?
+P: Not too bad. It's a bit sore, but I'm scared to move in case I tear the stitches.
+D: That's a very common worry. Some soreness is normal at this stage. Have you had any fever, or any redness or fluid around the wound?
+P: No, nothing like that.
+D: That's good to hear. You had an open operation, so it usually takes four to six weeks to recover fully. Gentle walking is safe, and it helps to prevent blood clots. Please start with short walks and build up slowly.
+P: What should I avoid?
+D: Heavy lifting, strenuous exercise and anything that strains your tummy until we've told you it's safe. Holding a pillow against the wound when you cough can help as well.
+P: And when can I go back to work?
+D: What kind of work do you do?
+P: I'm in an office, mostly at a desk.
+D: In that case, many people go back after about four weeks, depending on how they feel. We'll decide at your follow-up. Now, could you tell me what you've been eating?
+P: Well, I live alone and I hate cooking. It's mostly frozen meals and fast food.
+D: Thanks for being honest. The gall bladder stores bile, which helps you to digest fat. You can live well without it, but large, fatty or spicy meals may upset you at first. Small, low-fat meals are best for now.
+P: What happens if I don't follow that?
+D: You're more likely to have bloating, pain or diarrhoea. It doesn't need to be complicated, though. You could choose low-fat ready meals and add some vegetables, fruit or wholegrain bread. A simple food diary will show you what upsets you.
+P: I could manage that. But why did this happen to me?
+D: It's usually caused by gallstones blocking the gall bladder, which then becomes inflamed. The good news is that it can't happen again in the same way, because the gall bladder has been removed.
+P: So there's nothing else to watch out for?
+D: Some people have ongoing indigestion, pain or diarrhoea, known as post-cholecystectomy syndrome. Occasionally, a stone is left in the bile duct. If you have severe tummy pain, a fever, yellow skin, constant vomiting or severe diarrhoea, go to the Emergency Department straight away.
+P: Okay. And how often do I need to come here?
+D: Every two weeks for six weeks, so three visits. We'll check the wound and your progress each time. Shall we go over the main points? What will you do about exercise and food?
+P: Short walks, no lifting, and small low-fat meals. And I'll keep a food diary.
+D: Perfect. You're doing well. Is there anything else you're concerned about?

@@ -26,7 +26,7 @@ L: General Practitioner
 kind: letter
 title: Emergency referral — acute inferior myocardial infarction in a hypertensive smoker
 source: Telegram · notes 1.jpeg and 2.jpeg (Mr Derek Romano)
-shas: 3a13cfcb eeaf5b0e
+shas: 3a13cfcb eeaf5b0e 606fda8e
 phrases: I am writing to refer … by ambulance with … | He presented today with … lasting about one hour | His ECG showed … | He has been given … | His risk factors include …
 L: The Registrar
 L: Emergency Department
@@ -116,7 +116,7 @@ L: Doctor
 kind: letter
 title: Referral to a rheumatologist — widespread pain, fatigue and poor sleep, ?fibromyalgia
 source: Telegram · two photos (Ms Katherine Topp)
-shas: 003a0187 3fdac548
+shas: 003a0187 3fdac548 3d8afa7d
 phrases: I am writing to refer … for assessment of possible … | She complains of … , which disturbs her sleep | Her blood tests … were all normal | She has experienced considerable stress … | A copy of her results is attached
 L: Dr Gloves
 L: Rheumatologist
@@ -139,7 +139,7 @@ L: Doctor
 kind: letter
 title: Referral to a district nurse — infected, recurrent venous leg ulcer in a 75-year-old
 source: Telegram · case notes 1.jpeg and 2.jpeg (Ms Maria Sorocco)
-shas: 97847727 ce2943a9
+shas: 97847727 ce2943a9 9d36f6ef
 phrases: I am writing to request home visits for … | The ulcer initially responded to treatment; however, … | Her daughter is not confident in … | I would be grateful if you could visit her daily for the first week | I will review her in two weeks
 L: Mrs Gloves
 L: District Nurse
@@ -162,7 +162,7 @@ L: Doctor
 kind: letter
 title: Referral to an endocrinologist — type 1 diabetes with repeated ketoacidosis and poor adherence
 source: Telegram · notes 1.jpeg and 2.jpeg (Ms Tabitha Taborlin), Task 3
-shas: 1df3c706 b3e0d1f1
+shas: 1df3c706 b3e0d1f1 dcbe6138
 phrases: I am writing to refer … for specialist management of … | She was recently admitted with … | Despite having insulin available, … | She has been educated about … | I would appreciate your advice on whether an insulin pump would be suitable
 L: Dr Sharon Farquad
 L: Endocrinologist

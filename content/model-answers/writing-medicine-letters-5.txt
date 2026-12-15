@@ -4,7 +4,7 @@
 kind: letter
 title: Discharge to a skilled nursing facility — 82-year-old after a below-knee amputation
 source: Telegram · notes.pdf (Mr Jacob McCarthy), pages 1–2
-shas: 90842b9b@1-2
+shas: 90842b9b@1-2 0bc1fbd3
 phrases: I am writing to inform you of the discharge of … to your facility | His postoperative recovery has been uneventful | He will require assistance with … | Of note, his wife wished … ; however, … | I would be grateful if you could …
 L: Dr Shannon Meccam
 L: Medical Director
@@ -26,7 +26,7 @@ L: Doctor
 kind: letter
 title: Referral to a dermatologist — non-healing, now warty nipple lesion in an 18-year-old with atopy
 source: Telegram · case notes.pdf (Browne, dermatology referral), pages 1–3
-shas: 5e047a56
+shas: 5e047a56 36ab2ac4
 phrases: I am writing to refer … for assessment and diagnosis of … | Initially, … improved; however, … | On examination today, … | The differential diagnosis includes … | I would appreciate your assessment
 L: Dr Elizabeth Macnor
 L: Consultant Dermatologist
@@ -49,7 +49,7 @@ L: Doctor
 kind: letter
 title: Discharge to a GP — bypass surgery postponed because of smoking; uncontrolled blood pressure and depression
 source: Telegram · Case notes_.pdf (Ms Janet Pristiely), pages 1–3
-shas: 60387549
+shas: 60387549 48dd3f23
 phrases: I am writing to inform you that … has been discharged | The procedure was postponed because … | Her medications on discharge are … | I would be grateful if you could monitor … | Please advise her to contact me if …
 L: Dr Peter Harvey
 L: Newtown Clinic
@@ -70,7 +70,7 @@ L: Doctor
 kind: letter
 title: Letter to a community nurse — wound and skin-graft dressings after a leg injury in a diabetic on dialysis
 source: Telegram · notes May_2019.pdf (Doris White), pages 1–3
-shas: d17f3afe
+shas: d17f3afe 6a0cbdd7
 phrases: I am writing to request your assistance with … | Despite …, the wound did not heal | The graft is now … healed | I would be grateful if you could … | A list of her current medications is attached
 L: Mrs Lucy Walters
 L: Community Nurse
@@ -93,7 +93,7 @@ L: Plastic Surgeon
 kind: letter
 title: Urgent referral to a dermatologist — suspicious moles in a farmer with a past melanoma
 source: Telegram · case notes .pdf (Mr Peter Sullivne), pages 1–2
-shas: 82947354
+shas: 82947354 e75a15d2
 phrases: I am writing to refer … for urgent assessment and biopsy of … | While he was being treated for …, I noticed … | His history is significant for … | He has significant sun exposure | I would appreciate your urgent review
 L: Dr Patrick Silvester
 L: Consultant Dermatologist
@@ -116,7 +116,7 @@ L: Emergency Physician
 kind: letter
 title: Referral to a paediatric neurologist — 10-year-old with recurrent seizures, ?epilepsy
 source: Telegram · 04-20July 2019(1).pdf (Ms Sarah Alexander), pages 1–3
-shas: bfa531cc
+shas: bfa531cc 06970246
 phrases: I am writing to refer … for assessment of possible … | This morning, her mother noticed … | Her parents report similar episodes over … | Investigations have been ordered and the results will be forwarded | Her parents are understandably upset
 L: Dr Melania Jackson
 L: Consultant Paediatric Neurologist
@@ -138,7 +138,7 @@ L: Doctor
 kind: letter
 title: Emergency referral — likely anterior myocardial infarction with acute asthma in a 48-year-old
 source: Telegram · notes.pdf / notes3.jpeg (John Elvin), Medicine Letter 1
-shas: 57b7894e d43b9180 4cc5d07b a99ff5fc
+shas: 57b7894e d43b9180 4cc5d07b a99ff5fc 1ad5d314@1-2
 phrases: I am writing to refer … with a likely … | He presented today with … | Treatment given before transfer: … | His background includes … | Thank you for your urgent assessment
 L: Dr Jeremy Barnett
 L: Emergency Registrar
@@ -182,7 +182,7 @@ L: Doctor
 kind: letter
 title: Referral to a gastroenterologist — two weeks of dysphagia to solids with epigastric pain
 source: Telegram · letter.pdf (Ms Anne Hall), pages 2–3
-shas: 519b6c1d@2-3 4f872f3c 03abcdb7
+shas: 519b6c1d@2-3 4f872f3c 03abcdb7 36fca3b9@16-17
 phrases: I am writing to refer … for further investigation and a definitive diagnosis of … | The symptoms began … following … | She denies … | My provisional diagnosis is … | I would appreciate your opinion and an endoscopy if you consider it necessary
 L: Dr Jason Roberts
 L: Gastroenterologist
@@ -204,7 +204,7 @@ L: Doctor
 kind: letter
 title: Referral to a paediatrician — 5-year-old with post-streptococcal nephritis and early renal impairment
 source: Telegram · notes and letter.pdf (Jamie Brown), pages 1–2
-shas: ac77fced@1-2
+shas: ac77fced@1-2 36fca3b9@22-23
 phrases: I am writing to refer … with … for your assessment and management | He initially presented with … | His mother noticed … | Investigations showed … | I would be grateful if you could see him promptly
 L: Dr F Goldman
 L: Paediatrician

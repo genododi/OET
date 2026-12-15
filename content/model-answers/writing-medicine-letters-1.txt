@@ -48,7 +48,7 @@ L: Doctor
 kind: letter
 title: Urgent referral to a colorectal surgeon — adenocarcinoma of the ascending colon
 source: WRITING TASKS_ · Medicine, OET February 2014, pages 5–6
-shas: a91ea113@5-6 d7df6b2a@1 adee7514@3-4
+shas: a91ea113@5-6 d7df6b2a@1 adee7514@3-4 dd3b480e
 phrases: I am writing to refer … for urgent surgical assessment | Investigations revealed … | He has no family history of … | I would be grateful if you could see him as soon as possible
 L: Associate Professor Simon Anderson
 L: Surgeon

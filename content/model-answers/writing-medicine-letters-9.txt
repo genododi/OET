@@ -25,7 +25,7 @@ L: Doctor
 kind: letter
 title: Referral to a cardiologist — worsening heart flutter in a 66-year-old despite treatment
 source: Dulcie Wood case notes (2012 version; the 2009 copy differs only in its dates)
-shas: f5c5868d e92f9b31 1b4ce623 46b8bc12
+shas: f5c5868d e92f9b31 1b4ce623 46b8bc12 f4f38f63
 phrases: As arranged with your receptionist, … | She initially improved; however, … | … now occur several times a day and at night | She specifically requested a referral to you because … | I would appreciate your assessment and advice on …
 L: Dr Vincent Raymond
 L: Cardiologist
@@ -113,7 +113,7 @@ L: Doctor
 kind: letter
 title: Discharge letter to a GP — day of laparoscopic surgery for an endometriotic cyst
 source: Telegram · case notes.pdf (Mrs Sally Fletcher), Task 2
-shas: a81af6bf
+shas: a81af6bf e343ddc2
 phrases: … is being discharged into your care following … | The procedure was completed without complications | She has been advised to … | She must not drive while taking … | It may be helpful to discuss …
 L: Dr Stevens
 L: Mill Street Surgery
