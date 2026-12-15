@@ -1,0 +1,132 @@
+# Drafted model letters for WRITING TASKS_.pdf (Medicine case notes), batch 4: pages 29–40.
+
+=== letter-mary-clarke-lung-carcinoma
+kind: letter
+title: Referral to a thoracic surgeon — suspected bronchogenic carcinoma in a heavy smoker
+source: WRITING TASKS_ · Medicine, OET August 2015, pages 29–30
+shas: a91ea113@29-30 8f9dbba6 dd67a3bc
+phrases: I am writing to refer … for further investigation, including … | Imaging revealed … | She has been counselled about … | I would be grateful for your assessment
+L: Dr Penny Clifton
+L: Department of Cardiothoracic Surgery
+L: Central Hospital
+L: Main Street
+L: Stillwater
+L: 22 August 2015
+L: Dear Dr Clifton,
+L: Re: Mrs Mary Clarke, DOB 17/09/1960
+L: I am writing to refer Mrs Clarke, a 54-year-old office clerk with suspected bronchogenic carcinoma, for further investigation, including bronchoscopy and biopsy, and assessment.
+L: Mrs Clarke presented today with a seven-week history of a dry cough without haemoptysis. It began with a flu-like illness in early July, which was treated with Augmentin, but the cough has persisted. She also reports mild shortness of breath, especially at night, and a strange feeling of heaviness in her chest. She has had no fever or night sweats, and her exercise tolerance remains good.
+L: On examination, she had signs of consolidation with a monophonic wheeze in the right mid-zone. There was no cervical lymphadenopathy, hoarseness, Horner's syndrome or hepatosplenomegaly. Her sputum cytology was normal; however, a chest X-ray and CT scan revealed right middle lobe atelectasis and an enlarged right hilum.
+L: Mrs Clarke has smoked 30 to 35 cigarettes a day for more than 30 years. Her mother died of laryngeal carcinoma, and her father, a coal miner, died of mining-related lung disease. She takes no regular medication and has no known allergies.
+L: She has been counselled about the possible diagnosis and the need for further tests. I would be grateful for your assessment and management.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-sally-mcconville-acute-asthma
+kind: letter
+title: Urgent referral to the Emergency Department — acute asthma, ?pneumonia, not responding to treatment
+source: WRITING TASKS_ · Medicine, OET September 2014, pages 31–32
+shas: a91ea113@31-32
+phrases: I am writing to refer … for urgent management of … | Despite …, her condition has deteriorated | On examination today, … | I would appreciate your urgent assessment and treatment
+L: The Admitting Officer
+L: Emergency Department
+L: Newtown Hospital
+L: Newtown
+L: 13 September 2014
+L: Dear Doctor,
+L: Re: Ms Sally McConville, aged 38
+L: I am writing to refer Ms McConville, a 38-year-old administrator, for urgent management of acute asthma and investigation of possible pneumonia.
+L: Ms McConville presented on 10 September with a viral upper respiratory tract infection and an infective exacerbation of her usually well-controlled asthma, and she was advised to use Ventolin every four hours. Two days later, she was more short of breath and febrile, so she was started on amoxicillin 500 mg three times daily and prednisolone 25 mg daily.
+L: Despite this treatment, her condition has deteriorated. Today she is short of breath at rest and feels feverish and unwell. On examination, her respiratory rate was 25, with obvious accessory muscle use, her pulse was 112, her blood pressure 100/65 and her temperature 37.7°C. She had widespread wheeze and bibasal crepitations. She was given 5 mg of nebulised salbutamol at 10.30 am, but there has been no improvement, and she remains in obvious respiratory distress.
+L: Her other medications are fluticasone 250, two puffs daily, ramipril 2.5 mg daily for hypertension and paroxetine 20 mg daily for depression. She has no known allergies.
+L: I would appreciate your urgent assessment and treatment.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-lucy-clarke-unstable-angina
+kind: letter
+title: Urgent referral to an Emergency Department cardiologist — unstable angina in a 64-year-old diabetic
+source: WRITING TASKS_ · Medicine, OET September 2015, pages 33–34
+shas: a91ea113@33-34 feeb8f73
+phrases: I am writing to refer … for urgent assessment and management of … | The pain is associated with … | Her cardiovascular risk factors include … | She has been advised of the serious risk of …
+L: Dr David Smith
+L: Cardiologist
+L: Emergency Department
+L: Main Hospital
+L: Coast City
+L: 20 September 2015
+L: Dear Dr Smith,
+L: Re: Mrs Lucy Clarke, DOB 11/03/1951
+L: I am writing to refer Mrs Clarke, a 64-year-old retired office clerk, for urgent admission and assessment of suspected unstable angina.
+L: Mrs Clarke presented today with a one-week history of central crushing chest pain on exertion. She has had three episodes, each lasting less than 15 minutes and relieved by rest. The pain radiates down her left arm and is associated with shortness of breath. She has had no palpitations, orthopnoea or paroxysmal nocturnal dyspnoea.
+L: On examination, her pulse was 80 and regular, and there was no peripheral oedema. Her resting ECG and systems review were normal.
+L: Her cardiovascular risk factors include type 2 diabetes since 2001, hyperlipidaemia since 2003 and hypertension since 2005. Her mother had a myocardial infarction at 57 and died of a stroke at 59. Her current medications are sitagliptin 100 mg in the morning, NovoMix 30, 25 units subcutaneously twice daily, atorvastatin 40 mg and irbesartan 75 mg daily. She does not smoke and drinks socially.
+L: Mrs Clarke is anxious, as she believes she has had a heart attack. She has been advised of the serious risk of myocardial infarction. I would be grateful for your urgent assessment and further management.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-zach-foster-asthma
+kind: letter
+title: Referral to a respiratory specialist — poorly controlled asthma in a young smoker
+source: WRITING TASKS_ · Medicine, OET October 2014, pages 35–36
+shas: a91ea113@35-36 ee2446e1
+phrases: I am writing to refer … for lung function testing and advice on … | His symptoms have worsened over … | Unfortunately, he remains non-compliant with … | I would value your advice on his ongoing management
+L: Dr Tanya Williams
+L: Respiratory Specialist
+L: Bayview Private Hospital
+L: 81 Canyon Road
+L: Bayview
+L: 18 October 2014
+L: Dear Dr Williams,
+L: Re: Mr Zach Foster, DOB 25/10/1991
+L: I am writing to refer Mr Foster, a 22-year-old builder with unstable asthma, for lung function testing and advice on the further management of his asthma.
+L: Mr Foster has had asthma since the age of three and has been admitted to hospital twice, most recently three years ago. Over the past three weeks, he has become short of breath when playing sport and has had a wheeze and cough that wake him at night, so he has been using more Ventolin.
+L: When I saw him on 11 October, his chest was clear and his peak flow was 500 L/min. He also described a burning sensation in his lower chest after meals, consistent with gastro-oesophageal reflux disease, which may be triggering his asthma. A trial of pantoprazole has been effective, and he will continue it for another seven weeks. His chest X-ray and full blood examination were normal.
+L: Unfortunately, he remains non-compliant with his Pulmicort, as he forgets to take it, and he continues to smoke 10 to 20 cigarettes a day despite advice on quitting. He is also allergic to cats and has hay fever and eczema.
+L: I would value your advice on his ongoing management.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-maria-santini-knee-oa
+kind: letter
+title: Referral to an orthopaedic surgeon — worsening bilateral knee osteoarthritis and a Baker's cyst
+source: WRITING TASKS_ · Medicine, OET October 2015, pages 37–38
+shas: a91ea113@37-38 53b57c42
+phrases: I am writing to refer … for assessment and management of … | This has significantly affected her daily activities | Her medical history is significant for … | I would appreciate your opinion on whether …
+L: Dr Bronwyn Clarke
+L: Orthopaedic Surgeon
+L: Orthopaedic Department
+L: Main Hospital
+L: Greenville
+L: 17 October 2015
+L: Dear Dr Clarke,
+L: Re: Mrs Maria Santini, DOB 08/01/1948
+L: I am writing to refer Mrs Santini, a 67-year-old widow, for assessment and management of worsening osteoarthritis in both knees and a Baker's cyst in her right knee.
+L: Mrs Santini has a six-week history of progressive pain in both knees, especially on flexion and extension, and has noticed a soft lump behind her right knee for four weeks. She has restricted joint mobility and persistent mild to moderate pain. This has significantly affected her daily activities: she has stopped walking to the local shops and visiting friends, and she now has difficulty climbing the stairs in her two-storey home, where she lives alone. She has also become withdrawn and irritable, suggesting depression.
+L: On examination, there was crepitus in both knees, with no swelling or deformity. An MRI showed degeneration consistent with osteoarthritis. Her blood tests were normal apart from a serum creatinine of 145 µmol/L.
+L: Her medical history is significant for a lumbar laminectomy in 2008, bilateral hip replacements in 2010, hypertension, hyperlipidaemia and paroxysmal atrial fibrillation, for which she takes flecainide and digoxin.
+L: I have referred her to a physiotherapist and will arrange a home assessment. I would appreciate your opinion on whether a steroid injection would be appropriate.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-dolores-hoffmann-depression
+kind: letter
+title: Referral to a psychiatrist — reactive depression and anxiety in a young woman under work stress
+source: WRITING TASKS_ · Medicine, OET November 2014, pages 39–40
+shas: a91ea113@39-40
+phrases: I am writing to refer … for assessment and management of … | Over recent months, … | She was initially reluctant …, but has now agreed | I would be grateful for your assessment
+L: Dr John McLennan
+L: Psychiatrist
+L: Royal Mental Health Clinic
+L: 177 Park Avenue
+L: Newtown
+L: 29 November 2014
+L: Dear Dr McLennan,
+L: Re: Ms Dolores Hoffmann, DOB 22/06/1986
+L: I am writing to refer Ms Hoffmann, a 28-year-old sales assistant, for assessment and management of reactive depression and anxiety.
+L: On 22 November, Ms Hoffmann described severe stress at work, which is causing low mood, nightmares, insomnia, difficulty getting up, loss of appetite and low libido. She also reported poor memory and concentration, loss of pleasure and loss of confidence. She has recently separated from her long-term boyfriend, now lives alone and has no family in Australia. She is considering leaving her job, as she wants a break from work.
+L: Over the past year, she has also had several stress-related presentations, including a faint after drinking alcohol in December 2013, a chest infection in September and, most recently, an outbreak of oral herpes. She smokes and now has a low tolerance for alcohol.
+L: I prescribed temazepam 20 mg at night, but she has not filled the prescription, as she prefers to avoid medication. She was initially reluctant to see a psychiatrist but has now agreed to a referral. Please note that she is allergic to penicillin.
+L: I would be grateful for your assessment and management.
+L: Yours sincerely,
+L: Doctor

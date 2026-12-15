@@ -1,0 +1,131 @@
+# Drafted model letters for WRITING TASKS_.pdf (Medicine case notes), batch 3: pages 17–28.
+
+=== letter-isabel-garcia-meningitis
+kind: letter
+title: Update to a referring GP — bacterial meningitis and follow-up of close contacts
+source: WRITING TASKS_ · Medicine, OET May 2015, pages 17–18
+shas: a91ea113@17-18 dcf44b70 44b5ecba
+phrases: Thank you for referring … | I am writing to update you on … | Culture subsequently grew … | I would be grateful if you could contact … | Should you have any questions, please do not hesitate to contact me
+L: Dr Lorna Bradbury
+L: Stillwater Medical Clinic
+L: 12 Main Street
+L: Stillwater
+L: 23 May 2015
+L: Dear Dr Bradbury,
+L: Re: Ms Isabel Garcia, DOB 01/01/1995
+L: Thank you for referring Ms Garcia, a 20-year-old university student, whom we treated today in the Emergency Department for suspected meningitis. I am writing to update you on her diagnosis and to request your help with the follow-up of her close contacts.
+L: Ms Garcia reported a one-week history of painful, stiff joints, together with headache, neck stiffness, photophobia and bruising. On examination, she was afebrile but had a petechial rash on her abdomen and legs, bruising on her left arm and marked neck stiffness.
+L: Her white cell count and C-reactive protein were raised at 14.0 × 10⁹/L and 150 respectively. A lumbar puncture showed a high white cell count with neutrophil predominance, low glucose and raised protein, and culture subsequently grew Neisseria meningitidis, confirming bacterial meningitis.
+L: She was given intravenous dexamethasone and ceftriaxone, and once the culture result was available, her antibiotic was changed to benzylpenicillin 1.8 g every four hours for five days. She is responding well to treatment. The Department of Human Services has been notified, and her family has been advised to make sure they are immunised.
+L: I would be grateful if you could contact her close family and friends, advise them to seek medical attention promptly if they develop any unexplained illness, and consider chemoprophylaxis for anyone in recent close contact with her.
+L: Should you have any questions, please do not hesitate to contact me.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-lola-duval-graves
+kind: letter
+title: Referral to a thyroid specialist — probable Graves' disease in a 24-year-old student
+source: WRITING TASKS_ · Medicine, OET June 2014, pages 19–20
+shas: a91ea113@19-20
+phrases: I am writing to refer … for further assessment and management of … | She presented with … | Her thyroid function tests confirmed … | As she is understandably anxious, I would appreciate an early appointment
+L: Dr Charles White
+L: Thyroid Specialist
+L: Bayview Private Hospital
+L: 81 Canyon Road
+L: Bayview
+L: 1 June 2014
+L: Dear Dr White,
+L: Re: Ms Lola Duval, DOB 27/05/1990
+L: I am writing to refer Ms Duval, a 24-year-old engineering student, for further assessment and management of probable hyperthyroidism due to Graves' disease.
+L: Ms Duval presented on 31 May with an unexplained weight loss of 10 kg over the past two months, despite a good appetite. On questioning, she also reported tremors, episodic palpitations, sweating and heat intolerance over the same period, and increasing fatigue during the last month.
+L: On examination, her heart rate was 90 and her blood pressure 130/70. She weighed 55 kg. She had a slightly enlarged, non-tender thyroid gland, a tremor in both hands, and some exophthalmos with lid lag.
+L: Her thyroid function tests showed a suppressed TSH of less than 0.05 mU/L, with a raised free T3 of 15 pmol/L and free T4 of 40 pmol/L. Her ECG showed sinus tachycardia, and her full blood examination and renal function were normal. I have ordered thyroid autoantibodies and a thyroid scan, and the results will be forwarded to you.
+L: Of relevance, she has a history of anxiety and insomnia, for which she takes an occasional sleeping pill, and her mother has depression.
+L: As Ms Duval is understandably anxious about her condition, I would appreciate it if you could see her at your earliest convenience.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-barry-jones-workplace-assessment
+kind: letter
+title: Letter to an occupational therapist — workplace assessment for return to work after a back strain
+source: WRITING TASKS_ · Medicine, OET June 2015, pages 21–22
+shas: a91ea113@21-22
+phrases: I am writing to request an assessment of … | He has made slow but steady progress | He is keen to return to work | I would be grateful if you could advise on the duties he can safely perform
+L: Ms Jane Graham
+L: Occupational Therapist
+L: Newtown Occupational Therapy
+L: 10 Johnston Street
+L: Newtown
+L: 20 June 2015
+L: Dear Ms Graham,
+L: Re: Mr Barry Jones, DOB 01/04/1972
+L: I am writing to request an assessment of the workplace of Mr Jones, a forklift driver, who wishes to return to work after a severe lower back strain.
+L: Mr Jones injured his back on 17 March 2015 while lifting a heavy box from the floor at work. An X-ray showed no disc problems, and he was diagnosed with a severe lower back strain. He was treated with naproxen and carisoprodol, referred to a physiotherapist and advised to walk daily. He has been off work since then.
+L: He has made slow but steady progress. He has complied with his physiotherapy, although he initially found the exercises very painful, and he is now walking for 30 minutes a day. His range of movement has improved, but he is still moving stiffly, and his pain increases after 20 to 30 minutes of sitting or lying down.
+L: Mr Jones is now bored and restless at home and is keen to return to work. His employer is supportive. As his job involves prolonged sitting and occasional heavy lifting, I have advised that he may return to work only if he avoids lifting and takes regular breaks.
+L: I would be grateful if you could assess his workplace and advise on the duties he can safely perform.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-george-poulos-radiculopathy
+kind: letter
+title: Referral to a neurosurgeon — discogenic low back pain with worsening right-sided radiculopathy
+source: WRITING TASKS_ · Medicine, OET July 2014, pages 23–24
+shas: a91ea113@23-24 18e16178
+phrases: I am writing to refer … with … for an MRI and your opinion on surgery | Over the following two weeks, his condition deteriorated | Please note that he is allergic to … | I would appreciate your advice regarding …
+L: Dr B White
+L: Neurosurgeon
+L: City Hospital
+L: Newtown
+L: 5 July 2014
+L: Dear Dr White,
+L: Re: Mr George Poulos, aged 45
+L: I am writing to refer Mr Poulos, a 45-year-old stockbroker, who has low back pain, probably discogenic, with a worsening right-sided radiculopathy. I would be grateful if you could arrange an MRI and advise on the possibility of surgery.
+L: Mr Poulos first presented on 21 June 2014 with severe lower back pain, which began two days earlier while he was lifting heavy logs at home. At that stage, the pain did not radiate, his neurological examination was normal, and he was treated with rest and analgesia.
+L: Over the following two weeks, however, his condition deteriorated. The pain now extends down the back of his right thigh and lateral calf into the dorsum of his foot, and he has tingling in his right calf. Today he was almost immobile. On examination, lumbar flexion was almost nil, and straight leg raise was reduced to 70 degrees on the left and 50 on the right. He has lost light touch sensation over the lateral distal calf and the sole of his right foot, and his right ankle reflex is absent.
+L: Please note that he is allergic to pethidine, penicillins and a radiographic contrast agent. He also smokes 25 cigarettes a day and frequently drinks more than 10 standard drinks a day.
+L: Thank you for your assistance.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-katherine-walter-depression
+kind: letter
+title: Urgent referral to a psychiatrist — severe depression with suicidal thoughts, ?bipolar disorder
+source: WRITING TASKS_ · Medicine, OET July 2015, pages 25–26
+shas: a91ea113@25-26 aba28616
+phrases: I am writing to refer … for urgent assessment and treatment of … | She reports feelings of … | In retrospect, … | I have contacted her husband to …
+L: Dr M Jones
+L: Psychiatrist
+L: 23 Sandy Road
+L: South Seatown
+L: 25 July 2015
+L: Dear Dr Jones,
+L: Re: Mrs Katherine Walter, DOB 26/11/1975
+L: I am writing to refer Mrs Walter, a 39-year-old mother of two, for urgent assessment and treatment of severe depression with suicidal thoughts and possible bipolar disorder.
+L: Today Mrs Walter reported feeling unable to cope and wanting to die. She feels overwhelmed by her responsibilities, sleeps badly and has no energy to cook, clean or look after her children. She has also lost her appetite. Her weight has fallen to 50 kg, giving a BMI of 17.3, compared with 69.5 kg two months ago and 82 kg last November.
+L: In retrospect, her presentation in May may be significant. At that time, she described herself as well and energetic, was training at the gym every day, had become president of her children's school parents' association, and had not attended her scheduled review because she felt it was unnecessary.
+L: She has a strong family history of depression, affecting her father, sister, aunt and uncle. She also has asthma, treated with budesonide, and recurrent fungal infections of both feet. Her family lives interstate, so she has limited support.
+L: I will contact her husband to discuss childcare and help at home. I would be grateful if you could see Mrs Walter as a matter of urgency.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-michael-weir-neurology
+kind: letter
+title: Referral to a neurologist — leg weakness, sensory loss and blackouts, ?multiple sclerosis
+source: WRITING TASKS_ · Medicine, OET August 2014, pages 27–28
+shas: a91ea113@27-28 e6790b56
+phrases: I am writing to refer … for a full neurological assessment | Since then, he has developed … | I have ordered … and the results will be forwarded to you | I would appreciate your opinion on whether an MRI is indicated
+L: Dr M McLaren
+L: Neurologist
+L: Suite 3, 67 The Crescent
+L: Newtown
+L: 9 August 2014
+L: Dear Dr McLaren,
+L: Re: Mr Michael Weir, DOB 20/09/1970
+L: I am writing to refer Mr Weir, a 43-year-old real estate agent, for a full neurological assessment of weakness in his left leg and sensory changes in his hands, for which multiple sclerosis is a possibility.
+L: Mr Weir first presented on 29 June 2014 feeling tired, stressed and run down. A week later, he reported weakness in his left leg. Blood tests at that time showed a raised cholesterol of 6.37 mmol/L, and his white cell count, red cell count, haemoglobin and haematocrit were all low.
+L: Today he complained of dizziness and described two recent blackouts, each lasting a few minutes. He also reported tingling in his hands, persistent weakness in his left leg, breathlessness, occasional constipation and low energy. His mood has been up and down. On examination, his blood pressure was 88/70 and his chest was clear. He had loss of sharp and blunt sensation in both hands and a diminished left patellar reflex.
+L: I have ordered a CT scan of his head and lumbar spine, and the results will be forwarded to you. Of note, he smokes, is overweight and has taken sertraline for depression since 2012.
+L: I would appreciate your assessment and your opinion on whether an MRI is indicated.
+L: Yours sincerely,
+L: Doctor

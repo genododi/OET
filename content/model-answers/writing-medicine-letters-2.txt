@@ -4,7 +4,7 @@
 kind: letter
 title: Referral to an endocrinologist — suspected polycystic ovary syndrome and subfertility
 source: WRITING TASKS_ · Medicine, OET March 2014, pages 9–10
-shas: a91ea113@9-10
+shas: a91ea113@9-10 9082ae1c
 phrases: I am writing to refer … for assessment of possible … | Recent investigations revealed … | Of relevance, … | A pelvic ultrasound has been ordered and the results will be forwarded to you
 L: Dr Susan Clayton
 L: Endocrinologist
@@ -26,7 +26,7 @@ L: Doctor
 kind: letter
 title: Discharge update to a GP — 81-year-old after a total knee replacement and rehabilitation
 source: WRITING TASKS_ · Medicine, OET March 2015, pages 11–12
-shas: a91ea113@11-12
+shas: a91ea113@11-12 4fbf7cde eba1c051
 phrases: I am writing to update you on … following … | Her postoperative course was complicated by … | She was discharged on … | I would be grateful if you could review her in one week and repeat …
 L: Dr Tony Jones
 L: Private Practice
@@ -48,7 +48,7 @@ L: Doctor
 kind: letter
 title: Referral to a memory clinic — 85-year-old with progressive memory loss
 source: WRITING TASKS_ · Medicine, OET April 2015, pages 13–14
-shas: a91ea113@13-14
+shas: a91ea113@13-14 e1641498 7238a700
 phrases: I am writing to request a full memory assessment and diagnosis for … | Her family has noticed … | A brief cognitive assessment showed … | Thank you for your assistance
 L: Dr Jones
 L: Newton Memory Clinic

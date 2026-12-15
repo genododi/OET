@@ -26,7 +26,7 @@ L: Doctor
 kind: letter
 title: Referral to an endocrinologist — new type 2 diabetes in a 44-year-old
 source: WRITING TASKS_ · Medicine, OET January 2015, pages 3–4
-shas: a91ea113@3-4
+shas: a91ea113@3-4 b91ffdf7@1-2
 phrases: I am writing to refer … for assessment and a management plan | His recent blood tests showed … | Of note, … | Thank you for seeing this patient
 L: Dr Grantley Cross
 L: Consultant Endocrinologist
@@ -48,7 +48,7 @@ L: Doctor
 kind: letter
 title: Urgent referral to a colorectal surgeon — adenocarcinoma of the ascending colon
 source: WRITING TASKS_ · Medicine, OET February 2014, pages 5–6
-shas: a91ea113@5-6
+shas: a91ea113@5-6 d7df6b2a@1 adee7514@3-4
 phrases: I am writing to refer … for urgent surgical assessment | Investigations revealed … | He has no family history of … | I would be grateful if you could see him as soon as possible
 L: Associate Professor Simon Anderson
 L: Surgeon

@@ -4851,6 +4851,10 @@
     "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
      3,
      4
+    ],
+    "b91ffdf783253ff050dd363aeff9a42f97f11485461b25ceecec61039e100124": [
+     1,
+     2
     ]
    }
   },
@@ -4886,6 +4890,13 @@
     "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
      5,
      6
+    ],
+    "d7df6b2abee24132aaccdff978d8923dd556ef4f89251ef6855a0aa341a8e15c": [
+     1
+    ],
+    "adee751423cd0e2dcc6c5051f6a5cb78b681b17323b92da6a8c2a2a2655f6c98": [
+     3,
+     4
     ]
    }
   },
@@ -5062,6 +5073,424 @@
      16
     ]
    }
+  },
+  "letter-isabel-garcia-meningitis": {
+   "id": "letter-isabel-garcia-meningitis",
+   "kind": "letter",
+   "title": "Update to a referring GP — bacterial meningitis and follow-up of close contacts",
+   "source": "WRITING TASKS_ · Medicine, OET May 2015, pages 17–18",
+   "phrases": [
+    "Thank you for referring …",
+    "I am writing to update you on …",
+    "Culture subsequently grew …",
+    "I would be grateful if you could contact …",
+    "Should you have any questions, please do not hesitate to contact me"
+   ],
+   "letter": [
+    "Dr Lorna Bradbury",
+    "Stillwater Medical Clinic",
+    "12 Main Street",
+    "Stillwater",
+    "23 May 2015",
+    "Dear Dr Bradbury,",
+    "Re: Ms Isabel Garcia, DOB 01/01/1995",
+    "Thank you for referring Ms Garcia, a 20-year-old university student, whom we treated today in the Emergency Department for suspected meningitis. I am writing to update you on her diagnosis and to request your help with the follow-up of her close contacts.",
+    "Ms Garcia reported a one-week history of painful, stiff joints, together with headache, neck stiffness, photophobia and bruising. On examination, she was afebrile but had a petechial rash on her abdomen and legs, bruising on her left arm and marked neck stiffness.",
+    "Her white cell count and C-reactive protein were raised at 14.0 × 10⁹/L and 150 respectively. A lumbar puncture showed a high white cell count with neutrophil predominance, low glucose and raised protein, and culture subsequently grew Neisseria meningitidis, confirming bacterial meningitis.",
+    "She was given intravenous dexamethasone and ceftriaxone, and once the culture result was available, her antibiotic was changed to benzylpenicillin 1.8 g every four hours for five days. She is responding well to treatment. The Department of Human Services has been notified, and her family has been advised to make sure they are immunised.",
+    "I would be grateful if you could contact her close family and friends, advise them to seek medical attention promptly if they develop any unexplained illness, and consider chemoprophylaxis for anyone in recent close contact with her.",
+    "Should you have any questions, please do not hesitate to contact me.",
+    "Yours sincerely,",
+    "Doctor"
+   ],
+   "pages": {
+    "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
+     17,
+     18
+    ]
+   }
+  },
+  "letter-lola-duval-graves": {
+   "id": "letter-lola-duval-graves",
+   "kind": "letter",
+   "title": "Referral to a thyroid specialist — probable Graves' disease in a 24-year-old student",
+   "source": "WRITING TASKS_ · Medicine, OET June 2014, pages 19–20",
+   "phrases": [
+    "I am writing to refer … for further assessment and management of …",
+    "She presented with …",
+    "Her thyroid function tests confirmed …",
+    "As she is understandably anxious, I would appreciate an early appointment"
+   ],
+   "letter": [
+    "Dr Charles White",
+    "Thyroid Specialist",
+    "Bayview Private Hospital",
+    "81 Canyon Road",
+    "Bayview",
+    "1 June 2014",
+    "Dear Dr White,",
+    "Re: Ms Lola Duval, DOB 27/05/1990",
+    "I am writing to refer Ms Duval, a 24-year-old engineering student, for further assessment and management of probable hyperthyroidism due to Graves' disease.",
+    "Ms Duval presented on 31 May with an unexplained weight loss of 10 kg over the past two months, despite a good appetite. On questioning, she also reported tremors, episodic palpitations, sweating and heat intolerance over the same period, and increasing fatigue during the last month.",
+    "On examination, her heart rate was 90 and her blood pressure 130/70. She weighed 55 kg. She had a slightly enlarged, non-tender thyroid gland, a tremor in both hands, and some exophthalmos with lid lag.",
+    "Her thyroid function tests showed a suppressed TSH of less than 0.05 mU/L, with a raised free T3 of 15 pmol/L and free T4 of 40 pmol/L. Her ECG showed sinus tachycardia, and her full blood examination and renal function were normal. I have ordered thyroid autoantibodies and a thyroid scan, and the results will be forwarded to you.",
+    "Of relevance, she has a history of anxiety and insomnia, for which she takes an occasional sleeping pill, and her mother has depression.",
+    "As Ms Duval is understandably anxious about her condition, I would appreciate it if you could see her at your earliest convenience.",
+    "Yours sincerely,",
+    "Doctor"
+   ],
+   "pages": {
+    "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
+     19,
+     20
+    ]
+   }
+  },
+  "letter-barry-jones-workplace-assessment": {
+   "id": "letter-barry-jones-workplace-assessment",
+   "kind": "letter",
+   "title": "Letter to an occupational therapist — workplace assessment for return to work after a back strain",
+   "source": "WRITING TASKS_ · Medicine, OET June 2015, pages 21–22",
+   "phrases": [
+    "I am writing to request an assessment of …",
+    "He has made slow but steady progress",
+    "He is keen to return to work",
+    "I would be grateful if you could advise on the duties he can safely perform"
+   ],
+   "letter": [
+    "Ms Jane Graham",
+    "Occupational Therapist",
+    "Newtown Occupational Therapy",
+    "10 Johnston Street",
+    "Newtown",
+    "20 June 2015",
+    "Dear Ms Graham,",
+    "Re: Mr Barry Jones, DOB 01/04/1972",
+    "I am writing to request an assessment of the workplace of Mr Jones, a forklift driver, who wishes to return to work after a severe lower back strain.",
+    "Mr Jones injured his back on 17 March 2015 while lifting a heavy box from the floor at work. An X-ray showed no disc problems, and he was diagnosed with a severe lower back strain. He was treated with naproxen and carisoprodol, referred to a physiotherapist and advised to walk daily. He has been off work since then.",
+    "He has made slow but steady progress. He has complied with his physiotherapy, although he initially found the exercises very painful, and he is now walking for 30 minutes a day. His range of movement has improved, but he is still moving stiffly, and his pain increases after 20 to 30 minutes of sitting or lying down.",
+    "Mr Jones is now bored and restless at home and is keen to return to work. His employer is supportive. As his job involves prolonged sitting and occasional heavy lifting, I have advised that he may return to work only if he avoids lifting and takes regular breaks.",
+    "I would be grateful if you could assess his workplace and advise on the duties he can safely perform.",
+    "Yours sincerely,",
+    "Doctor"
+   ],
+   "pages": {
+    "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
+     21,
+     22
+    ]
+   }
+  },
+  "letter-george-poulos-radiculopathy": {
+   "id": "letter-george-poulos-radiculopathy",
+   "kind": "letter",
+   "title": "Referral to a neurosurgeon — discogenic low back pain with worsening right-sided radiculopathy",
+   "source": "WRITING TASKS_ · Medicine, OET July 2014, pages 23–24",
+   "phrases": [
+    "I am writing to refer … with … for an MRI and your opinion on surgery",
+    "Over the following two weeks, his condition deteriorated",
+    "Please note that he is allergic to …",
+    "I would appreciate your advice regarding …"
+   ],
+   "letter": [
+    "Dr B White",
+    "Neurosurgeon",
+    "City Hospital",
+    "Newtown",
+    "5 July 2014",
+    "Dear Dr White,",
+    "Re: Mr George Poulos, aged 45",
+    "I am writing to refer Mr Poulos, a 45-year-old stockbroker, who has low back pain, probably discogenic, with a worsening right-sided radiculopathy. I would be grateful if you could arrange an MRI and advise on the possibility of surgery.",
+    "Mr Poulos first presented on 21 June 2014 with severe lower back pain, which began two days earlier while he was lifting heavy logs at home. At that stage, the pain did not radiate, his neurological examination was normal, and he was treated with rest and analgesia.",
+    "Over the following two weeks, however, his condition deteriorated. The pain now extends down the back of his right thigh and lateral calf into the dorsum of his foot, and he has tingling in his right calf. Today he was almost immobile. On examination, lumbar flexion was almost nil, and straight leg raise was reduced to 70 degrees on the left and 50 on the right. He has lost light touch sensation over the lateral distal calf and the sole of his right foot, and his right ankle reflex is absent.",
+    "Please note that he is allergic to pethidine, penicillins and a radiographic contrast agent. He also smokes 25 cigarettes a day and frequently drinks more than 10 standard drinks a day.",
+    "Thank you for your assistance.",
+    "Yours sincerely,",
+    "Doctor"
+   ],
+   "pages": {
+    "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
+     23,
+     24
+    ]
+   }
+  },
+  "letter-katherine-walter-depression": {
+   "id": "letter-katherine-walter-depression",
+   "kind": "letter",
+   "title": "Urgent referral to a psychiatrist — severe depression with suicidal thoughts, ?bipolar disorder",
+   "source": "WRITING TASKS_ · Medicine, OET July 2015, pages 25–26",
+   "phrases": [
+    "I am writing to refer … for urgent assessment and treatment of …",
+    "She reports feelings of …",
+    "In retrospect, …",
+    "I have contacted her husband to …"
+   ],
+   "letter": [
+    "Dr M Jones",
+    "Psychiatrist",
+    "23 Sandy Road",
+    "South Seatown",
+    "25 July 2015",
+    "Dear Dr Jones,",
+    "Re: Mrs Katherine Walter, DOB 26/11/1975",
+    "I am writing to refer Mrs Walter, a 39-year-old mother of two, for urgent assessment and treatment of severe depression with suicidal thoughts and possible bipolar disorder.",
+    "Today Mrs Walter reported feeling unable to cope and wanting to die. She feels overwhelmed by her responsibilities, sleeps badly and has no energy to cook, clean or look after her children. She has also lost her appetite. Her weight has fallen to 50 kg, giving a BMI of 17.3, compared with 69.5 kg two months ago and 82 kg last November.",
+    "In retrospect, her presentation in May may be significant. At that time, she described herself as well and energetic, was training at the gym every day, had become president of her children's school parents' association, and had not attended her scheduled review because she felt it was unnecessary.",
+    "She has a strong family history of depression, affecting her father, sister, aunt and uncle. She also has asthma, treated with budesonide, and recurrent fungal infections of both feet. Her family lives interstate, so she has limited support.",
+    "I will contact her husband to discuss childcare and help at home. I would be grateful if you could see Mrs Walter as a matter of urgency.",
+    "Yours sincerely,",
+    "Doctor"
+   ],
+   "pages": {
+    "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
+     25,
+     26
+    ]
+   }
+  },
+  "letter-michael-weir-neurology": {
+   "id": "letter-michael-weir-neurology",
+   "kind": "letter",
+   "title": "Referral to a neurologist — leg weakness, sensory loss and blackouts, ?multiple sclerosis",
+   "source": "WRITING TASKS_ · Medicine, OET August 2014, pages 27–28",
+   "phrases": [
+    "I am writing to refer … for a full neurological assessment",
+    "Since then, he has developed …",
+    "I have ordered … and the results will be forwarded to you",
+    "I would appreciate your opinion on whether an MRI is indicated"
+   ],
+   "letter": [
+    "Dr M McLaren",
+    "Neurologist",
+    "Suite 3, 67 The Crescent",
+    "Newtown",
+    "9 August 2014",
+    "Dear Dr McLaren,",
+    "Re: Mr Michael Weir, DOB 20/09/1970",
+    "I am writing to refer Mr Weir, a 43-year-old real estate agent, for a full neurological assessment of weakness in his left leg and sensory changes in his hands, for which multiple sclerosis is a possibility.",
+    "Mr Weir first presented on 29 June 2014 feeling tired, stressed and run down. A week later, he reported weakness in his left leg. Blood tests at that time showed a raised cholesterol of 6.37 mmol/L, and his white cell count, red cell count, haemoglobin and haematocrit were all low.",
+    "Today he complained of dizziness and described two recent blackouts, each lasting a few minutes. He also reported tingling in his hands, persistent weakness in his left leg, breathlessness, occasional constipation and low energy. His mood has been up and down. On examination, his blood pressure was 88/70 and his chest was clear. He had loss of sharp and blunt sensation in both hands and a diminished left patellar reflex.",
+    "I have ordered a CT scan of his head and lumbar spine, and the results will be forwarded to you. Of note, he smokes, is overweight and has taken sertraline for depression since 2012.",
+    "I would appreciate your assessment and your opinion on whether an MRI is indicated.",
+    "Yours sincerely,",
+    "Doctor"
+   ],
+   "pages": {
+    "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
+     27,
+     28
+    ]
+   }
+  },
+  "letter-mary-clarke-lung-carcinoma": {
+   "id": "letter-mary-clarke-lung-carcinoma",
+   "kind": "letter",
+   "title": "Referral to a thoracic surgeon — suspected bronchogenic carcinoma in a heavy smoker",
+   "source": "WRITING TASKS_ · Medicine, OET August 2015, pages 29–30",
+   "phrases": [
+    "I am writing to refer … for further investigation, including …",
+    "Imaging revealed …",
+    "She has been counselled about …",
+    "I would be grateful for your assessment"
+   ],
+   "letter": [
+    "Dr Penny Clifton",
+    "Department of Cardiothoracic Surgery",
+    "Central Hospital",
+    "Main Street",
+    "Stillwater",
+    "22 August 2015",
+    "Dear Dr Clifton,",
+    "Re: Mrs Mary Clarke, DOB 17/09/1960",
+    "I am writing to refer Mrs Clarke, a 54-year-old office clerk with suspected bronchogenic carcinoma, for further investigation, including bronchoscopy and biopsy, and assessment.",
+    "Mrs Clarke presented today with a seven-week history of a dry cough without haemoptysis. It began with a flu-like illness in early July, which was treated with Augmentin, but the cough has persisted. She also reports mild shortness of breath, especially at night, and a strange feeling of heaviness in her chest. She has had no fever or night sweats, and her exercise tolerance remains good.",
+    "On examination, she had signs of consolidation with a monophonic wheeze in the right mid-zone. There was no cervical lymphadenopathy, hoarseness, Horner's syndrome or hepatosplenomegaly. Her sputum cytology was normal; however, a chest X-ray and CT scan revealed right middle lobe atelectasis and an enlarged right hilum.",
+    "Mrs Clarke has smoked 30 to 35 cigarettes a day for more than 30 years. Her mother died of laryngeal carcinoma, and her father, a coal miner, died of mining-related lung disease. She takes no regular medication and has no known allergies.",
+    "She has been counselled about the possible diagnosis and the need for further tests. I would be grateful for your assessment and management.",
+    "Yours sincerely,",
+    "Doctor"
+   ],
+   "pages": {
+    "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
+     29,
+     30
+    ]
+   }
+  },
+  "letter-sally-mcconville-acute-asthma": {
+   "id": "letter-sally-mcconville-acute-asthma",
+   "kind": "letter",
+   "title": "Urgent referral to the Emergency Department — acute asthma, ?pneumonia, not responding to treatment",
+   "source": "WRITING TASKS_ · Medicine, OET September 2014, pages 31–32",
+   "phrases": [
+    "I am writing to refer … for urgent management of …",
+    "Despite …, her condition has deteriorated",
+    "On examination today, …",
+    "I would appreciate your urgent assessment and treatment"
+   ],
+   "letter": [
+    "The Admitting Officer",
+    "Emergency Department",
+    "Newtown Hospital",
+    "Newtown",
+    "13 September 2014",
+    "Dear Doctor,",
+    "Re: Ms Sally McConville, aged 38",
+    "I am writing to refer Ms McConville, a 38-year-old administrator, for urgent management of acute asthma and investigation of possible pneumonia.",
+    "Ms McConville presented on 10 September with a viral upper respiratory tract infection and an infective exacerbation of her usually well-controlled asthma, and she was advised to use Ventolin every four hours. Two days later, she was more short of breath and febrile, so she was started on amoxicillin 500 mg three times daily and prednisolone 25 mg daily.",
+    "Despite this treatment, her condition has deteriorated. Today she is short of breath at rest and feels feverish and unwell. On examination, her respiratory rate was 25, with obvious accessory muscle use, her pulse was 112, her blood pressure 100/65 and her temperature 37.7°C. She had widespread wheeze and bibasal crepitations. She was given 5 mg of nebulised salbutamol at 10.30 am, but there has been no improvement, and she remains in obvious respiratory distress.",
+    "Her other medications are fluticasone 250, two puffs daily, ramipril 2.5 mg daily for hypertension and paroxetine 20 mg daily for depression. She has no known allergies.",
+    "I would appreciate your urgent assessment and treatment.",
+    "Yours sincerely,",
+    "Doctor"
+   ],
+   "pages": {
+    "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
+     31,
+     32
+    ]
+   }
+  },
+  "letter-lucy-clarke-unstable-angina": {
+   "id": "letter-lucy-clarke-unstable-angina",
+   "kind": "letter",
+   "title": "Urgent referral to an Emergency Department cardiologist — unstable angina in a 64-year-old diabetic",
+   "source": "WRITING TASKS_ · Medicine, OET September 2015, pages 33–34",
+   "phrases": [
+    "I am writing to refer … for urgent assessment and management of …",
+    "The pain is associated with …",
+    "Her cardiovascular risk factors include …",
+    "She has been advised of the serious risk of …"
+   ],
+   "letter": [
+    "Dr David Smith",
+    "Cardiologist",
+    "Emergency Department",
+    "Main Hospital",
+    "Coast City",
+    "20 September 2015",
+    "Dear Dr Smith,",
+    "Re: Mrs Lucy Clarke, DOB 11/03/1951",
+    "I am writing to refer Mrs Clarke, a 64-year-old retired office clerk, for urgent admission and assessment of suspected unstable angina.",
+    "Mrs Clarke presented today with a one-week history of central crushing chest pain on exertion. She has had three episodes, each lasting less than 15 minutes and relieved by rest. The pain radiates down her left arm and is associated with shortness of breath. She has had no palpitations, orthopnoea or paroxysmal nocturnal dyspnoea.",
+    "On examination, her pulse was 80 and regular, and there was no peripheral oedema. Her resting ECG and systems review were normal.",
+    "Her cardiovascular risk factors include type 2 diabetes since 2001, hyperlipidaemia since 2003 and hypertension since 2005. Her mother had a myocardial infarction at 57 and died of a stroke at 59. Her current medications are sitagliptin 100 mg in the morning, NovoMix 30, 25 units subcutaneously twice daily, atorvastatin 40 mg and irbesartan 75 mg daily. She does not smoke and drinks socially.",
+    "Mrs Clarke is anxious, as she believes she has had a heart attack. She has been advised of the serious risk of myocardial infarction. I would be grateful for your urgent assessment and further management.",
+    "Yours sincerely,",
+    "Doctor"
+   ],
+   "pages": {
+    "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
+     33,
+     34
+    ]
+   }
+  },
+  "letter-zach-foster-asthma": {
+   "id": "letter-zach-foster-asthma",
+   "kind": "letter",
+   "title": "Referral to a respiratory specialist — poorly controlled asthma in a young smoker",
+   "source": "WRITING TASKS_ · Medicine, OET October 2014, pages 35–36",
+   "phrases": [
+    "I am writing to refer … for lung function testing and advice on …",
+    "His symptoms have worsened over …",
+    "Unfortunately, he remains non-compliant with …",
+    "I would value your advice on his ongoing management"
+   ],
+   "letter": [
+    "Dr Tanya Williams",
+    "Respiratory Specialist",
+    "Bayview Private Hospital",
+    "81 Canyon Road",
+    "Bayview",
+    "18 October 2014",
+    "Dear Dr Williams,",
+    "Re: Mr Zach Foster, DOB 25/10/1991",
+    "I am writing to refer Mr Foster, a 22-year-old builder with unstable asthma, for lung function testing and advice on the further management of his asthma.",
+    "Mr Foster has had asthma since the age of three and has been admitted to hospital twice, most recently three years ago. Over the past three weeks, he has become short of breath when playing sport and has had a wheeze and cough that wake him at night, so he has been using more Ventolin.",
+    "When I saw him on 11 October, his chest was clear and his peak flow was 500 L/min. He also described a burning sensation in his lower chest after meals, consistent with gastro-oesophageal reflux disease, which may be triggering his asthma. A trial of pantoprazole has been effective, and he will continue it for another seven weeks. His chest X-ray and full blood examination were normal.",
+    "Unfortunately, he remains non-compliant with his Pulmicort, as he forgets to take it, and he continues to smoke 10 to 20 cigarettes a day despite advice on quitting. He is also allergic to cats and has hay fever and eczema.",
+    "I would value your advice on his ongoing management.",
+    "Yours sincerely,",
+    "Doctor"
+   ],
+   "pages": {
+    "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
+     35,
+     36
+    ]
+   }
+  },
+  "letter-maria-santini-knee-oa": {
+   "id": "letter-maria-santini-knee-oa",
+   "kind": "letter",
+   "title": "Referral to an orthopaedic surgeon — worsening bilateral knee osteoarthritis and a Baker's cyst",
+   "source": "WRITING TASKS_ · Medicine, OET October 2015, pages 37–38",
+   "phrases": [
+    "I am writing to refer … for assessment and management of …",
+    "This has significantly affected her daily activities",
+    "Her medical history is significant for …",
+    "I would appreciate your opinion on whether …"
+   ],
+   "letter": [
+    "Dr Bronwyn Clarke",
+    "Orthopaedic Surgeon",
+    "Orthopaedic Department",
+    "Main Hospital",
+    "Greenville",
+    "17 October 2015",
+    "Dear Dr Clarke,",
+    "Re: Mrs Maria Santini, DOB 08/01/1948",
+    "I am writing to refer Mrs Santini, a 67-year-old widow, for assessment and management of worsening osteoarthritis in both knees and a Baker's cyst in her right knee.",
+    "Mrs Santini has a six-week history of progressive pain in both knees, especially on flexion and extension, and has noticed a soft lump behind her right knee for four weeks. She has restricted joint mobility and persistent mild to moderate pain. This has significantly affected her daily activities: she has stopped walking to the local shops and visiting friends, and she now has difficulty climbing the stairs in her two-storey home, where she lives alone. She has also become withdrawn and irritable, suggesting depression.",
+    "On examination, there was crepitus in both knees, with no swelling or deformity. An MRI showed degeneration consistent with osteoarthritis. Her blood tests were normal apart from a serum creatinine of 145 µmol/L.",
+    "Her medical history is significant for a lumbar laminectomy in 2008, bilateral hip replacements in 2010, hypertension, hyperlipidaemia and paroxysmal atrial fibrillation, for which she takes flecainide and digoxin.",
+    "I have referred her to a physiotherapist and will arrange a home assessment. I would appreciate your opinion on whether a steroid injection would be appropriate.",
+    "Yours sincerely,",
+    "Doctor"
+   ],
+   "pages": {
+    "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
+     37,
+     38
+    ]
+   }
+  },
+  "letter-dolores-hoffmann-depression": {
+   "id": "letter-dolores-hoffmann-depression",
+   "kind": "letter",
+   "title": "Referral to a psychiatrist — reactive depression and anxiety in a young woman under work stress",
+   "source": "WRITING TASKS_ · Medicine, OET November 2014, pages 39–40",
+   "phrases": [
+    "I am writing to refer … for assessment and management of …",
+    "Over recent months, …",
+    "She was initially reluctant …, but has now agreed",
+    "I would be grateful for your assessment"
+   ],
+   "letter": [
+    "Dr John McLennan",
+    "Psychiatrist",
+    "Royal Mental Health Clinic",
+    "177 Park Avenue",
+    "Newtown",
+    "29 November 2014",
+    "Dear Dr McLennan,",
+    "Re: Ms Dolores Hoffmann, DOB 22/06/1986",
+    "I am writing to refer Ms Hoffmann, a 28-year-old sales assistant, for assessment and management of reactive depression and anxiety.",
+    "On 22 November, Ms Hoffmann described severe stress at work, which is causing low mood, nightmares, insomnia, difficulty getting up, loss of appetite and low libido. She also reported poor memory and concentration, loss of pleasure and loss of confidence. She has recently separated from her long-term boyfriend, now lives alone and has no family in Australia. She is considering leaving her job, as she wants a break from work.",
+    "Over the past year, she has also had several stress-related presentations, including a faint after drinking alcohol in December 2013, a chest infection in September and, most recently, an outbreak of oral herpes. She smokes and now has a low tolerance for alcohol.",
+    "I prescribed temazepam 20 mg at night, but she has not filled the prescription, as she prefers to avoid medication. She was initially reluctant to see a psychiatrist but has now agreed to a referral. Please note that she is allergic to penicillin.",
+    "I would be grateful for your assessment and management.",
+    "Yours sincerely,",
+    "Doctor"
+   ],
+   "pages": {
+    "a91ea113df9ac35eead1b2a510ca2f87402d5bd4e75b6165806b146bd70653c8": [
+     39,
+     40
+    ]
+   }
   }
  },
  "bySha": {
@@ -5086,6 +5515,9 @@
   "16479bcf736dbc10fbcfbf608316765a75cc1f4d9c1576115268728ae429e6d8": [
    "hip-pain-76"
   ],
+  "18e16178c0198b092ad94e819265f36aee355ed281bcf04226493cd7b1b7663b": [
+   "letter-george-poulos-radiculopathy"
+  ],
   "22eb3a05e3e064a956ab502148d6ca667dc489849edd38a500a980fe57032508": [
    "tetanus-garden-wound"
   ],
@@ -5107,8 +5539,17 @@
   "3ed65885732f036653ebdf4cb9993b6d451e6e774cb1d6b82ffa23ada4770ffc": [
    "cricket-bursitis"
   ],
+  "44b5ecbaac2be6c41ce8280f4087c925c1067470a9ebaa4307444224c995f630": [
+   "letter-isabel-garcia-meningitis"
+  ],
   "4ee4b204600e04a48c526f31958cc4b2b33626204eaaafb0c565998928186582": [
    "student-medical-certificate"
+  ],
+  "4fbf7cde85ebb010d3667434f6c2590a0efe8b8979f0a43c3be5524262213050": [
+   "letter-betty-johnson-knee-replacement"
+  ],
+  "53b57c42890042d530885f5818f7e5cd31fb14963a53b12c6c1ec0a886168157": [
+   "letter-maria-santini-knee-oa"
   ],
   "54d6a66f5acd2beb669d1aa7b7ea0b7643c78bd87f55610a3f4359ecd8a58d2d": [
    "renal-colic-hospital"
@@ -5134,6 +5575,9 @@
   "6e1f987758ae1c1f03d4c7c68fedc694a091402dc8418ccbe0ce9b94a4c63e4e": [
    "asthma-new-diagnosis"
   ],
+  "7238a7004ff2600877196616ce7a50a3359fa467c2d0cb1e1b6e19b8b4bd7a48": [
+   "letter-patricia-welshman-memory"
+  ],
   "74f45232e984cc6d54e610c2e80682ebb148dd21c2a1b2e9553c54f6537b2bba": [
    "dog-bite-face-child"
   ],
@@ -5151,6 +5595,12 @@
   ],
   "8f96adc70404f18b7dae9d47ec451c0d17f40b1d15a82ac1f7e268348476ae88": [
    "gastro-child-discharge"
+  ],
+  "8f9dbba643711ee1220587c0f08a74cad8deaba290c31713a76263571d16827e": [
+   "letter-mary-clarke-lung-carcinoma"
+  ],
+  "9082ae1c2062667a09f3a8d93ff79176bef1d3a5bb45c9208db471768071a98b": [
+   "letter-tracy-bowen-pcos"
   ],
   "943cf5c3da22603a36dc98ad413886b22f334b95b59fce662d82e8958e73febd": [
    "conjunctivitis"
@@ -5172,7 +5622,25 @@
    "letter-tracy-bowen-pcos",
    "letter-betty-johnson-knee-replacement",
    "letter-patricia-welshman-memory",
-   "letter-james-seymour-gout"
+   "letter-james-seymour-gout",
+   "letter-isabel-garcia-meningitis",
+   "letter-lola-duval-graves",
+   "letter-barry-jones-workplace-assessment",
+   "letter-george-poulos-radiculopathy",
+   "letter-katherine-walter-depression",
+   "letter-michael-weir-neurology",
+   "letter-mary-clarke-lung-carcinoma",
+   "letter-sally-mcconville-acute-asthma",
+   "letter-lucy-clarke-unstable-angina",
+   "letter-zach-foster-asthma",
+   "letter-maria-santini-knee-oa",
+   "letter-dolores-hoffmann-depression"
+  ],
+  "aba286168546903058b5663e52b9b88044968306f3b90a5cb069816356f0256b": [
+   "letter-katherine-walter-depression"
+  ],
+  "adee751423cd0e2dcc6c5051f6a5cb78b681b17323b92da6a8c2a2a2655f6c98": [
+   "letter-daniel-mccrae-colon-cancer"
   ],
   "adf2117d6786fa8920935c3fc1a112680e2bf4554befe1da82d2b6662ebe2b3f": [
    "hashimoto-disclosure"
@@ -5188,6 +5656,9 @@
   ],
   "b7401b20ee276eb17015b56ead05deefbd77cd8629d392fde36945e773867657": [
    "meniscus-tear"
+  ],
+  "b91ffdf783253ff050dd363aeff9a42f97f11485461b25ceecec61039e100124": [
+   "letter-brett-collister-diabetes"
   ],
   "c30e68bc14720707fe2c5a93af2826b9b582ba02b14f1cbca15ca2ef7de657e5": [
    "diverticulitis-followup"
@@ -5277,17 +5748,41 @@
   "d6a8c8025b0011a552c4c78b47592328ba07a9c2409d27ce2db0c94420bd87ec": [
    "migraine-teacher"
   ],
+  "d7df6b2abee24132aaccdff978d8923dd556ef4f89251ef6855a0aa341a8e15c": [
+   "letter-daniel-mccrae-colon-cancer"
+  ],
   "d85cd3bfb511e405241265649efcddf43dfc02b195de8b706cb7268e22de92bf": [
    "false-sick-certificate"
+  ],
+  "dcf44b70bc7ed2a16a17bcfae3cc47d20c7bca4e868e4334b53d1ecb1e17c2f4": [
+   "letter-isabel-garcia-meningitis"
+  ],
+  "dd67a3bca3aac9723cda9cb723f527eadcc1c7d94cb2dbc2ef5ed5ce62f3407b": [
+   "letter-mary-clarke-lung-carcinoma"
   ],
   "de39077edba56e873a8f5672f5e2fa6c7b7f8ee388f2e3d2a1d1208068a7950b": [
    "lactose-intolerance"
   ],
+  "e164149890cbfef46fecb17108a5ae1dc1f6ac89ee9fb6918642fb5866b2d7e5": [
+   "letter-patricia-welshman-memory"
+  ],
   "e355a6d383e330cc724596831afcc2dd086fcd613ba49ece0830ff3236e208af": [
    "student-medical-certificate"
   ],
+  "e6790b56ff6fa1e72b76ea0255f83963355dea5d3d4345896ec4ff7a3c4ce602": [
+   "letter-michael-weir-neurology"
+  ],
   "e6a1fee6bcf965d268ccc86de3672f5e1b3f830b060837c6b0926ebd6bea6723": [
    "bipolar-stopping-medication"
+  ],
+  "eba1c0519870a4dd4a50ff3b06f3907ab500e27f353747f6e7d82c656144523a": [
+   "letter-betty-johnson-knee-replacement"
+  ],
+  "ee2446e16f1827312445f66ad7b9552d9befd0b14030bd759f73ff5d7e3f5aca": [
+   "letter-zach-foster-asthma"
+  ],
+  "feeb8f735c351338e77663eabc5c8305f194f63d99ccf1f3f5f0c599db926057": [
+   "letter-lucy-clarke-unstable-angina"
   ]
  }
 }
