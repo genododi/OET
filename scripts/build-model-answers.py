@@ -95,6 +95,8 @@ def is_card(text):
 SIGNED = re.compile(r'yours (sincerely|faithfully)', re.I)
 # Guides, courses and collections that already print sample letters or answered role-plays.
 ANSWERED = re.compile(r'sample|answer|model|grade ?a|corrected|benchmark|guide|advice|grammar|course|criteria|tips|vocab|phrases|recalls? with', re.I)
+# Photos of a marked or handwritten reply, saved beside the case notes, are not tasks themselves.
+REPLY_PHOTO = re.compile(r'^(correction|suggestion|letter|score)\b', re.I)
 TASK = re.compile(r'case notes|writing task|write (a|an) (letter|referral|discharge)|letter of (referral|advice)', re.I)
 
 
@@ -127,7 +129,7 @@ def pending_cards(published, answers, by_sha):
             text = page.get('text') or ''
             kind = ('speaking' if 'speaking' in skills and is_card(text)
                     else 'writing' if 'writing' in skills and TASK.search(text) and not NOT_CARD.search(text) else None)
-            if kind is None and image and len(text.strip()) < 80:
+            if kind is None and image and len(text.strip()) < 80 and not REPLY_PHOTO.search(file['filename']):
                 kind = 'unreadable photo'
             if kind and page['number'] not in covered.get(sha, ()):
                 found.append({'page': page['number'], 'kind': kind, 'start': ' '.join(text.split())[:140]})
