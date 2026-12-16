@@ -9,8 +9,12 @@ import type { NavSection, OetSubtest } from '../types';
 import { isDesktop } from '../lib/desktop';
 import { materialOriginal } from '../lib/materialPractice';
 import { SourcePracticeCoach } from '../components/SourcePracticeCoach';
+import { OriginalLink } from '../components/OriginalLink';
 import { MaterialDone, CompletionFilter } from '../components/MaterialDone';
 import { useMaterialCompletion } from '../lib/materialCompletion';
+import { loadModelAnswers, type ModelAnswerFile } from '../lib/modelAnswers';
+import { answerCards, answersFor, belongsTo, openingSkill, openTarget, rememberOpenTarget, showModelAnswer, skillWithSavedWork, type AnswerCard } from '../lib/cardAnswers';
+import { earlierWork, type EarlierDraft } from '../lib/earlierWork';
 import './materials.css';
 
 type Material = (typeof catalog.files)[number];
@@ -18,7 +22,6 @@ type SavedPractice = { response: string; notes: string; completed: boolean; chec
 const skills: OetSubtest[] = ['listening', 'reading', 'writing', 'speaking'];
 const blank: SavedPractice = { response: '', notes: '', completed: false, checks: [] };
 const title = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
-const defaultSkill = (file?: Material): OetSubtest => file && ['mp3','m4a','wav','ogg','flac','aac','webm'].includes(file.format) ? 'listening' : (file?.skills[0] as OetSubtest) || 'writing';
 const url = (path: string) => /^https?:\/\//.test(path) ? path : `${import.meta.env.BASE_URL}${path}`;
 const size = (bytes: number) => bytes < 1024 * 1024 ? `${Math.max(1, Math.round(bytes / 1024))} KB` : `${(bytes / 1024 / 1024).toFixed(1)} MB`;
 const guidance: Record<OetSubtest, string> = {
@@ -101,11 +104,13 @@ export function VoiceRecorder() {
   </div>;
 }
 
-function PracticeWorkspace({ file, skill, onNavigate }: { file: Material; skill: OetSubtest; onNavigate: (section: NavSection, itemId?: string) => void }) {
+function PracticeWorkspace({ file, skill, openPage, hasAnswer, onNavigate }: { file: Material; skill: OetSubtest; openPage?: number; hasAnswer: boolean; onNavigate: (section: NavSection, itemId?: string) => void }) {
   const baseKey = `oet-supplied-v1:${file.id}:${skill}`;
   const [drafts, setDrafts] = useState<Record<string,SavedPractice>>(() => ({[baseKey]:readSaved(baseKey)}));
   const [saveError, setSaveError] = useState(false);
   const [wideSource,setWideSource] = useState(true);
+  const [earlier, setEarlier] = useState<EarlierDraft[]>([]);
+  const findEarlier = useCallback((units: string[]) => setEarlier(earlierWork(file, units)), [file]);
   const [structured, setStructured] = useState(false);
   const [context, setContext] = useState<MaterialContext | null>(null);
   const [duration, setDuration] = useState(skill === 'writing' ? 40 : skill === 'speaking' ? 5 : 15);
@@ -157,7 +162,7 @@ function PracticeWorkspace({ file, skill, onNavigate }: { file: Material; skill:
   }, [deadline]);
   const update = (changes: Partial<SavedPractice>) => {
     const next = { ...saved, ...changes }; setDrafts(current=>({...current,[storageKey]:next}));
-    try { localStorage.setItem(storageKey, JSON.stringify(next)); setSaveError(false); } catch { setSaveError(true); }
+    try { localStorage.setItem(storageKey, JSON.stringify({ ...next, source: file.sha256 })); setSaveError(false); } catch { setSaveError(true); }
   };
   const ReviewContainer = structured ? 'details' : 'section';
   const wordCount = saved.response.trim().split(/\s+/).filter(Boolean).length;
@@ -165,14 +170,15 @@ function PracticeWorkspace({ file, skill, onNavigate }: { file: Material; skill:
   return <section className="material-workspace" aria-label="Source practice workspace">
     <header className="card material-workspace-header">
       <div><span className="hero-eyebrow">{file.collection} collection · {title(skill)} practice</span><h2>1 · {file.filename}</h2><p>{file.relativePath}</p></div>
-      <a className="btn btn-secondary" href={materialOriginal(file)} download={file.filename}>Download original · {size(file.bytes)}</a>
+      <OriginalLink className="btn btn-secondary" href={materialOriginal(file)} filename={file.filename} format={file.format} download>Download original · {size(file.bytes)}</OriginalLink>
     </header>
     <p className="material-guidance">{guidance[skill]}</p>
+    {hasAnswer && <p className="material-answer-ready"><span>A {skill === 'writing' ? 'model letter' : 'model answer'} is drafted for this file. Try the task first, then compare.</span><button type="button" className="btn btn-primary btn-sm" onClick={showModelAnswer}>Show the {skill === 'writing' ? 'model letter' : 'model answer'} ↓</button></p>}
     {skill === 'listening' && <button className="btn btn-secondary" onClick={() => onNavigate('listening')}>Open real listening recordings</button>}
     {skill === 'writing' && <p className="meta">Applying your NotebookLM writing checklist. <a href="#notebook">Review the imported guide →</a></p>}
     {skill !== 'listening' && <div className="reading-paper-actions"><button className="btn btn-secondary" aria-pressed={wideSource} onClick={() => setWideSource(!wideSource)}>{wideSource ? skill === 'reading' ? 'Show source beside questions' : 'Show source beside my response' : 'Expand source to full width'}</button></div>}
     <div className={`material-workspace-grid${(skill === 'writing' || skill === 'speaking') && !wideSource ? ' material-productive-workbench' : ''}`}>
-      <MaterialPracticePaper file={file} skill={skill} wideSource={wideSource} onAnswers={response=>update({response,completed:false})} onQuestionMode={setStructured} onContext={changeContext} />
+      <MaterialPracticePaper file={file} skill={skill} openPage={openPage} wideSource={wideSource} onAnswers={response=>update({response,completed:false})} onQuestionMode={setStructured} onContext={changeContext} onUnits={findEarlier} />
       <ReviewContainer className="card material-answer material-review-details" aria-label="Your practice response">
         {structured && <summary>4 · Review notes, timer and saved work</summary>}
         <h3>{structured ? '4' : '3'} · {skill === 'writing' ? 'Write your letter and review' : skill === 'speaking' ? 'Practise speaking and review' : structured ? 'Review your work and save notes' : 'Record your answers and review'}</h3>
@@ -194,6 +200,7 @@ function PracticeWorkspace({ file, skill, onNavigate }: { file: Material; skill:
         <p className="meta">Printed keys are shown only when matched to the supplied source. Writing and speaking have no single correct response. Drafts are saved separately for each file, skill and selected task in this profile or browser.</p>
       </ReviewContainer>
     </div>
+    {earlier.length > 0 && <details className="card material-source-review"><summary>Earlier saved work for this file ({earlier.length})</summary><p className="meta">Saved before this file’s task list changed. It is kept until you delete it yourself.</p>{earlier.map(draft => <article key={draft.key}><h4>{title(draft.skill)}</h4><pre className="material-earlier-work">{[draft.response, draft.notes && `Notes: ${draft.notes}`].filter(Boolean).join('\n\n')}</pre>{draft.response && <button type="button" className="btn btn-secondary btn-sm" disabled={!!saved.response.trim()} onClick={() => update({ response: draft.response, notes: saved.notes || draft.notes, completed: false })}>Continue this work here</button>}</article>)}</details>}
     <CompletedTestReview completionId={context ? `material-unit:${file.sha256}:${context.id}:${skill}` : file.sha256} />
     <SourcePracticeCoach id={context?.id ?? file.id} title={context?.title ?? file.filename} skill={skill} response={saved.response} textPath={context?.textPath ?? file.textPath} startPage={context?.startPage} endPage={context?.endPage} sourceRanges={context?.ranges} />
   </section>;
@@ -223,20 +230,34 @@ export function MaterialsPage({ itemId, returnTo, onNavigate }: { itemId?: strin
   }, []);
   const [query, setQuery] = useState('');
   const [collection, setCollection] = useState('all');
-  const [skillFilter, setSkillFilter] = useState('all');
+  const listSkill = itemId === 'writing' || itemId === 'speaking' ? itemId : null;
+  const [skillFilter, setSkillFilter] = useState<string>(listSkill ?? 'all');
   const [format, setFormat] = useState('all');
   const [completion, setCompletion] = useState('all');
   const { isDone } = useMaterialCompletion();
-  const [chosenSkill, setSkill] = useState<OetSubtest | null>(() => {const file=catalog.files.find(file => file.id === itemId);return file ? defaultSkill(file) : null;});
+  const [answers, setAnswers] = useState<ModelAnswerFile | null>(null);
+  useEffect(() => { let live = true; void loadModelAnswers().then(file => { if (live) setAnswers(file); }); return () => { live = false; }; }, []);
+  const [answered, setAnswered] = useState(false);
+  const [allCards, setAllCards] = useState(false);
+  const [target] = useState(() => openTarget(itemId));
+  const [chosenSkill, setSkill] = useState<OetSubtest | null>(target?.skill ?? null);
   const [limit, setLimit] = useState(18);
   const selected = files.find(file => file.id === itemId);
-  const skill = chosenSkill ?? defaultSkill(selected);
-  const filtered = files.filter(file => {
+  const skill = chosenSkill ?? (selected ? skillWithSavedWork(selected.id, openingSkill(selected, answers)) : 'writing');
+  const cardSkill = skillFilter === 'writing' || skillFilter === 'speaking' ? skillFilter : null;
+  const answerName = cardSkill === 'speaking' ? 'model answer' : 'model letter';
+  const hasAnswer = (file: Material) => answersFor(answers, file.sha256, cardSkill ?? undefined).length > 0;
+  const matching = files.filter(file => {
+    if (answered && cardSkill && !hasAnswer(file)) return false;
     if (completion === 'undone' && isDone(file.sha256) || completion === 'done' && !isDone(file.sha256)) return false;
     const q = query.toLocaleLowerCase().trim();
-    return (collection === 'all' || file.collection === collection) && (skillFilter === 'all' || file.skills.includes(skillFilter)) && (format === 'all' || file.format === format) && (!q || `${file.filename} ${file.relativePath} ${file.excerpt}`.toLocaleLowerCase().includes(q));
+    return (collection === 'all' || file.collection === collection) && (skillFilter === 'all' || belongsTo(file, skillFilter, answers)) && (format === 'all' || file.format === format) && (!q || `${file.filename} ${file.relativePath} ${file.excerpt}`.toLocaleLowerCase().includes(q));
   });
-  const open = (file: Material) => { setSkill(defaultSkill(file)); onNavigate('materials', file.id); };
+// Cards with an answer come first; the supplied order is kept otherwise.
+  const filtered = cardSkill ? [...matching.filter(hasAnswer), ...matching.filter(file => !hasAnswer(file))] : matching;
+  const cards = cardSkill ? answerCards(answers, cardSkill, new Set(files.map(file => file.sha256))).filter(({ answer }) => !query.trim() || `${answer.title} ${answer.source}`.toLocaleLowerCase().includes(query.toLocaleLowerCase().trim())) : [];
+  const open = (file: Material) => { rememberOpenTarget({ id: file.id, skill: cardSkill && hasAnswer(file) ? cardSkill : undefined, list: cardSkill ?? undefined }); onNavigate('materials', file.id); };
+  const openCard = ({ sha256, page }: AnswerCard) => { const file = files.find(item => item.sha256 === sha256); if (file && cardSkill) { rememberOpenTarget({ id: file.id, skill: cardSkill, page, list: cardSkill }); onNavigate('materials', file.id); } };
   return <div className="page-section materials-page">
     <section className="card materials-hero">
       <div><span className="hero-eyebrow">Your files. Your daily practice.</span><h2>OET & AMR study collection</h2><p>Choose a file, read its text or use a matching recording, then practise and review. Your AMR writing collection comes first.</p><div className="material-stats"><span><strong>{files.length}</strong> supplied files</span><span><strong>{catalog.amrCount}</strong> AMR files</span><span><strong>4</strong> practice modes</span></div></div>
@@ -245,19 +266,26 @@ export function MaterialsPage({ itemId, returnTo, onNavigate }: { itemId?: strin
     {libraryError && <p role="alert">{libraryError}</p>}
     {selected ? <>
       <CompletedTestReview completionId={selected.sha256} />
-      <div className="material-completion-toolbar"><button className="btn btn-ghost" onClick={() => onNavigate(returnTo === 'recent' ? 'recent' : 'materials')}>← {returnTo === 'recent' ? 'Back to recently added files' : 'Back to all supplied files'}</button><MaterialDone fileId={selected.sha256} filename={selected.filename} /></div>
+      <div className="material-completion-toolbar"><button className="btn btn-ghost" onClick={() => { if (returnTo !== 'recent' && target?.list) onNavigate('materials', target.list); else onNavigate(returnTo === 'recent' ? 'recent' : 'materials'); }}>← {returnTo === 'recent' ? 'Back to recently added files' : 'Back to all supplied files'}</button><MaterialDone fileId={selected.sha256} filename={selected.filename} /></div>
       <div className="material-skill-tabs" role="group" aria-label="Practice skill">{skills.map(item => <button key={item} aria-pressed={skill === item} onClick={() => setSkill(item)}>{title(item)}</button>)}</div>
-      <PracticeWorkspace key={`${selected.id}:${skill}`} file={selected} skill={skill} onNavigate={onNavigate} />
+      <PracticeWorkspace key={`${selected.id}:${skill}`} file={selected} skill={skill} openPage={target?.page} hasAnswer={['writing', 'speaking'].includes(skill) && answersFor(answers, selected.sha256, skill).length > 0} onNavigate={onNavigate} />
     </> : <>
-      {itemId && <p role="alert">That source was not found. Choose a file below.</p>}
+      {itemId && !listSkill && <p role="alert">That source was not found. Choose a file below.</p>}
       <h3>1 · Choose your practice</h3>
-      <div className="material-skill-tabs" role="group" aria-label="Filter materials by skill"><button aria-pressed={skillFilter === 'all'} onClick={() => { setSkillFilter('all'); setLimit(18); }}>All materials</button>{skills.map(item => <button key={item} aria-pressed={skillFilter === item} onClick={() => { setSkillFilter(item); setLimit(18); }}>{title(item)} <span>{files.filter(file => file.skills.includes(item)).length}</span></button>)}</div>
+      <div className="material-skill-tabs" role="group" aria-label="Filter materials by skill"><button aria-pressed={skillFilter === 'all'} onClick={() => { setSkillFilter('all'); setLimit(18); }}>All materials</button>{skills.map(item => <button key={item} aria-pressed={skillFilter === item} onClick={() => { setSkillFilter(item); setLimit(18); }}>{title(item)} <span>{files.filter(file => belongsTo(file, item, answers)).length}</span></button>)}</div>
       <div className="material-filters"><label>Search your files<input type="search" placeholder="Find a task, topic or filename…" value={query} onChange={e => { setQuery(e.target.value); setLimit(18); }} /></label><label>Collection<select value={collection} onChange={e => { setCollection(e.target.value); setLimit(18); }}><option value="all">OET + AMR</option><option value="AMR">AMR only · 35 files</option><option value="OET">OET folder</option></select></label><label>File type<select value={format} onChange={e => { setFormat(e.target.value); setLimit(18); }}><option value="all">All file types</option>{[...new Set(files.map(file => file.format))].sort().map(item => <option key={item} value={item}>{item.toUpperCase()}</option>)}</select></label></div>
       <div className="material-completion-toolbar"><p className="meta">{filtered.length} files · {isDesktop() ? 'Originals included offline in this Mac app' : 'Originals available on any device'} · Duplicate filenames retained</p><CompletionFilter value={completion} onChange={value => { setCompletion(value); setLimit(18); }} /></div>
+      {cardSkill && <label className="material-answered-only"><input type="checkbox" checked={answered} onChange={event => { setAnswered(event.target.checked); setLimit(18); }} /> Only files with a {answerName}</label>}
+      {cards.length > 0 && <section className="card material-answer-cards" aria-label={`${title(cardSkill!)} cards with answers`}>
+        <h3>{title(cardSkill!)} cards with a {answerName} · {cards.length}</h3>
+        <p className="meta">Choose a card to open its {cardSkill === 'writing' ? 'case notes' : 'role-play'}, do the task and then compare with the {answerName}. These answers were drafted for practice; they are not official OET answers.</p>
+        <ul>{cards.slice(0, allCards ? cards.length : 12).map(card => <li key={card.answer.id}><button type="button" onClick={() => openCard(card)}>{card.answer.title}<span>{card.answer.source}</span></button></li>)}</ul>
+        {cards.length > 12 && <button type="button" className="btn btn-secondary btn-sm" onClick={() => setAllCards(!allCards)}>{allCards ? 'Show fewer cards' : `Show all ${cards.length} cards`}</button>}
+      </section>}
       <div className="material-grid">{filtered.slice(0, limit).map(file => <article className="card material-card" key={file.id}>
         <div className="card-header-row"><span className={`tag ${file.collection === 'AMR' ? 'tag-available' : ''}`}>{file.collection} collection</span><span className="tag">{file.format.toUpperCase()}</span></div>
         <h3>{file.filename}</h3><p>{file.excerpt || 'Open the original document to study this material.'}</p>
-        <div className="badge-row">{file.skills.length ? file.skills.map(item => <span key={item} className={`subtest-badge subtest-${item}`}>{item}</span>) : <span className="tag">Unclassified source</span>}{file.duplicateOf && <span className="tag">Duplicate copy</span>}</div>
+        <div className="badge-row">{file.skills.length ? file.skills.map(item => <span key={item} className={`subtest-badge subtest-${item}`}>{item}</span>) : <span className="tag">Unclassified source</span>}{answersFor(answers, file.sha256, 'writing').length > 0 && <span className="tag tag-available">Model letter</span>}{answersFor(answers, file.sha256, 'speaking').length > 0 && <span className="tag tag-available">Model dialogue</span>}{file.duplicateOf && <span className="tag">Duplicate copy</span>}</div>
         <div className="material-card-footer"><button className="btn btn-primary btn-sm" onClick={() => open(file)}>Open & practise →</button><MaterialDone fileId={file.sha256} filename={file.filename} /><span>{size(file.bytes)}</span></div>
       </article>)}</div>
       {!filtered.length && <div className="card"><h3>No matching files</h3><p>Try another search or choose a different collection.</p></div>}

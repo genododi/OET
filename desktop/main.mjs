@@ -3,7 +3,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ProfileStore } from './profiles.mjs';
+import { ProgressCopies } from './progress.mjs';
 import { assetResponse, confined } from './assets.mjs';
+import { openOriginal, parseOriginal } from './originals.mjs';
 import { LocalMentor } from './mentor.mjs';
 import { StartupChecks } from './startup-check.mjs';
 import { readPrivateLibrary, privateUsmleResponse } from './usmle-library.mjs';
@@ -50,11 +52,8 @@ async function asset(request) {
     const relative = decodeURIComponent(url.pathname).replace(/^\/OET\//, '');
     if (relative.startsWith('desktop/usmle/')) return privateUsmleResponse(usmleRoot, relative.slice('desktop/usmle/'.length), request);
     if (relative.startsWith('desktop/original/')) {
-      const file = originals.get(relative.slice('desktop/original/'.length));
-      if (file) return originalResponse(await confined(file.root, file.asset), request);
-      const sha = relative.slice('desktop/original/'.length), format = url.searchParams.get('format') || 'pdf';
-      if (!/^[a-f0-9]{64}$/.test(sha) || !/^[a-z0-9]{1,12}$/.test(format)) return new Response(null, { status: 404 });
-      return originalResponse(await confined(libraryRoot, `files/${sha}.${format}`), request);
+      const wanted = parseOriginal(relative.slice('desktop/original/'.length), url.searchParams.get('format'));
+      return wanted ? originalResponse(await originalFile(wanted), request, wanted.name) : new Response(null, { status: 404 });
     }
     if (relative.startsWith('desktop/remote/')) {
       const original = relative.slice('desktop/remote/'.length);
@@ -67,12 +66,18 @@ async function asset(request) {
   } catch { return new Response(null, { status: 400 }); }
 }
 
-async function originalResponse(path, request) {
+async function originalFile({ sha, format }) {
+  const file = originals.get(sha);
+  return file ? confined(file.root, file.asset) : confined(libraryRoot, `files/${sha}.${format}`);
+}
+
+async function originalResponse(path, request, name = '') {
   const response=await assetResponse(path,request);
+  if (name && response.ok) response.headers.set('Content-Disposition', `inline; filename*=UTF-8''${encodeURIComponent(name)}`);
   const format=path.split('.').at(-1)?.toLowerCase();
   if (['html','htm','svg'].includes(format)) {
     response.headers.set('Content-Type','application/octet-stream');
-    response.headers.set('Content-Disposition',`attachment; filename="original.${format}"`);
+    response.headers.set('Content-Disposition',`attachment; filename*=UTF-8''${encodeURIComponent(name || `original.${format}`)}`);
   }
   return response;
 }
@@ -127,16 +132,25 @@ function authorized(event) {
 }
 app.whenReady().then(async () => {
   profiles = new ProfileStore(app.getPath('userData'));
+  const progress = new ProgressCopies(app.getPath('userData'));
   mentor = new LocalMentor(aiRoot, app.getPath('logs'));
   startup = new StartupChecks({ sourceRoot: process.env.OET_DESKTOP_SOURCE || locations.source || '/Volumes/GENODODI/OET', libraryRoot: sourceLibraryRoot, localLibraryRoot: libraryRoot, webRoot, stateRoot: path.join(app.getPath('userData'), 'library-sync'), resourcesPath: process.resourcesPath, build,
     fetcher: (url, options) => net.fetch(url, options),
     onChange: status => { for (const target of BrowserWindow.getAllWindows()) if (!target.isDestroyed() && windows.has(target.webContents.id)) target.webContents.send('desktop:update-status', status); },
   });
   ipcMain.handle('desktop:info', event => { const id = authorized(event); return { profile: id ? profiles.get(id) : null, profiles: profiles.list(), offline: true, build, updates: startup.status }; });
+  ipcMain.handle('desktop:open-original', (event, request) => {
+    if (!authorized(event)) throw Error('Choose a profile first.');
+    return openOriginal(request, { locate: originalFile, folder: path.join(app.getPath('temp'), 'oet-study-originals'), openPath: file => shell.openPath(file), showItem: file => shell.showItemInFolder(file) });
+  });
   ipcMain.handle('desktop:check-updates', event => { authorized(event); return startup.run(); });
   ipcMain.handle('desktop:create-profile', (event, name) => { authorized(event); return profiles.create(name); });
   ipcMain.handle('desktop:switch-profile', (event, id) => { authorized(event); return openProfile(id); });
   ipcMain.handle('desktop:rename-profile', (event, name) => { const id = authorized(event); return profiles.rename(id, name); });
+  // The profile picker has no profile and therefore nothing to copy.
+  ipcMain.handle('desktop:save-progress', (event, data) => { const id = authorized(event); return id ? progress.save(id, data) : { copies: 0, savedAt: null }; });
+  ipcMain.handle('desktop:recover-progress', (event, all) => { const id = authorized(event); return id ? progress.recover(id, all === true) : {}; });
+  ipcMain.handle('desktop:progress-status', event => { const id = authorized(event); return id ? progress.status(id) : { copies: 0, savedAt: null }; });
   ipcMain.handle('desktop:ai-status', event => { authorized(event); return mentor.status(); });
   ipcMain.handle('desktop:usmle-library', event => { if (!authorized(event)) throw Error('Choose a profile first.'); return readPrivateLibrary(usmleRoot); });
   ipcMain.handle('desktop:usmle-status', event => { authorized(event); return usmleImportStatus; });

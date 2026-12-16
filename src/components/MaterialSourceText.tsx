@@ -1,5 +1,6 @@
 import { useEffect, useId, useState } from 'react';
 import type { ReactNode } from 'react';
+import { OriginalLink } from './OriginalLink';
 import { RecognisedSourceText } from './RecognisedSourceText';
 import { StructuredSourceText } from './StructuredSourceText';
 import { validSourceBlocks } from '../lib/sourceBlocks';
@@ -42,7 +43,6 @@ export function MaterialSourceText({ id, filename, format, textPath, assetPath, 
   const currentIndex = Math.max(0, pages?.findIndex(item => item.number === page) ?? 0);
   const current = pages?.[currentIndex]?.number ?? 1;
   const changePage = (next: number) => { setPage(next); try { localStorage.setItem(storageKey, String(next)); } catch { /* Source remains usable without storage. */ } };
-  const original = `${url(assetPath)}${format === 'pdf' ? `#page=${current}` : ''}`;
   const visible = pages ? all ? pages : pages[currentIndex] ? [pages[currentIndex]] : [] : [];
   const downloadText = () => {
     if (!sourcePages) return;
@@ -51,7 +51,7 @@ export function MaterialSourceText({ id, filename, format, textPath, assetPath, 
     setTimeout(() => URL.revokeObjectURL(href), 1000);
   };
   return <section className={`card material-source${zoom ? ' material-source-zoom' : ''}`} aria-label="Source document">
-    <div className="material-toolbar"><h3>{heading ?? (children ? '2 · Listen and read the source text' : '2 · Read the source text')}</h3><a href={original} target="_blank" rel="noopener noreferrer">Open original{format === 'pdf' ? ` · page ${current}` : ''} ↗</a></div>
+    <div className="material-toolbar"><h3>{heading ?? (children ? '2 · Listen and read the source text' : '2 · Read the source text')}</h3><OriginalLink href={url(assetPath)} filename={filename} format={format} page={current}>Open original{format === 'pdf' ? ` · page ${current}` : ''} ↗</OriginalLink></div>
     {children}
     {['json','html','htm','txt'].includes(format.toLowerCase()) && sourcePages && <button type="button" className="btn btn-secondary" onClick={downloadText}>Download readable TXT</button>}
     {notice && loadedPath === textPath && <p className="source-document-notice" role="status">{notice}</p>}
@@ -65,7 +65,7 @@ export function MaterialSourceText({ id, filename, format, textPath, assetPath, 
     {error && loadedPath === textPath ? <p role="alert">Text could not be loaded. Open or download the original, or reopen this task to retry.</p> : !pages ? <p role="status">Loading source text…</p> : visible.map(entry => <article className="material-text-page" key={entry.number} aria-label={`Source page ${entry.number}`}>
       {pages.length > 1 && <h4>{slide ? 'Slide' : 'Page'} {entry.number}</h4>}
       {entry.extraction === 'ocr' && <p className="meta">{entry.needsReview ? 'Handwritten or difficult text: this automatic transcription needs checking against the original image, especially names, numbers and medical terms.' : 'Text recognised from the scanned page. Check the original for diagrams, tables or uncertain wording.'}</p>}
-      {entry.questionExtractionBlocked ? <details><summary>Show unverified extracted text</summary><RecognisedSourceText text={entry.text} /></details> : validSourceBlocks(entry.blocks) ? <StructuredSourceText blocks={entry.blocks} /> : entry.text.trim() ? <RecognisedSourceText text={entry.display && validSourceLayout(entry.display.layout, entry.display.text) ? entry.display.text : entry.text} layout={entry.display?.layout ?? entry.layout} pageLayout={pageLayout} /> : !notice && <p>Text recognition is pending or found no readable words on this page. <a href={`${url(assetPath)}${format === 'pdf' ? `#page=${entry.number}` : ''}`} target="_blank" rel="noopener noreferrer">Open the original page ↗</a></p>}
+      {entry.questionExtractionBlocked ? <details><summary>Show unverified extracted text</summary><RecognisedSourceText text={entry.text} /></details> : validSourceBlocks(entry.blocks) ? <StructuredSourceText blocks={entry.blocks} /> : entry.text.trim() ? <RecognisedSourceText text={entry.display && validSourceLayout(entry.display.layout, entry.display.text) ? entry.display.text : entry.text} layout={entry.display?.layout ?? entry.layout} pageLayout={pageLayout} /> : !notice && <p>Text recognition is pending or found no readable words on this page. <OriginalLink href={url(assetPath)} filename={filename} format={format} page={entry.number}>Open the original page ↗</OriginalLink></p>}
       {slide && entry.previewPath && <details><summary>View original slide image</summary><img className="material-original-image" src={url(entry.previewPath)} alt={`Original slide ${entry.number}: ${filename}`} loading="lazy" /></details>}
     </article>)}
     {image && <details open={visible.every(entry => !entry.text.trim())}><summary>View original image</summary><img className="material-original-image" src={url(visible[0]?.previewPath ?? assetPath)} alt={`Original source: ${filename}`} loading="lazy" /></details>}

@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import { ReadingEvidenceLocate } from './ReadingEvidence';
 import { MaterialSourceText } from './MaterialSourceText';
+import { OriginalLink } from './OriginalLink';
 import { materialOriginal, materialUrl, type MaterialDocument, type MaterialUnit } from '../lib/materialPractice';
 import type { OetSubtest } from '../types';
 
@@ -44,9 +45,9 @@ export function MaterialQuestionRows({ unit, source, skill, onAnswers }: { unit:
           <label htmlFor={id}>Question {question.number}</label>
           {blank ? <div className="jahshan-question-text material-inline-prompt" id={`${id}-prompt`}><span>{question.prompt.slice(0, blank.index)}</span><span className="jahshan-blank-controls material-inline-controls">{field}{reveal}</span><span>{question.prompt.slice(blank.index + blank[0].length)}</span></div> : <><div id={`${id}-prompt`} className="jahshan-question-text">{question.prompt}</div><div className="jahshan-blank-controls">{field}{reveal}</div></>}
           {!key && <p className="meta">No matched printed answer was supplied for this question.</p>}
-          {visible && key && <div id={`${id}-answer`} className="jahshan-inline-key reading-revealed">{key.text ? <><strong>Printed answer:</strong> {key.text}</> : <><strong>Printed key · Question {question.number}</strong><p>Find this question number on the original key below. A text answer has not been verified.</p>{key.source.textPath && <MaterialSourceText id={`${id}-key`} filename={key.source.filename} format={key.source.format} textPath={key.source.textPath} assetPath={key.source.sha256 ? materialOriginal(key.source as MaterialDocument) : materialUrl(key.source.assetPath)} pageNumbers={[key.page]} defaultAll heading="Printed answer page" />}</>}<a href={`${key.source.sha256 ? materialOriginal(key.source as MaterialDocument) : materialUrl(key.source.assetPath)}#page=${key.page}`} target="_blank" rel="noopener noreferrer">Check the original answer key · page {key.page} ↗</a></div>}
+          {visible && key && <div id={`${id}-answer`} className="jahshan-inline-key reading-revealed">{key.text ? <><strong>Printed answer:</strong> {key.text}</> : <><strong>Printed key · Question {question.number}</strong><p>Find this question number on the original key below. A text answer has not been verified.</p>{key.source.textPath && <MaterialSourceText id={`${id}-key`} filename={key.source.filename} format={key.source.format} textPath={key.source.textPath} assetPath={key.source.sha256 ? materialOriginal(key.source as MaterialDocument) : materialUrl(key.source.assetPath)} pageNumbers={[key.page]} defaultAll heading="Printed answer page" />}</>}<OriginalLink href={key.source.sha256 ? materialOriginal(key.source as MaterialDocument) : materialUrl(key.source.assetPath)} filename={key.source.filename} format={key.source.format} page={key.page}>Check the original answer key · page {key.page} ↗</OriginalLink></div>}
           {skill === 'reading' && <ReadingEvidenceLocate id={String(question.number)} />}
-          <a className="reading-source-page" href={`${materialOriginal(source)}#page=${question.sourcePage}`} target="_blank" rel="noopener noreferrer">Original question · page {question.sourcePage} ↗</a>
+          <OriginalLink className="reading-source-page" href={materialOriginal(source)} filename={source.filename} format={source.format} page={question.sourcePage}>Original question · page {question.sourcePage} ↗</OriginalLink>
         </article>;
       })}</div>
     </section>)}</div>

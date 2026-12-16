@@ -2,9 +2,10 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { MaterialsPage } from './MaterialsPage';
 import catalog from '../data/desktopMaterials.generated.json';
+import { resetModelAnswersForTests } from '../lib/modelAnswers';
 const task = catalog.files.find(file => file.filename === 'Sample Writing Task 1.docx')!;
 beforeEach(() => { localStorage.clear(); vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, json: async () => ({ text: 'Darren Walker — supplied case notes' }) })); });
-afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
+afterEach(() => { cleanup(); vi.unstubAllGlobals(); resetModelAnswersForTests(); });
 
 describe('supplied source practice', () => {
   it('returns to Recently Added only when the file was opened there', async () => {
@@ -123,4 +124,37 @@ it('keeps separate writing drafts per selected case and preserves an earlier fil
   expect(screen.getByLabelText('Page / task, corrections and next steps')).toHaveValue(previous.notes);
   fireEvent.change(screen.getByLabelText('Task or part'),{target:{value:'case-2'}});
   expect(screen.getByLabelText('Your letter')).toHaveValue('Letter for case two');
+});
+
+describe('writing and speaking cards with drafted answers', () => {
+  const card = (sha: string, format: string) => ({ ...task, id: `offline-${sha.slice(0, 20)}`, sha256: sha, format, filename: `card.${format}`, relativePath: `card.${format}`, textPath: `${sha}.json`, assetPath: `https://github.com/genododi/OET/releases/download/x/${sha}.${format}`, skills: ['listening', 'reading', 'writing', 'speaking'], excerpt: '', duplicateOf: null });
+  const cards = ['pdf', 'jpg', 'docx'].map((format, index) => card(String(index + 1).repeat(64), format));
+  const plain = card('9'.repeat(64), 'pdf');
+  const answers = { version: 1, answers: { referral: { id: 'referral', kind: 'letter', title: 'Referral to a cardiologist', source: 'Case notes', phrases: [], letter: ['Dear Dr Smith,', 'Re: Mr John Brown'], file: cards[0].sha256 } },
+    bySha: Object.fromEntries(cards.map(file => [file.sha256, ['referral']])), writingTasks: Object.fromEntries(cards.map(file => [file.sha256, { pages: 1 }])) };
+  const reply = (url: string) => url.includes('model-answers') ? answers : url.includes('catalog.json') ? { files: [plain, ...cards] } : url.includes('/sheets/') ? { version: 0 } : { text: 'Supplied case notes' };
+  beforeEach(() => vi.stubGlobal('fetch', vi.fn(async (url: string) => ({ ok: true, json: async () => reply(url) }))));
+
+  it.each(cards.map(file => [file.format, file]))('opens a %s card on Writing with its model letter', async (_format, file) => {
+    render(<MaterialsPage itemId={file.id} onNavigate={vi.fn()} />);
+    expect(await screen.findByText('Show / hide drafted model letter · Referral to a cardiologist')).toBeInTheDocument();
+    expect(screen.getByLabelText('Your letter')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Show the model letter ↓' }));
+    expect(screen.getByText('Re: Mr John Brown')).toBeVisible();
+  });
+  it('lists the answered cards under Writing, puts their files first and opens them there', async () => {
+    const navigate = vi.fn();
+    render(<MaterialsPage onNavigate={navigate} />);
+    fireEvent.click(screen.getByRole('button', { name: /^Writing/ }));
+    fireEvent.click(await screen.findByRole('button', { name: /^Referral to a cardiologist/ }));
+    expect(navigate).toHaveBeenCalledWith('materials', cards[0].id);
+    expect(screen.getAllByText('Model letter').length).toBe(3);
+    fireEvent.click(screen.getByLabelText('Only files with a model letter'));
+    expect(screen.getByText(/3 files · Originals/)).toBeInTheDocument();
+  });
+  it('keeps a draft in view when it was saved on the tab the file used to open on', async () => {
+    localStorage.setItem(`oet-supplied-v1:${cards[1].id}:listening`, JSON.stringify({ response: 'My saved answer', notes: '', completed: false, checks: [] }));
+    render(<MaterialsPage itemId={cards[1].id} onNavigate={vi.fn()} />);
+    expect(await screen.findByDisplayValue('My saved answer')).toBeInTheDocument();
+  });
 });

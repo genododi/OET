@@ -13,10 +13,14 @@ declare global {
       renameProfile(name: string): Promise<OfflineProfile>;
       backup(data: Record<string, string>): Promise<boolean>;
       restore(): Promise<Record<string, string> | null>;
+      saveProgress?(data: Record<string, string>): Promise<{ copies: number; savedAt: string | null }>;
+      recoverProgress?(all: boolean): Promise<Record<string, string>>;
+      progressStatus?(): Promise<{ copies: number; savedAt: string | null }>;
       aiStatus(): Promise<LocalAiStatus>;
       usmleLibrary?(): Promise<PrivateUsmleLibrary>;
       usmleStatus?(): Promise<UsmleImportStatus>;
       importUsmleFolder?(): Promise<UsmleImportStatus>;
+      openOriginal?(file: { sha256: string; format: string; filename: string }): Promise<{ opened: 'app' | 'folder' }>;
       checkUpdates?(): Promise<StartupUpdateStatus>;
       onUpdateStatus?(callback: (status: StartupUpdateStatus) => void): () => void;
     };

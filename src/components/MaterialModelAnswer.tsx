@@ -1,14 +1,21 @@
 import { useEffect, useState } from 'react';
-import { loadModelAnswers, type ModelAnswer } from '../lib/modelAnswers';
+import { loadModelAnswers, type ModelAnswer, type ModelAnswerFile } from '../lib/modelAnswers';
+import { OriginalLink } from './OriginalLink';
+import { answersFor } from '../lib/cardAnswers';
 
 interface Props {
   sha256: string;
   /** The practice skill being studied: speaking shows role-play dialogues, writing shows model letters. */
   skill?: 'speaking' | 'writing';
+  /** The document shown for the selected task, when it is a separate file of the same set. */
+  sourceSha256?: string;
   /** Pages of the selected card or task; answers tied to other pages of a multi-card file are listed separately. */
   pages?: number[];
   /** Link to the original file, so cards on other pages can be opened. */
   originalUrl?: string;
+  /** Name and type of that original. */
+  filename?: string;
+  format?: string;
 }
 
 function AnswerBody({ answer }: { answer: ModelAnswer }) {
@@ -22,19 +29,33 @@ function AnswerBody({ answer }: { answer: ModelAnswer }) {
   </>;
 }
 
-export function MaterialModelAnswer({ sha256, skill, pages, originalUrl }: Props) {
-  const [answers, setAnswers] = useState<ModelAnswer[]>([]);
+export function MaterialModelAnswer({ sha256, sourceSha256, skill, pages: shownPages, originalUrl: shownOriginal, filename = 'Original', format = 'pdf' }: Props) {
+  const [file, setFile] = useState<ModelAnswerFile | null>(null);
+  const [attempt, setAttempt] = useState(0);
+  const [failed, setFailed] = useState(false);
   useEffect(() => {
     let live = true;
-    void loadModelAnswers().then(file => {
-      if (!live || !file) return;
-      setAnswers((file.bySha[sha256] ?? []).map(id => file.answers[id]).filter(Boolean)
-        .filter(answer => !skill || (skill === 'writing') === (answer.kind === 'letter')));
-    });
+    void loadModelAnswers().then(loaded => { if (live) { setFile(loaded); setFailed(!loaded); } });
     return () => { live = false; };
-  }, [sha256, skill]);
-  if (!answers.length) return null;
-  const cardPages = (answer: ModelAnswer) => answer.pages?.[sha256];
+  }, [attempt]);
+  if (failed) return <p className="meta" role="status">Drafted model answers could not be loaded. <button type="button" className="btn btn-ghost btn-sm" onClick={() => setAttempt(attempt + 1)}>Try again</button></p>;
+  if (!file) return null;
+  const source = sourceSha256 && file.bySha[sourceSha256] ? sourceSha256 : sha256;
+  // Page numbers and the original link describe the document on screen, not a fallback to the opened file.
+  const onScreen = source === (sourceSha256 ?? sha256);
+  const pages = onScreen ? shownPages : undefined;
+  const originalUrl = onScreen ? shownOriginal : undefined;
+  const answers = answersFor(file, source, skill);
+  const task = file.writingTasks?.[source];
+  if (!answers.length) {
+    if (skill !== 'writing' || !task) return null;
+    const printed = task.letters?.length ? task.letters : undefined;
+    return <p className="source-document-notice" role="status">{printed
+      ? <>This file prints its own sample letter on page {printed[0]}{printed.length > 1 ? `–${printed.at(-1)}` : ''}. Write yours first, then compare.{originalUrl && <> <OriginalLink href={originalUrl} filename={filename} format={format} page={printed[0]}>Open the sample letter ↗</OriginalLink></>}</>
+      : task.otherProfession ? 'This card was written for another profession, so no Medicine model letter was drafted for it.'
+        : 'No model letter has been drafted for this card yet. Parts of the case notes may be missing or unreadable in this file.'}</p>;
+  }
+  const cardPages = (answer: ModelAnswer) => answer.pages?.[source];
   const here = answers.filter(answer => { const own = cardPages(answer); return !own || !pages?.length || own.some(page => pages.includes(page)); });
   const elsewhere = answers.filter(answer => !here.includes(answer));
   const noun = skill === 'writing' ? 'model letter' : 'model answer';
@@ -47,7 +68,7 @@ export function MaterialModelAnswer({ sha256, skill, pages, originalUrl }: Props
       <summary>Drafted {noun}s for other cards in this file ({elsewhere.length})</summary>
       {elsewhere.map(answer => { const first = cardPages(answer)?.[0]; return <details key={answer.id} className="material-model-other">
         <summary>{answer.title}{first ? ` · page ${first}` : ''}</summary>
-        {first && originalUrl && <p><a href={`${originalUrl}#page=${first}`} target="_blank" rel="noopener noreferrer">Open the card · page {first} ↗</a></p>}
+        {first && originalUrl && <p><OriginalLink href={originalUrl} filename={filename} format={format} page={first}>Open the card · page {first} ↗</OriginalLink></p>}
         <AnswerBody answer={answer} />
       </details>; })}
     </details>}

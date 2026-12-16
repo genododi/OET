@@ -4606,3 +4606,7 @@ body {
 .mentor-advanced > summary { cursor:pointer; color:#336c60; font-size:13px; }
 .source-practice-coach { padding:24px; }
 .source-practice-coach > summary { cursor:pointer; font-weight:700; color:#176d63; }
+
+.progress-safety { margin: 14px 0; padding: 14px 16px; border: 1px solid rgba(15, 118, 110, .28); border-radius: 12px; text-align: left; }
+.progress-safety p { margin: 0 0 8px; }
+.progress-restored { position: relative; z-index: 1300; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; padding: 12px 16px; background: #e8f5f4; color: #12454a; }

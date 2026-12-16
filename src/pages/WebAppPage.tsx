@@ -3,6 +3,7 @@ import { isDesktop } from '../lib/desktop';
 import { applyWebAppUpdate, checkWebAppUpdate, standaloneApp, webAppError, webAppRegistration } from '../lib/webApp';
 import { missingOfflineAssets, removeStudyPack, savedStudyPacks } from '../lib/offlineStudy';
 import { createWebProfile, importProfileBackup, profileBackup, selectWebProfile, webProfiles } from '../lib/webProfiles';
+import { ProgressSafety } from '../components/ProgressSafety';
 import './webApp.css';
 
 function BrowserProfiles() {
@@ -29,7 +30,7 @@ function BrowserProfiles() {
         const file = event.target.files?.[0]; if (!file) return;
         if (file.size > 8000000) { setMessage('Choose a profile backup smaller than 8 MB.'); return; }
         void file.text().then(text => importProfileBackup(JSON.parse(text))).then(count => setMessage(`${count} missing entries imported. Existing answers were kept. Reopen this profile to refresh the study screens.`)).catch(error => setMessage(String(error)));
-      }} /></label></div></>}
+      }} /></label></div><ProgressSafety /></>}
     {message && <p role="status">{message}</p>}<p className="meta">Profiles separate study data; they are not password-protected. iPhone, iPad and Mac keep their own data. Move study work with a backup. Voice recordings must be downloaded separately.</p>
   </section>;
 }

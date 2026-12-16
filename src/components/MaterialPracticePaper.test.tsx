@@ -77,3 +77,16 @@ it('restores the selected part and seeks after its recording metadata is ready',
   expect(audio.currentTime).toBe(50);
   expect(screen.getByRole('button',{name:'Part B'})).toHaveAttribute('aria-pressed','true');
 });
+
+it('opens a booklet on its first answered card unless the learner already chose a task or saved work there',async()=>{
+  const answers={version:1,answers:{one:{id:'one',kind:'letter',title:'Referral',source:'',phrases:[],letter:['Dear Dr Brown'],pages:{[sha]:[2]}}},bySha:{[sha]:['one']}};
+  const booklet:MaterialSheet={...sheet,documents:[{...file,role:'paper'}],units:[1,2].map(page=>({id:`p${page}`,label:`Task ${page}`,part:null,sourceSha256:sha,pages:[page],skills:['writing'],recordings:[],answerSources:[],questions:[]}))} as unknown as MaterialSheet;
+  vi.stubGlobal('fetch',vi.fn(async(url:string)=>({ok:true,json:async()=>url.includes('/sheets/')?booklet:url.includes('model-answers')?answers:{text:'Pages',pages:[1,2].map(number=>({number,text:`Original page ${number}`}))}})));
+  const view=render(<MaterialPracticePaper {...props} skill="writing"/>);
+  expect(await screen.findByText('Original page 2')).toBeVisible();
+  expect(await screen.findByText(/Show \/ hide drafted model letter · Referral/)).toBeVisible();
+  view.unmount();
+  localStorage.setItem('oet-supplied-v1:source:writing:p1',JSON.stringify({response:'My own start',notes:'',checks:[]}));
+  render(<MaterialPracticePaper {...props} skill="writing"/>);
+  expect(await screen.findByText('Original page 1')).toBeVisible();
+});

@@ -13,19 +13,21 @@ import './jahshanReading.css';
 import { MaterialQuestionRows } from './MaterialQuestionRows';
 import { buildHash, parseRoute } from '../lib/routing';
 import { MaterialDone } from './MaterialDone';
+import { hasWork, keepMovedWork } from '../lib/earlierWork';
+import { answeredTask } from '../lib/cardAnswers';
 import { MaterialModelAnswer } from './MaterialModelAnswer';
-import { modelAnswersPath } from '../lib/modelAnswers';
+import { loadModelAnswers, modelAnswersPath } from '../lib/modelAnswers';
 
 type File = { id: string; sha256: string; filename: string; format: string; textPath: string; assetPath: string };
 export type MaterialContext = { id: string; title: string; textPath: string; startPage: number; endPage: number; ranges?: MaterialTextRange[] };
-type Props = { file: File; skill: OetSubtest; wideSource?: boolean; onAnswers: (value: string) => void; onQuestionMode: (value: boolean) => void; onContext: (value: MaterialContext | null) => void };
+type Props = { file: File; skill: OetSubtest; openPage?: number; wideSource?: boolean; onAnswers: (value: string) => void; onQuestionMode: (value: boolean) => void; onContext: (value: MaterialContext | null) => void; onUnits?: (ids: string[]) => void };
 const audioFormats = ['mp3','m4a','wav','ogg','flac','aac','webm'];
 const audioMimeTypes: Record<string, string> = {
   mp3: 'audio/mpeg', m4a: 'audio/mp4', wav: 'audio/wav', ogg: 'audio/ogg',
   flac: 'audio/flac', aac: 'audio/aac', webm: 'audio/webm',
 };
 const audioMimeType = (format: string) => audioMimeTypes[format.toLowerCase()];
-export function MaterialPracticePaper({ file, skill, wideSource = true, onAnswers, onQuestionMode, onContext }: Props) {
+export function MaterialPracticePaper({ file, skill, openPage, wideSource = true, onAnswers, onQuestionMode, onContext, onUnits }: Props) {
   const [sheet, setSheet] = useState<MaterialSheet | null>(null);
   const [loading, setLoading] = useState(true);
   const selectionKey = `oet-material-unit-v1:${file.sha256}:${skill}`;
@@ -34,20 +36,28 @@ export function MaterialPracticePaper({ file, skill, wideSource = true, onAnswer
   const [manualPart, setManualPart] = useState<'A'|'B'|'C'|undefined>();
   const [partSelection, setPartSelection] = useState(0);
   const [followQuestions, setFollowQuestions] = useState(true);
-  const initialSelection = useRef({selected,chosenTrack,skill});
+  const initialSelection = useRef({selected,chosenTrack,skill,openPage});
   useEffect(() => {
     const controller = new AbortController();
     void fetch(materialUrl(`material-practice/sheets/${file.sha256}.json`), {signal:controller.signal}).then(async response => {
       if (!response.ok) throw Error(); const data: MaterialSheet = await response.json(); if (!validMaterialSheet(data,file.sha256)) throw Error();
+      const seed=initialSelection.current;
+      const answers=['writing','speaking'].includes(seed.skill) && !seed.openPage && !seed.selected ? await loadModelAnswers() : null;
       if (!controller.signal.aborted) {
+        // Work saved under an earlier file or task id moves before the page reads it.
+        keepMovedWork(file, data.units.map(unit => unit.id)); onUnits?.(data.units.map(unit => unit.id));
         setSheet(data);
-        const seed=initialSelection.current;const options=data.units.filter(unit=>unit.skills.includes(seed.skill));
-        const first=options.find(unit=>unit.id===seed.selected) ?? options.find(unit=>unit.recordings.includes(seed.chosenTrack)) ?? options.find(unit=>unit.sourceSha256===file.sha256 && unit.questions.length>0) ?? options[0];
+        const options=data.units.filter(unit=>unit.skills.includes(seed.skill));
+        const asked=seed.openPage ? options.find(unit=>unit.sourceSha256===file.sha256 && unit.pages.includes(seed.openPage!))
+          // A booklet often starts with a cover; its first answered card is more useful, unless work was already saved here.
+          : hasWork(file,seed.skill) ? undefined : options.find(unit=>unit.id===answeredTask(answers,file.sha256,seed.skill,options));
+        if (asked) setSelected(asked.id);
+        const first=asked ?? options.find(unit=>unit.id===seed.selected) ?? options.find(unit=>unit.recordings.includes(seed.chosenTrack)) ?? options.find(unit=>unit.sourceSha256===file.sha256 && unit.questions.length>0) ?? options[0];
         setManualPart(first?.part);setPartSelection(value=>value+1);
       }
     }).catch(()=>{}).finally(()=>{if(!controller.signal.aborted)setLoading(false);});
     return ()=>controller.abort();
-  },[file.sha256]);
+  },[file,onUnits]);
   const units = useMemo(()=>sheet?.units.filter(unit=>unit.skills.includes(skill)) ?? [],[sheet,skill]);
   const unit = units.find(item=>item.id===selected) ?? (chosenTrack ? units.find(item=>item.recordings.includes(chosenTrack)) : undefined) ?? units.find(item=>item.sourceSha256===file.sha256 && item.questions.length>0) ?? units.find(item=>item.sourceSha256===file.sha256) ?? units[0];
   const source = sheet?.documents.find(item=>item.sha256===unit?.sourceSha256);
@@ -101,7 +111,7 @@ export function MaterialPracticePaper({ file, skill, wideSource = true, onAnswer
       {unit.answerSources.length>0 && <details className="card material-source-review"><summary>{skill==='writing'?'Show / hide supplied model letters or feedback':skill==='speaking'?'Show / hide supplied review material':'Show / hide original answer documents'}</summary>{unit.answerSources.map(key=><MaterialSourceText key={key.id} id={`${unit.id}-${key.id}`} filename={key.filename} format={key.format} textPath={key.textPath} assetPath={materialOriginal(key)} pageNumbers={key.pages} defaultAll heading={key.filename} />)}</details>}
       {skill==='speaking' && sheet?.documents.filter(item=>item.role==='partner-card' && item.sha256!==source.sha256).map(partner=><details className="card material-source-review" key={partner.id}><summary>Show / hide partner card · {partner.filename}</summary><MaterialSourceText id={partner.id} filename={partner.filename} format={partner.format} textPath={partner.textPath} assetPath={materialOriginal(partner)} defaultAll heading="Partner card" /></details>)}
     </> : <MaterialSourceText key={file.id} id={file.id} filename={file.filename} format={file.format} textPath={file.textPath} assetPath={materialOriginal(file)}>{!track && audioFormats.includes(file.format) ? <StudyAudioPlayer src={materialOriginal(file)} label={file.filename} mimeType={audioMimeType(file.format)} /> : ['mp4','mov'].includes(file.format) ? <video controls preload="metadata" aria-label={file.filename} style={{width:'100%'}} src={materialOriginal(file)} /> : skill==='listening' && !recordings.length && !track ? <MaterialListeningAudio /> : undefined}</MaterialSourceText>}
-    {(skill==='speaking'||skill==='writing') && <MaterialModelAnswer sha256={file.sha256} skill={skill} pages={unit?.sourceSha256===file.sha256 ? unit.pages : undefined} originalUrl={source?.sha256===file.sha256 ? materialOriginal(source) : undefined} />}
+    {(skill==='speaking'||skill==='writing') && <MaterialModelAnswer sha256={file.sha256} sourceSha256={source?.sha256} skill={skill} pages={unit?.pages} originalUrl={materialOriginal(source ?? file)} filename={(source ?? file).filename} format={(source ?? file).format} />}
     {!loading && !hasQuestions && ['reading','listening'].includes(skill) && <p className="meta">This source has no confidently extracted numbered questions for this selection. Its full text and original remain available; use the answer notes below.</p>}
   </div></ReadingEvidenceProvider>;
 }

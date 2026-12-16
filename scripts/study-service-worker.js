@@ -48,6 +48,22 @@ async function savedResponse(request) {
   } });
 }
 
+// Large originals stay in public GitHub source instead of the size-limited site.
+// GitHub labels them as unknown data, so give the browser their real type.
+const ORIGINAL_TYPES = { pdf: 'application/pdf', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg',
+  docx: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', pptx: 'application/vnd.openxmlformats-officedocument.presentationml.presentation' };
+async function suppliedOriginal(request, url) {
+  try {
+    const own = await fetch(request);
+    if (own.ok || own.type === 'opaqueredirect') return own;
+    const source = await fetch(`https://raw.githubusercontent.com/genododi/OET/main/public${url.pathname.slice(4)}`);
+    if (!source.ok) return own;
+    return new Response(source.body, { headers: { 'Content-Type': ORIGINAL_TYPES[url.pathname.split('.').pop()] || 'application/octet-stream' } });
+  } catch {
+    return new Response('This original file needs an internet connection. Connect, then open it again.', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+  }
+}
+
 self.addEventListener('fetch', event => {
   const request = event.request;
   if (request.method !== 'GET') return;
@@ -63,7 +79,10 @@ self.addEventListener('fetch', event => {
     const pinned = await savedResponse(request);
     if (pinned) return pinned;
     if (url.origin !== self.location.origin || !url.pathname.startsWith('/OET/')) return fetch(request);
-    if (request.mode === 'navigate') return (await (await caches.open(SHELL)).match('/OET/index.html')) || fetch(request);
+    // Only the app's own address opens the app. A PDF, photo or frame is also a
+    // "navigation": answering it with index.html showed the home page instead.
+    if (request.mode === 'navigate' && /^\/OET\/(?:index\.html)?$/.test(url.pathname)) return (await (await caches.open(SHELL)).match('/OET/index.html')) || fetch(request);
+    if (/^\/OET\/supplied-materials\/files\/[a-f0-9]{64}\.[a-z0-9]+$/.test(url.pathname)) return suppliedOriginal(request, url);
     const shell = await (await caches.open(SHELL)).match(request);
     if (shell) return shell;
     if (url.pathname.startsWith('/OET/assets/')) {

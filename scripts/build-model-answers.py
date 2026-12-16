@@ -65,6 +65,7 @@ def parse(path, published):
                 matches = [sha for sha in published if sha.startswith(prefix)]
                 if len(matches) != 1:
                     sys.exit(f'{where}: sha prefix {prefix} matches {len(matches)} published files')
+                current.setdefault('file', matches[0])  # the file holding the card itself; the app opens this one
                 ids = by_sha.setdefault(matches[0], [])
                 if current['id'] not in ids:
                     ids.append(current['id'])
@@ -151,6 +152,129 @@ def pending_cards(published, answers, by_sha):
     return pending
 
 
+DESKTOP = ROOT / 'src/data/desktopMaterials.generated.json'
+MEDIA = {'mp3', 'm4a', 'wav', 'ogg', 'flac', 'aac', 'webm', 'mp4', 'mov'}
+INSTRUCTION = re.compile(r'using the information|write (a|an|the) ([\w-]+ ){0,4}letter (to|of|for)|writing task', re.I)
+NOTES = re.compile(r"case ?notes|patient('s)? (details|history|record)|discharge (plan|summary)|today.?s visit|medical (record|history)", re.I)
+OTHER_PROFESSION = re.compile(r'(sub-?test|profession|test)\W{0,6}(nurs|pharmac|physio|dentist|occupational therap|speech path|radiograph|podiat|optomet|dietet|veterin)'
+                              r'|you are (a|an|the) ([\w-]+ ){0,4}(nurse|pharmacist|physiotherapist|dentist|occupational therapist|podiatrist|optometrist|dietitian|veterinarian)', re.I)
+
+
+def page_texts(file):
+    try:
+        data = json.loads((ROOT / 'public' / file['textPath']).read_text())
+    except (OSError, ValueError, KeyError):
+        data = {}
+    return [(page['number'], page.get('text') or '') for page in data.get('pages') or [{'number': 1, 'text': data.get('text', '')}]]
+
+
+def writing_tasks(files, by_sha, answers):
+    """Case-note tasks found in the text of any published file (PDF, photo, Word...), with any letter the file itself prints.
+
+    The app uses this to open such files on the Writing tab and to show their answers, whatever the importer's skill guess was.
+    """
+    tasks = {}
+    for file in files:
+        sha = file['sha256']
+        if sha in tasks or file['format'] in MEDIA:
+            continue
+        texts = dict(page_texts(file))
+        whole = '\n'.join(texts.values())
+        drafted = any(answers[card]['kind'] == 'letter' for card in by_sha.get(sha, ()))
+        # Without a drafted letter, a long book is a collection or a course rather than a writing card.
+        if not drafted and (len(texts) > 40 or not (INSTRUCTION.search(whole) and NOTES.search(whole))):
+            continue
+        letters = [number for number, text in texts.items() if SIGNED.search(text)]
+        entry = {'pages': len(texts)}
+        # Books and corrected-letter collections print many letters; only a short file's letter answers its own task.
+        if letters and len(texts) <= 8:
+            # A letter often starts on the page before its signature.
+            entry['letters'] = sorted({number for last in letters for number in (last - 1, last)
+                                       if number in texts and (number == last or re.search(r'^\s*dear\b', texts[number], re.I | re.M))})
+        if OTHER_PROFESSION.search(whole[:6000]) and not drafted:
+            entry['otherProfession'] = True
+        tasks[sha] = entry
+    return dict(sorted(tasks.items()))
+
+
+TITLE = r'(?:associate professor|professor|dr|mr|mrs|ms|miss|master|baby)\.?'
+
+
+def case_identity(answer):
+    """Who a drafted letter is about and who it is for, as loose patterns that survive scanning errors."""
+    reference = next((line for line in answer['letter'] if line.startswith('Re:')), '')
+    patient = re.match(rf"Re:\s*(?:{TITLE}\s+)?([A-Za-z' -]+)", reference, re.I)
+    names = patient.group(1).split() if patient else []
+    if not names:
+        return None
+    greeting = next((line for line in answer['letter'] if line.startswith('Dear')), '')
+    to = re.match(rf"Dear\s+{TITLE}\s+([A-Za-z' ]+)", greeting, re.I)
+    body = ' '.join(answer['letter'][answer['letter'].index(reference) + 1:]).lower()
+    ignored = {word.lower() for word in names} | {'writing', 'further', 'assessment', 'management', 'referral', 'history', 'patient', 'yours', 'sincerely', 'faithfully'}
+    facts = {word for word in re.findall(r'[a-z]{7,}|\d[\d./]+', body) if word not in ignored}
+    surname = rf'{re.escape(names[-1][:5])}'
+    full = rf'\b{re.escape(names[0][:4])}\w*\W+(?:\w+\W+)?{surname}' if len(names) > 1 else rf'\b{TITLE}\W+{surname}'
+    return {'name': (names[0][:4].lower(), names[-1][:5].lower()), 'patient': re.compile(full, re.I),
+            'recipient': re.compile(rf"{TITLE}\W+(?:\w+\W+){{0,2}}{re.escape(to.group(1).split()[-1][:6])}", re.I) if to else None, 'facts': facts}
+
+
+def same_case(identity, text):
+    """The same patient name is not enough: the recipient or most clinical details must match too."""
+    if not identity['patient'].search(text):
+        return False
+    low = text.lower()
+    addressed = bool(identity['recipient'] and identity['recipient'].search(text))
+    if identity.get('shared') and not addressed:
+        return False
+    shared = sum(fact in low for fact in identity['facts']) / max(1, len(identity['facts']))
+    return shared >= 0.45 or (shared >= 0.3 and addressed)
+
+
+TASK_START = re.compile(r'time allowed|read the cases? ?notes|\btask \d+\b|candidate number', re.I)
+
+
+def link_same_cases(files, answers, by_sha):
+    """Link each drafted letter to every published copy of its case: duplicates, photos, Word files and collections."""
+    identities = {card_id: identity for card_id, answer in answers.items() if answer['kind'] == 'letter' and (identity := case_identity(answer))}
+    people = [identity['name'] for identity in identities.values()]
+    for identity in identities.values():
+        # One patient can appear in two tasks (a transfer and a discharge); then the recipient must decide.
+        identity['shared'] = people.count(identity['name']) > 1
+    added = []
+    for file in files:
+        sha = file['sha256']
+        if file['format'] in MEDIA:
+            continue
+        pages = page_texts(file)
+        whole = '\n'.join(text for _, text in pages)
+        low = whole.lower()
+        matches = {}
+        for card_id, identity in identities.items():
+            if card_id in by_sha.get(sha, ()) or not all(part in low for part in identity['name']) or not identity['patient'].search(whole):
+                continue
+            if len(pages) <= 4:
+                if same_case(identity, whole):
+                    matches[card_id] = set()
+                continue
+            found = set()
+            for index, (number, text) in enumerate(pages):
+                if identity['patient'].search(text) and same_case(identity, '\n'.join(part for _, part in pages[index:index + 3])):
+                    found.add(number)
+                    for following, part in pages[index + 1:index + 3]:
+                        if TASK_START.search(part):
+                            break
+                        found.add(following)
+            if found:
+                matches[card_id] = found
+        for card_id, found in matches.items():
+            by_sha.setdefault(sha, []).append(card_id)
+            added.append((sha, card_id))
+            # A short file about one patient is one task: its answer belongs to every page.
+            if found and (len(pages) > 8 or len(matches) > 1):
+                answers[card_id]['pages'][sha] = sorted(found)
+    return added
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--pending', type=Path, help='write uncovered Telegram cards/tasks to this JSON file')
@@ -165,6 +289,8 @@ def main():
         answers.update(file_answers)
         for sha, ids in file_shas.items():
             by_sha.setdefault(sha, []).extend(ids)
+    files = [file for path in (DESKTOP, CATALOG) if path.exists() for file in json.loads(path.read_text())['files'] if file['sha256'] in published]
+    linked = link_same_cases(files, answers, by_sha)
     for card in answers.values():
         if not card['title']:
             sys.exit(f"{card['id']}: needs a title")
@@ -180,9 +306,12 @@ def main():
             del card['turns']
         if not any(card['id'] in ids for ids in by_sha.values()):
             sys.exit(f"{card['id']}: not linked to any published card file")
-    payload = {'version': 1, 'kind': 'drafted-model-answers', 'answers': answers, 'bySha': dict(sorted(by_sha.items()))}
+    tasks = writing_tasks(files, by_sha, answers)
+    payload = {'version': 1, 'kind': 'drafted-model-answers', 'answers': answers, 'bySha': dict(sorted(by_sha.items())), 'writingTasks': tasks}
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
-    summary = {'modelAnswers': len(answers), 'letters': sum(a['kind'] == 'letter' for a in answers.values()), 'cardFiles': len(by_sha)}
+    summary = {'modelAnswers': len(answers), 'letters': sum(a['kind'] == 'letter' for a in answers.values()), 'cardFiles': len(by_sha), 'linkedCopies': len(linked), 'writingTasks': len(tasks),
+               'withoutLetter': sum(1 for sha, task in tasks.items() if not task.get('letters') and not task.get('otherProfession')
+                                    and not any(answers[card]['kind'] == 'letter' for card in by_sha.get(sha, ())))}
     if args.pending:
         pending = pending_cards(published, answers, by_sha)
         args.pending.parent.mkdir(parents=True, exist_ok=True)

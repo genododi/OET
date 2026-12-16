@@ -42,7 +42,7 @@ it('restores the filtered, expanded list and scroll position after opening a fil
   await waitFor(() => expect(scroll).toHaveBeenCalledWith({ top: 1200, behavior: 'instant' }));
 });
 it('keeps the main library accessible after an offline list failure and can retry', async () => {
-  const fetcher = vi.fn().mockRejectedValueOnce(Error('Offline')).mockResolvedValueOnce({ ok: true, json: async () => ({ version: 1, files: [local] }) });
+  const fetcher = vi.fn().mockRejectedValueOnce(Error('Offline')).mockResolvedValueOnce({ ok: true, json: async () => ({ version: 1, files: [local] }) }).mockResolvedValue({ ok: false });
   vi.stubGlobal('fetch', fetcher); const navigate = vi.fn(); render(<RecentMaterialsPage onNavigate={navigate} />);
   await screen.findByRole('alert');
   fireEvent.click(screen.getByRole('button', { name: 'Open all study files' })); expect(navigate).toHaveBeenCalledWith('materials');

@@ -1,5 +1,6 @@
-// Opens Telegram photo cards and PDF papers in the real Electron app and checks that
-// "View original image" and "Open original" load the exact original files.
+// Opens Telegram photo, PDF and Word cards in the real Electron app and checks that they open on
+// the right practice tab with their drafted answer, that every original opens as the exact file
+// under its real name, and that saved work returns after the profile's storage is lost.
 // Usage: npm run build && node scripts/verify-macos-originals.mjs
 //        OET_SMOKE_EXECUTABLE="/Volumes/GENODODI/OET Study.app/Contents/MacOS/OET Study" node scripts/verify-macos-originals.mjs
 import { _electron as electron } from 'playwright-core';
@@ -19,9 +20,11 @@ const app = await electron.launch({
 });
 const answers = JSON.parse(await fs.readFile(path.join(root, 'public/material-practice/model-answers.json'), 'utf8'));
 const catalog = JSON.parse(await fs.readFile(path.join(root, 'public/imported-resources/catalog.json'), 'utf8')).files;
-const photo = catalog.find(file => answers.bySha[file.sha256] && ['jpg', 'jpeg', 'png'].includes(file.format));
+const photo = catalog.find(file => (answers.bySha[file.sha256] ?? []).some(id => answers.answers[id].kind === 'dialogue') && ['jpg', 'jpeg', 'png'].includes(file.format));
 const pdf = catalog.find(file => file.format === 'pdf' && file.skills?.includes('speaking'));
-assert(photo && pdf, 'A Telegram photo card and a speaking PDF must be in the catalog');
+const letters = file => (answers.bySha[file.sha256] ?? []).some(id => answers.answers[id].kind === 'letter');
+const cards = ['docx', 'jpg', 'pdf'].map(format => catalog.filter(file => file.format === format && file.bytes < 3e6 && letters(file)).sort((a, b) => b.skills.length - a.skills.length)[0]);
+assert(photo && pdf && cards.every(Boolean), 'A Telegram photo card, a speaking PDF and writing cards must be in the catalog');
 try {
   let page = await app.firstWindow({ timeout: 180000 });
   await page.getByRole('heading', { name: 'Who is studying today?' }).waitFor({ timeout: 120000 });
@@ -50,7 +53,42 @@ try {
   assert(!pdfLink.includes('/OET//'), `PDF original has a doubled base path: ${pdfLink}`);
   const pdfResponse = await page.evaluate(async href => { const response = await fetch(href.split('#')[0]); return { status: response.status, type: response.headers.get('content-type'), bytes: (await response.arrayBuffer()).byteLength }; }, pdfLink);
   assert.equal(pdfResponse.status, 200); assert.equal(pdfResponse.bytes, pdf.bytes, 'PDF "Open original" must serve the exact file');
-  console.log(JSON.stringify({ photo: { file: photo.filename, src: loaded.src, width: loaded.width }, pdf: { file: pdf.filename, href: pdfLink, ...pdfResponse } }));
+
+  // Writing cards of each type: no tab is clicked, the content decides.
+  await app.evaluate(({ shell }) => { globalThis.openedOriginals = []; shell.openPath = async file => { globalThis.openedOriginals.push(file); return ''; }; });
+  for (const card of cards) {
+    await page.evaluate(id => { location.hash = `#materials/${id}`; }, card.id);
+    await page.getByRole('heading', { name: `1 · ${card.filename}` }).waitFor();
+    await page.getByRole('button', { name: 'Show the model letter ↓' }).click();
+    await page.locator('.material-model-letter').first().waitFor({ state: 'visible' });
+    await page.getByLabel('Your letter').waitFor();
+    const link = page.getByRole('link', { name: /^Open original/ }).first();
+    if (card.format === 'pdf') {
+      const viewer = app.waitForEvent('window', { timeout: 60000 }); await link.click();
+      const name = decodeURIComponent(new URL((await viewer).url()).pathname.split('/').at(-1));
+      assert(name.endsWith('.pdf') && !/^[a-f0-9]{64}/.test(name), `PDF window should show the real name, not ${name}`);
+      await app.evaluate(({ BrowserWindow }) => { for (const item of BrowserWindow.getAllWindows()) if (item.webContents.getURL().includes('desktop/original')) item.close(); });
+    } else if (card.format === 'jpg') {
+      await link.click();
+      const shown = page.getByAltText(`Original photo: ${card.filename}`);
+      await page.waitForFunction(element => element.complete && element.naturalWidth > 0, await shown.elementHandle(), { timeout: 30000 });
+      await page.getByRole('button', { name: 'Close' }).click();
+    } else {
+      await link.click(); await page.getByText('Opened in its own app.').first().waitFor({ timeout: 30000 });
+      const copy = (await app.evaluate(() => globalThis.openedOriginals)).at(-1);
+      assert(copy.endsWith('.docx') && !/[a-f0-9]{64}\.docx$/.test(copy), `Word file should open under its real name, not ${copy}`);
+      assert.equal((await fs.stat(copy)).size, card.bytes, 'Word must receive the exact original');
+    }
+  }
+
+  // Work survives the loss of the profile's storage.
+  await page.getByLabel('Your letter').fill('Dear Dr Brown, this letter must survive an update.');
+  await page.evaluate(async () => window.oetDesktop.saveProgress(Object.fromEntries(Object.keys(localStorage).filter(key => key.startsWith('oet-')).map(key => [key, localStorage.getItem(key)]))));
+  await page.evaluate(() => { Object.defineProperty(document, 'visibilityState', { value: 'visible' }); localStorage.clear(); });
+  await app.evaluate(({ BrowserWindow }) => { BrowserWindow.getAllWindows()[0].webContents.reload(); });
+  await page.getByText(/entries were put back from the automatic safety copy/).waitFor({ timeout: 60000 });
+  await page.waitForFunction(() => document.querySelector('#material-response')?.value.includes('must survive an update'), null, { timeout: 30000 });
+  console.log(JSON.stringify({ cards: cards.map(card => card.filename), progressRestored: true, photo: { file: photo.filename, src: loaded.src, width: loaded.width }, pdf: { file: pdf.filename, href: pdfLink, ...pdfResponse } }));
 } finally {
   await app.close();
   await fs.rm(data, { recursive: true, force: true });

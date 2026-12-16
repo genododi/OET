@@ -3,6 +3,8 @@ import { AppIcon } from '../components/AppIcon';
 import { MaterialDone, CompletionFilter } from '../components/MaterialDone';
 import { useMaterialCompletion } from '../lib/materialCompletion';
 import { filterRecentMaterials, readRecentMaterials, type RecentMaterial } from '../lib/recentMaterials';
+import { loadModelAnswers, type ModelAnswerFile } from '../lib/modelAnswers';
+import { answersFor, belongsTo, rememberOpenTarget } from '../lib/cardAnswers';
 import type { NavSection } from '../types';
 import './recentMaterials.css';
 
@@ -33,8 +35,15 @@ export function RecentMaterialsPage({ onNavigate }: { onNavigate: (section: NavS
     const frame = requestAnimationFrame(() => window.scrollTo({ top: initial.scrollY, behavior: 'instant' }));
     return () => cancelAnimationFrame(frame);
   }, [state, initial]);
+  const [answers, setAnswers] = useState<ModelAnswerFile | null>(null);
+  useEffect(() => {
+    if (state !== 'ready') return;
+    let live = true; void loadModelAnswers().then(file => { if (live) setAnswers(file); });
+    return () => { live = false; };
+  }, [state]);
   const openFile = (file: RecentMaterial) => {
     try { sessionStorage.setItem(viewKey, JSON.stringify({ query, origin, skill: 'all', skills: selectedSkills, format, completion, limit, scrollY: window.scrollY })); } catch { /* Navigation still works when storage is unavailable. */ }
+    rememberOpenTarget({ id: file.id });
     onNavigate('materials', file.id, 'recent');
   };
   useEffect(() => {
@@ -46,7 +55,7 @@ export function RecentMaterialsPage({ onNavigate }: { onNavigate: (section: NavS
     }).catch(() => { if (!controller.signal.aborted) setState('error'); });
     return () => controller.abort();
   }, [attempt]);
-  const filtered = filterRecentMaterials(files, query, origin, 'all', format).filter(file => (!selectedSkills.length || selectedSkills.some(skill => file.skills.some(value => value === skill))) && (completion === 'undone' ? !isDone(file.sha256) : completion === 'done' ? isDone(file.sha256) : true));
+  const filtered = filterRecentMaterials(files, query, origin, 'all', format).filter(file => (!selectedSkills.length || selectedSkills.some(skill => belongsTo(file, skill, answers))) && (completion === 'undone' ? !isDone(file.sha256) : completion === 'done' ? isDone(file.sha256) : true));
   const reset = () => { setQuery(''); setOrigin('all'); setSelectedSkills([]); setFormat('all'); setCompletion('all'); setLimit(30); };
   const formats = [...new Set(files.map(file => file.format))].sort();
   return <div className="page-section recent-materials-page">
@@ -64,7 +73,7 @@ export function RecentMaterialsPage({ onNavigate }: { onNavigate: (section: NavS
       <p className="meta" role="status">{filtered.length} {filtered.length === 1 ? 'file' : 'files'} · Newest additions first</p>
       <ul className="recent-materials-list" aria-label="Recently added study files">{filtered.slice(0, limit).map(file => <li className="card recent-material" key={file.sha256}>
         <div className="recent-file-icon" aria-hidden="true"><AppIcon name={['mp3', 'wav', 'm4a', 'ogg', 'flac', 'aac'].includes(file.format) ? 'headphones' : 'book'} /></div>
-        <div className="recent-file-details"><div className="recent-file-meta"><span>{file.format.toUpperCase()} · {size(file.bytes)}</span><time dateTime={file.addedAt}>Added {date(file.addedAt)}</time></div><h3>{file.filename}</h3><div className="recent-file-sources">{file.sources.map(source => <span key={`${source.kind}:${source.label}`}>{source.label}</span>)}</div><p className="meta">{file.collection} · {file.skills.map(skillName).join(' / ')}</p></div>
+        <div className="recent-file-details"><div className="recent-file-meta"><span>{file.format.toUpperCase()} · {size(file.bytes)}</span><time dateTime={file.addedAt}>Added {date(file.addedAt)}</time></div><h3>{file.filename}</h3><div className="recent-file-sources">{file.sources.map(source => <span key={`${source.kind}:${source.label}`}>{source.label}</span>)}</div><p className="meta">{file.collection} · {file.skills.map(skillName).join(' / ')}{answersFor(answers, file.sha256, 'writing').length > 0 && ' · Model letter included'}{answersFor(answers, file.sha256, 'speaking').length > 0 && ' · Model dialogue included'}</p></div>
         <MaterialDone fileId={file.sha256} filename={file.filename} /><button className="btn btn-secondary" aria-label={`Open ${file.filename}`} onClick={() => openFile(file)}>Open file →</button>
       </li>)}</ul>
       {!filtered.length && <section className="card"><h3>{files.length ? 'No matching files' : 'No additions yet'}</h3><p>{files.length ? 'Try another file name, source or skill.' : 'New study files will appear after the next verified library import.'}</p>{files.length > 0 && <button className="btn btn-secondary" onClick={reset}>Clear filters</button>}</section>}

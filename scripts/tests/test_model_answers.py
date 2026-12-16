@@ -59,6 +59,45 @@ class ModelAnswerTests(unittest.TestCase):
                 pending = answers_module.pending_cards({SHA}, {'asthma': {'pages': {SHA: [1]}}}, {SHA: ['asthma']})
         self.assertEqual([page['page'] for page in pending[0]['pages']], [2])
 
+    def test_writing_tasks_are_found_in_any_file_type_with_their_printed_letter(self):
+        notes = 'Case Notes: Mr Brown\nWriting Task\nUsing the information in the case notes, write a letter of referral to Dr Smith.'
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / 'public').mkdir()
+            files = []
+            for index, (form, pages) in enumerate({'pdf': [notes, 'Dear Dr Smith,\nRe: Mr Brown', 'Thank you.\nYours sincerely'], 'jpeg': [notes], 'docx': [notes],
+                                                   'png': ['Vocabulary list'], 'mp4': [notes]}.items()):
+                name = f'{index}.json'
+                (root / 'public' / name).write_text(json.dumps({'pages': [{'number': n, 'text': text} for n, text in enumerate(pages, 1)]}))
+                files.append({'sha256': form, 'format': form, 'textPath': name})
+            nursing = 'Occupational English Test WRITING SUB-TEST: NURSING ' + notes
+            (root / 'public/n.json').write_text(json.dumps({'text': nursing}))
+            files.append({'sha256': 'nursing', 'format': 'pdf', 'textPath': 'n.json'})
+            with patch.multiple(answers_module, ROOT=root):
+                tasks = answers_module.writing_tasks(files, {}, {})
+        self.assertEqual(tasks, {'docx': {'pages': 1}, 'jpeg': {'pages': 1}, 'nursing': {'pages': 1, 'otherProfession': True},
+                                 'pdf': {'pages': 3, 'letters': [2, 3]}})
+
+    def test_one_drafted_letter_reaches_every_copy_of_its_case_but_not_a_namesake(self):
+        case = ('Read the case notes. Patient: Mr David Taylor. Landscape gardener, twisted knee playing tennis, swelling, medial cartilage damaged. '
+                'Write to Dr James Brown, orthopaedic surgeon.')
+        gout = 'Read the case notes. Patient: Mr David Taylor. Colchicine for gout of the toe, still painful. Write to Dr Malcolm Still, rheumatologist.'
+        filler = 'Read the case notes. Patient: Ms Other Person. Nothing in common.'
+        answers = {'knee': {'id': 'knee', 'kind': 'letter', 'pages': {}, 'letter': [
+            'Dear Dr Brown,', 'Re: Mr David Taylor, aged 38', 'He is a landscape gardener who twisted his knee while playing tennis. The medial cartilage is damaged.', 'Yours sincerely,']}}
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / 'public').mkdir()
+            files = []
+            for name, form, pages in (('photo', 'jpg', [case]), ('word', 'docx', [case]), ('gout', 'pdf', [gout]), ('book', 'pdf', [filler] * 4 + [case, 'Dear Dr Brown'] + [filler] * 4)):
+                (root / 'public' / f'{name}.json').write_text(json.dumps({'pages': [{'number': n, 'text': text} for n, text in enumerate(pages, 1)]}))
+                files.append({'sha256': name, 'format': form, 'textPath': f'{name}.json'})
+            with patch.multiple(answers_module, ROOT=root):
+                by_sha = {}
+                answers_module.link_same_cases(files, answers, by_sha)
+        self.assertEqual(by_sha, {'photo': ['knee'], 'word': ['knee'], 'book': ['knee']})
+        self.assertEqual(answers['knee']['pages'], {'book': [5, 6]})
+
 
 if __name__ == '__main__':
     unittest.main()

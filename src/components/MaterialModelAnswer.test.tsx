@@ -1,6 +1,6 @@
 import published from '../../public/material-practice/model-answers.json';
 import index from '../../public/material-practice/index.json';
-import { cleanup, render, screen } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { MaterialModelAnswer } from './MaterialModelAnswer';
 import { resetModelAnswersForTests } from '../lib/modelAnswers';
@@ -55,5 +55,34 @@ describe('drafted model answers for Telegram speaking cards', () => {
     expect(await screen.findByText('Show / hide drafted model letter · Referral to cardiology')).toBeInTheDocument();
     expect(screen.getByText('Re: Mr John Brown')).toBeInTheDocument();
     expect(screen.queryByText(/Tall 8-year-old/)).toBeNull();
+  });
+
+  it('uses the answer of the case on screen when it comes from another file of the set', async () => {
+    const [opened, source] = ['a'.repeat(64), 'b'.repeat(64)];
+    const letter = (id: string) => ({ id, kind: 'letter', title: id, source: '', phrases: [], letter: ['Dear Dr Smith,'] });
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, json: async () => ({ version: 1, answers: { one: letter('one'), two: letter('two') }, bySha: { [opened]: ['one'], [source]: ['two'] } }) }));
+    render(<MaterialModelAnswer sha256={opened} sourceSha256={source} skill="writing" pages={[1]} />);
+    expect(await screen.findByText('Show / hide drafted model letter · two')).toBeInTheDocument();
+    expect(screen.queryByText(/ · one/)).toBeNull();
+  });
+
+  it('says honestly when a writing card has no drafted letter, and points to a letter printed in the file', async () => {
+    const [printed, nurse, plain] = ['a', 'b', 'c'].map(letter => letter.repeat(64));
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, json: async () => ({ version: 1, answers: {}, bySha: {}, writingTasks: { [printed]: { pages: 4, letters: [4] }, [nurse]: { pages: 1, otherProfession: true }, [plain]: { pages: 1 } } }) }));
+    render(<MaterialModelAnswer sha256={printed} skill="writing" originalUrl="/OET/card.pdf" />);
+    expect(await screen.findByRole('link', { name: 'Open the sample letter ↗' })).toHaveAttribute('href', '/OET/card.pdf#page=4');
+    cleanup(); render(<MaterialModelAnswer sha256={nurse} skill="writing" />);
+    expect(await screen.findByText(/written for another profession/)).toBeInTheDocument();
+    cleanup(); render(<MaterialModelAnswer sha256={plain} skill="writing" />);
+    expect(await screen.findByText(/No model letter has been drafted/)).toBeInTheDocument();
+  });
+
+  it('tries again after the answers could not be loaded', async () => {
+    const sha = 'a'.repeat(64);
+    const file = { version: 1, answers: { one: { id: 'one', kind: 'letter', title: 'one', source: '', phrases: [], letter: ['Dear Dr Smith,'] } }, bySha: { [sha]: ['one'] } };
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValueOnce({ ok: false }).mockResolvedValue({ ok: true, json: async () => file }));
+    render(<MaterialModelAnswer sha256={sha} skill="writing" />);
+    fireEvent.click(await screen.findByRole('button', { name: 'Try again' }));
+    expect(await screen.findByText('Show / hide drafted model letter · one')).toBeInTheDocument();
   });
 });

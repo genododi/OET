@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OET Study</title>
+<style>body{font:17px/1.6 system-ui,sans-serif;margin:12vh auto;max-width:34rem;padding:0 20px;color:#17343a}a{color:#126e75}</style>
+<h1>This page is not here</h1>
+<p>The file may have moved. <a href="/OET/">Open OET Study</a> and search for its name under My OET &amp; AMR Files.</p>
+<script>
+// Large originals are kept in public GitHub source. The app fetches them itself once it is installed;
+// on a very first visit this sends the learner to the same file.
+var path = /^\/OET\/(supplied-materials\/files\/[a-f0-9]{64}\.[a-z0-9]+)$/.exec(location.pathname);
+if (path) location.replace('https://raw.githubusercontent.com/genododi/OET/main/public/' + path[1]);
+</script>
+</html>

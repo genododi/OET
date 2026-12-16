@@ -113,3 +113,14 @@
 .material-model-letter p { margin: 0 0 .7rem; white-space: pre-line; }
 .material-model-other { margin: .6rem 0; }
 .material-model-other > summary { cursor: pointer; font-weight: 600; }
+
+.material-answer-ready { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin: 0; padding: 12px 16px; border: 1px solid rgba(15, 118, 110, .35); border-radius: 12px; background: #e8f5f4; color: #12454a; }
+.material-model-answer { border-left: 5px solid #126e75; scroll-margin-top: 90px; }
+.material-model-answer > summary { font-weight: 700; }
+.material-answered-only { display: flex; align-items: center; gap: 8px; }
+.material-answer-cards ul { list-style: none; margin: 12px 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 10px; }
+.material-answer-cards li { min-width: 0; }
+.material-answer-cards li button { width: 100%; height: 100%; text-align: left; padding: 12px 14px; border: 1px solid rgba(15, 118, 110, .28); border-radius: 12px; background: var(--surface, #fff); color: inherit; font: inherit; font-weight: 600; line-height: 1.45; cursor: pointer; overflow-wrap: anywhere; }
+.material-answer-cards li button:hover, .material-answer-cards li button:focus-visible { border-color: #126e75; background: #f0f9f8; }
+.material-answer-cards li span { display: block; margin-top: 4px; font-size: 12px; font-weight: 400; color: #637780; }
+.material-earlier-work { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; line-height: 1.6; max-height: 320px; overflow: auto; padding: 12px; border-radius: 10px; background: #f6f8f8; }
