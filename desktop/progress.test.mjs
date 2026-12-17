@@ -17,7 +17,8 @@ test('saved work is copied daily per profile and survives a sudden loss', () => 
   assert.equal(copies.recover(id)['oet-11'], 'second');
   copies.save(id, work(2, 'after loss'), new Date('2026-12-01T21:00:00Z'));
   assert.equal(copies.status(id).copies, 2);
-  assert.equal(copies.recover(id)['oet-11'], undefined);
+  // The near-empty copy made after the loss must not stand in for the work that was lost.
+  assert.equal(copies.recover(id)['oet-11'], 'second');
   const all = copies.recover(id, true);
   assert.equal(all['oet-11'], 'second'); assert.equal(all['oet-0'], 'after loss');
   copies.save(id, {}, new Date('2026-12-02T08:00:00Z'));

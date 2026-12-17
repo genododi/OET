@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from 'vitest';
-import { addMissing, planCopy, recoverMissingWork, restoreLostWork, type CopyStore } from './progressSafety';
+import { addMissing, bestCopy, planCopy, recoverMissingWork, restoreLostWork, type CopyStore } from './progressSafety';
 import { earlierWork, keepMovedWork } from './earlierWork';
 
 const store = (newest: Record<string, string>, all = newest): CopyStore => ({ save: async () => ({ copies: 1, savedAt: null }), status: async () => ({ copies: 1, savedAt: null }), recover: async every => every ? all : newest });
@@ -13,6 +13,17 @@ describe('automatic safety copies', () => {
     expect(await restoreLostWork(store(many(20)))).toBe(0);
     expect(localStorage.getItem('oet-supplied-v1:file-3:writing')).toBeNull();
     expect(await recoverMissingWork(store({}, many(20)))).toBe(1);
+  });
+  it('puts work back even when a few entries were written again after the loss', async () => {
+    localStorage.setItem('oet-supplied-v1:file-0:writing', 'started again');
+    expect(await restoreLostWork(store(many(3)))).toBe(2);
+    expect(localStorage.getItem('oet-supplied-v1:file-0:writing')).toBe('started again');
+    const copy = (savedAt: string, count: number) => ({ id: savedAt, profile: 'p', savedAt, data: many(count) });
+    const after = { ...copy('2026-12-17', 1), data: { 'oet-supplied-v1:file-0:writing': 'newest' } };
+    const best = bestCopy([after, copy('2026-12-16', 9), copy('2026-12-01', 10)]);
+    expect(Object.keys(best)).toHaveLength(9);
+    expect(best['oet-supplied-v1:file-0:writing']).toBe('newest');
+    expect(bestCopy([])).toEqual({});
   });
   it('never replaces current answers and never restores keys or secrets', () => {
     localStorage.setItem('oet-a', 'newer');

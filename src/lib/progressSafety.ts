@@ -19,6 +19,13 @@ export function addMissing(entries: Entries) {
 }
 
 type Copy = { id: string; profile: string; savedAt: string; data: Entries };
+/** The newest copy (given newest first) not made after work had disappeared, with any later answers on top. */
+export function bestCopy(copies: Copy[]): Entries {
+  const size = (copy: Copy) => Object.keys(copy.data).length;
+  const fullest = Math.max(0, ...copies.map(size));
+  const best = copies.findIndex(copy => size(copy) >= fullest * 0.6);
+  return Object.assign({}, ...copies.slice(0, best + 1).reverse().map(copy => copy.data));
+}
 export function planCopy(copies: Copy[], profile: string, data: Entries, now: Date): { write: Copy; remove: string[] } | null {
   const count = Object.keys(data).length;
   if (!count) return null;
@@ -56,7 +63,7 @@ function webStore(profile: string): CopyStore {
       }
       return status();
     },
-    async recover(all) { const copies = await read(); return all ? Object.assign({}, ...copies.reverse().map(copy => copy.data)) : copies[0]?.data ?? {}; },
+    async recover(all) { const copies = await read(); return all ? Object.assign({}, ...copies.reverse().map(copy => copy.data)) : bestCopy(copies); },
   };
 }
 
@@ -73,16 +80,24 @@ let restored = 0;
 /** Entries put back when the app opened; shown once to the learner. */
 export const restoredAtStart = () => restored;
 
+/** An empty-looking profile is worth a longer wait for a slow disk than one that still has its work. */
+export const restoreWait = () => Object.keys(currentWork()).length <= 3 ? 15000 : 2500;
+
 /** Refills a profile whose saved work has vanished. A normal or brand-new profile is left alone. */
 export async function restoreLostWork(store: CopyStore) {
   const copy = Object.fromEntries(Object.entries(await store.recover(false)).filter(([key]) => canBackUpKey(key)));
-  const saved = Object.keys(copy).length;
-  return saved && Object.keys(currentWork()).length <= saved * 0.2 ? addMissing(copy) : 0;
+  const keys = Object.keys(copy);
+  // Pages may write a few entries again before this runs, so a loss is judged by how much of the copy is gone.
+  return keys.filter(key => localStorage.getItem(key) === null).length >= keys.length * 0.6 ? addMissing(copy) : 0;
 }
 
-export async function startProgressSafety(store = progressStore()) {
+export async function startProgressSafety(store = progressStore(), shown = () => false) {
   if (!store) return;
-  try { restored = await restoreLostWork(store); } catch { /* A missing copy never stops the app from opening. */ }
+  try {
+    restored = await restoreLostWork(store);
+    // Pages that opened before a late restore would still show empty answers.
+    if (restored && shown()) { window.location.reload(); return; }
+  } catch { /* A missing copy never stops the app from opening. */ }
   let last = '';
   const save = async () => {
     try {

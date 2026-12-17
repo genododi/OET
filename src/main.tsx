@@ -5,14 +5,15 @@ import './index.css';
 import App from './App';
 import { DesktopWorkspace } from './components/DesktopWorkspace';
 import { registerWebApp } from './lib/webApp';
-import { startProgressSafety } from './lib/progressSafety';
+import { restoreWait, startProgressSafety } from './lib/progressSafety';
 import { RestoredNotice } from './components/ProgressSafety';
 
-// Work lost from storage is put back before any page reads it. Study never waits long for this check.
-void Promise.race([startProgressSafety(), new Promise(resolve => setTimeout(resolve, 2500))]).catch(() => {}).then(() => createRoot(document.getElementById('root')!).render(
+let shown = false;
+// Work lost from storage is put back before any page reads it.
+void Promise.race([startProgressSafety(undefined, () => shown), new Promise(resolve => setTimeout(resolve, restoreWait()))]).catch(() => {}).then(() => { shown = true; createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <RestoredNotice />
     <DesktopWorkspace><App /></DesktopWorkspace>
   </StrictMode>,
-));
+); });
 void registerWebApp();

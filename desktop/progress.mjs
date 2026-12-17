@@ -46,10 +46,12 @@ export class ProgressCopies {
     for (const old of all.slice(KEEP)) if (old !== fullest) fs.rmSync(path.join(folder, old.name), { force: true });
     return this.status(id);
   }
-  /** The newest copy, or with `all` every entry found in any copy (the newest value of each). */
+  /** The newest copy not made after work had disappeared with any later answers on top, or with `all` every entry found in any copy (the newest value of each). */
   recover(id, all = false) {
     const copies = this.list(id);
-    return all ? Object.assign({}, ...copies.toReversed().map(copy => copy.data)) : copies[0]?.data ?? {};
+    const fullest = Math.max(0, ...copies.map(copy => copy.count));
+    const used = all ? copies : copies.slice(0, copies.findIndex(copy => copy.count >= fullest * 0.6) + 1);
+    return Object.assign({}, ...used.toReversed().map(copy => copy.data));
   }
   status(id) { const copies = this.list(id); return { copies: copies.length, savedAt: copies[0]?.savedAt ?? null }; }
 }

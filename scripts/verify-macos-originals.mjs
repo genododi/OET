@@ -84,7 +84,8 @@ try {
   // Work survives the loss of the profile's storage.
   await page.getByLabel('Your letter').fill('Dear Dr Brown, this letter must survive an update.');
   await page.evaluate(async () => window.oetDesktop.saveProgress(Object.fromEntries(Object.keys(localStorage).filter(key => key.startsWith('oet-')).map(key => [key, localStorage.getItem(key)]))));
-  await page.evaluate(() => { Object.defineProperty(document, 'visibilityState', { value: 'visible' }); localStorage.clear(); });
+  // A stray entry written after the loss must not stop the restore.
+  await page.evaluate(() => { Object.defineProperty(document, 'visibilityState', { value: 'visible' }); localStorage.clear(); localStorage.setItem('oet-stray-entry', 'x'); });
   await app.evaluate(({ BrowserWindow }) => { BrowserWindow.getAllWindows()[0].webContents.reload(); });
   await page.getByText(/entries were put back from the automatic safety copy/).waitFor({ timeout: 60000 });
   await page.waitForFunction(() => document.querySelector('#material-response')?.value.includes('must survive an update'), null, { timeout: 30000 });
