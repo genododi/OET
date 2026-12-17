@@ -21,7 +21,7 @@ describe('how a model letter meets the OET writing criteria', () => {
     expect(note(letter, 'Purpose')).toContain('I would be grateful if you could see him today.');
   });
   it('is honest about a letter that is shorter or longer than the exam guide', () => {
-    expect(note(letter, 'Conciseness & Clarity')).toMatch(/38 words.*notes are shorter than real exam notes/);
+    expect(note(letter, 'Conciseness & Clarity')).toMatch(/38 words; the exam guide is about 180–200/);
     const long = [...letter.slice(0, 5), 'word '.repeat(230), ...letter.slice(6)];
     expect(note(long, 'Conciseness & Clarity')).toMatch(/aim for a slightly shorter letter/);
     const right = [...letter.slice(0, 5), 'word '.repeat(155), ...letter.slice(6)];

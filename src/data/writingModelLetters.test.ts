@@ -17,7 +17,13 @@ describe('every writing test has a full model letter', () => {
     expect(letter).toContain(/^Dear (Dr|Professor|Mr|Mrs|Ms) /.test(letter) ? '\n\nYours sincerely,' : '\n\nYours faithfully,');
     const review = evaluateWritingDraft(task, letter);
     expect(review.rubricScores.filter(score => score.gap).map(score => score.gap)).toEqual([]);
-    expect(letterCriteria(letter.split('\n\n')).bodyWords).toBeLessThanOrEqual(205);
+    const { bodyWords } = letterCriteria(letter.split('\n\n'));
+    expect(bodyWords).toBeGreaterThanOrEqual(180);
+    expect(bodyWords).toBeLessThanOrEqual(200);
+    // Real exam notes give more than the letter needs, so the writer has to choose.
+    expect((task.prompt ?? '').split(/\s+/).length).toBeGreaterThanOrEqual(100);
+    // The app's own marker counts the greeting and sign-off as well.
+    expect(review.evidenceQualified).toBe(true);
   });
   const tests = [...benchmark.entries.filter(entry => entry.skill === 'writing').map(entry => `benchmark:${entry.id}`), ...paperSamples.map(sample => `official:${sample.number}`)];
   it.each(tests)('%s', id => {

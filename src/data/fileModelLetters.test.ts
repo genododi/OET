@@ -9,7 +9,7 @@ const letters = (Object.values(published.answers) as Answer[]).filter(answer => 
 describe('model letters for study files', () => {
   it.each(letters.map(answer => [answer.id, answer] as const))('%s is exam length and explains its choice of case notes', (_, answer) => {
     const { bodyWords } = letterCriteria(answer.letter!);
-    expect(bodyWords).toBeGreaterThanOrEqual(170);
+    expect(bodyWords).toBeGreaterThanOrEqual(180);
     expect(bodyWords).toBeLessThanOrEqual(205);
     expect(answer.kept?.length ?? 0).toBeGreaterThan(40);
     expect(answer.left?.length ?? 0).toBeGreaterThan(30);

@@ -13,8 +13,7 @@ export function letterCriteria(paragraphs: string[], { kept, left }: LetterChoic
   const bodyWords = body.join(' ').split(/\s+/).filter(Boolean).length;
   const asks = (line: string) => sentences(line).find(item => REQUEST.test(item) && !CONTACT.test(item));
   const request = body.slice(1).reverse().map(asks).find(Boolean);
-  const length = bodyWords < 170 ? ' These case notes are shorter than real exam notes, so this letter is too; nothing was invented to fill it.'
-    : bodyWords > 210 ? ' In the exam, aim for a slightly shorter letter.' : '';
+  const length = bodyWords > 210 ? ' In the exam, aim for a slightly shorter letter.' : '';
   return {
     bodyWords,
     criteria: [

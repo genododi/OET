@@ -168,6 +168,380 @@ const defaultWritingRubric = (letterType: string): WritingRubricItem[] => [
 ];
 
 const writingCriteriaByTaskId: Record<string, WritingCriteria> = {
+  'write-1': {
+    requiredConceptGroups: [
+      ['hypoglycaemia', 'hypoglycemia'],
+      ['gliclazide'],
+      ['HbA1c', '8.9'],
+      ['metformin'],
+      ['lives alone'],
+      ['recommend', 'advise', 'advice'],
+    ],
+    irrelevantTerms: ['cataract', 'hay fever'],
+  },
+  'write-2': {
+    requiredConceptGroups: [
+      ['pneumonia'],
+      ['COPD', 'chronic obstructive pulmonary disease'],
+      ['amoxicillin'],
+      ['salbutamol', 'inhaler'],
+      ['oxygen'],
+      ['visit', 'monitor'],
+    ],
+    irrelevantTerms: ['knitting', 'appendicectomy'],
+  },
+  'write-3': {
+    requiredConceptGroups: [
+      ['diabetes'],
+      ['neuropathy'],
+      ['warfarin'],
+      ['INR'],
+      ['diet'],
+      ['alcohol'],
+      ['daughter'],
+    ],
+    irrelevantTerms: ['hernia', 'football'],
+  },
+  'write-4': {
+    requiredConceptGroups: [
+      ['pericarditis'],
+      ['chest pain'],
+      ['friction rub'],
+      ['ST elevation', 'ECG'],
+      ['colchicine', 'ibuprofen'],
+      ['echocardiogram', 'troponin'],
+    ],
+    irrelevantTerms: ['migraine', 'tonsillectomy'],
+  },
+  'write-5': {
+    requiredConceptGroups: [
+      ['pneumonia'],
+      ['amoxicillin'],
+      ['walking frame', 'ambulating', 'mobility'],
+      ['weight', 'appetite', 'protein'],
+      ['confusion'],
+      ['medical review', 'review'],
+    ],
+    irrelevantTerms: ['cataract', 'cards'],
+  },
+  'write-6': {
+    requiredConceptGroups: [
+      ['fractured wrist', 'wrist'],
+      ['fall'],
+      ['plaster', 'cast'],
+      ['paracetamol', 'codeine', 'analgesia'],
+      ['osteoporosis'],
+      ['home'],
+      ['swelling', 'numbness'],
+    ],
+    irrelevantTerms: ['library', 'appendicectomy'],
+  },
+  'write-7': {
+    requiredConceptGroups: [
+      ['warfarin'],
+      ['clarithromycin'],
+      ['INR'],
+      ['bleeding'],
+      ['penicillin'],
+      ['antibiotic'],
+    ],
+    irrelevantTerms: ['wedding', 'knee replacement'],
+  },
+  'write-8': {
+    requiredConceptGroups: [
+      ['chest pain'],
+      ['ECG', 'T-wave'],
+      ['hypertension'],
+      ['smokes', 'smoking', 'smoked'],
+      ['aspirin'],
+      ['troponin', 'angiography', 'urgent'],
+    ],
+    irrelevantTerms: ['fishing', 'back strain'],
+  },
+  'write-9': {
+    requiredConceptGroups: [
+      ['confusion', 'confused', 'dementia'],
+      ['falls', 'fallen'],
+      ['residential care'],
+      ['frame', 'mobility'],
+      ['supervision'],
+      ['medication', 'medicines', 'tablets'],
+    ],
+    irrelevantTerms: ['cholecystectomy', 'seamstress'],
+  },
+  'write-10': {
+    requiredConceptGroups: [
+      ['abdominal pain'],
+      ['weight', '6 kg'],
+      ['ultrasound'],
+      ['omeprazole'],
+      ['haemoglobin', 'ferritin', 'iron', 'anaemia'],
+      ['endoscopy'],
+    ],
+    irrelevantTerms: ['hay fever', 'ankle', 'squash'],
+  },
+  'write-11': {
+    requiredConceptGroups: [
+      ['heart failure'],
+      ['diuresis', 'furosemide'],
+      ['weight', '84 kg'],
+      ['ramipril'],
+      ['kidney function', 'potassium'],
+      ['nurse'],
+    ],
+    irrelevantTerms: ['pigeons', 'gout', 'hernia'],
+  },
+  'write-12': {
+    requiredConceptGroups: [
+      ['anxiety'],
+      ['depression', 'depressive'],
+      ['sertraline', 'SSRI'],
+      ['risk plan', 'crisis'],
+      ['suicidal', 'suicide'],
+      ['seven days', '7 days', 'one week', 'within a week'],
+      ['therapy'],
+    ],
+    irrelevantTerms: ['eczema', 'violin'],
+  },
+  'write-13': {
+    requiredConceptGroups: [
+      ['colorectal', 'bowel cancer'],
+      ['rectal bleeding'],
+      ['5 kg', 'weight'],
+      ['father'],
+      ['two-week', '2-week'],
+      ['colonoscopy'],
+      ['haemoglobin', 'ferritin', 'FIT', 'stool test'],
+    ],
+    irrelevantTerms: ['tennis elbow', 'tonsillectomy', 'rugby'],
+  },
+  'write-14': {
+    requiredConceptGroups: [
+      ['STEMI', 'ST-elevation', 'myocardial infarction'],
+      ['percutaneous', 'PCI', 'stent'],
+      ['ticagrelor', 'antiplatelet'],
+      ['statin', 'atorvastatin'],
+      ['bisoprolol'],
+      ['exercise'],
+      ['smoking', 'smoked'],
+    ],
+    irrelevantTerms: ['kidney stones'],
+  },
+  'write-15': {
+    requiredConceptGroups: [
+      ['haemodialysis', 'dialysis'],
+      ['end-stage', 'ESRD'],
+      ['fistula'],
+      ['daughter'],
+      ['three times', '3 times'],
+      ['first session', 'Monday'],
+    ],
+    irrelevantTerms: ['cataracts', 'cooking'],
+  },
+  'write-16': {
+    requiredConceptGroups: [
+      ['sepsis'],
+      ['confusion', 'confused'],
+      ['88/54', 'hypotensive'],
+      ['39.2', 'fever'],
+      ['urinary'],
+      ['antibiotics'],
+      ['fluids', 'saline'],
+    ],
+    irrelevantTerms: ['hearing aid', 'stamps'],
+  },
+  'write-17': {
+    requiredConceptGroups: [
+      ['yellow fever'],
+      ['typhoid'],
+      ['malaria'],
+      ['tablet', 'tablets'],
+      ['mosquito', 'repellent'],
+      ['fever'],
+      ['Uganda'],
+    ],
+    irrelevantTerms: ['contact lenses'],
+  },
+  'write-18': {
+    requiredConceptGroups: [
+      ['cholecystectomy'],
+      ['cellulitis', 'infection'],
+      ['flucloxacillin'],
+      ['dressing'],
+      ['diabetes', 'glucose'],
+      ['swab'],
+      ['urgent medical review', 'urgent review'],
+    ],
+    irrelevantTerms: ['varicose', 'salsa'],
+  },
+  'write-19': {
+    requiredConceptGroups: [
+      ['postnatal depression'],
+      ['bonding', 'bond'],
+      ['19', 'Edinburgh'],
+      ['self-harm'],
+      ['breastfeeding'],
+      ['sertraline'],
+      ['partner'],
+    ],
+    irrelevantTerms: ['wisdom teeth', 'painting'],
+  },
+  'write-20': {
+    requiredConceptGroups: [
+      ['pancreatic cancer'],
+      ['morphine', 'opioid'],
+      ['palliative', 'end-of-life', 'comfort'],
+      ['wife'],
+      ['home'],
+      ['resuscitation'],
+      ['constipation', 'nausea'],
+    ],
+    irrelevantTerms: ['crosswords', 'arthritis'],
+  },
+  'write-21': {
+    requiredConceptGroups: [
+      ['asthma'],
+      ['third', 'three'],
+      ['salbutamol'],
+      ['inhaler technique', 'technique'],
+      ['corticosteroid', 'beclometasone'],
+      ['smokes', 'smoke', 'smoking'],
+      ['action plan'],
+    ],
+    irrelevantTerms: ['dinosaurs', 'broken finger'],
+  },
+  'write-22': {
+    requiredConceptGroups: [
+      ['nine', '9'],
+      ['skipping', 'skips', 'misses', 'missed'],
+      ['confused', 'confuses', 'confusion'],
+      ['medication review', 'review'],
+      ['ibuprofen'],
+      ['daughter'],
+      ['blood pressure', 'glucose'],
+    ],
+    irrelevantTerms: ['bingo', 'hysterectomy'],
+  },
+  'write-23': {
+    requiredConceptGroups: [
+      ['necrotising fasciitis'],
+      ['out of proportion', 'severe calf pain'],
+      ['spreading', 'spread'],
+      ['92/58', 'shock'],
+      ['diabetes'],
+      ['piperacillin-tazobactam'],
+      ['imaging', 'scan'],
+    ],
+    irrelevantTerms: ['hay fever', 'bees'],
+  },
+  'write-24': {
+    requiredConceptGroups: [
+      ['contrast'],
+      ['kidney injury', 'AKI'],
+      ['creatinine'],
+      ['metformin'],
+      ['ramipril'],
+      ['48 hours'],
+      ['non-steroidal', 'NSAIDs', 'ibuprofen'],
+    ],
+    irrelevantTerms: ['shingles', 'gardening'],
+  },
+  'write-25': {
+    requiredConceptGroups: [
+      ['postmenopausal bleeding'],
+      ['hormone replacement', 'HRT'],
+      ['BMI', 'obese', 'obesity'],
+      ['diabetes'],
+      ['mother'],
+      ['transvaginal ultrasound'],
+      ['biopsy'],
+    ],
+    irrelevantTerms: ['carpal tunnel', 'migraine', 'choir'],
+  },
+  'write-26': {
+    requiredConceptGroups: [
+      ['stroke'],
+      ['aspirates', 'aspiration'],
+      ['pureed'],
+      ['thickened'],
+      ['supervised', 'supervise'],
+      ['speech pathology', 'speech pathologist'],
+      ['apixaban'],
+    ],
+    irrelevantTerms: ['gallstones', 'chess'],
+  },
+  'write-27': {
+    requiredConceptGroups: [
+      ['BRCA1'],
+      ['ovarian cancer'],
+      ['breast cancer'],
+      ['counselling'],
+      ['surgery'],
+      ['screening', 'MRI', 'mammogram'],
+      ['cascade testing', 'relatives', 'brother'],
+    ],
+    irrelevantTerms: ['marathons', 'asthma'],
+  },
+  'write-28': {
+    requiredConceptGroups: [
+      ['tacrolimus'],
+      ['creatinine'],
+      ['clarithromycin', 'macrolide', 'macrolides'],
+      ['48 hours'],
+      ['non-steroidal', 'NSAIDs'],
+      ['urine'],
+      ['transplant team', 'transplant clinic'],
+    ],
+    irrelevantTerms: ['vinyl', 'gout'],
+  },
+  'write-29': {
+    requiredConceptGroups: [
+      ['semaglutide'],
+      ['vomiting'],
+      ['ketones', 'kidney'],
+      ['metformin'],
+      ['fluid', 'fluids', 'sips'],
+      ['emergency department'],
+      ['appointment', 'clinic', 'telephone'],
+    ],
+    irrelevantTerms: ['wedding', 'bank'],
+  },
+  'write-30': {
+    requiredConceptGroups: [
+      ['aspiration pneumonia'],
+      ['wet', 'voice'],
+      ['lives alone'],
+      ['weight', '4 kg'],
+      ['thickened'],
+      ['dietitian'],
+      ['crushed', 'crushing'],
+    ],
+    irrelevantTerms: ['opera', 'hip replacement'],
+  },
+  'write-31': {
+    requiredConceptGroups: [
+      ['ectopic pregnancy'],
+      ['right iliac fossa', 'shoulder'],
+      ['94/60', 'hypotensive'],
+      ['free fluid', 'free pelvic fluid'],
+      ['intravenous', 'cannulas'],
+      ['surgery'],
+      ['O negative', 'anti-D'],
+    ],
+    irrelevantTerms: ['acne', 'yoga'],
+  },
+  'write-32': {
+    requiredConceptGroups: [
+      ['giant cell arteritis'],
+      ['headache'],
+      ['jaw'],
+      ['vision'],
+      ['erythrocyte sedimentation rate', 'ESR'],
+      ['prednisolone'],
+      ['biopsy', 'rheumatology'],
+    ],
+    irrelevantTerms: ['orchids', 'kidney stone'],
+  },
   'write-33': {
     requiredConceptGroups: [
       ['endocarditis'],
@@ -2694,154 +3068,154 @@ export const writingTasks: SessionTask[] = [
   writing(
     'write-1',
     'Referral — Diabetes (hypoglycemia)',
-    'Pt: Mrs Emily Watson, 62y\nT2DM, recurrent hypoglycemia episodes\nHbA1c 8.9%, on gliclazide\nLives alone\nRefer endocrinology review',
+    'Pt: Mrs Emily Watson, 62y, retired teacher\nT2DM for 9 years; gliclazide 160 mg twice daily for 3 years\nMetformin stopped 2024: persistent diarrhoea\n4 hypoglycaemic episodes in last 6 weeks, lowest 2.9 mmol/L; two at night\nLast week: neighbour found her confused; recovered after glucose drink\nHbA1c 8.9% today (8.1% six months ago); eGFR 52 (reduced); BP 134/78; BMI 29\nSometimes misses lunch; no alcohol\nLives alone; drives to visit sister every week\nToday: gliclazide reduced to 80 mg twice daily; advised regular meals, carry glucose, check level before driving and at bedtime\nPMH: cataract surgery 2022; hay fever\nWrite to Dr Smith, endocrinologist: request assessment, safer treatment plan and advice on gliclazide',
     'Dear Dr Smith,\n\nI am writing to refer Mrs Emily Watson, aged 62, for specialist review of poorly controlled type 2 diabetes mellitus with recurrent hypoglycemic episodes...',
     'Referral',
   ),
   writing(
     'write-2',
     'Discharge — COPD / pneumonia',
-    'Pt: Mrs Linda Thompson, 72y\nAdmitted: community-acquired pneumonia\nHx: COPD, salbutamol PRN\nRx: amoxicillin, O2 therapy\nDischarge to community nursing',
+    'Pt: Mrs Linda Thompson, 72y, widow\nAdmitted 5 days ago: community-acquired pneumonia, right lower lobe; fever, productive cough, SpO2 86% on air\nPMH: COPD (salbutamol inhaler PRN), appendicectomy 1975\nTreated: IV amoxicillin 2 days, then oral amoxicillin 500 mg three times daily; oxygen therapy, stopped yesterday\nNow: temp 36.8°C, SpO2 92% on air (usual level), mild breathlessness on stairs, eating well\nAmoxicillin: 3 more days\nInhaler technique poor; corrected on ward, needs checking\nStopped smoking 2019; lives alone; daughter visits at weekends\nEnjoys knitting\nDischarge today; chest X-ray in 6 weeks (booked)\nWrite to the community nurse: home visits, monitor breathing and recovery, check medication and inhaler use',
     'Dear Community Nurse,\n\nMrs Linda Thompson, aged 72, was admitted for community-acquired pneumonia and is now ready for discharge into your care...',
     'Discharge',
   ),
   writing(
     'write-3',
     'Transfer — Mr Dunbar (official pattern)',
-    'Pt: Mr Peter Dunbar, 86y\nT2DM, neuropathy, AF on warfarin\nNon-compliant diet/meds, ETOH excess\nMoving to daughter in Centreville\nRefer community nurse monitoring',
+    'Pt: Mr Peter Dunbar, 86y, retired bus driver, widower\nMoving to Centreville next week to live with daughter, Susan\nT2DM 20 years, on metformin; peripheral neuropathy, reduced feeling in both feet\nAF: warfarin; last INR 3.8 (target 2–3), repeat due in 1 week\nHbA1c 9.1%; misses tablets several times a week; eats cakes and takeaway meals\nDrinks 4–5 beers daily; advised to cut down; agrees to try\nNo foot ulcers at present; wears loose slippers\nWalks with stick; no falls\nPMH: hernia repair 1998; supports local football team\nDaughter willing to help with meals and tablets\nWrite to the community health nurse, Centreville: monitoring of glucose, INR, feet; support with diet, medication, alcohol',
     'Dear Community Health Nurse,\n\nThank you for accepting Mr Peter Dunbar into your care for ongoing monitoring of his diabetes and support with medication compliance...',
     'Transfer / referral to community',
   ),
   writing(
     'write-4',
     'Urgent referral — Pericarditis',
-    'Pt: Ms Georgine Ponsford, 45y\nHx pericarditis, relapse suspected\nChest pain, friction rub\nRefer ED consultant urgent assessment',
+    'Pt: Ms Georgine Ponsford, 45y, office manager\nToday: 12 hours sharp central chest pain, worse lying flat and on deep breathing, eased by sitting forward\nHx: acute pericarditis 8 months ago, treated with ibuprofen and colchicine for 3 months; full recovery\nViral sore throat last week\nO/E: temp 37.9°C, HR 108, BP 118/74, SpO2 98%; pericardial friction rub; JVP normal, no leg swelling\nECG in surgery: widespread ST elevation\nNo cardiac risk factors; non-smoker; no regular medication; no allergies\nPMH: migraine; tonsillectomy as child\nParacetamol given; no other treatment started\nAmbulance called; husband accompanying\nWrite to the Emergency Department consultant: urgent assessment, troponin, echocardiogram, treatment',
     'Dear Emergency Department Consultant,\n\nI am writing to refer Ms Georgine Ponsford for urgent assessment due to suspected relapse of pericarditis...',
     'Urgent referral',
   ),
   writing(
     'write-5',
     'Discharge — Retirement home (pneumonia)',
-    'Pt: Mr Lionel Ramamurthy\nAdmitted 04/02 pneumonia\nImproving, ambulating\nDischarge to retirement home nurse Ms Ponsford',
+    'Pt: Mr Lionel Ramamurthy, 79y, resident of Green Valley Retirement Home\nAdmitted 04/02: pneumonia, left lung; fever, cough, confusion\nTreated: IV ceftriaxone 4 days, then oral amoxicillin; IV fluids\nNow 10/02: afebrile 3 days, confusion resolved, SpO2 96% on air, chest clearing\nAmbulating with walking frame (previously independent); tires after 20 metres\nLost 2 kg; appetite improving; high-protein drinks twice daily\nAmoxicillin 500 mg three times daily until 14/02\nPMH: hypertension, amlodipine 5 mg daily, unchanged; cataract surgery 2018\nPlays cards; son lives overseas\nDischarge tomorrow 11/02; GP review 18/02\nWrite to Ms Ponsford, nurse at the retirement home: recovery, medication, mobility, nutrition, warning signs',
     'Dear Ms Ponsford,\n\nI am writing regarding Mr Lionel Ramamurthy, who was admitted for pneumonia and is being discharged back into your care tomorrow...',
     'Discharge',
   ),
   writing(
     'write-6',
     'Referral — Fractured wrist (community)',
-    'Pt: Mrs Helen Brown, 68y\nFractured wrist post-fall\nPlaster applied, analgesia\nRefer community care for monitoring',
+    'Pt: Mrs Helen Brown, 68y, lives alone in two-storey house\n2 days ago: slipped on wet kitchen floor; fractured right wrist (distal radius)\nRight-handed\nFracture reduced; plaster applied, below elbow, for 6 weeks\nFingers warm, normal feeling and movement; mild swelling\nAnalgesia: paracetamol 1 g four times daily; codeine 30 mg at night if needed\nSecond fall this year; no injury first time; loose rugs at home\nPMH: osteoporosis, alendronate weekly; appendicectomy 1980\nCannot cook, bathe or dress without help; neighbour shops for her\nVolunteers at library\nDischarge today; fracture clinic in 1 week\nWrite to the community care coordinator: monitoring of cast and pain, help with daily activities, home safety check',
     'Dear Community Care Coordinator,\n\nI am writing to refer Mrs Helen Brown following her recent admission for management of a fractured wrist...',
     'Referral',
   ),
   writing(
     'write-7',
     'Pharmacy — Warfarin + antibiotic',
-    'Pt: Mrs L Chen on warfarin\nPrescribed clarithromycin\nRisk elevated INR / bleeding\nNotify GP',
-    'Dear Dr Ahmed,\n\nI am writing regarding Mrs Linda Chen, who collected a prescription for clarithromycin today while taking warfarin...',
+    'Pt: Mrs Linda Chen (Mrs L Chen), 71y\nWarfarin 3 mg daily for AF, 4 years; INR stable 2.3–2.6; last checked 3 weeks ago\nToday: prescribed clarithromycin 500 mg twice daily for 7 days by out-of-hours clinic; chest infection\nClinic not told about warfarin\nInteraction: clarithromycin increases warfarin effect; risk of elevated INR, bleeding\nClarithromycin not supplied; patient has not taken any\nPenicillin allergy: rash (2015)\nNo bleeding or bruising now; temp 37.6°C; productive cough 4 days; not breathless\nOther medication: bisoprolol 2.5 mg daily\nGrandson\'s wedding on Saturday; knee replacement 2019\nWaiting at home for advice\nWrite to GP, Dr Ahmed: notify of interaction; request different antibiotic or early INR monitoring today',
+    'Dear Dr Ahmed,\n\nI am writing regarding Mrs Linda Chen, who was prescribed clarithromycin today while taking warfarin...',
     'Pharmacy GP notification',
   ),
   writing(
     'write-8',
     'Referral — Cardiology chest pain',
-    'Pt: Mr James Cole, 55y\nCentral chest pain, ECG changes\nRisk factors: HTN, smoking\nUrgent cardiology referral',
+    'Pt: Mr James Cole, 55y, taxi driver\n2 weeks: central chest pain on climbing stairs, 5 minutes, relieved by rest\nToday: pain at rest, 20 minutes, spread to left arm, sweating; pain-free now\nECG: T-wave inversion V2–V4, new compared with 2024\nRisk factors: HTN 6 years (amlodipine 5 mg); smoking 20/day for 30 years; father MI at 58\nBP 158/94, HR 88, SpO2 97%; heart sounds normal, chest clear\nCholesterol 6.4 mmol/L (last month)\nGiven: aspirin 300 mg, GTN spray\nPMH: back strain 2021; no allergies\nEnjoys fishing\nAmbulance booked for transfer\nWrite to Dr Patel, cardiologist: urgent assessment, troponin, angiography if needed, treatment advice',
     'Dear Dr Patel,\n\nI am writing to refer Mr James Cole, aged 55, for urgent cardiology assessment following presentation with chest pain and abnormal ECG findings...',
     'Urgent referral',
   ),
   writing(
     'write-9',
     'Transfer — Aged care (mobility/cognition)',
-    'Pt: Mrs A Singh, 84y\nIncreased confusion, falls\nNeeds residential care\nMedication list attached',
+    'Pt: Mrs Amrit Singh (Mrs A Singh), 84y, widow; speaks Punjabi and English\nAlzheimer\'s dementia diagnosed 2023; increased confusion over 3 months\n4 falls in 2 months; last week bruised hip, X-ray: no fracture\nWalks slowly with frame, forgets to use it; needs one person to help\nLeft gas on twice; found outside at night\nLives with son, who works full time; family can no longer provide safe supervision\nInfection and medication causes of confusion excluded\nNeeds residential care; agreed with Mrs Singh and family; place confirmed for Monday\nNeeds reminders to eat and drink; vegetarian\nMedication list attached; needs tablets given to her\nPMH: cholecystectomy 1990\nFormer seamstress\nWrite to the residential aged care manager: arrange transfer, outline care and safety needs',
     'Dear Residential Aged Care Manager,\n\nI am writing to arrange transfer of Mrs Amrit Singh, aged 84, who requires residential care due to cognitive decline and recurrent falls...',
     'Transfer',
   ),
   writing(
     'write-10',
     'Referral — Gastroenterology',
-    'Pt: Mr Ali Khan, 47y\nChronic abdominal pain, weight loss\nNormal ultrasound, persistent symptoms\nGP referral for GI review',
+    'Pt: Mr Ali Khan, 47y, accountant\n5 months: intermittent upper abdominal pain, 2–3 times a week, worse after meals; early fullness\nWeight loss 6 kg in 3 months, unintentional\nNo vomiting, black stools or difficulty swallowing; bowels normal\nOmeprazole 20 mg daily for 8 weeks: no improvement\nO/E: mild epigastric tenderness, no mass; weight 71 kg\nUltrasound abdomen (last month): normal\nBloods: Hb 118 g/L (low), ferritin low; liver and kidney function normal; H. pylori negative; coeliac screen negative\nUncle: stomach cancer at 60\nIbuprofen occasionally for headaches, stopped; non-smoker; no alcohol\nPMH: hay fever; broken ankle 2012; plays squash\nPatient worried about cancer\nWrite to Dr Lewis, gastroenterologist: urgent assessment, endoscopy, management advice',
     'Dear Dr Lewis,\n\nI am writing to refer Mr Ali Khan, aged 47, for specialist assessment of chronic abdominal pain associated with unintentional weight loss...',
     'Referral',
   ),
   writing(
     'write-11',
     'Discharge — CHF exacerbation',
-    'Pt: Michael O pattern — CHF admission\nDiuresis response, weight down\nMed changes: increase ramipril\nCommunity HF nurse follow-up',
+    'Pt: Mr Michael O\'Brien, 68y, retired builder\nAdmitted 6 days ago: exacerbation of CHF; breathless at rest, leg swelling to knees, sleeping in chair\nCause: salty ready meals; missed furosemide for 1 week\nTreated: IV furosemide; good diuresis, weight down 91 kg to 84 kg\nEcho: ejection fraction 35%\nNow: no breathlessness at rest, minimal ankle swelling, lungs clear, BP 124/72\nK+ 4.6, creatinine 98 (normal)\nMed changes: ramipril increased 2.5 mg to 5 mg daily; furosemide now 40 mg twice daily; bisoprolol 5 mg unchanged\nAdvised: daily weight, low-salt diet, not to miss tablets\nPMH: gout 2016; hernia repair\nKeeps pigeons; wife supportive\nCommunity HF nurse visit in 1 week\nWrite to GP, Dr Williams: discharge, medication changes, kidney function and K+ in 1–2 weeks',
     'Dear Dr Williams,\n\nMr Michael O\'Brien was admitted with acute decompensated heart failure and is now stable for discharge...',
     'Discharge',
   ),
   writing(
     'write-12',
     'Discharge — Mental health community',
-    'Pt: Young adult anxiety/depression\nRisk plan in place\nFollow-up community mental health\nMeds: SSRI started',
+    'Pt: Ms Sarah Nguyen, 22y, university student\nAdmitted 12 days ago: severe anxiety and depression; low mood 3 months, poor sleep, not eating, thoughts of suicide, no plan or attempt\nTrigger: failed exams, end of relationship\nMeds: SSRI started, sertraline 50 mg daily, 10 days ago; mild nausea, settling\nNow: mood improved, sleeping 6 hours, eating; no suicidal thoughts for 1 week\nRisk plan in place: warning signs, crisis line number, mother to be contacted; copy enclosed\nDischarge today to mother\'s home; university leave until next term\nNo previous psychiatric history; no drugs; occasional alcohol, advised to avoid\nPMH: childhood eczema; plays violin\nWrite to the community mental health team: follow-up within 7 days, monitor mood, risk and medication; psychological therapy',
     'Dear Community Mental Health Team,\n\nI am discharging Ms Sarah Nguyen into your care following inpatient stabilisation of acute anxiety and depressive symptoms...',
     'Discharge',
   ),
   writing(
     'write-13',
     'Urgent referral — Suspected malignancy (2-week wait)',
-    'Pt: Mr David Foster, 58y\nPersistent rectal bleeding 6wk, weight loss 5kg\nFHx bowel cancer (father)\nRefer colorectal — 2-week-wait pathway',
+    'Pt: Mr David Foster, 58y, electrician\n6 weeks persistent rectal bleeding: dark red, mixed with stool; looser stools 3–4 times daily\nWeight loss 5 kg in 2 months; tired\nFHx: father, bowel cancer at 62\nO/E: abdomen soft, no mass; rectal examination: no lump, no haemorrhoids\nBloods: Hb 109 g/L (low), ferritin 8 (low); kidney function normal\nStool test (FIT): positive, 85\nMeds: ramipril 5 mg for hypertension; no anticoagulants; no allergies\nNever had colonoscopy\nPMH: tennis elbow; tonsillectomy\nWife aware; patient understands cancer must be excluded; available any day\nCoaches junior rugby\nWrite to the colorectal surgeon: 2-week-wait pathway, urgent colonoscopy',
     'Dear Colorectal Surgeon,\n\nI am writing to refer Mr David Foster, aged 58, under the two-week-wait pathway for suspected colorectal malignancy...',
     'Urgent referral',
   ),
   writing(
     'write-14',
     'Discharge — Post-MI cardiac rehabilitation',
-    'Pt: Mr Andreas Papadopoulos, 61y\nAdmitted STEMI, PCI to LAD\nStarted dual antiplatelet, statin, bisoprolol\nRefer cardiac rehab programme',
+    'Pt: Mr Andreas Papadopoulos, 61y, restaurant owner\nAdmitted 4 days ago: anterior STEMI; PCI with stent to LAD within 2 hours\nEcho: ejection fraction 48%, mildly reduced\nNo chest pain since; walks 200 metres on ward without symptoms; BP 122/76, HR 64\nStarted: aspirin 75 mg, ticagrelor 90 mg twice daily (12 months), atorvastatin 80 mg, bisoprolol 2.5 mg\nGTN spray supplied, use explained\nSmoked 15/day until admission; wants to stop; nicotine patches started\nCholesterol 6.1; BMI 31; no regular exercise\nAnxious about another heart attack and returning to work\nPMH: kidney stones 2010; speaks Greek at home, good English\nDischarge today; cardiology clinic in 6 weeks\nWrite to the cardiac rehabilitation coordinator: supervised exercise, education, smoking, diet, emotional support',
     'Dear Cardiac Rehabilitation Coordinator,\n\nMr Andreas Papadopoulos was admitted with an acute ST-elevation myocardial infarction, treated with primary percutaneous coronary intervention, and is now ready for discharge...',
     'Discharge',
   ),
   writing(
     'write-15',
     'Transfer — Renal dialysis coordination',
-    'Pt: Mrs Fatima Al-Sayed, 70y\nESRD, haemodialysis 3x/week\nRelocating to daughter in new city\nTransfer dialysis unit care',
+    'Pt: Mrs Fatima Al-Sayed, 70y\nESRD due to diabetic kidney disease; haemodialysis 3x/week (Mon, Wed, Fri), 4 hours, for 3 years\nAccess: left arm fistula, working well; no BP or blood tests in left arm\nDry weight 62 kg; BP often falls in last hour; fluid limit 1 litre daily\nLast bloods: K+ 5.2, Hb 108 g/L; hepatitis B and C negative\nT2DM: insulin glargine 14 units at night\nRelocating to daughter\'s home in your city on Saturday 12th; last session here Friday 11th\nNext session needed by Monday 14th\nAllergy: penicillin (rash)\nArabic speaker, some English; daughter interprets; interpreter preferred\nPMH: cataracts; enjoys cooking\nNot suitable for transplant\nDialysis records and medication list enclosed\nWrite to the renal unit consultant: transfer dialysis care, confirm first session',
     'Dear Renal Unit Consultant,\n\nI am writing to arrange transfer of ongoing haemodialysis care for Mrs Fatima Al-Sayed, aged 70, who is relocating to be closer to family...',
     'Transfer',
   ),
   writing(
     'write-16',
     'Urgent referral — Suspected sepsis, GP to ED',
-    'Pt: Mr Tomasz Nowak, 74y\nFever 39.2, confusion, hypotensive 88/54\nUTI symptoms 2 days\nUrgent ED referral, query sepsis',
+    'Pt: Mr Tomasz Nowak, 74y, retired miner\nUTI symptoms 2 days: burning, frequency; poor fluid intake\nToday: wife reports new confusion, shivering; passed little urine since last night\nO/E: temp 39.2°C, BP 88/54 (usual 135/80), HR 118, RR 26, SpO2 94% on air\nDrowsy, disoriented in time and place; right loin tenderness; chest clear; no rash, no neck stiffness\nUrine dipstick: nitrites and leucocytes positive\nPMH: enlarged prostate (tamsulosin), T2DM (metformin), HTN (ramipril, taken this morning)\nAllergy: none\nSurgery: high-flow oxygen started; IV cannula, 500 ml saline running; no antibiotics given\nAmbulance on the way; wife accompanying\nHearing aid; collects stamps\nWrite to the Emergency Department team: query sepsis, urgent assessment, cultures, IV antibiotics, fluids',
     'Dear Emergency Department Team,\n\nI am writing to refer Mr Tomasz Nowak, aged 74, for urgent assessment of suspected sepsis secondary to a probable urinary tract infection...',
     'Urgent referral',
   ),
   writing(
     'write-17',
     'Advice — Travel vaccination and malaria prophylaxis',
-    'Pt: Ms Beatrice Adeyemi, 34y\nTravelling to rural Uganda 4 weeks\nNo prior travel vaccines\nAdvise yellow fever, typhoid, malaria prophylaxis',
+    'Pt: Ms Beatrice Adeyemi, 34y, secondary school teacher\nTravelling to rural Uganda 4 weeks, leaves in 6 weeks; volunteering at school\nNo prior travel vaccines; childhood vaccines complete\nNot pregnant; no regular medication; no allergies\nAdvise yellow fever: 1 dose, at least 10 days before travel; certificate required at entry\nAdvise typhoid: 1 injection, at least 2 weeks before travel\nMalaria prophylaxis: atovaquone-proguanil once daily with food; start 1–2 days before, continue 7 days after leaving\nBite prevention: repellent, long sleeves in evening, mosquito net\nFood and water: bottled or boiled water; avoid raw salads, ice\nFever during trip or up to 1 year after: see doctor same day, mention Uganda\nVaccine appointment: next Tuesday 10 am\nWears contact lenses; first trip to Africa\nWrite an advice letter to the patient in plain English',
     'Dear Ms Adeyemi,\n\nThank you for attending your travel health consultation. This letter summarises the vaccinations and malaria prevention we discussed ahead of your trip to Uganda...',
     'Advice',
   ),
   writing(
     'write-18',
     'Discharge — Post-operative wound infection',
-    'Pt: Mrs Carla Espinoza, 55y\nDay 6 post-cholecystectomy, wound cellulitis\nStarted oral flucloxacillin, daily dressing\nDischarge to community nurse for wound review',
+    'Pt: Mrs Carla Espinoza, 55y, shop manager\n6 days ago: laparoscopic cholecystectomy for gallstones; no complications\nDay 4: redness, pain at navel wound; diagnosis: wound cellulitis\nToday: redness 3 cm around wound, smaller than yesterday; small amount clear fluid; no abscess; temp 37.1°C\nSwab taken; result in 2 days\nStarted oral flucloxacillin 500 mg four times daily, 2 days ago; 7-day course, 5 days left\nDaily dressing: clean with saline, dry dressing\nParacetamol for pain\nT2DM: metformin; glucose 11–13 since surgery (usual 7–8); checks at home\nNo allergies; non-smoker\nOther three wounds healed\nPMH: varicose veins; enjoys salsa dancing\nDischarge today; surgical clinic in 2 weeks; stitches dissolve\nWrite to the community nurse: daily wound review and dressing, antibiotic course, glucose',
     'Dear Community Nurse,\n\nMrs Carla Espinoza was admitted six days ago for laparoscopic cholecystectomy and developed a superficial wound infection, now improving on oral antibiotics...',
     'Discharge',
   ),
   writing(
     'write-19',
     'Referral — Postnatal depression to psychiatry',
-    'Pt: Ms Olivia Bennett, 29y\n6wk postpartum, low mood, poor bonding, no self-harm\nEPDS score 19\nRefer perinatal mental health team',
+    'Pt: Ms Olivia Bennett, 29y, graphic designer\n6wk postpartum; first baby, healthy girl, Grace; emergency caesarean after long labour\n4 weeks: low mood, tearful, poor sleep even when baby sleeps, poor appetite, guilt\nPoor bonding: feels "nothing" when holding baby; baby feeding and growing well, safely cared for\nEPDS score 19\nNo self-harm thoughts, no thoughts of harming baby, no psychotic symptoms\nDepression at 21: sertraline for 1 year, good response\nPartner supportive, returns to work next week; mother lives overseas\nBreastfeeding; wishes to continue\nThyroid function, Hb normal\nNo treatment started; prefers talking therapy first, will consider medication\nPMH: wisdom teeth removed; likes painting\nGiven crisis number; GP review in 1 week\nWrite to the perinatal mental health team: assessment, treatment advice, bonding support',
     'Dear Perinatal Mental Health Team,\n\nI am writing to refer Ms Olivia Bennett, aged 29, who is six weeks postpartum and presenting with symptoms consistent with postnatal depression...',
     'Referral',
   ),
   writing(
     'write-20',
     'Referral — Palliative/hospice care',
-    'Pt: Mr Harold Jennings, 79y\nMetastatic pancreatic cancer, no further active treatment\nPain managed on opioid titration\nRefer hospice for end-of-life care coordination',
+    'Pt: Mr Harold Jennings, 79y, retired postman\nMetastatic pancreatic cancer (liver), diagnosed 5 months ago; chemotherapy stopped 3 weeks ago, no further active treatment\nEstimated prognosis: weeks to short months; patient and wife aware\nPain: upper abdomen, back; managed on opioid titration, morphine slow-release 30 mg twice daily, plus oral morphine 10 mg when needed (2 doses yesterday); pain 3/10\nNausea: controlled, metoclopramide; constipation: started laxative yesterday\nWeak, in bed most of day; eats small amounts; swallowing safely\nWishes to die at home if possible; hospice if symptoms difficult; does not want resuscitation, form signed\nWife, 77y, main carer, exhausted; son lives nearby\nPMH: hearing loss; knee arthritis; enjoys crosswords\nWrite to the hospice medical director: coordinate end-of-life care, symptom control, support for wife',
     'Dear Hospice Medical Director,\n\nI am writing to refer Mr Harold Jennings, aged 79, who has metastatic pancreatic cancer and has elected to focus on comfort-oriented, end-of-life care...',
     'Referral',
   ),
   writing(
     'write-21',
     'Referral — Paediatric asthma exacerbation',
-    'Pt: Master Liam Carter, 8y\nThird ED presentation this year, poor inhaler technique\nOn salbutamol + low-dose ICS\nRefer paediatric respiratory specialist',
+    'Pt: Master Liam Carter, 8y\nAsthma since age 4\nYesterday: third ED presentation this year; wheeze after cold, SpO2 91%; salbutamol via spacer, oral prednisolone 3 days; home after 6 hours\nBetween attacks: night cough 2–3 times a week, stops running at football; missed 9 school days this term\nOn salbutamol + low-dose ICS (beclometasone 100 mcg twice daily)\nPoor inhaler technique: not using spacer, breathes in too fast; corrected today\nMisses evening dose about twice a week\nTriggers: colds, neighbour\'s cat; father smokes in house\nNever in intensive care\nToday: chest clear, SpO2 98%; height and weight normal for age\nPMH: mild eczema, broken finger 2023\nLikes dinosaurs\nMother worried, keen to learn\nWrite to the paediatric respiratory specialist: assess control, review preventive treatment, action plan',
     'Dear Paediatric Respiratory Specialist,\n\nI am writing to refer Liam Carter, aged 8, who has had recurrent asthma exacerbations despite current inhaled therapy...',
     'Referral',
   ),
   writing(
     'write-22',
     'Advice — Medication non-adherence, elderly polypharmacy',
-    'Pt: Mrs Doris Whitfield, 81y\nOn 9 medications, admits skipping doses\nConfused by multiple dosing times\nAdvise GP of need for medication review',
+    'Pt: Mrs Doris Whitfield, 81y, lives alone\nOn 9 medications, taken at 5 different times of day\nAdmits skipping doses, 3–4 times a week; confused by multiple dosing times; once took evening tablets twice\nOften missed: amlodipine, metformin; BP today 168/92, glucose 13.4\nDizzy on standing after zopiclone; near fall last week\nAlso takes ibuprofen bought from shop for knee pain, with ramipril and furosemide\nMemory test normal; eyesight poor, cannot read small labels\nDaughter visits Sundays, willing to fill weekly organiser\nMedication list enclosed\nPMH: HTN, T2DM, osteoarthritis; hysterectomy 1985\nPlays bingo\nAdvised today: stop ibuprofen, use paracetamol\nWrite to GP, Dr Coleman: advise of need for medication review and simpler treatment',
     'Dear Dr Coleman,\n\nI am writing to advise you of ongoing medication non-adherence in Mrs Doris Whitfield, aged 81, who is currently prescribed nine regular medications...',
     'Advice / GP notification',
   ),
@@ -2849,7 +3223,7 @@ export const writingTasks: SessionTask[] = [
     ...writing(
       'write-23',
       'Urgent referral — Suspected necrotising fasciitis',
-      'Pt: Mr Hadi Mansour, 49y\nSevere calf pain out of proportion, rapidly spreading erythema\nTemp 39.4, HR 128, BP 92/58\nDiabetes, minor shin cut 2 days ago\nBlood cultures taken, IV piperacillin-tazobactam started\nUrgent surgical review required; do not delay for imaging',
+      'Pt: Mr Hadi Mansour, 49y, gardener\nMinor shin cut (left) 2 days ago, rusty fence; cleaned at home\nSince last night: severe calf pain out of proportion; not relieved by morphine 10 mg IV\nRapidly spreading erythema: ankle to knee, 8 cm further in last 2 hours (edge marked); swollen, purple patch, crackling under skin\nTemp 39.4, HR 128, BP 92/58, RR 24; alert, very unwell\nWCC 24, CRP 310, lactate 4.6, creatinine 150, glucose 19\nDiabetes: metformin; HbA1c 10%\nBlood cultures taken; IV piperacillin-tazobactam started 1 hour ago; IV fluids 1 litre, BP not improved\nTetanus booster given; no allergies; last meal 6 hours ago\nPMH: hay fever; keeps bees\nBrother present; understands surgery may be needed\nUrgent surgical review required; do not delay for imaging\nWrite to the surgical registrar',
       'Dear Surgical Registrar,\n\nI am writing to refer Mr Hadi Mansour urgently with suspected necrotising fasciitis requiring immediate surgical assessment...',
       'Emergency surgical referral',
     ),
@@ -2859,7 +3233,7 @@ export const writingTasks: SessionTask[] = [
     ...writing(
       'write-24',
       'Discharge — AKI after contrast CT',
-      'Pt: Mrs Judith Parker, 76y\nAdmitted: PE ruled out by CTPA\nDeveloped contrast-associated AKI, creatinine now improving\nMetformin withheld, restart after GP renal function check\nAvoid NSAIDs; repeat U&E in 48h\nDischarge to GP follow-up',
+      'Pt: Mrs Judith Parker, 76y, retired librarian\nAdmitted 5 days ago: sudden breathlessness, chest pain; PE ruled out by CTPA; diagnosis: chest infection, oral doxycycline, completed\nDeveloped contrast-associated AKI day 2: creatinine 84 to 192; now improving, 128\nContributing: dehydration, ibuprofen for back pain before admission\nTreated with IV fluids; urine output normal; K+ 4.5\nMetformin withheld, restart after GP renal function check (if eGFR recovered); glucose 8–10 on diet\nRamipril also withheld; BP 136/78\nAvoid NSAIDs; repeat U&E in 48h; paracetamol for back pain\nAdvised drink 1.5–2 litres daily\nPMH: T2DM, HTN; shingles 2020\nLives with husband; likes gardening\nDischarge today\nWrite to GP, Dr Verma: follow-up of kidney function and medicines; return if little urine, vomiting, swelling',
       'Dear Dr Verma,\n\nMrs Judith Parker is being discharged following investigation for suspected pulmonary embolism complicated by acute kidney injury after contrast imaging...',
       'Discharge to GP',
     ),
@@ -2869,7 +3243,7 @@ export const writingTasks: SessionTask[] = [
     ...writing(
       'write-25',
       'Referral — Postmenopausal bleeding pathway',
-      'Pt: Mrs Elena Rossi, 64y\n2 episodes postmenopausal bleeding, no HRT\nBMI 34, T2DM, nulliparous\nPelvic exam normal, Hb stable\nRequest urgent gynaecology assessment and transvaginal ultrasound',
+      'Pt: Mrs Elena Rossi, 64y, school cook\nMenopause at 52; 2 episodes postmenopausal bleeding in 3 weeks: 4 days, then 2 days; bright red, light; no pain\nNo HRT; no anticoagulants, no tamoxifen\nBMI 34, T2DM 8 years (metformin), HTN (losartan); nulliparous\nMother: womb cancer at 68\nAbdomen and pelvic exam normal; cervix normal; last cervical screening 2025 normal\nHb stable 128 g/L; HbA1c 7.4%\nNo weight loss, no urinary or bowel symptoms\nNever smoked; no allergies\nAnxious; understands need to exclude cancer; prefers female doctor\nPMH: carpal tunnel surgery; migraine in 30s\nSings in choir\nWrite to the gynaecology team: urgent assessment, transvaginal ultrasound, biopsy if needed',
       'Dear Gynaecology Team,\n\nI am writing to refer Mrs Elena Rossi under the urgent postmenopausal bleeding pathway for further assessment...',
       'Urgent gynaecology referral',
     ),
@@ -2879,7 +3253,7 @@ export const writingTasks: SessionTask[] = [
     ...writing(
       'write-26',
       'Transfer — Stroke dysphagia to rehab unit',
-      'Pt: Mr Samuel Grant, 69y\nLeft MCA stroke, improving right-sided weakness\nVideo swallow: silent aspiration thin fluids\nCurrent plan: pureed diet, thickened fluids, supervised meals\nTransfer to inpatient rehabilitation; speech pathology follow-up essential',
+      'Pt: Mr Samuel Grant, 69y, retired teacher\n12 days ago: left MCA stroke; improving right-sided weakness; walks 10 metres with one person and frame\nSpeech slow, understands well; short answers; right-handed\nVideo swallow: silent aspiration thin fluids\nCurrent plan: pureed diet, thickened fluids, supervised meals; sit upright, small mouthfuls, 30 minutes upright after\nWeight down 3 kg; weekly weight\nAF, new: apixaban 5 mg twice daily; atorvastatin 40 mg; tablets crushed in puree\nBP 134/80; no fever; skin intact\nMood low at times; wife visits daily, trained in safe feeding\nPMH: gallstones 2009; plays chess\nTransfer to inpatient rehabilitation tomorrow; speech pathology follow-up essential, repeat swallow test in 2 weeks\nWrite to the rehabilitation nurse coordinator',
       'Dear Rehabilitation Nurse Coordinator,\n\nI am writing to transfer Mr Samuel Grant to your rehabilitation unit following a left middle cerebral artery stroke complicated by dysphagia...',
       'Transfer to rehabilitation',
     ),
@@ -2889,7 +3263,7 @@ export const writingTasks: SessionTask[] = [
     ...writing(
       'write-27',
       'Referral — BRCA1 counselling and cascade testing',
-      'Pt: Ms Amara Blake, 38y\nMother ovarian cancer age 47; sister breast cancer age 41\nGenetic result: pathogenic BRCA1 variant\nAnxious about prophylactic surgery and child testing\nRefer genetics clinic for counselling and family cascade testing',
+      'Pt: Ms Amara Blake, 38y, lawyer\nMother ovarian cancer age 47 (died 50); sister breast cancer age 41, carries same variant\nGenetic result last week: pathogenic BRCA1 variant\nBreast examination normal today; no symptoms; no mammogram or MRI yet\nMarried; daughter 14, son 11; does not plan more children\nAnxious about prophylactic surgery and child testing; poor sleep since result; no depression\nWants to know: timing of removal of ovaries, breast surgery versus screening, early menopause\nBrother, 35, and two maternal aunts: not tested; willing to be contacted\nCombined pill; no other medication; non-smoker\nPMH: asthma as child; runs marathons\nCopies of her result and sister\'s report enclosed\nWrite to the clinical genetics consultant: counselling, risk-reduction advice, family cascade testing',
       'Dear Clinical Genetics Consultant,\n\nI am writing to refer Ms Amara Blake after identification of a pathogenic BRCA1 variant requiring specialist counselling...',
       'Genetics referral',
     ),
@@ -2899,7 +3273,7 @@ export const writingTasks: SessionTask[] = [
     ...writing(
       'write-28',
       'GP update — Tacrolimus nephrotoxicity',
-      'Pt: Mr Victor Chen, 54y renal transplant recipient\nTacrolimus trough high, creatinine doubled\nDose reduced by transplant team; repeat level/U&E in 48h\nAvoid macrolides/NSAIDs; report reduced urine output urgently',
+      'Pt: Mr Victor Chen, 54y, renal transplant recipient (2022), chef\n10 days ago: walk-in clinic gave clarithromycin 7 days for sinusitis; completed 3 days ago\nRoutine bloods yesterday: tacrolimus trough high, 18 (target 5–8); creatinine doubled, 110 to 224; K+ 5.3\nSymptoms: hand tremor, headache; BP 152/90; passing urine normally; no fever; no pain over transplant\nTransplant ultrasound: normal blood flow, no blockage\nDiagnosis: tacrolimus nephrotoxicity due to clarithromycin interaction\nDose reduced by transplant team: 4 mg to 2 mg twice daily; repeat level/U&E in 48h\nMycophenolate, prednisolone unchanged\nAvoid macrolides/NSAIDs; low-potassium diet; report reduced urine output urgently\nTransplant clinic in 1 week\nPMH: gout; collects vinyl records\nWrite to GP, Dr Hassan: update, blood tests, medicines to avoid',
       'Dear Dr Hassan,\n\nI am writing to update you regarding Mr Victor Chen, a renal transplant recipient whose tacrolimus dose has been reduced due to suspected nephrotoxicity...',
       'Specialist update to GP',
     ),
@@ -2909,7 +3283,7 @@ export const writingTasks: SessionTask[] = [
     ...writing(
       'write-29',
       'Advice — GLP-1 adverse symptoms safety net',
-      'Pt: Mrs Priya Nair, 52y T2DM/obesity\nStarted semaglutide 6 weeks ago, dose increased last week\nPersistent vomiting, poor oral intake, mild dehydration\nMedication withheld; check ketones/renal function\nWrite patient advice letter with red flags and follow-up',
+      'Pt: Mrs Priya Nair, 52y, T2DM/obesity\nStarted semaglutide 6 weeks ago, dose increased last week (0.25 mg to 0.5 mg weekly)\nPersistent vomiting 3 days, poor oral intake, mild dehydration; no severe abdominal pain\nBP 112/70, HR 92, glucose 7.8\nMedication withheld; check ketones/renal function: blood test tomorrow 9 am\nMetformin also paused until vomiting stops\nFluids: small sips often, oral rehydration drink; plain food when able\nCheck glucose twice daily\nFollow-up: telephone call in 2 days; clinic in 1 week to discuss lower dose or other treatment\nRed flags: no fluids kept down 12 hours, severe stomach pain, little urine, confusion, drowsiness, fast breathing\nSister\'s wedding next month; works in bank\nWrite patient advice letter with red flags and follow-up, plain English',
       'Dear Mrs Nair,\n\nThank you for attending today regarding persistent vomiting after your recent semaglutide dose increase...',
       'Patient advice letter',
     ),
@@ -2919,7 +3293,7 @@ export const writingTasks: SessionTask[] = [
     ...writing(
       'write-30',
       'Referral — Silent aspiration after pneumonia',
-      'Pt: Ms Nora Ellis, 82y\nRecurrent aspiration pneumonia, wet voice after fluids\nWeight loss 4kg, frail, lives alone\nRequest community speech pathology and dietitian review\nInterim: thickened fluids, supervised meals, medication crushing review',
+      'Pt: Ms Nora Ellis, 82y, retired tailor\nRecurrent aspiration pneumonia: 3 episodes in 6 months; last treated 1 week ago, co-amoxiclav, recovered\nWet voice after fluids; meals take 45 minutes; no cough when drinking; silent aspiration suspected\nParkinson\'s disease 7 years: levodopa, must not be missed\nWeight loss 4kg in 3 months, now 46 kg; frail, lives alone\nChest clear today, temp 36.6°C, SpO2 95%\nRequest community speech pathology and dietitian review, this week if possible\nInterim: thickened fluids, supervised meals (niece at lunch, carer at dinner; nobody at breakfast), medication crushing review\nOwn teeth, good condition; mouth care twice daily\nPMH: hip replacement 2017; listens to opera\nWrite to the community speech pathology team',
       'Dear Community Speech Pathology Team,\n\nI am referring Ms Nora Ellis for urgent swallowing assessment following recurrent aspiration pneumonia and suspected ongoing dysphagia...',
       'Community allied-health referral',
     ),
@@ -2929,7 +3303,7 @@ export const writingTasks: SessionTask[] = [
     ...writing(
       'write-31',
       'Emergency referral — Ectopic pregnancy',
-      'Pt: Ms Chloe Martin, 31y\n6 weeks pregnant by dates, severe right iliac fossa pain\nPositive pregnancy test, shoulder-tip pain, BP 94/60\nUltrasound: right tubal ectopic with free pelvic fluid\nIV access secured; urgent gynaecology transfer',
+      'Pt: Ms Chloe Martin, 31y, hairdresser\n6 weeks pregnant by dates, first pregnancy; severe right iliac fossa pain since 7 am, light vaginal bleeding since yesterday\nPositive pregnancy test, shoulder-tip pain, BP 94/60; fainted once at home\nHR 116, temp 36.9°C, SpO2 98%; pale; right-sided tenderness, guarding\nUltrasound: right tubal ectopic with free pelvic fluid; empty uterus\nHb 98 g/L; beta-hCG 4,800; blood group O negative, cross-match sent\nChlamydia treated 2021\nIV access secured: 2 cannulas, 1 litre saline running, HR 108 after; morphine 5 mg\nNo allergies; last ate 8 pm yesterday\nPartner present; patient informed, agrees to surgery if needed; hopes to have children\nPMH: acne; does yoga\nUrgent gynaecology transfer, ambulance ready\nWrite to the gynaecology registrar',
       'Dear Gynaecology Registrar,\n\nI am writing to refer Ms Chloe Martin urgently with a confirmed right tubal ectopic pregnancy and signs of haemodynamic compromise...',
       'Emergency gynaecology referral',
     ),
@@ -2939,7 +3313,7 @@ export const writingTasks: SessionTask[] = [
     ...writing(
       'write-32',
       'Referral — Suspected giant cell arteritis',
-      'Pt: Mr Bernard Wu, 73y\nNew temporal headache, jaw claudication, blurred vision\nESR 88, tender temporal artery\nPrednisolone 60 mg started today\nUrgent ophthalmology/rheumatology review requested',
+      'Pt: Mr Bernard Wu, 73y, retired engineer\n2 weeks: new temporal headache (right), scalp tender when combing hair; jaw claudication when eating\nSince yesterday: blurred vision right eye; one episode of total loss, 10 minutes, this morning\nAching shoulders 2 months, stiff in mornings; weight loss 3 kg\nO/E: tender temporal artery, thickened, reduced pulse; vision right 6/18, left 6/6; no limb weakness, speech normal\nESR 88; CRP 74; platelets 480\nPrednisolone 60 mg started today, first dose 11 am; omeprazole added\nHTN: amlodipine; T2DM, diet only: glucose to be monitored on steroids; HbA1c 6.6%\nNo allergies\nPMH: kidney stone 2005; grows orchids\nWife driving him to hospital\nUrgent ophthalmology/rheumatology review requested; temporal artery biopsy\nWrite to the ophthalmology registrar',
       'Dear Ophthalmology Registrar,\n\nI am writing to refer Mr Bernard Wu urgently with suspected giant cell arteritis and visual symptoms requiring same-day specialist assessment...',
       'Urgent specialist referral',
     ),
@@ -3009,7 +3383,7 @@ He presented with two days of poor intake, nausea, abdominal pain and tachypnoea
 
 Mr Mensah is now eating normally. Ketones have fallen to 0.3 mmol/L, acidosis has resolved and renal function has recovered. Empagliflozin has been discontinued pending specialist review, while metformin has been restarted. He has received written sick-day guidance, including maintaining fluids and carbohydrate intake, checking ketones during illness and withholding relevant medicines as instructed.
 
-Please review him within 48–72 hours, reassess his glucose-lowering regimen and reinforce the sick-day plan. Diabetes clinic follow-up is arranged in two weeks. He should seek urgent care for recurrent vomiting, abdominal pain, rapid breathing, drowsiness or raised ketones, even if his glucose is not markedly elevated.
+I would be grateful if you could review him within 48–72 hours, reassess his glucose-lowering regimen and reinforce the sick-day plan. Diabetes clinic follow-up is arranged in two weeks. He should seek urgent care for recurrent vomiting, abdominal pain, rapid breathing, drowsiness or raised ketones, even if his glucose is not markedly elevated.
 
 Please contact me if further information is required.
 
@@ -3209,7 +3583,7 @@ She presented today with fluctuating confusion, petechiae and severe fatigue. Ha
 
 Her PLASMIC score is high. An ADAMTS13 sample was collected before treatment, but the result remains pending and must not delay management. Following discussion with your team, intravenous methylprednisolone has commenced. She has fluctuating GCS 14 but remains haemodynamically stable, without major bleeding and with preserved urine output. Platelets should be avoided unless life-threatening bleeding occurs after specialist discussion.
 
-Please accept her immediately for plasma exchange, consideration of caplacizumab, and neurological, cardiac and renal monitoring. Her family understands the suspected diagnosis and urgency of transfer.
+I would be grateful if you could accept her immediately for plasma exchange, consideration of caplacizumab, and neurological, cardiac and renal monitoring. Her family understands the suspected diagnosis and urgency of transfer.
 
 Please contact me if further information is required.
 
@@ -3234,7 +3608,7 @@ Over three days, he repeatedly exceeded the recommended dose for dental pain; th
 
 N-acetylcysteine was commenced immediately following toxicology and liver-team discussion. He is currently oriented with GCS 14, blood pressure 106/66 mmHg, heart rate 104 and oxygen saturation 97% on air. Viral hepatitis screening is pending.
 
-Please accept him immediately for continued acetylcysteine, transplant assessment, serial glucose, blood-gas and INR monitoring, renal support, and close observation for encephalopathy.
+I would be grateful if you could accept him immediately for continued acetylcysteine, transplant assessment, serial glucose, blood-gas and INR monitoring, renal support, and close observation for encephalopathy.
 
 Please contact me if further information is required.
 

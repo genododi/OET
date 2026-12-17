@@ -44,7 +44,7 @@ L: I am writing to refer Mr Collister, a 44-year-old factory foreman, who has re
 L: Since early January, Mr Collister has complained of tiredness, feeling run-down, sore eyes and intermittent dizziness, which initially suggested orthostatic hypotension. His blood pressure has remained low-normal at around 105/60. He is overweight, with a BMI of 28.4 (89kg), and he has not changed his diet or exercise habits, partly due to work pressures.
 L: Blood tests organised on 4 January revealed a random glucose of 13.5 mmol/L, a fasting glucose of 7.4 mmol/L and an HbA1c of 8.5%. His total cholesterol was raised at 6.4 mmol/L, with an LDL of 4.2 mmol/L and triglycerides of 3.3 mmol/L. At review today, he reported ongoing tiredness and sore eyes.
 L: His medical history includes recurrent throat infections and probable osteoarthritis of the right knee, for which he takes ibuprofen as needed and attends physiotherapy. He has no known allergies.
-L: I would appreciate your advice on the management of his diabetes and dyslipidaemia.
+L: I would appreciate your advice on the management of his diabetes and dyslipidaemia. Thank you for seeing this patient.
 L: Yours sincerely,
 L: Doctor
 
