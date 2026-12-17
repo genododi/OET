@@ -6,6 +6,8 @@ title: Referral to a urologist — raised PSA and an enlarged, hard prostate, ?p
 source: Darren Walker case notes (2012 version; the 2009 copy differs only in its dates)
 shas: f8951dec f2ef126c 46b8bc12
 phrases: … whose recent findings raise the possibility of … | On examination, his prostate was hard and enlarged | Of note, his father was diagnosed with … | He has since cut down to … | Please inform me of the outcome
+kept: The hard, enlarged prostate, PSA of 10 and his father's cancer, because these are the reasons for a biopsy.
+left: His mother's blood pressure, his beer intake and the normal pulse at each visit.
 L: Dr David Booker
 L: Urologist
 L: 259 Wickham Terrace
@@ -27,6 +29,8 @@ title: Referral to a cardiologist — worsening heart flutter in a 66-year-old d
 source: Dulcie Wood case notes (2012 version; the 2009 copy differs only in its dates)
 shas: f5c5868d e92f9b31 1b4ce623 46b8bc12 f4f38f63
 phrases: As arranged with your receptionist, … | She initially improved; however, … | … now occur several times a day and at night | She specifically requested a referral to you because … | I would appreciate your assessment and advice on …
+kept: How often the flutter happens, the normal ECG, the treatment tried and the appointment time, because the cardiologist takes over from here.
+left: Smoking and alcohol, which are not a problem for her, and repeated normal examinations.
 L: Dr Vincent Raymond
 L: Cardiologist
 L: 422 Wickham Terrace
@@ -38,7 +42,7 @@ L: Thank you for agreeing to see Mrs Wood, a 66-year-old widow with worsening ep
 L: Mrs Wood first attended on 3 July, having felt a fluttering sensation in her chest several times over the previous few weeks. Her blood pressure was 145/75 and her pulse was 80 and regular. Her cardiovascular and respiratory examinations and ECG were normal. I prescribed Noten, half a 50 mg tablet each morning.
 L: On 17 July, the sensations were less frequent, but they had woken her twice at night. I therefore increased the dose to half a tablet twice daily.
 L: Mrs Wood initially improved. However, over the last three days, the episodes have occurred several times a day and at night. Today, she was very anxious and upset. Her blood pressure had risen to 180/90, with a pulse of 70.
-L: Her mother died of an acute myocardial infarction at the age of 52. Mrs Wood asked to see you because you treated her sister for the same condition. She does not smoke, rarely drinks alcohol and has no known allergies. She also takes Zocor 20 mg and Caltrate daily.
+L: Her mother died of an acute myocardial infarction at the age of 52. Mrs Wood asked to see you because you treated her sister for the same condition. She has no known allergies. She also takes Zocor 20 mg and Caltrate daily.
 L: I would appreciate your assessment and advice on her ongoing management.
 L: Yours sincerely,
 L: Doctor
@@ -49,6 +53,8 @@ title: Referral to a surgeon — bilateral inguinal hernias; patient prefers a l
 source: Telegram · notes.docx (Mr James Warden)
 shas: a17c4baa
 phrases: I am writing to refer … for surgical assessment of … | He initially wished to avoid surgery | The swelling has increased markedly since … | He has now agreed to a referral but would prefer … | Please note that he is allergic to …
+kept: The growing hernia, his blood pressure, aspirin and penicillin allergy, because they affect surgery. His wish for a local anaesthetic is important to him.
+left: His friend's opinion, his cooking, exact wine and whisky amounts and the normal urine test.
 L: Dr Glynn Howard
 L: Surgeon
 L: 249 Wickham Terrace
@@ -59,7 +65,7 @@ L: Re: Mr James Warden, DOB 5 July 1932
 L: I am writing to refer Mr Warden, an 80-year-old widower who lives alone, for surgical assessment of bilateral inguinal hernias.
 L: Mr Warden first mentioned a small swelling in his right groin at a check-up on 9 July. The findings were consistent with an inguinal hernia. We discussed the options, but he wished to avoid surgery, so I advised him not to lift anything heavy and planned a review in three months.
 L: Today, he returned early after having difficulty lifting a heavy wheelbarrow while gardening. He has a regular dull ache in his right groin and has noticed that the swelling is larger. On examination, the right-sided swelling had increased markedly, and there was a small swelling in the left groin.
-L: He has now agreed to a referral but would prefer a local anaesthetic, as a friend told him that it has fewer after-effects than a general anaesthetic.
+L: He has now agreed to a referral but would prefer a local anaesthetic.
 L: Mr Warden has had hypertension for five years. Today, his blood pressure was 140/80 and his pulse was 70 and regular. His medication consists of Noten 50 mg and half an aspirin daily, Normison 10 mg at night when required, and a multivitamin. He does not smoke and has reduced his alcohol intake as advised. Please note that he is allergic to penicillin.
 L: I would appreciate your assessment and management.
 L: Yours sincerely,
@@ -71,6 +77,8 @@ title: Urgent referral to an emergency cardiologist — acute heart failure with
 source: Telegram · notes.pdf (Mr Allen Mathis, November 2018)
 shas: e86baab0
 phrases: I am writing to refer … urgently … | He is now unable to sleep lying flat | He has had no chest pain; however, … | These changes were not present six months ago | I would appreciate your urgent assessment and advice on …
+kept: The breathlessness, fluid signs and new ECG changes, because they show acute heart failure. Diabetes may explain why he feels no chest pain.
+left: His old job, cataract surgery, a foot infection and relatives with diabetes.
 L: Cardiologist
 L: Emergency Department
 L: Central Hospital
@@ -93,6 +101,8 @@ title: Discharge letter to a GP — 35-year-old recovering from a relapse of sch
 source: Telegram · case notes.pdf (Ms Bethany Tailor), Task 1
 shas: 005001a5
 phrases: … is being discharged today following … | She had not been taking her medication | Since 10 March, she has reported no … | She is at risk of relapse if … | I would be grateful if you could monitor …
+kept: What caused the relapse, her present state, new medicine and follow-up clinic, because the GP must help her to stay well.
+left: The content of each delusion, her parents' ages, her income and the daily ward notes.
 L: Dr Giovanni DiCoccio
 L: Proudhurst Family Practice
 L: 231 Brightfield Avenue
@@ -101,11 +111,10 @@ L: 18 March 2018
 L: Dear Dr DiCoccio,
 L: Re: Ms Bethany Tailor, aged 35
 L: Ms Tailor is being discharged today following treatment for a relapse of schizophrenia. I would be grateful for your ongoing monitoring.
-L: Ms Tailor admitted herself to St Mary's Public Hospital on 1 March. She had not been taking her medication and had used cocaine the day before. She was agitated and aggressive, with disordered thinking. She was hearing voices telling her to harm herself, seeing shadowy figures and believed that she had personal connections to political leaders.
+L: Ms Tailor admitted herself to St Mary's Public Hospital on 1 March. She had not been taking her medication and had used cocaine the day before. She was agitated and aggressive, with disordered thinking. She was hearing voices telling her to harm herself and had delusions.
 L: Risperidone was started on admission, and she has made good progress. Since 10 March, she has reported no hallucinations and her thinking has been more organised. She is able to set aside her delusions and concentrate on her daily activities. Her insight is now good, although her judgement remains fair.
 L: Ms Tailor has been prescribed risperidone 4 mg nightly, with an additional 1 mg up to twice daily if required for agitation or psychosis. She will return to her apartment and be followed up at Proudhurst Mental Health Clinic.
 L: She is at risk of relapse if she stops her medication or returns to using cocaine or alcohol. Please encourage her to continue her treatment and avoid these substances. She also has hypertension secondary to fibromuscular dysplasia, and hypothyroidism, for which she takes levothyroxine 88 micrograms daily.
-L: Please contact me if you have any questions.
 L: Yours sincerely,
 L: Doctor
 
@@ -115,6 +124,8 @@ title: Discharge letter to a GP — day of laparoscopic surgery for an endometri
 source: Telegram · case notes.pdf (Mrs Sally Fletcher), Task 2
 shas: a81af6bf e343ddc2
 phrases: … is being discharged into your care following … | The procedure was completed without complications | She has been advised to … | She must not drive while taking … | It may be helpful to discuss …
+kept: The operation, its result, pain relief and advice on activity, because the next doctor will check her recovery. Her wish for a baby matters after this surgery.
+left: Her job, diet and gym visits, the constipation and the checklist for leaving hospital.
 L: Dr Stevens
 L: Mill Street Surgery
 L: Farnham
@@ -123,11 +134,10 @@ L: 25 March 2018
 L: Dear Dr Stevens,
 L: Re: Mrs Sally Fletcher, DOB 3 October 1993
 L: Mrs Fletcher is being discharged into your care following laparoscopic surgery today for endometriosis.
-L: Mrs Fletcher had a three-year history of painful periods, with frequent acute pain in the lower left abdomen which persisted despite naproxen. She also had occasional constipation associated with the pain. A transvaginal ultrasound showed a 6 cm cyst, which was likely to be of endometrial origin.
-L: The surgery was completed without complications. Mrs Fletcher is now comfortable and alert. She has no fever, and her blood tests are all within normal limits. She will go home once she can eat, walk and pass urine independently, and someone must drive her home.
+L: Mrs Fletcher had a three-year history of painful periods, with frequent acute pain in the lower left abdomen which persisted despite naproxen. A transvaginal ultrasound showed a 6 cm cyst, which was likely to be of endometrial origin.
+L: The surgery was completed without complications. Mrs Fletcher is now comfortable and alert. She has no fever, and her blood tests are all within normal limits. She will go home once she can eat, walk and pass urine independently.
 L: She has been advised to keep her incisions clean and dry, and she may shower from tomorrow. She can return to her normal diet, and should drink plenty of fluids and walk as much as she can tolerate. She must not drive while taking her pain relief or for 24 to 48 hours after the final dose. Sexual activity can be resumed in two weeks.
 L: Please monitor her recovery and her need for pain relief. Mrs Fletcher has been trying to conceive for over a year, so it may be helpful to discuss this with her. Please note that she is shy about discussing her sexual history.
-L: Please contact me if you have any questions.
 L: Yours sincerely,
 L: Doctor
 
@@ -137,6 +147,8 @@ title: Referral to a gastroenterologist — rectal bleeding and weight loss, fat
 source: Margaret Leon case notes (Referral letter – bowel cancer)
 shas: d39a8c31 46b8bc12
 phrases: I am writing to refer … , who has noticed … | Of particular concern is … | Her father died of … at the age of … | Rectal examination revealed no obvious abnormality | I would appreciate your opinion and …
+kept: The bleeding, unexplained weight loss and her father's bowel cancer, because they make a colonoscopy necessary. Her anxiety affects how she should be told.
+left: Her height, normal heart and lung findings and the review dates.
 L: Dr William Carlson
 L: Gastroenterologist
 L: First Floor, Ballow Chambers
@@ -147,7 +159,7 @@ L: Dear Dr Carlson,
 L: Re: Ms Margaret Leon, DOB 1 August 1949
 L: I am writing to refer Ms Leon, a 59-year-old woman who has noticed blood in the toilet bowl on two occasions after opening her bowels. I would appreciate your assessment, including a colonoscopy, to investigate for bowel cancer.
 L: Of particular concern is her family history, as her father died of bowel cancer at the age of 50. Her own colonoscopy three years ago was clear.
-L: Today, Ms Leon was depressed, very anxious and convinced that she has bowel cancer. She has also been sleeping poorly. Her weight has fallen to 50 kg, from 61 kg in April. Rectal examination revealed no obvious abnormality, and her cardiovascular and respiratory examinations were normal. Her blood pressure was raised at 180/95, with a regular pulse of 88.
+L: Today, Ms Leon was depressed, very anxious and convinced that she has bowel cancer. She has also been sleeping poorly. Her weight has fallen to 50 kg, from 61 kg in April. Rectal examination revealed no obvious abnormality. Her blood pressure was raised at 180/95, with a regular pulse of 88.
 L: In January, Ms Leon weighed 69 kg and had a blood pressure of 160/90. I advised her to exercise and lose weight, and by April her blood pressure had improved to 140/85. However, her further weight loss of 11 kg since then needs to be explained.
 L: Ms Leon does not smoke or drink alcohol and has no known allergies. I have prescribed Alepam 15 mg at night as a temporary measure. She is single and cares for her elderly mother.
 L: I look forward to receiving your opinion.
@@ -160,6 +172,8 @@ title: Emergency referral to a paediatric registrar — 8-year-old with suspecte
 source: Amina Ahmed case notes (Referral letter - meningitis)
 shas: 56adacdc 46b8bc12
 phrases: I am writing to refer … for urgent admission | Her condition has deteriorated since then | Today, she has developed … | I have given her a stat dose of … | Her mother understands only basic English, so …
+kept: Fever, stiff neck, rash and the penicillin already given come first, because this is an emergency. Her mother's level of English helps staff to explain.
+left: Her parents' jobs, when the family arrived in the country and their citizenship. They do not change her emergency treatment.
 L: Duty Registrar
 L: Emergency Paediatric Unit
 L: Brisbane General Hospital
@@ -182,6 +196,8 @@ title: Antenatal referral to an obstetrician — previous severe pre-eclampsia a
 source: Jane MacIntyre case notes (Referral letter – pre-eclampsia), in the combined letters file
 shas: 46b8bc12
 phrases: I am writing to refer … for antenatal care and delivery | Her pregnancy is high risk because of … | Her first pregnancy was complicated by … | In view of her risk of thrombosis, I have prescribed … | The results will be forwarded to you
+kept: Past pre-eclampsia, the clotting disorder and the medicines already started, because they make this pregnancy high risk.
+left: Her children's birth weights, days in intensive care, her height and weight, and the normal smear test.
 L: Dr Anne Childers
 L: Consultant Obstetrician
 L: Spirit Mother's Hospital
@@ -191,9 +207,9 @@ L: 24 August 2010
 L: Dear Dr Childers,
 L: Re: Mrs Jane MacIntyre, DOB 1 March 1971
 L: I am writing to refer Mrs MacIntyre, who is 39 and believes she is eight weeks pregnant, for antenatal care and delivery. Her pregnancy is high risk because of her age and her obstetric history.
-L: This is her fifth pregnancy, and she has had two miscarriages. Her first pregnancy was complicated by severe pre-eclampsia, which required magnesium sulphate, an emergency Caesarean section at 32 weeks and three days in intensive care. Her second child was born at full term, and her blood pressure remained normal.
+L: This is her fifth pregnancy, and she has had two miscarriages. Her first pregnancy was complicated by severe pre-eclampsia, which required magnesium sulphate and an emergency Caesarean section at 32 weeks. Her second child was born at full term, and her blood pressure remained normal.
 L: Mrs MacIntyre is heterozygous for Factor V Leiden and has a family history of thrombosis. She was given low molecular weight heparin in both of these pregnancies. I have therefore prescribed tinzaparin 3,500 units daily, together with folic acid 400 micrograms daily until 12 weeks.
-L: Today, her blood pressure was 120/80 and she weighed 60 kg. She has had painful urination for three days, and her urine contained protein, nitrites and blood. I have sent a urine specimen to the laboratory and prescribed cefalexin 250 mg six-hourly for five days for a suspected urinary tract infection.
+L: Today, her blood pressure was 120/80. She has had painful urination for three days, and her urine contained protein, nitrites and blood. I have sent a urine specimen to the laboratory and prescribed cefalexin 250 mg six-hourly for five days for a suspected urinary tract infection.
 L: The results of her routine antenatal blood tests will be forwarded to you. She has also chosen to have a nuchal translucency scan between 11 and 13 weeks.
 L: I would appreciate your ongoing care.
 L: Yours sincerely,

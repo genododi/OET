@@ -7,6 +7,8 @@ title: Referral to the Children's Hospital ED — 8-week-old with constipation a
 source: WRITING TASKS_ · Medicine, OET January 2014, pages 1–2
 shas: a91ea113@1-2 2e90195c c5a5b216
 phrases: I am writing to refer … for rehydration and further assessment | Despite a trial of … | On examination today, he was … | I would be grateful if you could …
+kept: The pattern of stools, feeding changes, dry nappies, dehydration and weight loss, because they make the referral urgent. Birth details matter in a young infant.
+left: The long list of normal newborn checks, his birth weight, and his parents' names.
 L: The Admitting Officer
 L: Emergency Department
 L: Children's Hospital
@@ -28,6 +30,8 @@ title: Referral to an endocrinologist — new type 2 diabetes in a 44-year-old
 source: WRITING TASKS_ · Medicine, OET January 2015, pages 3–4
 shas: a91ea113@3-4 b91ffdf7@1-2
 phrases: I am writing to refer … for assessment and a management plan | His recent blood tests showed … | Of note, … | Thank you for seeing this patient
+kept: The blood glucose, HbA1c, cholesterol and weight, because they decide the treatment plan. Work pressure explains why lifestyle changes have not happened.
+left: Past throat infections in detail, glandular fever, a shoulder strain, his hobbies and his children.
 L: Dr Grantley Cross
 L: Consultant Endocrinologist
 L: City Hospital, Suite 32
@@ -50,6 +54,8 @@ title: Urgent referral to a colorectal surgeon — adenocarcinoma of the ascendi
 source: WRITING TASKS_ · Medicine, OET February 2014, pages 5–6
 shas: a91ea113@5-6 d7df6b2a@1 adee7514@3-4 dd3b480e
 phrases: I am writing to refer … for urgent surgical assessment | Investigations revealed … | He has no family history of … | I would be grateful if you could see him as soon as possible
+kept: The change in bowel habit, anaemia, positive stool test and biopsy, because they confirm the cancer. The risk factors follow briefly.
+left: The details of the 2013 viral illness, normal observations at each visit and his hobbies.
 L: Associate Professor Simon Anderson
 L: Surgeon
 L: Suite 65, City Hospital
@@ -72,6 +78,8 @@ title: Referral to a gastroenterologist — suspected inflammatory bowel disease
 source: WRITING TASKS_ · Medicine, OET February 2015, pages 7–8
 shas: a91ea113@7-8 65a6682d 0aa8d076 5801d48e
 phrases: I am writing to seek your advice on … | He presented with a four-month history of … | Investigations revealed … | He has been counselled about …
+kept: Four months of diarrhoea, weight loss, joint pain, inflammatory markers and his uncle's Crohn's disease, because they all support the suspected diagnosis.
+left: Normal temperature and pulse, his height, where he lives and how he tried to manage alone.
 L: Dr Jack Thomas
 L: Department of Gastroenterology
 L: City Hospital

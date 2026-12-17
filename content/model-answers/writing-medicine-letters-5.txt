@@ -6,6 +6,8 @@ title: Discharge to a skilled nursing facility — 82-year-old after a below-kne
 source: Telegram · notes.pdf (Mr Jacob McCarthy), pages 1–2
 shas: 90842b9b@1-2 0bc1fbd3
 phrases: I am writing to inform you of the discharge of … to your facility | His postoperative recovery has been uneventful | He will require assistance with … | Of note, his wife wished … ; however, … | I would be grateful if you could …
+kept: The state of the wound, medicines to continue, dementia and daily nursing needs, because the receiving team takes over this care today.
+left: Prostate disease, his old job, next of kin details and the day-by-day hospital notes.
 L: Dr Shannon Meccam
 L: Medical Director
 L: Knox Skilled Nursing Facility
@@ -28,6 +30,8 @@ title: Referral to a dermatologist — non-healing, now warty nipple lesion in a
 source: Telegram · case notes.pdf (Browne, dermatology referral), pages 1–3
 shas: 5e047a56 36ab2ac4
 phrases: I am writing to refer … for assessment and diagnosis of … | Initially, … improved; however, … | On examination today, … | The differential diagnosis includes … | I would appreciate your assessment
+kept: How the lesion has changed, what has been tried and the history of eczema, because the dermatologist must decide what it is.
+left: The product names, the advice to return if worse, and each small improvement between visits.
 L: Dr Elizabeth Macnor
 L: Consultant Dermatologist
 L: Newtown Hospital
@@ -51,6 +55,8 @@ title: Discharge to a GP — bypass surgery postponed because of smoking; uncont
 source: Telegram · Case notes_.pdf (Ms Janet Pristiely), pages 1–3
 shas: 60387549 48dd3f23
 phrases: I am writing to inform you that … has been discharged | The procedure was postponed because … | Her medications on discharge are … | I would be grateful if you could monitor … | Please advise her to contact me if …
+kept: Why surgery was postponed, the new medicines, the checks due in one week and the new date, because the GP must prepare her for it.
+left: Her age and former job, the doses of unchanged medicines and the dates of each ward review.
 L: Dr Peter Harvey
 L: Newtown Clinic
 L: 62 Ville Road
@@ -58,7 +64,7 @@ L: Newtown
 L: 3 August 2019
 L: Dear Dr Harvey,
 L: Re: Ms Janet Pristiely, DOB 19/07/1947
-L: I am writing to inform you that Ms Pristiely, a 72-year-old retired accountant, has been discharged today after her planned non-urgent coronary artery bypass surgery was postponed, as she had continued to smoke before admission.
+L: I am writing to inform you that Ms Pristiely has been discharged today after her planned non-urgent coronary artery bypass surgery was postponed, as she had continued to smoke before admission.
 L: Ms Pristiely has ischaemic heart disease and had a myocardial infarction in 2018. She also has type 2 diabetes with nephropathy, hypertension and depression, and she smokes 35 cigarettes a day. On admission on 2 August, her blood pressure was 180/100 and improved to 140/80 after a beta-blocker.
 L: She was seen by a psychiatrist, who diagnosed moderate depression, related in part to her social and financial situation as she cares for her five grandchildren, and counselled her about stopping smoking.
 L: Her discharge medications now include lisinopril 8 mg, nicotine patches 25 mg, citalopram increased to 20 mg and aspirin 150 mg, in addition to her beta-blocker, insulin and statin. The aspirin should be stopped on readmission.
@@ -72,6 +78,8 @@ title: Letter to a community nurse — wound and skin-graft dressings after a le
 source: Telegram · notes May_2019.pdf (Doris White), pages 1–3
 shas: d17f3afe 6a0cbdd7
 phrases: I am writing to request your assistance with … | Despite …, the wound did not heal | The graft is now … healed | I would be grateful if you could … | A list of her current medications is attached
+kept: How well the graft has healed, illnesses that slow healing and what to watch for, because a visiting nurse needs these at every dressing change.
+left: The dose of each medicine (a list is attached), her address and the healing percentage at every earlier review.
 L: Mrs Lucy Walters
 L: Community Nurse
 L: Newtown Nurse Clinic
@@ -95,6 +103,8 @@ title: Urgent referral to a dermatologist — suspicious moles in a farmer with 
 source: Telegram · case notes .pdf (Mr Peter Sullivne), pages 1–2
 shas: 82947354 e75a15d2
 phrases: I am writing to refer … for urgent assessment and biopsy of … | While he was being treated for …, I noticed … | His history is significant for … | He has significant sun exposure | I would appreciate your urgent review
+kept: The size, edges and colour of each mole and his past melanoma, because they make the biopsy urgent. The fracture is brief because it is already treated.
+left: The bruising and swelling around the fracture, and how the family share his parents' care.
 L: Dr Patrick Silvester
 L: Consultant Dermatologist
 L: Newtown Hospital
@@ -118,6 +128,8 @@ title: Referral to a paediatric neurologist — 10-year-old with recurrent seizu
 source: Telegram · 04-20July 2019(1).pdf (Ms Sarah Alexander), pages 1–3
 shas: bfa531cc 06970246
 phrases: I am writing to refer … for assessment of possible … | This morning, her mother noticed … | Her parents report similar episodes over … | Investigations have been ordered and the results will be forwarded | Her parents are understandably upset
+kept: A clear account of the attack, its length and the earlier episodes, because the diagnosis depends on them. Birth history is relevant in a child.
+left: Her brother, the peak flow result, inhaler doses and the asthma visit in 2017.
 L: Dr Melania Jackson
 L: Consultant Paediatric Neurologist
 L: Newtown Hospital
@@ -140,6 +152,8 @@ title: Emergency referral — likely anterior myocardial infarction with acute a
 source: Telegram · notes.pdf / notes3.jpeg (John Elvin), Medicine Letter 1
 shas: 57b7894e d43b9180 4cc5d07b a99ff5fc 1ad5d314@1-2
 phrases: I am writing to refer … with a likely … | He presented today with … | Treatment given before transfer: … | His background includes … | Thank you for your urgent assessment
+kept: The chest pain, ECG, oxygen level and every drug already given, because the hospital must know what was done before he arrives.
+left: Earlier cholesterol and troponin results, stress at work, alcohol advice and reminders about his inhalers.
 L: Dr Jeremy Barnett
 L: Emergency Registrar
 L: Maroubra Hospital
@@ -151,7 +165,7 @@ L: Re: Mr John Elvin, aged 48
 L: I am writing to refer Mr Elvin, who is being transferred by ambulance with a likely anterior myocardial infarction and an acute exacerbation of asthma.
 L: Mr Elvin presented today with sudden crushing central chest pain which was not relieved by Anginine. This followed a recent upper respiratory tract infection and worsening asthma. On examination, he had an audible wheeze, bilateral crackles and a third heart sound, and his oxygen saturation was 86% on room air. His ECG showed mild ST elevation in the anterior leads, with a heart rate of 120. Mild acute pulmonary oedema is also possible.
 L: Before transfer, he was given oxygen at 15 litres via a non-rebreather mask, as he does not retain carbon dioxide, a GTN patch, 5 mg of IV morphine, 40 mg of frusemide and 500 micrograms of nebulised ipratropium bromide, which was chosen because of his tachycardia.
-L: His background includes angina, diagnosed in May after a positive exercise stress test, for which he takes Lipitor, Imdur, aspirin and Anginine as needed. He also has mild asthma treated with Seretide and salbutamol, but his compliance is poor because of alcohol dependence. He smokes a pack a day and is under considerable stress at work.
+L: His background includes angina, diagnosed in May after a positive exercise stress test, for which he takes Lipitor, Imdur, aspirin and Anginine as needed. He also has mild asthma treated with Seretide and salbutamol, but his compliance is poor because of alcohol dependence. He smokes a pack a day.
 L: Thank you for your urgent assessment and management.
 L: Yours sincerely,
 L: Doctor
@@ -162,6 +176,8 @@ title: Urgent referral to a gastroenterologist — jaundice, weight loss and rai
 source: Telegram · notes.pdf (OET Medicine sample 4, Mr Adam Knowles), pages 2–3
 shas: 39e26b08@2-3
 phrases: I am writing to refer … for urgent assessment and endoscopy | Initially, he presented with … | At review, … had not improved, and he had developed … | Blood tests showed … | He is aware that …
+kept: Jaundice, pale stools, weight loss and back pain with the blood results, because together they raise the fear of cancer.
+left: Tennis and his dog, childhood eczema, his children, his exact weight and the slightly abnormal albumin.
 L: Dr Dev Desai
 L: Gastroenterologist
 L: City Hospital
@@ -184,6 +200,8 @@ title: Referral to a gastroenterologist — two weeks of dysphagia to solids wit
 source: Telegram · letter.pdf (Ms Anne Hall), pages 2–3
 shas: 519b6c1d@2-3 4f872f3c 03abcdb7 36fca3b9@16-17
 phrases: I am writing to refer … for further investigation and a definitive diagnosis of … | The symptoms began … following … | She denies … | My provisional diagnosis is … | I would appreciate your opinion and an endoscopy if you consider it necessary
+kept: The type of swallowing problem, weight loss, aspirin, coffee and the unknown herbal product, because each may explain the symptoms.
+left: Childhood illnesses, tonsils, hepatitis, a whiplash injury, her divorce and her grandparents.
 L: Dr Jason Roberts
 L: Gastroenterologist
 L: Newtown Hospital
@@ -206,6 +224,8 @@ title: Referral to a paediatrician — 5-year-old with post-streptococcal nephri
 source: Telegram · notes and letter.pdf (Jamie Brown), pages 1–2
 shas: ac77fced@1-2 36fca3b9@22-23
 phrases: I am writing to refer … with … for your assessment and management | He initially presented with … | His mother noticed … | Investigations showed … | I would be grateful if you could see him promptly
+kept: The sore throat, then brown urine, kidney tests and rising blood pressure, because this order of events supports the diagnosis.
+left: The advice to drink fluids, and the names of the tests, because only their results matter to the specialist.
 L: Dr F Goldman
 L: Paediatrician
 L: 171 Victoria Street

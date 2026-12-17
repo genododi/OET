@@ -182,8 +182,12 @@ DESKTOP = ROOT / 'src/data/desktopMaterials.generated.json'
 MEDIA = {'mp3', 'm4a', 'wav', 'ogg', 'flac', 'aac', 'webm', 'mp4', 'mov'}
 INSTRUCTION = re.compile(r'using the information|write (a|an|the) ([\w-]+ ){0,4}letter (to|of|for)|writing task', re.I)
 NOTES = re.compile(r"case ?notes|patient('s)? (details|history|record)|discharge (plan|summary)|today.?s visit|medical (record|history)", re.I)
-OTHER_PROFESSION = re.compile(r'(sub-?test|profession|test)\W{0,6}(nurs|pharmac|physio|dentist|occupational therap|speech path|radiograph|podiat|optomet|dietet|veterin)'
-                              r'|you are (a|an|the) ([\w-]+ ){0,4}(nurse|pharmacist|physiotherapist|dentist|occupational therapist|podiatrist|optometrist|dietitian|veterinarian)', re.I)
+OTHER_PROFESSION = re.compile(r'(sub\W?test|profession|test)[\W\d_]{0,60}(nurs|pharmac|physio|dentist|occupational therap|speech path|radiograph|podiat|optomet|dietet|veterin)'
+                              r'|you are (a|an|the) ([\w-]+ ){0,4}(nurse|pharmacist|physiotherapist|dentist|occupational therapist|podiatrist|optometrist|dietitian|veterinarian)'
+                              r'|you are \w+ \w+, (a|an|the) ([\w-]+ ){0,4}nurse', re.I)
+MEDICINE = re.compile(r'(sub\W?test|profession)[\W\d_]{0,60}(medicine|doctor)|you are (a|an|the) ([\w-]+ ){0,4}(doctor|gp|general practitioner)', re.I)
+# Files read by hand whose own text cannot say so: scans of nursing tasks, and guides without case notes.
+KNOWN = SOURCE / 'without-letter.json'
 
 
 def page_texts(file):
@@ -194,7 +198,7 @@ def page_texts(file):
     return [(page['number'], page.get('text') or '') for page in data.get('pages') or [{'number': 1, 'text': data.get('text', '')}]]
 
 
-def writing_tasks(files, by_sha, answers):
+def writing_tasks(files, by_sha, answers, known=None):
     """Case-note tasks found in the text of any published file (PDF, photo, Word...), with any letter the file itself prints.
 
     The app uses this to open such files on the Writing tab and to show their answers, whatever the importer's skill guess was.
@@ -217,8 +221,11 @@ def writing_tasks(files, by_sha, answers):
             # A letter often starts on the page before its signature.
             entry['letters'] = sorted({number for last in letters for number in (last - 1, last)
                                        if number in texts and (number == last or re.search(r'^\s*dear\b', texts[number], re.I | re.M))})
-        if OTHER_PROFESSION.search(whole[:6000]) and not drafted:
-            entry['otherProfession'] = True
+        if not drafted:
+            listed = next((kind for kind, shas in (known or {}).items() if any(sha.startswith(prefix) for prefix in shas)), None)
+            nursing = '(nurse)' in file.get('relativePath', '').lower() or (OTHER_PROFESSION.search(whole[:6000]) and not MEDICINE.search(whole[:6000]))
+            if listed or nursing:
+                entry[listed or 'otherProfession'] = True
         tasks[sha] = entry
     return dict(sorted(tasks.items()))
 
@@ -334,11 +341,11 @@ def main():
             del card['turns']
         if card['id'] not in in_tests and not any(card['id'] in ids for ids in by_sha.values()):
             sys.exit(f"{card['id']}: not linked to any published card file or writing test")
-    tasks = writing_tasks(files, by_sha, answers)
+    tasks = writing_tasks(files, by_sha, answers, json.loads(KNOWN.read_text()))
     payload = {'version': 1, 'kind': 'drafted-model-answers', 'answers': answers, 'bySha': dict(sorted(by_sha.items())), 'byTest': by_test, 'writingTasks': tasks}
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     summary = {'modelAnswers': len(answers), 'letters': sum(a['kind'] == 'letter' for a in answers.values()), 'cardFiles': len(by_sha), 'linkedCopies': len(linked), 'writingTasks': len(tasks),
-               'writingTests': len(by_test), 'testsWithoutLetter': len(tests_without_letter), 'withoutLetter': sum(1 for sha, task in tasks.items() if not task.get('letters') and not task.get('otherProfession')
+               'writingTests': len(by_test), 'testsWithoutLetter': len(tests_without_letter), 'withoutLetter': sum(1 for sha, task in tasks.items() if not task.get('guide') and not task.get('letters') and not task.get('otherProfession')
                                     and not any(answers[card]['kind'] == 'letter' for card in by_sha.get(sha, ())))}
     if args.pending:
         pending = pending_cards(published, answers, by_sha)

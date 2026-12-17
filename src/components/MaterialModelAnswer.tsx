@@ -50,6 +50,7 @@ export function MaterialModelAnswer({ sha256, sourceSha256, skill, pages: shownP
   const task = file.writingTasks?.[source];
   if (!answers.length) {
     if (skill !== 'writing' || !task) return null;
+    if (task.guide) return <p className="source-document-notice" role="status">This file is a writing guide or a set of corrected letters, not a task with its own case notes, so it has no model letter.</p>;
     const printed = task.letters?.length ? task.letters : undefined;
     return <p className="source-document-notice" role="status">{printed
       ? <>This file prints its own sample letter on page {printed[0]}{printed.length > 1 ? `–${printed.at(-1)}` : ''}. Write yours first, then compare.{originalUrl && <> <OriginalLink href={originalUrl} filename={filename} format={format} page={printed[0]}>Open the sample letter ↗</OriginalLink></>}</>

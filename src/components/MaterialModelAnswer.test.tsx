@@ -67,14 +67,16 @@ describe('drafted model answers for Telegram speaking cards', () => {
   });
 
   it('says honestly when a writing card has no drafted letter, and points to a letter printed in the file', async () => {
-    const [printed, nurse, plain] = ['a', 'b', 'c'].map(letter => letter.repeat(64));
-    vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, json: async () => ({ version: 1, answers: {}, bySha: {}, writingTasks: { [printed]: { pages: 4, letters: [4] }, [nurse]: { pages: 1, otherProfession: true }, [plain]: { pages: 1 } } }) }));
+    const [printed, nurse, plain, guide] = ['a', 'b', 'c', 'd'].map(letter => letter.repeat(64));
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValue({ ok: true, json: async () => ({ version: 1, answers: {}, bySha: {}, writingTasks: { [printed]: { pages: 4, letters: [4] }, [nurse]: { pages: 1, otherProfession: true }, [plain]: { pages: 1 }, [guide]: { pages: 9, guide: true } } }) }));
     render(<MaterialModelAnswer sha256={printed} skill="writing" originalUrl="/OET/card.pdf" />);
     expect(await screen.findByRole('link', { name: 'Open the sample letter ↗' })).toHaveAttribute('href', '/OET/card.pdf#page=4');
     cleanup(); render(<MaterialModelAnswer sha256={nurse} skill="writing" />);
     expect(await screen.findByText(/written for another profession/)).toBeInTheDocument();
     cleanup(); render(<MaterialModelAnswer sha256={plain} skill="writing" />);
     expect(await screen.findByText(/No model letter has been drafted/)).toBeInTheDocument();
+    cleanup(); render(<MaterialModelAnswer sha256={guide} skill="writing" />);
+    expect(await screen.findByText(/writing guide or a set of corrected letters/)).toBeInTheDocument();
   });
 
   it('tries again after the answers could not be loaded', async () => {

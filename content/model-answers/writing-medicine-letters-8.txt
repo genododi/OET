@@ -6,6 +6,8 @@ title: Referral to a psychiatrist — 16-year-old with anorexia nervosa
 source: Telegram · case notes.pdf (Ms Janet Bird), Medicine Letter 7
 shas: 636699cd 91b62a14
 phrases: I am writing to refer … , who has features consistent with … | She initially presented alone, complaining of … | Her mother is concerned about … | She believes that her ideal weight is … | I would appreciate your assessment and ongoing management
+kept: Falling weight, laxatives, her ideal weight of 40 kg and her denial of a problem, because they suggest anorexia.
+left: Normal pulse, the bran in her diet, her good past health and blood pressure in different positions.
 L: Dr Suzanne O'Brien
 L: Psychiatrist
 L: 67 Sigmund Street
@@ -15,9 +17,9 @@ L: Dear Dr O'Brien,
 L: Re: Ms Janet Bird, aged 16
 L: I am writing to refer Janet, a Year 11 student, for assessment and management of anorexia nervosa.
 L: Janet first presented alone on 11 November 2007 with a three-month history of constipation, opening her bowels only once every four to five days. She had already tried laxatives and asked me to prescribe the strongest one available. I declined and advised her to increase her intake of vegetables, fibre and fluids. At that time, she was 172 cm tall and weighed 52 kg, and her abdominal examination was normal.
-L: On 28 December, she returned with her mother, who was concerned about Janet's poor appetite and weight loss, which had led to family arguments. Janet was pale and thin, and her weight had fallen to 47 kg. Her blood pressure was 100/60 both lying and standing, and her abdominal examination and urinalysis were unremarkable.
+L: On 28 December, she returned with her mother, who was concerned about Janet's poor appetite and weight loss, which had led to family arguments. Janet was pale and thin, and her weight had fallen to 47 kg. Her blood pressure was 100/60, and her abdominal examination and urinalysis were unremarkable.
 L: When I saw her alone today, Janet said that her parents were over-reacting and that she considered her ideal weight to be 40 kg. She denied vomiting. Her full blood examination, thyroid function and liver function tests were all normal.
-L: Janet lives with her parents and younger brother. She has no significant medical history and takes no regular medication.
+L: Janet lives with her parents and younger brother.
 L: I would appreciate your assessment and ongoing management of Janet's condition.
 L: Yours sincerely,
 L: Doctor
@@ -28,6 +30,8 @@ title: Referral to a general surgeon — symptomatic gallstones, ?cholecystectom
 source: Telegram · notes.pdf (Mrs Daniela Starkovic), Medicine Letter 3
 shas: 292b30ec 1ad5d314@5-6
 phrases: I am writing to refer … for assessment and possible … | She has had two episodes of … | An ultrasound revealed … | Her liver function tests were normal apart from … | She has been reassured that …
+kept: The timing of pain after food, the scan and the raised liver enzyme, because they support surgery for gallstones.
+left: Each normal liver result, normal pulse and blood pressure, migraine and the other diagnoses first considered.
 L: Dr Andrew McDonald
 L: General Surgeon
 L: North Melbourne Private Hospital
@@ -37,10 +41,10 @@ L: 23 January 2007
 L: Dear Dr McDonald,
 L: Re: Mrs Daniela Starkovic, aged 45
 L: I am writing to refer Mrs Starkovic, a married mother of two, for assessment and further management of symptomatic gallstones, including possible cholecystectomy.
-L: Mrs Starkovic presented on 20 January after two episodes of abdominal pain. The first, ten days earlier, was a constant epigastric pain which radiated to her right side, began one hour after dinner and lasted for an hour. It was associated with nausea. The second, on the night before her visit, was similar but more severe. It lasted for two hours, had colicky features, caused her to vomit once and was not relieved by aspirin. She has had no fever, dysuria or change in bowel habit, and she dislikes fatty foods.
+L: Mrs Starkovic presented on 20 January after two episodes of abdominal pain. The first, ten days earlier, was a constant epigastric pain which radiated to her right side, began one hour after dinner and lasted for an hour. The second, on the night before her visit, was similar but more severe. It lasted for two hours, caused her to vomit once and was not relieved by aspirin. She has had no fever, dysuria or change in bowel habit, and she dislikes fatty foods.
 L: On examination, she was overweight and afebrile, with mild tenderness in the right upper quadrant but no guarding or rebound. Murphy's sign was negative, and her urine contained a trace of bilirubin.
-L: An ultrasound revealed a small, contracted gallbladder containing multiple gallstones, with a normal common bile duct and liver. Her liver function tests were normal apart from a slightly raised alkaline phosphatase of 120, which may indicate mild obstruction.
-L: Mrs Starkovic has had no further pain. She was anxious about the possibility of cancer and has been reassured. Her only past history is migraine, and she takes no regular medication.
+L: An ultrasound revealed a small, contracted gallbladder containing multiple gallstones, with a normal common bile duct and liver. Her alkaline phosphatase was slightly raised at 120, which may indicate mild obstruction.
+L: Mrs Starkovic has had no further pain. She was anxious about the possibility of cancer and has been reassured. She takes no regular medication.
 L: I would be grateful for your opinion.
 L: Yours sincerely,
 L: Doctor

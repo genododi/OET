@@ -6,6 +6,8 @@ title: Referral to hospital — stroke with persistent loss of speech and refusa
 source: Larry Buskowski facial paralysis.pdf (Writing Test – Doctors). The notes plan aspirin together with garlic tablets; both are reported as written.
 shas: 08733436
 phrases: I am writing to refer … following a stroke | Despite …, he remains unable to … | Of note, he had a previous … | I would be grateful if you could admit …
+kept: The stroke, his continuing loss of speech, refusal of medication and earlier mini-stroke, because they explain why admission is needed.
+left: Early lifestyle advice, repeated observations and the negative findings at each visit.
 L: Dr Clooney
 L: The Royal Melbourne Hospital
 L: Flemington Road
@@ -14,8 +16,8 @@ L: 2 April 2004
 L: Dear Dr Clooney,
 L: Re: Mr Larry Bukowski, aged 68
 L: I am writing to refer Mr Bukowski, who had a stroke two weeks ago and still cannot speak, for admission and further management.
-L: On 20 March, Mr Bukowski suddenly dropped a cup of tea at home, developed a right facial droop and lost his speech, apart from grunting and saying "hello". His blood pressure was 170/100 and his pulse 88. A mild stroke was diagnosed, and he was advised to stop smoking, avoid beer and have constant supervision.
-L: One week later, his condition had not worsened, and he was referred to a speech pathologist and a physiotherapist. However, both now report that he lacks motivation. Today, he can communicate only by grunting and gesturing. He is frustrated by his condition and angry with his wife, Ruth, with whom he lives. His blood pressure is unchanged.
+L: On 20 March, Mr Bukowski suddenly dropped a cup of tea at home, developed a right facial droop and lost his speech, apart from grunting and saying "hello".His blood pressure was 170/100. A mild stroke was diagnosed.
+L: One week later, his condition had not worsened, and he was referred to a speech pathologist and a physiotherapist. However, both now report that he lacks motivation. Today, he can communicate only by grunting and gesturing. He is frustrated by his condition and angry with his wife, Ruth.
 L: Of note, he had a "mini stroke" a year ago, with loss of vision in one eye for 15 minutes. He smoked a packet of cigarettes a day until recently, but he has now stopped both smoking and drinking. He has always refused medication and continues to do so.
 L: I would be grateful if you could admit Mr Bukowski to your general medical ward. The current plan is aspirin twice daily and garlic tablets three times daily to prevent clots. He will also need continued speech therapy and physiotherapy, and encouragement to accept treatment.
 L: Yours sincerely,
@@ -27,6 +29,8 @@ title: Referral to hospital — severe dementia with poor intake, infected skin 
 source: Pauline Dobson dementia.pdf (Writing Test – Doctors). The medicine is named "Dementialoss" in the notes and is given as printed.
 shas: 7c306c33
 phrases: I am writing to refer … whose condition has deteriorated | Over the past month, … | She is now unable to … | It would be appreciated if …
+kept: Her decline over a month, poor fluid intake, skin infection and nursing needs, because the hospital must continue this care.
+left: Blood pressure and pulse, and the advice to join group activities, which she can no longer follow.
 L: Dr Clooney
 L: The Royal Melbourne Hospital
 L: Flemington Road
@@ -35,7 +39,7 @@ L: 23 April 2005
 L: Dear Dr Clooney,
 L: Re: Mrs Pauline Dobson, aged 72
 L: I am writing to refer Mrs Dobson, a nursing home resident with severe dementia, who has developed a chest infection and can no longer feed herself.
-L: Mrs Dobson has lived in a nursing home since her husband died two years ago. When she first attended on 20 March with her daughter, Mary, she had almost no short-term memory, was disorientated in time and place, and had difficulty washing and dressing. Her mood swung rapidly between overactivity and drowsiness. Her blood pressure was 140/90 and her pulse 80. Constant supervision and a diet and fluid plan were arranged.
+L: Mrs Dobson has lived in a nursing home since her husband died two years ago. When she first attended on 20 March with her daughter, Mary, she had almost no short-term memory, was disorientated in time and place, and had difficulty washing and dressing. Her mood swung rapidly between overactivity and drowsiness. Constant supervision and a diet and fluid plan were arranged.
 L: The following day, she was drowsy and bewildered, with a dry mouth and broken, infected areas of skin on her right ankle and neck. Daily saline baths and dry Telfa dressings were recommended.
 L: Over the past month, her condition has deteriorated. She still alternates between drowsiness and overactivity, her mouth is dry and her fluid intake is poor.
 L: It would be appreciated if you could admit Mrs Dobson for further management. She has been prescribed Dementialoss three times daily. She needs 200 ml of fluid every hour, mouth care every four hours, and her temperature, pulse and respiration recorded twice daily. She would also benefit from one nurse on each shift being allocated to talk with her.
@@ -48,6 +52,8 @@ title: Transfer letter to the orthopaedic ward — elective right knee arthropla
 source: Sydney Cherry.pdf. The notes give his age as 73, but his date of birth makes him 72 on 25 October 2019, so only the date of birth is used.
 shas: 2f7be2a0
 phrases: … is being admitted under your care on … for … | His pain is no longer relieved by … | He is understandably worried about … | Please do not hesitate to contact me
+kept: The X-ray, failed physiotherapy and medicines, because the ward team needs them before surgery. His active life explains the request for early rehabilitation.
+left: His dog's name, chess, Japanese lessons, past sciatica sessions and the normal findings at earlier visits.
 L: Dr James Robins
 L: Head of Orthopaedic Ward
 L: St Peter's Hospital
@@ -56,11 +62,10 @@ L: 25 October 2019
 L: Dear Dr Robins,
 L: Re: Mr Sydney Cherry, DOB 17/04/1947
 L: Mr Cherry, who has severe osteoarthritis of the right knee, is being admitted to your ward on 19 November 2019 for an arthroplasty the following day.
-L: Mr Cherry was diagnosed with osteoarthritis in 2007, mostly affecting his shoulder and fingers. In March 2019, he presented with increasing knee pain on walking, worse on the right, and some imbalance. An X-ray showed severe osteoarthritis of the right knee, with osteophytes and loss of joint space, but no fracture. Routine blood tests were normal.
-L: Despite physiotherapy, exercises and regular analgesia, his pain had become severe by July and sometimes occurred at rest after a long walk. He was therefore referred to the consultant, Mrs Antonia Guardia, and has now agreed to surgery after discussing it with his family and friends.
+L: Mr Cherry was diagnosed with osteoarthritis in 2007. In March 2019, he presented with increasing knee pain on walking, worse on the right, and some imbalance. An X-ray showed severe osteoarthritis of the right knee, with osteophytes and loss of joint space, but no fracture.
+L: Despite physiotherapy, exercises and regular analgesia, his pain had become severe by July and sometimes occurred at rest after a long walk. He was therefore referred to the consultant, Mrs Antonia Guardia, and has agreed to surgery.
 L: His medical history includes well-controlled hypertension, intermittent irritable bowel syndrome and sciatica. His current medications are co-tenidone 12.5 mg daily, Panadol Osteo two tablets three times daily and naproxen 250 mg twice daily.
 L: Mr Cherry is a retired civil engineer who lives in his own flat in an assisted-living complex with an on-call nurse. He plays tennis, gardens and walks his dog for at least 45 minutes regularly, and he is worried about losing this active lifestyle. He would therefore benefit from reassurance and early rehabilitation.
-L: Please do not hesitate to contact me if you require further information.
 L: Yours sincerely,
 L: Doctor
 
@@ -70,6 +75,8 @@ title: Transfer letter to rehabilitation — slow recovery after a left total kn
 source: Julian McDonald.pdf, Task 55. The file prints its own answer on page 4; this is a separate version. The notes spell one drug "Karvina" (probably Karvea) and one organism "saphrolyticus" (probably saprophyticus).
 shas: 0cba0cb8@1-3 8f0905e0
 phrases: I am writing to transfer … into your care | His recovery was complicated by … | Please arrange … | An appointment has been made with …
+kept: Pain control, slow mobility, possible sleep apnoea and his housing, because rehabilitation must plan for them, with dates for suture removal and review.
+left: The surgical approach and implant name, his animals, his children, each medicine dose (a list is enclosed) and the treated urine result.
 L: Admissions Officer
 L: Cabrini Hopetoun Rehabilitation
 L: 2–6 Hopetoun Street
@@ -78,7 +85,7 @@ L: 24 July 2018
 L: Dear Admissions Officer,
 L: Re: Mr Julian McDonald, DOB 12/01/1950
 L: I am writing to transfer Mr McDonald into your care for rehabilitation following an elective left total knee replacement, performed by Mr B Mossley on 20 July 2018.
-L: Mr McDonald's recovery was complicated by significant pain, which was not controlled by morphine but improved with a 48-hour ketamine infusion. Amitriptyline was stopped because it caused difficulty urinating. A urine culture grew a staphylococcus, probably a contaminant, and he completed five days of Keflex. He has been slow to mobilise, partly because of pain. Marked sleepiness and snoring were also noted, so he needs formal sleep studies for possible sleep apnoea.
+L: Mr McDonald's recovery was complicated by significant pain, which was not controlled by morphine but improved with a 48-hour ketamine infusion. Amitriptyline was stopped because it caused difficulty urinating. He has been slow to mobilise, partly because of pain. Marked sleepiness and snoring were also noted, so he needs formal sleep studies for possible sleep apnoea.
 L: His history includes osteoarthritis, gout, hypertension, obesity and post-traumatic stress disorder. He smokes 20 cigarettes a day, for which he uses a nicotine patch, and drinks more than six standard drinks daily. He developed a rash with penicillin as a child. A list of his discharge medications, which include Targin and oxycodone, is enclosed.
 L: Mr McDonald is divorced and lives alone in a caravan with an outdoor shower. Please arrange intensive physiotherapy and an occupational therapy home visit to assess whether he can safely return there. Social work and drug and alcohol support would also be appreciated.
 L: His sutures should be removed on day ten, 30 July, and an appointment has been made with Mr Mossley for 7 September.
@@ -116,6 +123,8 @@ title: Urgent referral for psychiatric admission — depressive psychosis
 source: Official OET practice test 3 (Marjorie Jackson)
 shas: 36fca3b9@28-29 636405d0 7c4ac49b
 phrases: Thank you for agreeing to admit … | Following the death of … | Despite …, her condition has worsened | I feel she warrants urgent admission
+kept: Refusing food, muttering and losing weight, because these show why admission is urgent. Past postnatal depression and her mother's illness raise the risk.
+left: Her date of birth, normal examination findings at the first visit and the full dose schedule details.
 L: Dr J Blackthorne
 L: Admitting Officer
 L: Newtown Psychiatric Hospital
@@ -126,7 +135,7 @@ L: Dear Dr Blackthorne,
 L: Re: Mrs Marjorie Jackson, DOB 22/07/1969
 L: Thank you for agreeing to admit Mrs Jackson, whom we discussed by telephone today. She has symptoms and signs of a depressive psychosis and needs urgent inpatient care.
 L: Mrs Jackson first presented on 13 January with poor sleep, lack of energy and weight loss following the death of her older sister from a heart attack six weeks earlier. She was tearful and depressed, but there was no physical abnormality. Reactive depression was diagnosed, and bereavement counselling was arranged with a local social worker.
-L: By 22 February, despite weekly counselling, she was still very tearful, increasingly withdrawn and struggling with normal daily activities. Doxepin was therefore started at 25 mg at night, increasing to 100 mg over ten days.
+L: By 22 February, despite weekly counselling, she was increasingly withdrawn and struggling with normal daily activities. Doxepin was therefore started at 25 mg at night, increasing to 100 mg over ten days.
 L: Today, her family brought her in because her condition has worsened. They report that she has refused food for the last few days, has not taken her medication for six days and has been muttering to herself without making sense. On examination, she was very withdrawn, answered few questions and was mildly dehydrated. Her weight has fallen from 62 kg to 56 kg in two months.
 L: Of note, she has had postnatal depression, and her mother had a depressive illness.
 L: I would be grateful for your urgent assessment and treatment.
@@ -139,6 +148,8 @@ title: Urgent referral to a psychiatry registrar — first episode of acute mani
 source: Medicine Letter 2 / Task 30 (Yuxiang Meng). The plan names the RNSH emergency department, but the task addresses Maroubra Hospital, which is used here.
 shas: 39329371 1ad5d314@3-4
 phrases: I am writing to refer … under the Mental Health Act | An organic cause was excluded by … | His uncle suspects that … | An interpreter will be needed
+kept: The risky behaviour last night, refused medication and fixed delusions, because they justify urgent care. The interpreter and his fear of hospital affect how staff approach him.
+left: His throat examination, the list of blood tests, mild low potassium and the team's earlier plan to avoid hospital.
 L: Dr Ben Hinds
 L: Psychiatry Registrar
 L: Maroubra Hospital
@@ -148,9 +159,9 @@ L: 7 March 2011
 L: Dear Dr Hinds,
 L: Re: Mr Yuxiang Meng, aged 21
 L: I am writing to refer Mr Meng, a student chef from China, for urgent assessment of an acute manic episode. He has been scheduled under the Mental Health Act and is being brought to you by ambulance and police, accompanied by his uncle.
-L: Mr Meng first presented on 2 March with a mild viral illness and chronic insomnia. His mood was elevated, and he appeared deluded about solving the world's nuclear waste problem. Diazepam was prescribed, and the community mental health team, who assessed him through an interpreter, agreed that this was likely mania. Blood tests and a CT scan showed no organic cause, apart from mild hypokalaemia. Quetiapine 50 mg twice daily and potassium tablets were started on 3 March.
-L: He was relatively settled for three days, but his uncle suspects that he has been hiding and discarding his medication. Last night, he stayed awake singing and ran naked down his street. Today, his speech is pressured, his associations are loose and his delusions are fixed. He undressed during the consultation and refused both quetiapine 100 mg and diazepam 20 mg.
-L: Mr Meng speaks only basic English, so he will need a Mandarin interpreter. He is also very afraid of psychiatric wards because of the stigma in China. In the long term, a Chinese-speaking psychiatrist would be ideal.
+L: Mr Meng first presented on 2 March with a mild viral illness and chronic insomnia. His mood was elevated, and he appeared deluded about solving the world's nuclear waste problem. Diazepam was prescribed, and the community mental health team, who assessed him through an interpreter, agreed that this was likely mania. Blood tests and a CT scan showed no organic cause. Quetiapine 50 mg twice daily was started on 3 March.
+L: He was relatively settled for three days, but his uncle suspects that he has been hiding and discarding his medication. Last night, he stayed awake singing and ran naked down his street. Today, his speech is pressured, his associations are loose and his delusions are fixed. He refused both quetiapine 100 mg and diazepam 20 mg.
+L: Mr Meng speaks only basic English, so he needs a Mandarin interpreter. He is also very afraid of psychiatric wards because of the stigma in China.
 L: Thank you for your urgent assessment and management.
 L: Yours sincerely,
 L: Doctor
@@ -161,6 +172,8 @@ title: Referral to a rehabilitation specialist — work-related back injury not 
 source: Medicine Letter 4 (Jack Wojovski)
 shas: 9ad7756b 1ad5d314@7-9
 phrases: I am writing to refer … whose … has not responded to treatment as expected | He initially improved with … | However, his pain was aggravated by … | I would appreciate your assessment
+kept: The cause, the brief improvement, the relapse on light duties and the leg-raising results, because the specialist must judge why treatment has failed.
+left: His alcohol intake, normal power and sensation at each visit, the factory nurse and certificates.
 L: Dr Helen Wu
 L: South Melbourne Rehabilitation Services
 L: 123 Emerald Street
@@ -169,9 +182,9 @@ L: 20 January 2007
 L: Dear Dr Wu,
 L: Re: Mr Jack Wojovski, aged 43
 L: I am writing to refer Mr Wojovski, a factory worker, whose work-related back injury has not responded to treatment as expected.
-L: Mr Wojovski first presented on 28 December 2006 with painful spasm in his lower back after lifting a heavy object at work. He was tender over the L4 and L5 paralumbar area, his range of movement was limited and straight leg raising was restricted to 45 degrees. There were no neurological signs. Lower back strain was diagnosed, and he was advised to rest and was given analgesia, heat treatment and a WorkCover certificate.
-L: Five days later, the pain was worse, and he was unable to drive or bend. He was therefore started on Naprosyn and physiotherapy. By 12 January, after four physiotherapy sessions, his pain had eased and he had regained full lumbar movement, so he returned to work on light duties.
-L: However, this aggravated his pain. On 17 January, his forward flexion and extension were reduced, and straight leg raising was again limited to 45 degrees. A lumbar spine X-ray was requested. Today, there is no improvement. He cannot manage even light duties, and physiotherapy gives only temporary relief.
+L: Mr Wojovski first presented on 28 December 2006 with painful spasm in his lower back after lifting a heavy object at work. He was tender over the L4 and L5 paralumbar area, his range of movement was limited and straight leg raising was restricted to 45 degrees. There were no neurological signs. Lower back strain was diagnosed and treated with rest, analgesia and heat.
+L: Five days later, the pain was worse. He was therefore started on Naprosyn and physiotherapy. By 12 January, after four physiotherapy sessions, his pain had eased and he had regained full lumbar movement, so he returned to work on light duties.
+L: However, this aggravated his pain. On 17 January, his forward flexion and extension were reduced, and straight leg raising was again limited to 45 degrees. Today, there is no improvement. He cannot manage even light duties, and physiotherapy gives only temporary relief.
 L: The injury has also put a strain on his marriage, as his wife feels that he is over-reacting.
 L: I would appreciate your assessment and advice on his rehabilitation and return to work.
 L: Yours sincerely,
@@ -407,5 +420,28 @@ L: On 11 December 2021, she was admitted in a hyperosmolar hyperglycaemic state,
 L: Today, she has signs of an early infection in her right foot, with fever, swelling, redness and pain. Cephalexin 500 mg twice daily and paracetamol have been prescribed.
 L: Ms Angel also has hypertension and hypercholesterolaemia, treated with losartan 50 mg and atorvastatin 10 mg daily, and she had a myocardial infarction in October 2020. She is obese, inactive and smokes 20 cigarettes a day. She lives in an old age home with little social support.
 L: I would be grateful for your assessment and advice on her treatment. I will review her in one month.
+L: Yours sincerely,
+L: Doctor
+
+=== letter-sandrine-david-mi-discharge
+kind: letter
+title: Discharge to a GP — inferior myocardial infarction, secondary prevention and follow-up
+source: 0001.jpg (OET Writing Case Notes, page 1 only) with the corrected reply 195089_OET.pdf. The second page of the notes is not in the library, so the hospital treatment and the plan are taken from that corrected reply.
+shas: 3f72982c 85161826
+phrases: I am writing to update you on …, who is ready to be discharged after treatment for … | She has responded well, and … | Several factors increase her risk of … | Please arrange for her to attend … for review in one week
+kept: The heart attack, its treatment and today's result come first, because the GP takes over from here. Her risk factors and lifelong tablets follow, because they help to prevent another attack.
+left: Failed IVF treatment, insomnia, her love of reading and her relatives' illnesses, because they do not change her care after a heart attack.
+L: Dr Ali Maali
+L: General Practitioner
+L: Private Practice
+L: Newtown
+L: 3 September 2020
+L: Dear Dr Maali,
+L: Re: Ms Sandrine David, DOB 22/01/1960
+L: I am writing to update you on Ms David, who is ready to be discharged after treatment for an inferior myocardial infarction. She needs your ongoing care and support to change her lifestyle.
+L: Ms David presented on 2 September with abdominal pain radiating to her back, vomiting and a feeling of impending death. She was irritable, with epigastric pain, but her vital signs were normal. An ECG and cardiac enzymes indicated acute coronary syndrome, and she was admitted to intensive care.
+L: She was treated with oxygen, morphine, alteplase, aspirin and clopidogrel. A repeat ECG showed an inferior wall infarction, and echocardiography confirmed abnormal movement of that wall. She has responded well, and today's echocardiogram showed an ejection fraction of 50%.
+L: Several factors increase her risk of another event. She has type 2 diabetes and hypertension, smokes 20 cigarettes a day and drinks 20 units of alcohol a week. She also has dementia, so she may need help with her medication.
+L: Ms David should take aspirin and clopidogrel for life. I would be grateful if you could counsel her about stopping smoking and drinking, and encourage 30 minutes of exercise daily. Please arrange for her to attend our outpatient department for review in one week.
 L: Yours sincerely,
 L: Doctor

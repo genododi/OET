@@ -94,6 +94,24 @@ class ModelAnswerTests(unittest.TestCase):
         self.assertEqual(tasks, {'docx': {'pages': 1}, 'jpeg': {'pages': 1}, 'nursing': {'pages': 1, 'otherProfession': True},
                                  'pdf': {'pages': 3, 'letters': [2, 3]}})
 
+    def test_files_without_a_letter_say_whether_they_are_nursing_tasks_or_guides(self):
+        notes = 'Read the case notes. Notes: Mr Brown. Using the information in the case notes, write a letter to Dr Smith.'
+        texts = {'spaced': 'WRITING SUB-TEST:              NURSING ' + notes, 'numbered': 'WRITING TEST 5-NURSING ' + notes, 'named': 'You are Joanna Andrews, a senior nurse at the clinic. ' + notes,
+                 'folder': notes, 'listed': notes, 'guide': notes, 'medicine': 'WRITING SUB-TEST: MEDICINE ' + notes + ' Plan: blood test. Nurse to visit.', 'unknown': notes,
+                 'drafted': 'WRITING SUB-TEST: NURSING ' + notes}
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / 'public').mkdir()
+            files = []
+            for name, text in texts.items():
+                (root / 'public' / f'{name}.json').write_text(json.dumps({'text': text}))
+                files.append({'sha256': name, 'format': 'pdf', 'textPath': f'{name}.json', 'relativePath': f"{'Case notes(Nurse)' if name == 'folder' else 'Writing'}/{name}.pdf"})
+            with patch.multiple(answers_module, ROOT=root):
+                tasks = answers_module.writing_tasks(files, {'drafted': ['one']}, {'one': {'kind': 'letter'}},
+                                                     {'otherProfession': ['listed', 'drafted'], 'guide': ['guide']})
+        self.assertEqual({name for name, task in tasks.items() if task.get('otherProfession')}, {'spaced', 'numbered', 'named', 'folder', 'listed'})
+        self.assertEqual({name for name, task in tasks.items() if task.get('guide')}, {'guide'})
+
     def test_one_drafted_letter_reaches_every_copy_of_its_case_but_not_a_namesake(self):
         case = ('Read the case notes. Patient: Mr David Taylor. Landscape gardener, twisted knee playing tennis, swelling, medial cartilage damaged. '
                 'Write to Dr James Brown, orthopaedic surgeon.')

@@ -12,7 +12,7 @@ export type ModelAnswer = {
   file?: string;
 };
 /** A file that holds case notes: its page count, pages of any letter it prints, and whether it is for another profession. */
-export type WritingTask = { pages: number; letters?: number[]; otherProfession?: boolean };
+export type WritingTask = { pages: number; letters?: number[]; otherProfession?: boolean; guide?: boolean };
 export type ModelAnswerFile = { version: number; answers: Record<string, ModelAnswer>; bySha: Record<string, string[]>; /** Letters for in-app writing tests, by test id. */ byTest?: Record<string, string[]>; writingTasks?: Record<string, WritingTask> };
 
 export const modelAnswersPath = 'material-practice/model-answers.json';

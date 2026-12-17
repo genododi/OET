@@ -4,6 +4,8 @@ title: Emergency referral to a paediatric surgeon — 7-week-old with pyloric st
 source: Andrew Smith case notes (infantile hypertrophic pyloric stenosis)
 shas: a93ff730
 phrases: … who requires urgent fluid replacement and surgical management | He was well until … | A test feed showed visible gastric peristalsis | Despite review after two days, there has been no improvement | His parents are understandably concerned
+kept: The pattern of vomiting, the weight loss, the olive-like swelling and the ultrasound, because they confirm the diagnosis. Today's dehydration comes first because it makes the referral urgent.
+left: Normal findings on the heart, chest and spine, and how well he slept at earlier visits. The surgeon does not need them to act.
 L: Paediatric Surgeon
 L: Emergency Department
 L: Spirit Children's Hospital
@@ -27,6 +29,8 @@ title: Urgent referral to a surgical consultant — large bowel obstruction from
 source: Jenny Perkins case notes (intestinal obstruction)
 shas: 2f677c09
 phrases: … for urgent assessment and surgical management | She re-presented today with … | The abdomen was bloated, tender and tympanic on percussion | An abdominal X-ray showed a coffee-bean-shaped mass | Of significance in her history is …
+kept: Today's signs of shock, the silent, distended abdomen and the X-ray, because surgery is urgent. Yesterday's visit is included because it shows how quickly she has worsened.
+left: Her mother's stroke, her home life, low mood, the birthday cake and yesterday's exact observations. They do not change the surgical decision.
 L: Mr Joseph Carter
 L: Surgical Consultant
 L: Spirit Hospital
@@ -49,6 +53,8 @@ title: Emergency referral — chest pain radiating to the left arm, ?unstable an
 source: Robert Martin case notes (Writing Test — Doctors, no. 8)
 shas: 7daca166
 phrases: … whose presentation suggests unstable angina | The pain began 20 minutes before he arrived | After ten minutes' rest, the heaviness had eased but not resolved | His risk factors include … | I have given him one Anginine tablet sublingually
+kept: The chest pain with its timing and spread, today's observations and the treatment given, followed by his main cardiac risks: hypertension, cholesterol and smoking.
+left: His hobbies, his recent move, the negative symptoms at earlier visits and the list of routine tests ordered.
 L: Doctor on Duty
 L: Emergency Department
 L: Royal Melbourne Hospital
@@ -71,6 +77,8 @@ title: Internal referral to a plastic surgeon — orbital blowout fracture after
 source: Richard McKie case notes (motorcycle accident; the printed age does not match the date of birth, so only the date of birth is used)
 shas: 4b21eea8
 phrases: … for review and further management of his blowout fracture | The secondary survey revealed … | A CT scan confirmed … with inferior rectus entrapment | He has since been haemodynamically stable | He will remain under our care overnight
+kept: The eye signs and CT findings, because they are the reason for referral. The chest injury and its treatment matter because they affect his fitness for transfer and surgery.
+left: His hobbies, accommodation, childhood wrist fracture, relatives' illnesses and the detailed first observations. He is now stable, so these add length without helping the surgeon.
 L: Dr Mary Bellamy
 L: Plastic Surgery Consultant
 L: Shepton Hospital
@@ -78,10 +86,10 @@ L: Shepton
 L: 21 May 2019
 L: Dear Dr Bellamy,
 L: Re: Mr Richard McKie, DOB 26 May 1998
-L: Thank you for accepting Mr McKie, a medical student who was injured in a high-velocity motorcycle accident today, for review and further management of a right orbital blowout fracture.
+L: Thank you for accepting Mr McKie, who was injured in a high-velocity motorcycle accident today, for review and further management of a right orbital blowout fracture.
 L: The secondary survey revealed bruising and swelling around the right eye, mild enophthalmos and reduced visual acuity. Mr McKie also has double vision, particularly on looking up, and increased sensitivity to pain in the distribution of the right infraorbital nerve. A CT scan of the head showed a blowout fracture with entrapment of the inferior rectus muscle, as well as a Le Fort type II fracture.
 L: On arrival, he was in respiratory distress with a right tension pneumothorax. This was treated with immediate needle decompression, followed by a chest tube and oxygen. A chest X-ray showed a fifth rib fracture but no haemothorax. He is now haemodynamically stable, without respiratory distress, and his pain is controlled. The chest tube remains in place.
-L: His current treatment is oxygen at 2 L/min, intravenous hydromorphone, ampicillin-sulbactam and omeprazole, and subcutaneous enoxaparin 40 mg daily. He has no allergies, takes no regular medication and is a light smoker.
+L: His current treatment is oxygen at 2 L/min, intravenous hydromorphone, ampicillin-sulbactam and omeprazole, and subcutaneous enoxaparin 40 mg daily. He has no allergies and is a light smoker.
 L: Mr McKie will remain with us overnight and will then be transferred to your department. Please contact me if you would like to see him sooner.
 L: Yours sincerely,
 L: Doctor
@@ -93,6 +101,8 @@ title: Referral to a radiology department — abdominal ultrasound for left lowe
 source: Lillian Wanasili case notes (Writing Test — Doctors, no. 9)
 shas: a48dd94d
 phrases: I would be grateful if you could perform an abdominal ultrasound on … | The pain is sharp, constant and worse on movement | Over the past three days, her condition has deteriorated | My provisional diagnosis is … | Please forward the report to me as soon as possible
+kept: The course of the pain, the guarding and the rectal bleeding, because they support the provisional diagnosis. Her missed periods and past pelvic surgery matter to the person performing the scan.
+left: Her use of Valium, diet advice, breastfeeding, normal pulse and blood pressure, and the earlier plan for a sigmoidoscopy.
 L: Radiology Department
 L: Cabrini Hospital
 L: High Street
@@ -101,9 +111,9 @@ L: 31 January 2005
 L: Dear Doctor,
 L: Re: Mrs Lillian Wanasili, DOB 22 September 1970
 L: I would be grateful if you could perform an urgent abdominal ultrasound on Mrs Wanasili, a 34-year-old mother of three who has left lower abdominal pain. My provisional diagnosis is diverticulitis.
-L: The pain began suddenly on 28 January. It is sharp and constant, and is worse when she sits up, walks or bends. When I first saw her on 29 January, the left lower quadrant was very tender on light palpation and a vague mass could be felt. She had no urinary symptoms, nausea or vomiting.
-L: Yesterday, the pain had eased slightly. She reported that she had last opened her bowels on 28 January, passing a hard stool with bright blood on the outside. There was no obvious anal fissure or haemorrhoid.
-L: Today, the pain is worse after eating and she has still passed no stool or flatus. She is moderately distressed, and the left iliac fossa is tender and rigid, with guarding. Bowel sounds are normal. Her haemoglobin is 9.3 g/dL, with a mild left shift.
+L: The pain began suddenly on 28 January. It is sharp and constant, and is worse when she sits up, walks or bends. When I first saw her on 29 January, the left lower quadrant was very tender on light palpation and a vague mass could be felt.
+L: Yesterday, the pain had eased slightly. She reported that she had last opened her bowels on 28 January, passing a hard stool with bright blood.
+L: Today, the pain is worse after eating and she has still passed no stool or flatus. The left iliac fossa is tender and rigid, with guarding. Bowel sounds are normal. Her haemoglobin is 9.3 g/dL, with a mild left shift.
 L: Please note that her last menstrual period was in November 2004. In January, she had vaginal bleeding and cramps, which were tentatively diagnosed as a miscarriage. I have requested a β-hCG test to exclude pregnancy. Her past surgery includes an ovarian cystectomy and an appendicectomy.
 L: Please telephone me with the result as soon as possible.
 L: Yours faithfully,
@@ -115,6 +125,8 @@ title: Urgent referral to an Emergency Department — probable acute appendiciti
 source: Brian Morgan case notes
 shas: bc02f3c7
 phrases: … for urgent surgical assessment | The pain is now severe, constant and localised to … | There was guarding and rebound tenderness | When he first presented, … | I would appreciate being kept up to date with his progress
+kept: This afternoon's fever, guarding, rebound tenderness and raised white cell count, because they point to surgery. The earlier visits show how the pain moved and worsened.
+left: The normal findings at the first visit, the sport behind his old injuries and the full set of morning observations.
 L: Dr S Leyshon
 L: Emergency Department Medical Officer
 L: PA Hospital
@@ -136,6 +148,8 @@ title: Referral to a surgical registrar — enlarging thyroid swelling with hoar
 source: Sandra Marcus case notes
 shas: a6f2910d
 phrases: … in whom I suspect a thyroid malignancy | Over the past month, the swelling has increased in size | She was initially reluctant to consider surgery | She did not return for follow-up until today | She has now agreed to surgical intervention
+kept: The rapid growth, hoarse voice, swallowing difficulty and lymph nodes, because they suggest malignancy. Her change of mind about surgery tells the surgeon that she is ready to proceed.
+left: The sore throat after her trip, her father's heart attack, her child, her BMI, normal observations and the missed appointment.
 L: Dr Phillip Wright
 L: Surgical Registrar
 L: Brisbane General Hospital
@@ -146,7 +160,7 @@ L: Dear Dr Wright,
 L: Re: Ms Sandra Marcus, DOB 15 January 1983
 L: I am writing to refer Ms Marcus, a 36-year-old librarian with an enlarging thyroid swelling, for further assessment to exclude malignancy.
 L: Today, Ms Marcus reported that the swelling had grown over the past month. She has also had difficulty swallowing for three weeks and a hoarse voice for one week. On examination, the thyroid was enlarged and firm, with limited mobility, and there were enlarged lymph nodes on the right side.
-L: She first mentioned the swelling on 5 July, when it had been present for two months. It was painless, measured 2 cm by 2 cm and moved on swallowing, and no lymph nodes were palpable. Her thyroid function tests were normal. However, an ultrasound showed multiple nodules, with calcification in both lobes. I diagnosed a multinodular goitre and recommended a surgical review. Ms Marcus was reluctant to consider surgery at that time and asked for a week to think it over, but she did not attend her next appointment. She now accepts surgical intervention.
+L: She first mentioned the swelling on 5 July, when it had been present for two months. It was painless, measured 2 cm by 2 cm and moved on swallowing, and no lymph nodes were palpable. Her thyroid function tests were normal. However, an ultrasound showed multiple nodules, with calcification in both lobes. I diagnosed a multinodular goitre and recommended a surgical review. Ms Marcus was reluctant to consider surgery at that time, but she now accepts it.
 L: Ms Marcus has asthma, for which she uses a Ventolin inhaler, and had an appendicectomy at the age of 15. She has no known drug allergies. Her mother died of colon cancer.
 L: In view of these rapid changes, I would be grateful for an early appointment.
 L: Yours sincerely,
@@ -156,8 +170,10 @@ L: Doctor
 kind: letter
 title: Urgent referral to an emergency consultant — COVID-19 with respiratory failure and confusion
 source: James Chen case notes
-shas: 5c43a1ec
+shas: 5c43a1ec 565a0c74
 phrases: … who has confirmed COVID-19 and requires … | He is confused and unable to say who or where he is | His condition has deteriorated despite … | Please take appropriate infection-control precautions | He is being transferred to you by ambulance
+kept: Today's confusion, breathing, blood gases and chest X-ray, because they show why he needs intensive care. Diabetes, asthma and obesity raise his risk, and normal independence shows how far he has declined.
+left: His father's stroke, family details, mild earlier observations, sleep, and the recent urinary infection.
 L: Emergency Consultant
 L: Orange Hospital
 L: 754 High Street
@@ -166,10 +182,10 @@ L: 20 February 2020
 L: Dear Doctor,
 L: Re: Mr James Chen, DOB 18 September 1950
 L: Thank you for urgently admitting Mr Chen, a 69-year-old man with confirmed COVID-19, who needs intensive care and ventilatory support. He is being transferred to you by ambulance.
-L: Today, Mr Chen has acute shortness of breath and a worsening cough. For three days, he has been sleeping poorly, muttering to himself and disorientated in person, time and place. On examination, he was clammy, with a temperature of 39°C, a blood pressure of 100/60, a pulse of 60 and a respiratory rate of 23. His oxygen saturation was 95% on room air, and the crackles in his chest had worsened.
+L: Today, Mr Chen has acute shortness of breath and a worsening cough. For three days, he has been disorientated in person, time and place. On examination, he was clammy, with a temperature of 39°C, a blood pressure of 100/60, a pulse of 60 and a respiratory rate of 23. His oxygen saturation was 95% on room air, and the crackles in his chest had worsened.
 L: A chest X-ray shows bilateral patchy infiltrates, and an ECG shows right axis deviation. His arterial blood gases show a pH of 7.23 with low oxygen and raised carbon dioxide levels.
-L: His illness began with cold symptoms, vomiting and body aches. On 4 February, he reported having met a relative from China three days earlier. He was treated with Augmentin then and again on 15 February, when he had a productive cough and chest crackles.
-L: Mr Chen has type 2 diabetes, asthma and obesity. He takes metformin 1,000 mg twice daily and uses a Symbicort inhaler, and he recently had nitrofurantoin for a urinary tract infection. He lives in a retirement village and is normally independent.
+L: His illness began with cold symptoms, vomiting and body aches. On 4 February, he reported recent contact with a relative from China. He was treated with Augmentin then and again on 15 February.
+L: Mr Chen has type 2 diabetes, asthma and obesity. He takes metformin 1,000 mg twice daily and uses a Symbicort inhaler. He lives in a retirement village and is normally independent.
 L: Please contact me if you need any further information.
 L: Yours faithfully,
 L: Doctor
@@ -181,6 +197,8 @@ title: Referral to an ophthalmologist — reduced vision, glare and halos in a 7
 source: Lucas Sheppard case notes
 shas: 446746f9
 phrases: … whose vision has recently deteriorated | He describes halos around lights and sensitivity to glare | His glasses no longer help | He has had type 2 diabetes for 25 years | I will review him in one month
+kept: The visual symptoms, night driving, last retinopathy screening and full diabetic treatment, because an eye specialist needs them to judge the cause and plan surgery.
+left: The normal kidney ultrasound, how each insulin was changed over 20 years and the routine advice about compliance.
 L: Dr David Trump
 L: Ophthalmologist
 L: Calvary Hospital Bruce
@@ -192,7 +210,7 @@ L: Dear Dr Trump,
 L: Re: Mr Lucas Sheppard, aged 75
 L: I am writing to refer Mr Sheppard, a retired man with long-standing type 2 diabetes, who has reduced visual acuity. I suspect a diabetic cataract and would appreciate your assessment and management.
 L: At his appointment today, Mr Sheppard reported that he could not see well and had trouble driving at night. He described halos around lights and increased sensitivity to light and glare. He wears glasses for both near and distance vision, but these have not worked well lately. Examination confirmed that his visual acuity was reduced. At his last retinopathy screening five years ago, only minor changes were found.
-L: Mr Sheppard has had diabetes for 25 years. He was treated with oral medication for the first five years and has been on insulin for the past 20. He currently uses Levemir, 30 units at night, and Actrapid, 12 units with breakfast and lunch, and he is fully compliant with his treatment. A kidney ultrasound was normal. He also has hypertension and had bilateral hip replacements in 2010.
+L: Mr Sheppard has had diabetes for 25 years. He was treated with oral medication for the first five years and has been on insulin for the past 20. He currently uses Levemir, 30 units at night, and Actrapid, 12 units with breakfast and lunch, and he is fully compliant with his treatment. He also has hypertension and had bilateral hip replacements in 2010.
 L: He lives alone, but his son and daughter-in-law help him every day. His son, John, is his next of kin.
 L: I will review Mr Sheppard in one month and would be grateful for a report of your findings.
 L: Yours sincerely,
@@ -204,6 +222,8 @@ title: Urgent referral to a gastrointestinal surgeon — massive abdominal diste
 source: Fred Davies case notes
 shas: d1a9222e
 phrases: … with suspected acute colonic pseudo-obstruction | His abdomen has become progressively distended over four days | Although he is passing flatus, he has not opened his bowels for … | There was no guarding or rebound tenderness | He was recently discharged after …
+kept: The hugely distended abdomen, the X-ray and the raised white cells, because they explain the request for a CT scan and surgical review. The recent COPD admission is relevant to his risk.
+left: The hospital drugs used for his COPD, an old knee operation, normal sodium and the statement that he does not drink or use drugs.
 L: Gastrointestinal Surgeon
 L: Spirit Main Hospital
 L: Newark Road
@@ -212,10 +232,10 @@ L: 14 December 2019
 L: Dear Doctor,
 L: Re: Mr Fred Davies, aged 65
 L: I am writing to refer Mr Davies, who has suspected acute colonic pseudo-obstruction. He needs urgent admission, a CT scan of the abdomen and pelvis, and an assessment for possible surgery.
-L: Mr Davies presented to our Emergency Department today with a hugely distended abdomen, which had worsened over four days. He has mild diffuse pain, nausea, a poor appetite and difficulty breathing, but has not vomited. Although he is passing flatus, he last opened his bowels five days ago.
-L: On examination, he was uncomfortable lying flat and had a dry mouth. His pulse was 104, respiratory rate 22, blood pressure 112/84 and oxygen saturation 92% on room air. He was afebrile. His abdomen was very distended and tympanic, with mild diffuse tenderness but no guarding or rebound. An X-ray showed massive dilatation of the caecum, ascending colon and transverse colon.
+L: Mr Davies presented today with a hugely distended abdomen, which had worsened over four days. He has mild diffuse pain, nausea, a poor appetite and difficulty breathing, but has not vomited. Although he is passing flatus, he last opened his bowels five days ago.
+L: On examination, he was uncomfortable lying flat and had a dry mouth. His pulse was 104, respiratory rate 22, blood pressure 112/84 and oxygen saturation 92% on room air. He was afebrile. His abdomen was very distended and tympanic, but there was no guarding or rebound. An X-ray showed massive dilatation of the caecum, ascending colon and transverse colon.
 L: Blood tests showed a white cell count of 14,000, a urea nitrogen of 43 mg/dL and a slightly low potassium of 3.5 mmol/L.
-L: From 15 to 22 November, Mr Davies was in hospital with an exacerbation of COPD, and he was discharged on a short course of prednisone. He also has hypothyroidism, hypertension and hyperlipidaemia, and has a 50-pack-year smoking history. His medications are levothyroxine, amlodipine, atorvastatin and inhalers.
+L: From 15 to 22 November, Mr Davies was in hospital with an exacerbation of COPD, and he was discharged on a short course of prednisone. He also has hypothyroidism, hypertension and hyperlipidaemia. His medications are levothyroxine, amlodipine, atorvastatin and inhalers.
 L: Thank you for your urgent attention.
 L: Yours faithfully,
 L: Doctor
@@ -226,6 +246,8 @@ title: Discharge letter to a GP — 90-year-old after a fall, with pending resul
 source: Sierra Fredrick case notes
 shas: c8b623d5
 phrases: … who is being discharged today following a fall | No fractures were found, but … | The following results will be available on … | She would benefit from an assessment by … | There has been no change to her regular medication
+kept: The results still awaited, the assessments requested and the risks at home (stairs, being alone and mild dementia), because the GP must act on these.
+left: Old operations, how the neighbour found her, normal observations and blood tests, and the doses of her unchanged medicines.
 L: Dr John Smith
 L: General Practitioner
 L: 6 Fairway Road
@@ -234,7 +256,7 @@ L: 9 December 2019
 L: Dear Dr Smith,
 L: Re: Mrs Sierra Fredrick, DOB 8 February 1929
 L: I am writing to update you on Mrs Fredrick, who is being discharged today following a fall on 7 December. She requires follow-up of outstanding results and an assessment of her needs at home.
-L: Mrs Fredrick fell while coming down the stairs and was brought in by ambulance with a suspected hip fracture. However, X-rays of her pelvis and hips showed no fracture. Apart from bruises on her right elbow, she was uninjured, had a full range of hip movement and walked without pain. Her ECG, blood count and renal function were normal.
+L: Mrs Fredrick fell while coming down the stairs and was brought in with a suspected hip fracture. However, X-rays showed no fracture. Apart from bruises on her right elbow, she was uninjured and walked without pain.
 L: The X-rays did show osteopenia, and she also has a nodular goitre. Her MMSE score was 22, consistent with mild dementia, although she is competent to make decisions.
 L: Mrs Fredrick lives with her son, but is alone during the day. Her bedroom is upstairs and her bathroom is downstairs, so she uses the stairs frequently. She walks with a stick.
 L: I would be grateful if you could follow up her thyroid function, HbA1c and urine (MSU) results, which will be available tomorrow. Please also arrange a geriatric review, and ask the Aged Care Assessment Team to assess her need for help at home, so that further falls can be prevented. In addition, I recommend referral to an endocrinologist regarding the osteopenia.
@@ -249,6 +271,8 @@ title: Discharge letter to a GP — 18-year-old after an above-knee amputation, 
 source: Ling Wu case notes (Medicine version)
 shas: dc020d6a
 phrases: … who is being discharged today after … | Her recovery was complicated by phantom limb pain | She has become withdrawn and is afraid of being seen in public | Please monitor her for signs of post-traumatic stress disorder | She will be reviewed at the Trauma Clinic on …
+kept: Her mental state, because it is the main reason for follow-up, then healing, mobility, phantom pain, medicines and the clinic date.
+left: Her university course, housing details, emergency observations, coma score and normal head scan.
 L: Dr Mike Edmondson
 L: Glenfield Family Medical Practice
 L: 12 Trafalgar Street
@@ -257,7 +281,7 @@ L: 10 May 2019
 L: Dear Dr Edmondson,
 L: Re: Ms Ling Wu, DOB 1 March 2001
 L: Your patient, Ms Wu, is being discharged into your care today following an above-knee amputation of her left leg. I would be grateful if you could monitor her recovery, particularly her mental health.
-L: Ms Wu was admitted on 8 April after a car skidded and collided with her bicycle. She had an open fracture of the left tibia and fibula with near amputation, and surgery was performed the same day. A CT scan of her head was normal.
+L: Ms Wu was admitted on 8 April after a car skidded and collided with her bicycle. She had an open fracture of the left tibia and fibula with near amputation, and surgery was performed the same day.
 L: Her wound has almost healed, the sutures have been removed and there is no sign of infection. She developed phantom limb pain, which has since improved. She can transfer independently and walk short distances with a rolling walker. She has been taught to bandage the stump, and her parents will help her with daily activities.
 L: However, Ms Wu has been anxious and withdrawn, and she is afraid of being seen in public. Please monitor her for signs of post-traumatic stress disorder and arrange trauma-focused cognitive behavioural therapy if required.
 L: Her discharge medications are Neurontin 100 mg every eight hours, amitriptyline 10 mg three times daily, tramadol 100 mg at night, and Paracetamol Osteo 665 mg every eight hours as needed.
@@ -272,6 +296,8 @@ title: Referral to a new GP — follow-up after emergency surgery for an aortic 
 source: Yanlin Ma case notes (clonidine is printed in milligrams in the notes, so drug strengths are left to the enclosed list)
 shas: 1260c168
 phrases: As he does not have a regular GP, … | … underwent emergency surgery for a type A aortic dissection | His INR should be maintained between … | … can be weaned once his blood pressure is stable | He will be seen in cardiac outpatients at …
+kept: The operation and mechanical valve, the INR target, the blood pressure limit and the medicines to reduce or stop, because a new GP has to manage them.
+left: The day-by-day recovery, doses of every medicine (a list is enclosed), his height and weight, and physiotherapy details.
 L: Dr Janine McArdle
 L: General Practitioner
 L: University Medical Centre
@@ -280,8 +306,8 @@ L: 9 April 2019
 L: Dear Dr McArdle,
 L: Re: Mr Yanlin Ma, DOB 12 March 1986
 L: Thank you for taking over the care of Mr Ma, an international PhD student who is being discharged today after emergency cardiothoracic surgery. He does not currently have a GP.
-L: On 31 March, Mr Ma presented with severe chest and back pain. A CT scan showed a severely dilated ascending aorta and a type A dissection. He had acute pulmonary oedema and aortic valve incompetence. The dissection was repaired and his aortic root was replaced with a mechanical valve. He was hypertensive after the operation, but his blood pressure stabilised by the third day and his recovery has been satisfactory.
-L: Mr Ma has had high blood pressure since late 2016. He smokes five to six cigarettes a day and has a BMI of 30. His father died of an aortic aneurysm at the age of 44. He has no known allergies.
+L: On 31 March, Mr Ma presented with severe chest and back pain. A CT scan showed a severely dilated ascending aorta and a type A dissection. The dissection was repaired and his aortic root was replaced with a mechanical valve. His recovery has been satisfactory.
+L: Mr Ma has had high blood pressure since late 2016. He smokes five to six cigarettes a day and has a BMI of 30. His father died of an aortic aneurysm at the age of 44.
 L: Mr Ma is taking warfarin 3 mg at night. Queensland Medical Laboratory will monitor his INR, which should be maintained between 2.5 and 3.5. Please keep his blood pressure at or below 120/80, and wean isosorbide mononitrate and clonidine once it is stable. I would also be grateful if you could check his haemoglobin, stop oxycodone when possible, and provide wound care and advice on weight loss and smoking.
 L: He has been referred to Toowong Cardiac Rehabilitation and will attend cardiac outpatients at three and six months. A full medication list is enclosed.
 L: Yours sincerely,
@@ -294,6 +320,8 @@ title: Urgent referral to a gastroenterologist — bloody diarrhoea and raised i
 source: Ms Foukles case notes
 shas: c3c9c3e6
 phrases: … for urgent assessment and a definitive diagnosis | She has been passing blood in her stools | Her symptoms are affecting her work and social life | Her coeliac screen was negative | She believes that she may have Crohn's disease
+kept: The bloody diarrhoea, masses and raised inflammatory markers, because they suggest inflammatory bowel disease. Her anxiety and dislike of medication will affect treatment.
+left: The past gastroenteritis abroad, her dairy intake and smaller details of her social life.
 L: Dr Lucas
 L: Gastroenterology Department
 L: 6 April 2019
@@ -302,7 +330,7 @@ L: Re: Ms Foukles, aged 34
 L: I am writing to refer Ms Foukles, who has bloody diarrhoea and raised inflammatory markers, for urgent assessment and a definitive diagnosis. I suspect inflammatory bowel disease.
 L: At her visit today, Ms Foukles reported blood in her stools, diarrhoea up to seven times in one day and intermittent, severe stomach cramps. She is usually tired, and her health is affecting both her work and her social life. She is concerned that she may have Crohn's disease. On examination, I noted abdominal tenderness and palpable masses.
 L: Blood tests showed anaemia, an erythrocyte sedimentation rate of 28 and a C-reactive protein of 55. Her coeliac screen was negative, and her faecal calprotectin was 38.
-L: Ms Foukles has had digestive problems since childhood. She attributed these to irritable bowel syndrome, but this was never confirmed by a doctor. She has reduced her intake of dairy products. In 2017, she had gastroenteritis while in the United States, from which she recovered. She also has anxiety and panic attacks, for which she attends counselling, and is reluctant to take medication.
+L: Ms Foukles has had digestive problems since childhood. She attributed these to irritable bowel syndrome, but this was never confirmed by a doctor. She also has anxiety and panic attacks, for which she attends counselling, and is reluctant to take medication.
 L: She lives alone, smokes 10 to 15 cigarettes a day and has a job that involves extensive travel, although she has had to reduce her hours. I have recommended a Mediterranean diet in the meantime.
 L: I would be grateful if you could see her as soon as possible.
 L: Yours sincerely,
@@ -314,6 +342,8 @@ title: Referral to a paediatric endocrinologist — 10-year-old with a growing g
 source: Ruth Devotch case notes
 shas: c9b9fdf2
 phrases: … who has a goitre and symptoms of mild hypothyroidism | Her TSH has risen from … to … | A specialist advised by telephone that … | Her thyroid antibodies were strongly positive | There is a family history of autoimmune disease
+kept: The growth of the goitre, the rising TSH and the strongly positive antibodies, because together they show progress towards hypothyroidism.
+left: Her hobbies, perforated eardrum, food sensitivities, her brother, height, and the skin creams she no longer needs.
 L: Dr Sean Smile
 L: Paediatric Endocrinologist
 L: Spirit Medical Centre
@@ -324,7 +354,7 @@ L: Dear Dr Smile,
 L: Re: Ruth Devotch, DOB 12 June 2009
 L: I am writing to refer Ruth, a 10-year-old schoolgirl who has an enlarging goitre and symptoms of mild hypothyroidism, for your assessment.
 L: On 9 December, Ruth was increasingly tired and had cold limbs, and the swelling in her neck had noticeably increased. Today, her thyroid gland was enlarged and smooth, with no lymphadenopathy. Her pulse, blood pressure and reflexes were normal. An ultrasound showed a non-specific goitre and thyroglossal cysts. Her TSH has risen to 5.09 mIU/L, while her T4 (13.2 pmol/L) and T3 (6.1 pmol/L) remain normal.
-L: Ruth's mother first noticed the swelling a year ago, when Ruth was also constipated. In December 2018, an ultrasound showed a gland at the upper limit of normal size, with increased vascularity and a small cyst. Her TSH was 3.24 mIU/L, but her thyroid antibodies were strongly positive. A specialist advised by telephone that she should be referred if she developed symptoms.
+L: Ruth's mother first noticed the swelling a year ago, when Ruth was also constipated. In December 2018, an ultrasound showed a gland at the upper limit of normal size. Her TSH was 3.24 mIU/L, but her thyroid antibodies were strongly positive. A specialist advised by telephone that she should be referred if she developed symptoms.
 L: Her vitamin D level was low at 35 and is now 48. She takes OsteVit-D, and I have advised her to increase the dose.
 L: Ruth has had eczema since birth. A recent infected flare-up has settled with Keflex and Elocon ointment. Her paternal grandmother and aunts have rheumatoid arthritis.
 L: I look forward to receiving your opinion and advice.
@@ -338,6 +368,8 @@ title: Referral to a child psychiatrist — 9-year-old with social and behaviour
 source: Jackson Martin case notes
 shas: c622dad9
 phrases: … for a full psychiatric assessment | He has difficulty picking up on social cues | He made no eye contact and gave minimal answers | His teachers are concerned about … | He has not previously had a psychiatric assessment
+kept: The social difficulties, repetitive behaviour, poor eye contact and early speech delay, because these support the preliminary diagnosis. Family stress is relevant to a psychiatrist.
+left: His tonsillectomy, broken finger, vaccinations and his parents' jobs.
 L: Dr Jane Bradshaw
 L: Child Psychiatrist
 L: Wickham Terrace
@@ -347,9 +379,9 @@ L: 28 July 2020
 L: Dear Dr Bradshaw,
 L: Re: Jackson Martin, DOB 12 March 2011
 L: I am writing to refer Jackson, a nine-year-old boy with social and behavioural difficulties, for a full psychiatric assessment. My preliminary diagnosis is autism spectrum disorder.
-L: On 3 July, Jackson's parents reported that he had been in a fist fight with three other children. His teachers are concerned, and his school reports have declined over the past two terms. At home, he becomes very angry over minor events, spends long periods alone in his room and plays with only one toy. During the consultation, he had a vague facial expression, made no eye contact and gave minimal answers to questions.
+L: On 3 July, Jackson's parents reported that he had been in a fist fight with three other children. His teachers are concerned, and his school reports have declined over the past two terms. At home, he becomes very angry over minor events and spends long periods alone. During the consultation, he had a vague facial expression, made no eye contact and gave minimal answers to questions.
 L: Jackson has difficulty making friends and picking up on social cues such as body language and humour. He prefers to play alone, although he has one close friend, and he shows repetitive behaviour, including spinning and twirling.
-L: He was found to have delayed speech at the age of three and attended speech therapy, with minimal improvement after six months. A hearing assessment was normal. Follow-up was interrupted when the family moved to a rural area, and they returned to Brisbane in January. He takes no regular medication.
+L: He was found to have delayed speech at the age of three and attended speech therapy, with minimal improvement after six months. A hearing assessment was normal. Follow-up was interrupted when the family moved away.
 L: Jackson lives with his mother, stepfather and two stepbrothers. His parents divorced in 2016. His mother has a history of depression, drug use and binge drinking.
 L: Thank you for seeing Jackson. I look forward to your report.
 L: Yours sincerely,

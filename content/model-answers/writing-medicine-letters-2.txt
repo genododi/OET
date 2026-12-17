@@ -6,6 +6,8 @@ title: Referral to an endocrinologist — suspected polycystic ovary syndrome an
 source: WRITING TASKS_ · Medicine, OET March 2014, pages 9–10
 shas: a91ea113@9-10 9082ae1c 51df1b8b d5ebda40 1ad5d314@44-45
 phrases: I am writing to refer … for assessment of possible … | Recent investigations revealed … | Of relevance, … | A pelvic ultrasound has been ordered and the results will be forwarded to you
+kept: Irregular periods, acne, hirsutism, weight gain and hormone results, because they support the diagnosis. The raised prolactin is named because it needs its own explanation.
+left: Her parents' divorce, bronchitis, asthma triggers, each acne treatment and the normal examinations as a teenager.
 L: Dr Susan Clayton
 L: Endocrinologist
 L: Women's Health Centre
@@ -28,6 +30,8 @@ title: Discharge update to a GP — 81-year-old after a total knee replacement a
 source: WRITING TASKS_ · Medicine, OET March 2015, pages 11–12
 shas: a91ea113@11-12 4fbf7cde eba1c051
 phrases: I am writing to update you on … following … | Her postoperative course was complicated by … | She was discharged on … | I would be grateful if you could review her in one week and repeat …
+kept: Warfarin changes, INR, haemoglobin and the tests due in one week, because the GP must act on them. Mobility and home nursing show how she will manage.
+left: Daily observations on the ward, pain pump details, antibiotics during surgery and the date the clips came out.
 L: Dr Tony Jones
 L: Private Practice
 L: 12 New Street
@@ -35,9 +39,9 @@ L: Stillwater
 L: 21 March 2015
 L: Dear Dr Jones,
 L: Re: Ms Betty Johnson, 12 Merry Street, Stillwater
-L: I am writing to update you on Ms Johnson, an 81-year-old widow, who has been discharged today following a right total knee replacement on 25 February 2015 and subsequent rehabilitation.
+L: I am writing to update you on Ms Johnson, who has been discharged today following a right total knee replacement on 25 February 2015 and subsequent rehabilitation.
 L: Ms Johnson has a history of osteoarthritis, an aortic valve replacement and a pacemaker, for which she takes warfarin. Her warfarin was stopped before surgery and bridged with enoxaparin.
-L: Postoperatively, she required a blood transfusion for a haemoglobin of 80 g/L, and she was started on iron supplements. Her haemoglobin improved to 111 g/L. Warfarin was restarted on the second day, and enoxaparin was ceased once her INR reached 3.0. Her wound healed well, and the clips were removed by 6 March.
+L: Postoperatively, she required a blood transfusion for a haemoglobin of 80 g/L, and she was started on iron supplements. Her haemoglobin improved to 111 g/L. Warfarin was restarted on the second day, and enoxaparin was ceased once her INR reached 3.0. Her wound healed well.
 L: She was then transferred to rehabilitation, where her mobility and independence improved steadily. Her INR rose to 3.8 on 14 March, so her warfarin dose was reduced to 4mg at night. She now walks with a stick or frame and needs minimal assistance with showering.
 L: Her discharge medications are warfarin 4mg at night, Feratab 150mg in the morning, paracetamol 1g four times a day and oxycodone 5–10mg as needed. Home nursing has been arranged, and she has a rehabilitation appointment in two weeks.
 L: I would be grateful if you could review her in one week and repeat her full blood count and INR.
@@ -50,6 +54,8 @@ title: Referral to a memory clinic — 85-year-old with progressive memory loss
 source: WRITING TASKS_ · Medicine, OET April 2015, pages 13–14
 shas: a91ea113@13-14 e1641498 7238a700 50d5406e d5ea7ffe b093acd0
 phrases: I am writing to request a full memory assessment and diagnosis for … | Her family has noticed … | A brief cognitive assessment showed … | Thank you for your assistance
+kept: Examples of forgetting, the results of the short test, family history and living alone, because the memory clinic needs them to judge diagnosis and risk.
+left: Normal blood tests, cholesterol figures, shower arrangements and medicine doses.
 L: Dr Jones
 L: Newton Memory Clinic
 L: 400 Rail Road
@@ -72,6 +78,8 @@ title: Referral to a rheumatologist — recurrent gout in a patient worried abou
 source: WRITING TASKS_ · Medicine, OET May 2014, pages 15–16
 shas: a91ea113@15-16 55d308fa d9af870a cf65b6a1 73b2ab58 376dbfa1
 phrases: I am writing to refer … at his request | In my opinion, … is the more likely explanation | Investigations showed … | I have enclosed a copy of his pathology results
+kept: The number of attacks, poor use of medication, urate level and X-ray, because they support gout. His father's illness explains why he asked for a second opinion.
+left: Childhood bronchitis, appendicectomy, his mother's death, normal observations and full dose schedules.
 L: Dr Malcolm Still
 L: Rheumatologist
 L: 5 Grant Street
@@ -83,6 +91,6 @@ L: I am writing to refer Mr Seymour, a 60-year-old retired academic, who has rec
 L: Mr Seymour has had recurrent episodes of inflammation of the first toe since 2010. This is his third attack in eight months. He stopped taking allopurinol a few months ago after a period without symptoms, and he took colchicine and indomethacin erratically and at sub-therapeutic doses. He drinks heavily, consuming five to six beers and three glasses of wine a day.
 L: On examination on 25 April, his left first toe was moderately inflamed and very painful, with no other joints involved. Investigations showed a raised urate level of 0.48 mmol/L and a mildly elevated CRP of 6.0 mg/L. An X-ray revealed only minor degenerative changes in the left first metatarsophalangeal joint.
 L: With full-dose medication, the attack is now subsiding. I have restarted long-term allopurinol and reinforced advice on diet and alcohol. In my opinion, poor adherence is the more likely cause of his recurrent attacks.
-L: I have enclosed a copy of his pathology results. I would value your opinion on further treatment or investigations.
+L: His pathology results are enclosed. I would value your opinion on further treatment or investigations.
 L: Yours sincerely,
 L: Doctor

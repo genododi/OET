@@ -4,6 +4,8 @@ title: Referral to an orthopaedic surgeon — L5/S1 disc protrusion with nerve r
 source: Gracy Williams case notes
 shas: 7c97e77c 1ad5d314@31-32
 phrases: … whose symptoms have not responded to conservative treatment | She has numbness and tingling in both legs | An MRI scan revealed … compressing the left S1 nerve root | We have discussed the possibility of surgery | Please note that she is allergic to penicillin
+kept: The leg symptoms, reflexes, MRI level and failed treatment, because they decide whether surgery is needed. Penicillin allergy matters before an operation.
+left: Her grandparents, childhood infections, typhoid fever, and the fact that she does not smoke or drink.
 L: Dr Patrick John
 L: Orthopaedic Surgeon
 L: Surgical Outpatient Clinic
@@ -15,7 +17,7 @@ L: I am writing to refer Mrs Williams, a 67-year-old housewife with a disc protr
 L: Mrs Williams presented on 20 April with a two-week history of back pain and weakness, and severe pain, numbness and tingling in both legs, especially when walking. Analgesics had not helped. She was highly distressed and walked slowly because of the pain. Her deep tendon reflexes were slow, and a straight-leg raise (Lasègue) test was abnormal. Her temperature was 38.2°C, her pulse was 100 and her blood pressure was 140/80.
 L: An MRI scan showed a focal left-sided protrusion at L5/S1, compressing the descending left S1 nerve root.
 L: I prescribed ibuprofen 200 mg and Voltaren gel. However, when I reviewed her today, the pain had increased. We have therefore discussed the option of surgery.
-L: Mrs Williams has a BMI of 32.4. Her past history includes a road traffic accident in 1990 and a hysterectomy for a uterine fibroid in 2013. She does not smoke or drink alcohol. Her mother has diabetes and her father has hypertension. Please note that she is allergic to penicillin.
+L: Mrs Williams has a BMI of 32.4. Her past history includes a road traffic accident in 1990 and a hysterectomy for a uterine fibroid in 2013. Her mother has diabetes and her father has hypertension. Please note that she is allergic to penicillin.
 L: In view of her worsening pain, I would appreciate an early appointment.
 L: Yours sincerely,
 L: Doctor
@@ -26,6 +28,8 @@ title: Referral to a dietitian — diabetes education and dietary management aft
 source: Melissa Gardens case notes
 shas: 0d38ecaa 1ad5d314@37-39
 phrases: … who has requested advice on diabetes and diet | She was recently treated for a hypoglycaemic episode | Her cholesterol remains high | I have increased her atorvastatin to … | Please advise her on how to avoid further episodes
+kept: Blood sugar, cholesterol, weight, the low-sugar episode and the gastric ulcer, because a dietitian must plan meals around all of them.
+left: Her penicillin allergy, appendicectomy, jaundice, breast lump, menopause and her grandparents. None of them affects her diet.
 L: Dr Gerald Michael
 L: Dietitian
 L: Newton Hospital
@@ -33,10 +37,10 @@ L: 30 March 2018
 L: Dear Dr Michael,
 L: Re: Mrs Melissa Gardens, DOB 7 November 1954
 L: I am writing to refer Mrs Gardens, a 63-year-old retired teacher with type 2 diabetes and high cholesterol, for dietary management. She has asked for education about diabetes and her diet.
-L: Yesterday, Mrs Gardens fainted at home. She was semi-conscious, cold and sweating heavily, and had trouble talking. Her blood sugar level was 3.5 mmol/L. She recovered after intravenous dextrose and was stable after two hours of observation.
+L: Yesterday, Mrs Gardens fainted at home. She was semi-conscious, and her blood sugar level was 3.5 mmol/L. She recovered after intravenous dextrose and was stable after two hours of observation.
 L: Today's results show a fasting blood sugar of 5.6 mmol/L, a two-hour level of 7 mmol/L and an HbA1c of 6.7%. Her kidney and liver function are normal. However, her cholesterol is raised at 6.2, with an LDL of 3.6 and triglycerides of 2.4. I have therefore increased her atorvastatin from 10 mg to 20 mg. She also takes metformin 500 mg and glipizide 5 mg daily.
 L: I would be grateful if you could provide Mrs Gardens with a meal plan that will lower her cholesterol and keep her blood sugar stable. It is also important that she knows how to prevent, recognise and treat low blood sugar. Please bear in mind that she had a gastric ulcer in 2016. Her weight is 65 kg and her BMI is 25.3.
-L: Mrs Gardens does not smoke or drink alcohol. Both of her parents have hypertension, and her mother also has diabetes.
+L: Her mother also has diabetes.
 L: I look forward to receiving your recommendations.
 L: Yours sincerely,
 L: Doctor
@@ -47,6 +51,8 @@ title: Letter to an occupational therapist — workplace assessment for a wareho
 source: Michael Reed case notes
 shas: 192eee0e
 phrases: … to request an assessment of his workplace | He has been certified fit to return with amended duties | He should avoid lifting and take regular breaks | Please advise on which duties he can safely perform | His employer is supportive
+kept: His current limits, the physical demands of his job and the amended duties, because the assessor will compare them directly.
+left: Rugby and fishing, childhood operations, his penicillin allergy, the days of each certificate and family worries.
 L: Mr Asad Iqbal
 L: Occupational Therapist
 L: Golders Park Occupational Health Centre
@@ -55,11 +61,11 @@ L: 10 July 2019
 L: Dear Mr Iqbal,
 L: Re: Mr Michael Reed, DOB 24 October 1979
 L: I am writing to request a workplace assessment for Mr Reed, a 39-year-old warehouse operative who is returning to work after a severe lower back strain. Please advise on which duties he can safely perform.
-L: Mr Reed injured his back while gardening and continued to work, which made the pain worse. He first saw me on 3 June. An X-ray showed no disc problems. I prescribed diclofenac and carisoprodol, recommended gentle daily walking and referred him to a physiotherapist.
-L: He has been off work since then, and his progress has been slow. He can now walk for 20 to 25 minutes a day, and his range of movement has improved. However, he is still in pain, and at his review on 27 June, sitting or lying down for 20 minutes was painful. He has two physiotherapy sessions left.
+L: Mr Reed injured his back while gardening and continued to work, which made the pain worse. He first saw me on 3 June. An X-ray showed no disc problems. I prescribed diclofenac and carisoprodol and referred him to a physiotherapist.
+L: He has been off work since then, and his progress has been slow. He can now walk for 20 to 25 minutes a day, and his range of movement has improved. However, he is still in pain, and at his review on 27 June, sitting or lying down for 20 minutes was painful.
 L: Mr Reed's work involves picking orders, driving a forklift truck, standing and sitting for long periods, and occasional lifting. He also works shifts. I have certified him fit to return on amended duties, with no lifting and regular breaks.
-L: His employer is supportive and Mr Reed is keen to return. However, he is bored, worried about losing his job and anxious about the arrival of his second child.
-L: I would be grateful for a copy of your recommendations. Please contact me if you need further information.
+L: His employer is supportive and Mr Reed is keen to return. However, he is worried about losing his job.
+L: I would be grateful for a copy of your recommendations.
 L: Yours sincerely,
 L: Doctor
 L: Bayview Medical Centre
@@ -70,6 +76,8 @@ title: Urgent referral to a rheumatologist — recurrent gout with tophi, and ad
 source: Kenny Stewart case notes (the printed age does not match the date of birth, so only the date of birth is used)
 shas: ab429bbd
 phrases: … for an urgent appointment | This is his second attack in four months | He developed diarrhoea while taking colchicine | He is anxious because his brother has rheumatoid arthritis | I would appreciate your advice on secondary prevention
+kept: The inflamed joints, tophi and X-ray erosions, because they show established gout, then the side effects of colchicine, because they limit treatment. Alcohol is a risk he can change.
+left: A past chest infection, hernia repair, his parents' deaths, normal observations and his vaccinations.
 L: Dr Wysozynski
 L: Consultant Rheumatologist
 L: Kentucky Hospital
@@ -77,9 +85,9 @@ L: 10 October 2019
 L: Dear Dr Wysozynski,
 L: Re: Mr Kenny Stewart, DOB 17 May 1962
 L: I would be grateful if you could offer an urgent appointment to Mr Stewart, a retired nurse with recurrent gout. I would also appreciate your advice on secondary prevention.
-L: Mr Stewart presented today with a swollen, red and warm left big toe and left knee. He also had gouty tophi on his left ear. He was afebrile, with normal vital signs. Blood tests showed a white cell count of 14,000, with 78% neutrophils, and an X-ray of the toe showed "mouse-bitten" erosions.
-L: This is his second attack in four months. On 30 June, he had a two-week history of swelling in his right knee, and joint aspiration suggested gouty arthritis. I prescribed colchicine 500 micrograms three times daily, but he developed abdominal cramps and watery diarrhoea. The dose was therefore reduced to twice daily, with loperamide as needed. Gout was first diagnosed in 2009, but he was lost to follow-up. He has also been offered NSAIDs in the past but stopped taking them.
-L: Mr Stewart drinks 17 units of alcohol a week, often in binges, and has never smoked. He takes no regular medication. He is very anxious because his brother has rheumatoid arthritis, and he is reluctant to wait for an appointment. I have counselled him about this.
+L: Mr Stewart presented today with a swollen, red and warm left big toe and left knee. He also had gouty tophi on his left ear. He was afebrile. Blood tests showed a white cell count of 14,000, with 78% neutrophils, and an X-ray of the toe showed "mouse-bitten" erosions.
+L: This is his second attack in four months. On 30 June, he had a two-week history of swelling in his right knee, and joint aspiration suggested gouty arthritis. I prescribed colchicine 500 micrograms three times daily, but he developed abdominal cramps and watery diarrhoea. The dose was therefore reduced to twice daily, with loperamide as needed. Gout was first diagnosed in 2009, but he was lost to follow-up. He has also stopped taking NSAIDs in the past.
+L: Mr Stewart drinks 17 units of alcohol a week, often in binges, and has never smoked. He is very anxious because his brother has rheumatoid arthritis, and he is reluctant to wait for an appointment.
 L: Thank you for seeing Mr Stewart. I look forward to your recommendations.
 L: Yours sincerely,
 L: Doctor
@@ -90,6 +98,8 @@ title: Referral to a weight-loss surgeon — severe obesity with diabetes, hyper
 source: Andy Williams case notes
 shas: 590534a0
 phrases: … for evaluation of his obesity and advice on surgical options | He is now at his highest adult weight | He has tried several weight-loss programmes but … | He was previously reluctant to consider surgery | He is now keen to take control of his health
+kept: His weight history, failed programmes and related illnesses, because they decide whether surgery is suitable. His mood and binge eating affect how well he would cope afterwards.
+left: Meal times, eating out, his mother's good health, morning glucose readings and insulin level.
 L: Dr D Kurac
 L: Surgeon
 L: The Weight Centre
@@ -102,7 +112,7 @@ L: Re: Mr Andy Williams, aged 65
 L: I am writing to refer Mr Williams, a 65-year-old radiologist with severe obesity, for evaluation and advice on treatment, including surgery.
 L: Mr Williams is at his highest adult weight of 155.5 kg, with a height of 183 cm and a BMI of 46.6. He was obese as a child and has gained weight every decade. He has consulted a dietitian and completed several commercial and medical weight-loss programmes, but regained the weight within months. In the past, he was concerned about the complications of bariatric surgery. However, he now wants to learn about his options and will consider an operation if you recommend it.
 L: He has type 2 diabetes, hypertension, gout and sleep apnoea. His HbA1c is 6.1% and his triglycerides are 201 mg/dL. He takes NPH insulin (30 and 70 units), metformin 850 mg twice daily, atorvastatin 10 mg, lisinopril, nifedipine, allopurinol and vitamin B12.
-L: Mr Williams eats three meals a day, with the largest at 7.30 pm, and eats out about twice a week. He reports binge eating about once a month when he is stressed. He does not drink alcohol. He is depressed about financial problems and changes at work, and was recently divorced, but his partner is supportive and encourages him to seek help. His father and older sister are also obese.
+L: He reports binge eating about once a month when he is stressed. He does not drink alcohol. He is depressed about financial problems and changes at work, and was recently divorced, but his partner is supportive and encourages him to seek help. His father and older sister are also obese.
 L: I look forward to receiving your recommendations.
 L: Yours sincerely,
 L: Doctor
@@ -114,6 +124,8 @@ title: Discharge letter to a GP — 89-year-old after a fall at home, with pendi
 source: Anne Jenkins case notes (Emergency Department)
 shas: 64c43332
 phrases: … who was seen in our Emergency Department after a fall | No fracture was found | I am concerned about her ability to care for herself | The outstanding results will be available on … | We have been unable to contact her children
+kept: The results still awaited, atrial fibrillation, osteoporosis, repeated falls and poor self-care, because the GP must act on them.
+left: Her pets, her children's jobs, old operations, medicine doses, ambulance observations and the message left for her daughter.
 L: Dr Arnold Zeimer
 L: 10 Hotham Street
 L: St Kilda 3002
@@ -121,8 +133,8 @@ L: 7 August 2018
 L: Dear Dr Zeimer,
 L: Re: Mrs Anne Jenkins, DOB 20 April 1929
 L: I am writing to inform you that Mrs Jenkins was seen in our Emergency Department today after a fall at home. She requires follow-up of outstanding test results and a review of her care needs.
-L: A neighbour heard Mrs Jenkins calling for help, as she could not get up by herself. No fracture was found. She had only healing grazes and a bruise on her elbows, could move both hips fully and walked without pain. However, X-rays showed osteoporosis. Her ECG showed atrial fibrillation at a rate of 67, and her blood count, kidney function and blood sugar were satisfactory.
-L: I am concerned about how Mrs Jenkins is managing. She is a widow who lives alone with no home help. She does not like her Meals on Wheels and was slightly dishevelled on arrival. Her neighbour reports several recent falls. She was not orientated to the date, although she is competent to make decisions. Her children live away, and we have left a message for her daughter.
+L: A neighbour heard Mrs Jenkins calling for help, as she could not get up by herself. No fracture was found. She had only grazes and a bruise, and walked without pain. However, X-rays showed osteoporosis. Her ECG showed atrial fibrillation at a rate of 67, and her blood count, kidney function and blood sugar were satisfactory.
+L: I am concerned about how Mrs Jenkins is managing. She is a widow who lives alone with no home help. She does not like her Meals on Wheels and was slightly dishevelled on arrival. Her neighbour reports several recent falls. She was not orientated to the date, although she is competent to make decisions. Her children live away.
 L: I would be grateful if you could follow up her thyroid function, digoxin level and urine culture, which will be available on 9 August. Please also arrange a geriatric review and discuss home help or residential placement with her.
 L: Her regular medication is unchanged: Oroxine, atenolol, digoxin, Astrix and Panadol Osteo. She is allergic to Elastoplast.
 L: Yours sincerely,
@@ -135,6 +147,8 @@ title: Referral to an allergist — relapse of childhood asthma after moving int
 source: Tom Riddle case notes
 shas: f78b9dd8
 phrases: … to identify the allergens that trigger his asthma | His symptoms began after he moved into … | His asthma had been well controlled for eight years | He required oxygen and intravenous corticosteroids | Please advise him on managing his environment
+kept: The cats, old carpet and floor sleeping, because an allergist will look for triggers, and the severity of the second attack.
+left: His football and classes, shoulder and kidney illnesses in the family, blood gases and exact blood pressure.
 L: Dr Ian Robson
 L: Allergist
 L: Central Hospital
@@ -146,7 +160,7 @@ L: I am writing to refer Mr Riddle, a 20-year-old student whose childhood asthma
 L: Mr Riddle first presented on 1 June with a two-week history of breathlessness, persistent coughing, wheezing and itchy eyes. He had recently moved into accommodation with two cats and a dusty old carpet, and he sleeps on the floor. His chest X-ray was clear, and spirometry showed a 20% improvement after a bronchodilator. I prescribed prednisone 50 mg for ten days, an albuterol inhaler and Symbicort, and advised him to avoid allergens.
 L: However, on 14 June, he reported waking every night and using albuterol five to six times a day. His eczema had also flared up. His respiratory rate was 32, his pulse was 122 and his oxygen saturation was 88%, with wheezing throughout both lungs. He responded well to oxygen, hourly albuterol and intravenous corticosteroids.
 L: Today, we discussed environmental triggers and the correct inhaler technique.
-L: Mr Riddle does not smoke and has no known allergies. His grandfather has asthma. He plays indoor football but has been missing classes because of his symptoms.
+L: Mr Riddle does not smoke and has no known allergies. His grandfather has asthma.
 L: Thank you for seeing Mr Riddle. I look forward to your findings.
 L: Yours sincerely,
 L: Doctor
@@ -157,6 +171,8 @@ title: Letter to a patient's regular GP — worsening asthma managed by a locum,
 source: Joy Fernandes case notes (the printed age and smoking history do not match the date of birth, so they are left out)
 shas: 0909be2c
 phrases: … who attended the practice twice during your absence | He was diagnosed with an infective exacerbation of asthma | His inhaler technique has improved | He still wheezes at work | Please consider referring him to the difficult asthma clinic
+kept: What changed while the GP was away, the referrals already made and what to do in three weeks. Past intensive care admissions show how serious an attack could be.
+left: His address, his father's and sister's illnesses, his skin cream, normal X-ray and possible reaction to hair spray.
 L: Dr John Hill
 L: General Practitioner
 L: Camberwell GP
@@ -165,10 +181,9 @@ L: 20 September 2019
 L: Dear Dr Hill,
 L: Re: Mr Joy Fernandes, DOB 14 October 1998
 L: I am writing to update you on Mr Fernandes, who attended the practice twice with worsening asthma during your annual leave. He will need a review in three weeks.
-L: Mr Fernandes first saw me on 12 September. He had increasing breathlessness on exertion, a night-time cough that was keeping him awake, and a worsening eczema rash. He was using more Ventolin but was not confident with his inhaler technique. He had a mild wheeze, and his peak flow was 350 L/min (ideal 400). His white cell count was raised, but his chest X-ray was normal. I diagnosed an infective exacerbation of asthma and prescribed a short course of steroids and antibiotics. The asthma nurse taught him how to use his inhaler with a spacer, and we discussed ways to stop smoking.
+L: Mr Fernandes first saw me on 12 September. He had increasing breathlessness on exertion, a night-time cough that was keeping him awake. He was not confident with his inhaler technique. He had a mild wheeze, and his peak flow was 350 L/min (ideal 400). I diagnosed an infective exacerbation of asthma and prescribed a short course of steroids and antibiotics. The asthma nurse taught him how to use his inhaler with a spacer, and we discussed ways to stop smoking.
 L: When I saw him today, his technique had improved and his blood count was normal. However, he still has headaches and wheezing at work and has been unable to stop smoking. I have therefore referred him to the smoking cessation clinic and the occupational health team, as his asthma may be work-related.
-L: If there is no improvement in three weeks, please consider referring him to the difficult asthma clinic. He has had two previous intensive care admissions. He is allergic to aspirin, penicillin and dog hair, and possibly to hair spray.
-L: Please contact me if you have any questions.
+L: If there is no improvement in three weeks, please consider referring him to the difficult asthma clinic. He has had two previous intensive care admissions. He is allergic to aspirin, penicillin and dog hair.
 L: Yours sincerely,
 L: Doctor
 L: Locum Doctor
@@ -179,6 +194,8 @@ title: Urgent referral to a neurologist — blurred and double vision, painful e
 source: Karen Smith case notes
 shas: 7340e269
 phrases: … who has developed sudden visual symptoms | The headache is different from her previous migraines | She is unable to move her right eye | On examination, there was a right-sided ptosis | She had a respiratory infection one week before …
+kept: The double vision, painful eye movements, ptosis and unusual headache, because they suggest a serious cause. Her usual migraine is included to show that this is different.
+left: Each old migraine visit, her normal observations, and how her antidepressant dose was changed.
 L: Dr Grace Parker
 L: Consultant Neurologist
 L: Newtown Hospital
@@ -188,8 +205,8 @@ L: Dear Dr Parker,
 L: Re: Mrs Karen Smith, DOB 10 June 1975
 L: I am writing to refer Mrs Smith, a 45-year-old medical receptionist with a severe headache and new visual symptoms, for urgent neurological assessment.
 L: Mrs Smith presented today with blurred vision for three days, double vision and a severe bifrontal headache for five days, which she says is unlike her usual migraines. She is unable to move her right eye, and movement of both eyes is painful, particularly on the right. Her husband has noticed that her right eye is bulging. She had an upper respiratory tract infection last week.
-L: On examination, she had a right-sided ptosis, but I found no protrusion of the eye and no sign of an eye infection. Her speech, power, sensation and reflexes were normal. Her temperature was 37.6°C, her blood pressure was 127/83 and her pulse was 80. She has no neck stiffness, nausea or vomiting.
-L: Mrs Smith was first treated for migraine with aura in 1997. Her attacks were managed with ibuprofen and Vicodin, and she had no further attacks by 2010. She was diagnosed with depression that year and was prescribed Zoloft, which was increased to 50 mg.
+L: On examination, she had a right-sided ptosis, but I found no protrusion of the eye and no sign of an eye infection. Her speech, power, sensation and reflexes were normal. She has no neck stiffness.
+L: Mrs Smith was first treated for migraine with aura in 1997. Her attacks were managed with ibuprofen and Vicodin, and she had no further attacks by 2010. She has taken Zoloft for depression since then.
 L: Her mother has migraine and her grandmother died of a stroke. Mrs Smith has a BMI of 31, does not smoke and drinks alcohol occasionally. She has no known allergies.
 L: I would appreciate your seeing Mrs Smith as a matter of urgency.
 L: Yours sincerely,
@@ -201,6 +218,8 @@ title: Urgent referral to a rheumatologist — acute gout with a tophus after ni
 source: David Taylor case notes (the printed age does not match the date of birth, so only the date of birth is used)
 shas: 997101dd
 phrases: … for urgent assessment of an acute attack of gout | He had been free of attacks since 2010 | The joint was red and inflamed, with a tophus … | I would appreciate your opinion on whether the tophus should be removed | I am also referring him to a urologist because …
+kept: Today's joint signs and tophus, because the surgeon's opinion is needed. Flank pain, red urine and past kidney stones explain the second referral.
+left: Laryngitis, appendicectomy, his mother's asthma, his divorce, and each piece of lifestyle advice, summarised in one phrase.
 L: Dr Malcom Still
 L: Rheumatologist
 L: City Hospital
@@ -213,7 +232,7 @@ L: Re: Mr David Taylor, DOB 1 August 1965
 L: I am writing to refer Mr Taylor, a business traveller with a severe recurrence of gout, for urgent assessment. I would also appreciate your opinion on whether his tophus should be removed.
 L: Mr Taylor presented today with pain in his right big toe and swelling of the toe and foot. On examination, the joint was red and inflamed, and there was a tophus beneath the toe. He was anxious and short of breath, with a temperature of 37.8°C and a respiratory rate of 22. I have prescribed colchicine 1 mg and NSAIDs.
 L: He also has pain in his right flank and red urine. As he had kidney stones in 2010 and his father died of kidney failure, I am referring him to a urologist as well.
-L: Mr Taylor was diagnosed with gout in 2000. He had a severe attack in June 2010, which was treated with a steroid injection, colchicine and allopurinol, followed by another in September of that year. I then advised him to stop smoking, drink less alcohol, eat less red meat and increase his fluid intake. He made these changes successfully and had no further attacks until now.
+L: Mr Taylor was diagnosed with gout in 2000. He had severe attacks in June and September 2010, which were treated with a steroid injection, colchicine and allopurinol. He then changed his lifestyle successfully and had no further attacks until now.
 L: He was treated with fluoxetine for depression in 2011. He lives alone, drinks two glasses of alcohol a week and has no known allergies. His brother also has gout.
 L: Thank you for your prompt attention to Mr Taylor.
 L: Yours sincerely,
@@ -225,6 +244,8 @@ title: Referral to a general surgeon — leg cramps in a man with varicose veins
 source: Roberto Carlos case notes (Task 43; the notes give no date)
 shas: 7b68d1c5
 phrases: … with a provisional diagnosis of deep vein thrombosis | The cramps have become intolerable | He was first treated for this condition in 1990 | Several factors increase his surgical risk | Please note that he is allergic to iodine
+kept: The past thrombosis, weight, smoking and family vascular disease, because they raise his risk. The iodine allergy matters before a scan or surgery.
+left: His mother's good health, his maternal grandparents, his tonsillectomy and his work before retirement.
 L: Dr Christo
 L: General Surgeon
 L: Wood Park Hospital
@@ -234,11 +255,11 @@ L: [Today's date]
 L: Dear Dr Christo,
 L: Re: Mr Roberto Carlos, DOB 19 April 1948
 L: I am writing to refer Mr Carlos, a retired professor with a provisional diagnosis of deep vein thrombosis, for urgent assessment and further treatment.
-L: Mr Carlos has presented with severe leg cramps, which he can no longer tolerate. He was first diagnosed with deep vein thrombosis in 1990, when he had protruding veins and cramps in his legs. At that time, he was treated for the condition and began a weight-reduction programme.
-L: Several factors increase his risk of complications. He weighs 94 kg at a height of 164 cm, which gives him a BMI of 35. He is also a chain smoker and is dependent on alcohol. He currently takes painkillers and sleeping pills. There is a family history of vascular disease: his paternal grandfather had varicose veins, his paternal grandmother had hypertension and his father died of a heart attack at the age of 88.
-L: Please note that Mr Carlos is allergic to iodine, which should be considered if contrast imaging or skin preparation is needed. He wears upper and lower dentures, and his only previous operation was a tonsillectomy.
+L: Mr Carlos has presented with severe leg cramps, which he can no longer tolerate. He was first diagnosed with deep vein thrombosis in 1990, when he had protruding veins and cramps in his legs. At that time, he was treated and began a weight-reduction programme.
+L: Several factors increase his risk of complications. He weighs 94 kg at a height of 164 cm, which gives him a BMI of 35. He is also a chain smoker and is dependent on alcohol. There is a family history of vascular disease: his paternal grandfather had varicose veins, his paternal grandmother had hypertension and his father died of a heart attack at the age of 88.
+L: Please note that Mr Carlos is allergic to iodine, which should be considered if contrast imaging or skin preparation is needed. He wears upper and lower dentures.
 L: Mr Carlos lives with his wife. Their two children live away from home, so the couple may need additional support if he is admitted for surgery.
-L: I would be grateful if you could see Mr Carlos as soon as possible. Please contact me if you need any further information.
+L: I would be grateful if you could see Mr Carlos as soon as possible.
 L: Yours sincerely,
 L: Doctor
 
@@ -248,16 +269,18 @@ title: Referral to a gastroenterologist — worsening reflux and abdominal tende
 source: David Coop case notes (October 2019)
 shas: ca67b449
 phrases: … for an endoscopy and your opinion | His symptoms have persisted despite ranitidine | My differential diagnosis includes … | Work stress and smoking may be contributing factors | He is concerned about losing his job
+kept: The worsening reflux, failed ranitidine, earlier endoscopy and the diagnoses to exclude, because they explain why another endoscopy is needed.
+left: Conjunctivitis and its drops, football, his parents' deaths, his children and an old course of naproxen.
 L: Dr Christine Pearson
 L: Gastroenterologist
 L: 13 October 2019
 L: Dear Dr Pearson,
 L: Re: Mr David Coop, aged 54
 L: I am writing to refer Mr Coop, a construction worker with worsening gastric problems, for an endoscopy and your opinion on his condition.
-L: Mr Coop presented today with reflux, heartburn, nausea and abdominal tenderness, which was confirmed on palpation. He had reported recurrent reflux, heartburn and nausea on 13 June, when I prescribed ranitidine 150 mg twice daily. However, his symptoms have since become worse.
+L: Mr Coop presented today with reflux, heartburn, nausea and abdominal tenderness. He had reported recurrent reflux, heartburn and nausea on 13 June, when I prescribed ranitidine 150 mg twice daily. However, his symptoms have since become worse.
 L: I suspect gastro-oesophageal reflux, possibly due to weakness of the lower oesophageal sphincter. However, I would like to exclude a duodenal ulcer, chronic gastritis and gastric cancer. Work stress and smoking may be contributing factors.
-L: Mr Coop was diagnosed with inflammatory bowel disease in 1997, which has been managed by diet. In 2010, he had abdominal tenderness, bloating and flatulence. An endoscopy at that time showed no evidence of a duodenal ulcer or gastric cancer, and he was given peppermint oil. He also took naproxen for tenosynovitis in 2006. His father had a hiatus hernia.
-L: Mr Coop is married with three children. He has smoked intermittently since his teens and currently smokes ten cigarettes a day. I have advised him to stop smoking and avoid heavy lifting, and have certified him unfit for work for 14 days. He is concerned about how this may affect his future employment.
+L: Mr Coop was diagnosed with inflammatory bowel disease in 1997, which has been managed by diet. In 2010, he had abdominal tenderness, bloating and flatulence. An endoscopy at that time showed no evidence of a duodenal ulcer or gastric cancer, and he was given peppermint oil. His father had a hiatus hernia.
+L: He has smoked intermittently since his teens and currently smokes ten cigarettes a day. I have advised him to stop smoking and avoid heavy lifting, and have certified him unfit for work for 14 days. He is concerned about how this may affect his future employment.
 L: I look forward to receiving your findings and recommendations.
 L: Yours sincerely,
 L: Doctor
@@ -268,6 +291,8 @@ title: Transfer letter to an intensive care specialist — suspected COVID-19 wi
 source: Grace Yi case notes (doctor's version of the task)
 shas: 355146d9 8d89ef6a
 phrases: … who requires urgent transfer to intensive care | She has recently returned from an area with known COVID-19 cases | Despite supplementary oxygen, her condition worsened | She was intubated without difficulty | Her swab results are still pending
+kept: The travel history, the rapid fall in oxygen, the time of intubation and her present settings, because intensive care will continue from that point.
+left: Her mother's smoking and death, normal leg examination, flu vaccine, tablets taken at home and early oxygen steps.
 L: Dr John Fraser
 L: Intensivist
 L: Prince Charles Hospital
@@ -278,10 +303,10 @@ L: 18 February 2020
 L: Dear Dr Fraser,
 L: Re: Ms Grace Yi, aged 35
 L: Thank you for accepting Ms Yi, a 35-year-old lawyer with suspected COVID-19 and respiratory failure. She is now ventilated and requires urgent transfer to your intensive care unit.
-L: Ms Yi presented at 7 am today with shortness of breath, a cough and a fever. She had returned two days ago from a business trip to a region with known COVID-19 cases, and became ill 24 hours later. On arrival, she was alert but too weak to walk. Her temperature was 39.2°C, her pulse was 140, her blood pressure was 100/60 and her oxygen saturation was 90% on room air. Air entry was reduced in both lungs, with wheezing.
-L: She was isolated immediately, and staff used airborne precautions. By 7.30 am, her oxygen saturation had fallen to 84% and her respiratory rate had risen to 28. She was given oxygen through a non-rebreather mask and a 500 mL bolus of normal saline. A chest X-ray, an ECG, blood tests, and influenza and coronavirus swabs have also been performed.
+L: Ms Yi presented at 7 am today with shortness of breath, a cough and a fever. She had returned two days ago from a business trip to a region with known COVID-19 cases, and became ill 24 hours later. On arrival, her temperature was 39.2°C, her pulse was 140, her blood pressure was 100/60 and her oxygen saturation was 90% on room air. Air entry was reduced in both lungs, with wheezing.
+L: She was isolated immediately, and staff used airborne precautions. By 7.30 am, her oxygen saturation had fallen to 84% and her respiratory rate had risen to 28. A chest X-ray, an ECG, blood tests, and influenza and coronavirus swabs have been performed.
 L: At 7.50 am, Ms Yi became agitated and more hypoxic, and was intubated without difficulty. Her oxygen saturation is now 92% on 100% oxygen. She is sedated and is receiving further fluids.
-L: Ms Yi weighs 60 kg and has no allergies. She had asthma in childhood, and has had this year's influenza vaccine. She has been taking ibuprofen and paracetamol for two days. She is a single parent with a nine-year-old daughter. Her brother, David, has been informed.
+L: Ms Yi weighs 60 kg and has no allergies. She had asthma in childhood. She is a single parent with a nine-year-old daughter. Her brother, David, has been informed.
 L: Yours sincerely,
 L: Doctor
 
@@ -291,6 +316,8 @@ title: Discharge letter to a GP — breathlessness and faintness with Crohn's di
 source: Sally Meadows case notes
 shas: f87a7eb8
 phrases: … who is being discharged today after overnight observation | Pulmonary embolism was initially suspected | Her investigations were normal | We suspect an endocrine problem, possibly autoimmune | Details of her appointment will be sent to her
+kept: The attacks of breathlessness at rest, the faintness, normal HbA1c and Crohn's disease, because together they explain the endocrine referral.
+left: Her job and children, gout, her mother's heart attack and the detailed findings from earlier bowel attacks.
 L: Dr Dev Desai
 L: General Practitioner
 L: City Hospital
@@ -299,9 +326,9 @@ L: 8 August 2020
 L: Dear Dr Desai,
 L: Re: Mrs Sally Meadows, aged 33
 L: I am writing to update you on Mrs Meadows, who is being discharged today after overnight observation. We suspect an endocrine disorder and have referred her to the endocrine clinic for further assessment.
-L: Mrs Meadows, an insurance broker, was admitted to the Emergency Department yesterday with vomiting and a two-month history of shortness of breath. Pulmonary embolism was initially suspected. However, her blood pressure was 120/80, her pulse was 75, and her chest X-ray showed no abnormality. Her sodium and potassium levels were also checked.
+L: Mrs Meadows was admitted to the Emergency Department yesterday with vomiting and a two-month history of shortness of breath. Pulmonary embolism was initially suspected. However, her blood pressure was 120/80, her pulse was 75, and her chest X-ray showed no abnormality.
 L: On further questioning, Mrs Meadows explained that her breathlessness comes in attacks and is not related to exercise. She also feels tired, lethargic and trembling, and has episodes of fluttering and faintness that resemble low blood sugar. An HbA1c test several weeks ago was normal.
-L: As Mrs Meadows has Crohn's disease, we believe that she may have developed a second autoimmune condition affecting her endocrine system. This is the reason for our referral. Her last two attacks of Crohn's disease were in February 2017 and July 2019. She also has a history of gout, and her mother died of a heart attack.
+L: As Mrs Meadows has Crohn's disease, we believe that she may have developed a second autoimmune condition affecting her endocrine system. This is the reason for our referral. Her last two attacks of Crohn's disease were in February 2017 and July 2019.
 L: Details of her appointment will be sent to her directly. In the meantime, I would be grateful if you could monitor her symptoms and ensure that she attends the clinic.
 L: Please contact me if you have any questions.
 L: Yours sincerely,
@@ -314,6 +341,8 @@ title: Referral to a surgeon — left lower abdominal pain and early bowel obstr
 source: Ann Howard case notes
 shas: 9cceefbd
 phrases: … with signs of early bowel obstruction | The pain is worse when she sits up, walks or bends | She has passed no stool or flatus | The possible causes include diverticulitis and carcinoma | I would be grateful for your urgent assessment
+kept: The change over three days, from pain to no stool or flatus, because it suggests obstruction. Missed periods and past pelvic surgery affect the possible causes.
+left: Normal pulse and blood pressure, the negative symptoms at the first visit and the list of tests ordered.
 L: Dr Jose Jiminez
 L: Surgeon
 L: Melbourne Private Hospital
@@ -323,7 +352,7 @@ L: 22 January 2007
 L: Dear Dr Jiminez,
 L: Re: Mrs Ann Howard, aged 36
 L: I am writing to refer Mrs Howard, a married mother of three with signs of early bowel obstruction, for urgent assessment. The possible causes include diverticulitis and carcinoma.
-L: Mrs Howard first saw me on 20 January. She had developed sudden pain in the left lower abdomen the previous day, which was initially relieved by Valium. The pain was sharp and constant, and was worse when she sat up, walked or bent over. She had no nausea, vomiting, weight loss, or urinary or bowel symptoms. The left lower quadrant was very tender on light palpation, and a vague mass could be felt. I arranged a pregnancy test, a full blood examination and an ESR.
+L: Mrs Howard first saw me on 20 January. She had developed sudden pain in the left lower abdomen the previous day. The pain was sharp and constant, and was worse when she sat up, walked or bent over. The left lower quadrant was very tender on light palpation, and a vague mass could be felt.
 L: Yesterday, the pain had eased. However, she reported that she had not opened her bowels for three days, when she passed a hard stool coated with bright red blood.
 L: Today, the pain is worse after eating, and she has passed no stool or flatus. She is moderately distressed, with a tense abdomen and quiet bowel sounds. Her haemoglobin is 9.3 g/dL, with a mild left shift.
 L: Mrs Howard also had left lower abdominal pain on 18 December. Her last period was in early October, and on 9 January she attended hospital with vaginal bleeding and cramps, which may have been a miscarriage. Her past surgery includes an ovarian cystectomy and an appendicectomy.
@@ -337,6 +366,8 @@ title: Referral to a new GP — pregnant patient with anxiety who is moving to a
 source: Karen Jackson case notes
 shas: 78be6a35
 phrases: … who is moving to your area and has asked to … | Her anxiety has recently become worse | She has declined medication because … | She would like a home birth, which I have advised against | I would be grateful if you could take over her care
+kept: Her anxiety, refusal of medication and current pregnancy, then past miscarriages, diabetes and a difficult birth, because the new GP must manage these risks.
+left: A clavicle fracture, painful periods, her father's cancer, sport, and normal smoking, alcohol and weight details.
 L: Dr Dev Desai
 L: General Practitioner
 L: Park Ville
@@ -344,10 +375,10 @@ L: 22 August 2020
 L: Dear Dr Desai,
 L: Re: Mrs Karen Jackson, aged 36
 L: I am writing to refer Mrs Jackson, a hairdressing salon manager who is moving to Park Ville with her family. She is in early pregnancy and needs ongoing management of her anxiety.
-L: Mrs Jackson has been my patient for ten years. She had mild anxiety after the birth of her daughter in July 2018, but declined medication because she was breastfeeding. Her symptoms improved by June 2019, when her daughter began sleeping through the night.
+L: Mrs Jackson has been my patient for ten years. She had mild anxiety after the birth of her daughter in July 2018, but declined medication because she was breastfeeding. Her symptoms improved by June 2019.
 L: On 1 August this year, the anxiety returned. She again declined medication, as she was planning another child, and did not accept my advice on lifestyle changes. Her pregnancy was confirmed on 10 August. Today, she is more anxious about moving and leaving her work, family and friends. She is also sleeping and eating poorly. Please monitor her mood closely and consider counselling, as she may prefer this to medication.
-L: The pregnancy is uncomplicated so far. However, Mrs Jackson had two miscarriages in 2008, at nine and ten weeks. Her last pregnancy was complicated by gestational diabetes and a long labour with a forceps delivery. She has requested a home birth, which I have advised against for these reasons. She is taking over-the-counter multivitamins.
-L: Mrs Jackson does not smoke and does not drink alcohol during pregnancy. Her BMI is normal. Her mother has hypertension and her brother has diabetes.
+L: The pregnancy is uncomplicated so far. However, Mrs Jackson had two miscarriages in 2008, at nine and ten weeks. Her last pregnancy was complicated by gestational diabetes and a long labour with a forceps delivery. She has requested a home birth, which I have advised against for these reasons.
+L: Her mother has hypertension and her brother has diabetes.
 L: Thank you for taking over her care.
 L: Yours sincerely,
 L: Doctor
@@ -359,6 +390,8 @@ title: Referral to a physiotherapist — supraspinatus tear in a keen swimmer
 source: Roth Smile case notes
 shas: df6c33a9
 phrases: … for management of her shoulder injury | She has difficulty with daily activities such as … | An ultrasound showed a tear of … | The pain has improved slightly, but … | Her goals are to reduce pain, restore strength and …
+kept: The movements that hurt, the size of the tear and her goal of swimming, because a physiotherapist plans treatment around them.
+left: Tonsillitis, appendicectomy, her parents' illnesses, her divorce and the first-aid advice already given.
 L: Mr James Warden
 L: Physiotherapist
 L: 23 Emerald Street
@@ -367,9 +400,9 @@ L: 13 September 2020
 L: Dear Mr Warden,
 L: Re: Ms Roth Smile, DOB 12 March 1977
 L: I am writing to refer Ms Smile, a 43-year-old librarian with a tear in her right shoulder, for physiotherapy. She would like to return to swimming as soon as possible.
-L: Ms Smile first presented on 3 September with pain and stiffness in her right shoulder. She had difficulty with daily activities such as washing her hands and cleaning, and could not lift her arm to swim. On examination, abduction beyond 45 degrees was painful, as were active rotation and passive flexion. The supraspinatus and infraspinatus muscles were stiff and tender. I advised her to rest and apply ice, and prescribed ibuprofen.
+L: Ms Smile first presented on 3 September with pain and stiffness in her right shoulder. She had difficulty with daily activities and could not lift her arm to swim. On examination, abduction beyond 45 degrees was painful, as were active rotation and passive flexion. The supraspinatus and infraspinatus muscles were stiff and tender.
 L: An ultrasound on 10 September showed a 15 mm by 13 mm tear of the supraspinatus, an inflamed bursa and degeneration of the acromioclavicular joint.
-L: Today, the pain had improved slightly, but her quality of life is still poor. Ms Smile usually swims for four hours a week and is stressed because she cannot do so. She is also being treated for depression. She is divorced and lives alone, near her parents. Her mother has osteoarthritis.
+L: Today, the pain had improved slightly, but her quality of life is still poor. Ms Smile usually swims for four hours a week and is stressed because she cannot do so. She is also being treated for depression and lives alone.
 L: I would be grateful if you could provide a treatment programme to reduce her pain, restore her muscle strength and regain a full range of movement. Please also advise her on how to manage her daily activities and when she can safely return to swimming.
 L: I look forward to hearing about her progress.
 L: Yours sincerely,

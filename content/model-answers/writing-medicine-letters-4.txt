@@ -6,6 +6,8 @@ title: Referral to a thoracic surgeon — suspected bronchogenic carcinoma in a 
 source: WRITING TASKS_ · Medicine, OET August 2015, pages 29–30
 shas: a91ea113@29-30 8f9dbba6 dd67a3bc 619a0a1a 3fef4289
 phrases: I am writing to refer … for further investigation, including … | Imaging revealed … | She has been counselled about … | I would be grateful for your assessment
+kept: The long cough, scan findings and heavy smoking, because they raise the suspicion of cancer. A few negative signs stay because they help to judge spread.
+left: Her address, height, weight, normal pulse, and how far she can walk with the shopping.
 L: Dr Penny Clifton
 L: Department of Cardiothoracic Surgery
 L: Central Hospital
@@ -28,6 +30,8 @@ title: Urgent referral to the Emergency Department — acute asthma, ?pneumonia,
 source: WRITING TASKS_ · Medicine, OET September 2014, pages 31–32
 shas: a91ea113@31-32 fc512735
 phrases: I am writing to refer … for urgent management of … | Despite …, her condition has deteriorated | On examination today, … | I would appreciate your urgent assessment and treatment
+kept: Today's breathing rate, the failed nebuliser and the treatment already tried, because emergency staff must act on them at once.
+left: Gallbladder surgery, an ankle fracture, the medical certificate and the normal ear and throat findings.
 L: The Admitting Officer
 L: Emergency Department
 L: Newtown Hospital
@@ -49,6 +53,8 @@ title: Urgent referral to an Emergency Department cardiologist — unstable angi
 source: WRITING TASKS_ · Medicine, OET September 2015, pages 33–34
 shas: a91ea113@33-34 feeb8f73
 phrases: I am writing to refer … for urgent assessment and management of … | The pain is associated with … | Her cardiovascular risk factors include … | She has been advised of the serious risk of …
+kept: The pattern of the chest pain, the normal ECG, her risk factors and full medicine list, because the hospital needs them on arrival.
+left: Her address, her home life and the normal findings in the rest of the examination.
 L: Dr David Smith
 L: Cardiologist
 L: Emergency Department
@@ -71,6 +77,8 @@ title: Referral to a respiratory specialist — poorly controlled asthma in a yo
 source: WRITING TASKS_ · Medicine, OET October 2014, pages 35–36
 shas: a91ea113@35-36 ee2446e1 c87f44dd 42382680 1ad5d314@40-41
 phrases: I am writing to refer … for lung function testing and advice on … | His symptoms have worsened over … | Unfortunately, he remains non-compliant with … | I would value your advice on his ongoing management
+kept: Night symptoms, missed Pulmicort, smoking and reflux, because each could explain why his asthma is unstable.
+left: His address, his sister's asthma, the normal abdominal examination and the date of each piece of advice.
 L: Dr Tanya Williams
 L: Respiratory Specialist
 L: Bayview Private Hospital
@@ -93,6 +101,8 @@ title: Referral to an orthopaedic surgeon — worsening bilateral knee osteoarth
 source: WRITING TASKS_ · Medicine, OET October 2015, pages 37–38
 shas: a91ea113@37-38 53b57c42 5569501f 1ad5d314@42-43
 phrases: I am writing to refer … for assessment and management of … | This has significantly affected her daily activities | Her medical history is significant for … | I would appreciate your opinion on whether …
+kept: What she can no longer do, the MRI, her heart medicines and kidney result, because they affect the choice of treatment.
+left: Her mother's heart attack, her height and weight, normal skin findings and the doses of her blood pressure tablets.
 L: Dr Bronwyn Clarke
 L: Orthopaedic Surgeon
 L: Orthopaedic Department
@@ -115,6 +125,8 @@ title: Referral to a psychiatrist — reactive depression and anxiety in a young
 source: WRITING TASKS_ · Medicine, OET November 2014, pages 39–40
 shas: a91ea113@39-40 e98dbad1 303a43bf
 phrases: I am writing to refer … for assessment and management of … | Over recent months, … | She was initially reluctant …, but has now agreed | I would be grateful for your assessment
+kept: Her low mood, poor sleep, isolation and refusal of tablets, because they show how she is coping and what treatment she may accept.
+left: Skin checks, normal blood tests, the glandular fever worry and the details of the evening when she fainted.
 L: Dr John McLennan
 L: Psychiatrist
 L: Royal Mental Health Clinic

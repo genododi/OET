@@ -6,6 +6,8 @@ title: Urgent referral to the Emergency Department — 11-year-old with a severe
 source: Telegram · case notes 1.jpeg and 2.jpeg (Emma Johnson)
 shas: c6123426 7855b874 36fca3b9@25-26
 phrases: I am writing to refer … for urgent assessment of … | She was first diagnosed with … | Her asthma had been well controlled until … | She responded only minimally to … | Thank you for your urgent attention
+kept: Peak flow now and expected, use of accessory muscles and the poor response to Ventolin, because they show how severe the attack is.
+left: Normal ears, the advice for her first infection and each peak flow reading between visits.
 L: Dr B Townsend
 L: Emergency Department
 L: Newtown Children's Hospital
@@ -27,6 +29,8 @@ title: Referral to a urologist — abdominal mass and severe hydronephrosis in a
 source: Telegram · notes 1.jpeg and 2.jpeg (Tom Cribb), Task 5
 shas: 22e7393f dd06be91
 phrases: I am writing to refer … for a CT scan and further assessment of … | He initially presented with … | Investigations revealed … | On examination today, … | He is anxious to return to work
+kept: The two episodes of pain, the scans and the mass felt today, because they explain the request for a CT scan.
+left: His wife's job, mortgage, his mother's cancer, his father's blood pressure and his small alcohol intake.
 L: Dr B Comber
 L: Urologist
 L: Southport Hospital
@@ -37,7 +41,7 @@ L: Re: Mr Tom Cribb, DOB 23/05/1982
 L: I am writing to refer Mr Cribb, a 28-year-old builder's labourer, for a CT scan and further assessment of a right lower abdominal mass and severe hydronephrosis.
 L: Mr Cribb first presented on 12 May 2010 with a three-hour history of severe pain in his right lower abdomen, radiating to the groin and associated with nausea. Renal colic was suspected, and he was treated with diclofenac and advised to increase his fluid intake. When he was reviewed two days later, the pain had resolved. An intravenous pyelogram showed an enlarged, ectopic right kidney, with no evidence of stones, and his urine contained a few red cells.
 L: Five days ago, he had another episode of mild right-sided lower abdominal pain, which was relieved by Panadol. A subsequent ultrasound revealed severe hydronephrosis and a possible mass attached to the liver. On examination today, there was a hard mass in the right lower abdomen, and the kidney was felt below its normal position. His blood pressure was 140/90, and his pulse was 98 and regular.
-L: Mr Cribb smokes five to six cigarettes a day and drinks a small amount of alcohol. His father has hypertension. He is due to start a new job in two weeks and is keen to return to work.
+L: Mr Cribb smokes five to six cigarettes a day. He is due to start a new job in two weeks and is keen to return to work.
 L: I would appreciate your early assessment.
 L: Yours sincerely,
 L: Doctor
@@ -48,6 +52,8 @@ title: Urgent referral to a paediatric consultant — 8-year-old with suspected 
 source: Telegram · notes1.jpeg to notes4.jpeg (Brendan Cross), Task 6
 shas: 2ae1d7c9 dae6f9cc 2984f73c 27a2b200
 phrases: I am writing to refer … for urgent further investigation and treatment of … | He was initially treated for … | Five days later, he returned with … | Investigations showed … | Please note that he has a severe allergy to …
+kept: The throat infection followed by joint pain, a murmur, ECG and blood results, because they support rheumatic fever. The peanut allergy is a safety point.
+left: His brother and sister, his growth chart, normal neck glands at the second visit and the review plans.
 L: Dr Alison Grey
 L: Paediatric Consultant
 L: Mater Paediatric Centre
@@ -72,6 +78,8 @@ title: Referral to a neurologist — recurrent unilateral headaches with new par
 source: Telegram · notes 1.jpeg and 2.jpeg (Ms Sarah Day)
 shas: 4a5b3b2a 4cab72a6
 phrases: I am writing to refer … for further investigation and management of … | Despite treatment with …, her symptoms have worsened | Today, she presented alone and disclosed … | She has asked that this not be shared with her mother
+kept: The change in headaches, failed medicines, new numbness and the whiplash injury, because they change the likely cause. Her request for privacy must be respected.
+left: Childhood infections, warts, acne, a fractured arm, her part-time job and the foods that do not trigger headaches.
 L: Dr Robert Edwards
 L: Neurologist
 L: Rushford Hospital
@@ -94,6 +102,8 @@ title: Letter to a patient's regular GP — calf deep vein thrombosis after a lo
 source: Telegram · Notes 1.jpeg to 3.jpeg (John Haywood), Task 31
 shas: e31dcf53 e8b92640 ee276e0e
 phrases: I am writing to update you on … , who has been under my care while … | An ultrasound confirmed … | His treatment was changed because … | He has been advised to … | Please ensure he contacts you before …
+kept: The scan results, the reaction to Clexane, the present treatment and the flight plan, because his own GP will continue his care.
+left: Squash, his beer intake, normal heart and lung findings, and the leaflets he was given.
 L: Dr Sue Cairns
 L: 291 Rae Street
 L: Fitzroy North
@@ -115,6 +125,8 @@ title: Referral to a surgeon — severe osteoarthritis of the left knee, ?knee r
 source: Telegram · notes 1.jpeg and 2.jpeg (Mrs Carol Potter)
 shas: 0a562115 b9693826 45ad0089@3-4 543b37e4
 phrases: I am writing to refer … for a surgical consultation regarding … | Her pain is no longer relieved by … | An X-ray showed … | I would be grateful for your opinion on whether she is a suitable candidate for …
+kept: Pain at rest, X-ray changes and failed painkillers, because they show that surgery should be considered. Her other medicines matter before an operation.
+left: Her address, her mother's cancer, the normal kneecap finding and the fact that there was no injury.
 L: Dr Leigh Waters
 L: Surgeon
 L: Stillwater Private Hospital
@@ -124,7 +136,7 @@ L: 24 February 2018
 L: Dear Dr Waters,
 L: Re: Mrs Carol Potter, DOB 30/12/1947
 L: I am writing to refer Mrs Potter, a 70-year-old retired administrative assistant, for a surgical consultation regarding severe osteoarthritis of her left knee, including whether a knee replacement would be appropriate.
-L: Mrs Potter was diagnosed with osteoarthritis, mainly affecting her hands and knees, in 2008. Over the past 12 months, she has had increasing pain in her left knee when walking. This has become quite severe, is no longer relieved by regular Panadol Osteo and can occur even at rest after a long walk. She also has some pain in her right knee, but it is much milder. She has had no recent injury.
+L: Mrs Potter was diagnosed with osteoarthritis, mainly affecting her hands and knees, in 2008. Over the past 12 months, she has had increasing pain in her left knee when walking. This has become quite severe, is no longer relieved by regular Panadol Osteo and can occur even at rest after a long walk. She also has some pain in her right knee, but it is much milder.
 L: On examination, the range of movement of her left knee was reduced by pain, and there was tenderness along the joint line but no swelling. An X-ray showed severe osteoarthritis with osteophytes and loss of joint space, but no fracture. Her blood tests were normal.
 L: I have prescribed naproxen 250 mg twice daily and arranged physiotherapy. Her other medications are ramipril 5 mg daily for well-controlled hypertension and temazepam 10 mg at night as required for insomnia. She also has a history of intermittent urinary tract infections, and a skin cancer was removed in 2016.
 L: I would be grateful for your opinion.

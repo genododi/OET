@@ -7,6 +7,8 @@ title: Referral for treatment — stomach ulcers confirmed by endoscopy
 source: Huang Bowra stomach ulcer · Medicine writing task
 shas: 08e21a4c
 phrases: I am writing to refer … for further treatment of … | Endoscopy has confirmed … | Please note that he is allergic to … | I would be grateful if you could …
+kept: The pain pattern, weight loss and endoscopy result, then smoking and alcohol, because they may delay healing. Drug allergies affect the choice of antibiotics.
+left: His height and weight, and the point that he avoids food because of the pain.
 L: Dr Mathew Corrado
 L: Flivo Hospital
 L: 9 Mount Street
@@ -15,10 +17,10 @@ L: (Today's date)
 L: Dear Dr Corrado,
 L: Re: Mr Huang Bowra, DOB 27 July 1981
 L: I am writing to refer Mr Bowra, who has recently been diagnosed with stomach ulcers, for further treatment.
-L: Mr Bowra presented with indigestion and a dull, burning pain in his stomach and chest. The pain becomes worse after eating or drinking and is not relieved by antacids; as a result, he has been avoiding food. He has also experienced nausea, vomiting, burping and bloating, and he has lost approximately 5 kg over the past 15 to 20 days. Endoscopy confirmed the presence of stomach ulcers measuring half an inch in diameter.
+L: Mr Bowra presented with indigestion and a dull, burning pain in his stomach and chest. The pain becomes worse after eating or drinking and is not relieved by antacids. He has also experienced nausea, vomiting, burping and bloating, and he has lost approximately 5 kg over the past 15 to 20 days. Endoscopy confirmed the presence of stomach ulcers measuring half an inch in diameter.
 L: Regarding his medical history, Mr Bowra has hypertension, insomnia, obesity and urinary incontinence, as well as anxiety and depression, which began after the sudden death of his mother. His current medications are Norvasc 5 mg daily and lorazepam 1 mg at night. He also takes Vistaril 25 mg and Celexa 10 mg, but only when required. Please note that he is allergic to sulfa drugs and tetracyclines.
 L: Mr Bowra lives alone. He smokes two packets of cigarettes a day and drinks heavily, both of which may be contributing to his condition.
-L: I would be grateful if you could take over the management of his ulcers and reinforce the need to stop smoking and reduce his alcohol intake. Please contact me if you require any further information.
+L: I would be grateful if you could take over the management of his ulcers and reinforce the need to stop smoking and reduce his alcohol intake.
 L: Yours sincerely,
 L: Doctor
 
@@ -28,6 +30,8 @@ title: Discharge to a community psychiatrist — paranoid schizophrenia with poo
 source: Jack Mills · Medicine writing task, 27 December 2017
 shas: 0d6471cd
 phrases: is being discharged today into your care | His compliance has been poor, … | His next dose is due on … | It would be appreciated if you could coordinate …
+kept: Past attempted suicide, poor compliance, the injection with its next date and the yearly blood checks, because the community team must continue them.
+left: School results, computers, his parents' divorce, the possible trigger for the attempt and therapy sessions in hospital.
 L: Dr Twyford
 L: Psychiatrist
 L: Spirit Community Mental Health Service
@@ -36,9 +40,9 @@ L: 27 December 2017
 L: Dear Dr Twyford,
 L: Re: Mr Jack Mills, DOB 1 September 1996
 L: I am writing to request ongoing treatment and care coordination for Mr Mills, who has paranoid schizophrenia and is being discharged today.
-L: Mr Mills was first admitted in May 2016, when he was diagnosed and stabilised on medication. In August 2017, he attempted suicide by cutting his wrists, possibly because his mother had mentioned remarrying. On 23 November, he was readmitted after two weeks of increasing isolation. He was irritable and suspicious, was hearing multiple voices, and had apparently stopped taking his medication.
-L: During this admission, his sodium valproate was increased and, after initial objections, he agreed to intramuscular Navane. He also attended individual and group psychotherapy, although his concentration was limited. His ability to manage his finances is improving, but his judgement remains impaired and his prognosis is guarded.
-L: Mr Mills will live with his mother and receives a disability pension. He smokes a packet of cigarettes and drinks beer daily.
+L: Mr Mills was first admitted in May 2016, when he was diagnosed and stabilised on medication. In August 2017, he attempted suicide by cutting his wrists. On 23 November, he was readmitted after two weeks of increasing isolation. He was irritable and suspicious, was hearing multiple voices, and had apparently stopped taking his medication.
+L: During this admission, his sodium valproate was increased and, after initial objections, he agreed to intramuscular Navane. His ability to manage his finances is improving, but his judgement remains impaired and his prognosis is guarded.
+L: Mr Mills will live with his mother and receives a disability pension. He smokes and drinks daily.
 L: His discharge medications are sodium valproate 250 mg twice daily and Navane 1.5 mg intramuscularly every four weeks, with the next dose due on 16 January 2018. As his compliance has been poor, close supervision is essential. It would be appreciated if you could arrange one-to-one psychotherapy, vocational rehabilitation and day programs, monitor his cholesterol regularly, and check his liver function and valproate level annually. Please also encourage him to stop smoking and drinking.
 L: Yours sincerely,
 L: Psychiatrist
@@ -49,6 +53,8 @@ title: Referral to a psychiatrist — anorexia nervosa in a 16-year-old student
 source: Sally Webster anorexia · Medicine writing task, 21 February 2017
 shas: b56ae1ec
 phrases: whose presentation is suggestive of … | Over the past two months, her weight has fallen from … to … | She denies …, but was vague about … | I would appreciate your assessment
+kept: The falling weight, her target of 40 kg, possible laxative use and family worry, because they point to an eating disorder.
+left: Exact bowel frequency, the bran in her diet, normal blood pressure readings and the first diet advice.
 L: Dr Midori Yabe
 L: Psychiatrist
 L: 48 Wickham Terrace
@@ -57,7 +63,7 @@ L: 21 February 2017
 L: Dear Dr Yabe,
 L: Re: Miss Sally Webster, DOB 10 November 2000
 L: I am writing to refer Miss Webster, a 16-year-old high school student whose presentation is suggestive of anorexia nervosa, for your assessment and management.
-L: Miss Webster first presented on 27 December 2016 with a three-month history of constipation, for which she had tried laxatives. She was otherwise well and weighed 54 kg. Examination was unremarkable, and she was advised to increase her intake of vegetables, fibre and fluids.
+L: Miss Webster first presented on 27 December 2016 with a three-month history of constipation, for which she had tried laxatives. She was otherwise well and weighed 54 kg. Examination was unremarkable.
 L: On 15 February, she returned with her mother, who was concerned about her lack of appetite, her weight loss and frequent family arguments about her eating habits. Miss Webster, however, claimed to feel well and said that she simply was not hungry. She looked pale and thin, and her weight had fallen to 48 kg.
 L: Today, I reviewed her alone. She was distant and made little eye contact. She feels that her parents are overreacting and believes that her ideal weight is 40 kg, although she now weighs only 47 kg. She denies vomiting but was vague about her use of laxatives. Her full blood count, electrolytes, and thyroid and liver function tests were all normal.
 L: In view of the above, I would appreciate your urgent assessment of Miss Webster and your advice on her ongoing care and on support for her family.
@@ -70,6 +76,8 @@ title: Referral to a neurologist — possible intracranial haematoma after a hea
 source: Mary Reylon intracranial haemorrhage · Medicine writing task, June 2009
 shas: 17d6f1a4
 phrases: whose symptoms are suggestive of … following … | Despite …, her symptoms have persisted | A CT scan is required to confirm … | In view of the above, I would appreciate …
+kept: The fall, persistent headache, vomiting and loss of balance, because they suggest bleeding and justify a CT scan. Penicillin allergy is a safety point.
+left: Childhood infections, tonsils, a past miscarriage, her grandparents and her work for a women's organisation.
 L: Dr Wilson
 L: Neurologist
 L: London Bridge Hospital
@@ -92,6 +100,8 @@ title: Referral to an endocrinologist — worsening diabetic symptoms and hypert
 source: Toula Athena · Medicine writing task, 7 January 2007
 shas: 1bfe5996
 phrases: whose symptoms have not responded to … | Investigations revealed … | Despite following the recommended diet, … | Your assessment and advice would be appreciated
+kept: The rising blood pressure, blood sugar, albumin in the urine and new visual symptoms, because they show that treatment is not enough.
+left: Her pulse, the names of the first tests and her home duties.
 L: Dr Haldun Tristan
 L: Endocrinologist
 L: Melbourne Endocrinology Centre
@@ -101,7 +111,7 @@ L: 7 January 2007
 L: Dear Dr Tristan,
 L: Re: Mrs Toula Athena, aged 47
 L: I am writing to refer Mrs Athena, whose symptoms of diabetes and hypertension have worsened despite dietary measures and medication, for your assessment and management.
-L: Mrs Athena first presented on 11 November 2006 with a four-month history of excessive thirst and hunger, lethargy and passing urine four times a night. She had also felt dizzy for seven weeks. She weighed 95 kg at a height of 1.60 m, and her blood pressure was 160/95. Blood and urine tests were arranged, and she was given advice on diet and weight loss.
+L: Mrs Athena first presented on 11 November 2006 with a four-month history of excessive thirst and hunger, lethargy and passing urine four times a night. She had also felt dizzy for seven weeks. She weighed 95 kg at a height of 1.60 m, and her blood pressure was 160/95. She was given advice on diet and weight loss.
 L: When she returned on 16 December, she had followed the diet but had not lost any weight. Her symptoms were unchanged, and she was having frequent headaches. Her blood pressure had risen to 170/95. Her blood sugar level was 11 mmol/L, and urinalysis showed a significant amount of albumin but no sugar. I therefore prescribed antidiabetic and antihypertensive medications.
 L: Today, Mrs Athena reports feeling worse, with blurred vision and spots before her eyes. Her blood pressure remains high at 165/90.
 L: Mrs Athena is married with two children. Her medical history is unremarkable; however, her mother had diabetes and died of a stroke at the age of 67.
@@ -115,6 +125,8 @@ title: Referral to a pulmonologist — poorly controlled asthma and poor complia
 source: Susan Forrest · Medicine writing task, 2 September 2017
 shas: 5e348672 201f997a
 phrases: whose asthma has become poorly controlled | She admits that she often forgets … | She was counselled about … | I would be grateful for your assessment and advice on …
+kept: Night cough, more frequent Ventolin, missed preventer doses and smoking, because these explain why control has been lost.
+left: A leg fracture, food poisoning, her brother and grandfather, social drinking and exact observations.
 L: Dr Jan Walker
 L: Pulmonologist
 L: Epstein Clinic
@@ -124,8 +136,8 @@ L: 2 September 2017
 L: Dear Dr Walker,
 L: Re: Ms Susan Forrest, DOB 19 May 1997
 L: I am writing to refer Ms Forrest, a graphic designer whose long-standing asthma has become poorly controlled, for your assessment and advice on further management.
-L: Ms Forrest has had asthma since the age of four and has been admitted to hospital twice because of it, most recently in 2015. On 25 August, she presented with ongoing shortness of breath. She had been coughing every night of the week and using her Ventolin more often than usual.
-L: Today, her pulse was 76, her temperature 36.5°C and her blood pressure 110/70. Her chest X-ray was clear and her full blood count was normal. Her peak expiratory flow was 400 L/min.
+L: She has had asthma since the age of four and has been admitted to hospital twice because of it, most recently in 2015. On 25 August, she presented with ongoing shortness of breath. She had been coughing every night of the week and using her Ventolin more often than usual.
+L: Today, her observations were normal. Her chest X-ray was clear and her full blood count was normal. Her peak expiratory flow was 400 L/min.
 L: Ms Forrest is prescribed Symbicort twice daily, Ventolin and Zyrtec. However, she admits that she often forgets to use her preventive inhaler. In addition, she has smoked 10 to 15 cigarettes a day for seven years. We have discussed ways of giving up, including nicotine patches and support services.
 L: Her medical history also includes allergic rhinitis, eczema and an anxiety disorder. Her father has asthma.
 L: I have advised her to continue her current medications. I would be grateful if you could assess Ms Forrest, review her treatment and reinforce the importance of using her preventer and stopping smoking.
@@ -138,6 +150,8 @@ title: Referral for an abdominal CT scan — severe abdominal pain with blood in
 source: Nicole Katie abdominal CT · Medicine writing task, 18 April 2005
 shas: 4503bda4
 phrases: for urgent investigation and a definitive diagnosis | Her condition has deteriorated since … | Of note, … | I believe that an abdominal CT scan is warranted
+kept: The fever, shortness of breath and blood in stools and urine, because they make this urgent. Her past illnesses may help to find the cause.
+left: That she left work after marriage, and smaller details of the first visit.
 L: Dr Ralph Emerson
 L: Royal London Hospital
 L: Whitechapel Road
@@ -146,7 +160,7 @@ L: 18 April 2005
 L: Dear Dr Emerson,
 L: Re: Mrs Nicole Katie, DOB 12 July 1971
 L: I am writing to refer Mrs Katie, a 33-year-old housewife with severe abdominal pain of unknown cause, for urgent investigation and a definitive diagnosis.
-L: Mrs Katie presented on 15 April with indigestion and stomach pain, which made it difficult for her to eat. She had taken pain relievers for two days, but the pain had become worse and was radiating from her back to her lower abdomen. She also reported a loss of appetite, two episodes of vomiting and dark yellow urine. She had lost 2.5 kg within 15 days.
+L: Mrs Katie presented on 15 April with indigestion and stomach pain, which made it difficult for her to eat. Despite pain relievers, the pain had become worse and was radiating from her back to her lower abdomen. She also reported a loss of appetite, two episodes of vomiting and dark yellow urine. She had lost 2.5 kg within 15 days.
 L: Today, her condition has deteriorated. She has had severe pain lasting for several hours, accompanied by vomiting and shortness of breath. She also has a high fever with sweating, and there is blood in both her stools and her urine.
 L: Regarding her medical history, Mrs Katie had severe tuberculosis in 1983, appendicitis in 1987, depression following the death of her first baby in 1992, and an allergic reaction associated with a uterine infection in 1997. Her mother died of kidney failure. She lives with her husband and daughter.
 L: In view of these findings, I believe that an abdominal CT scan is warranted. I would appreciate it if you could investigate and treat her as a matter of urgency.
@@ -159,6 +173,8 @@ title: Referral to a psychiatrist — probable schizophrenia in a young mother
 source: Alison Martin · Medicine writing task, 10 February 2010
 shas: c675c446 4bcf5e9e
 phrases: who is showing signs of … | Her condition has deteriorated over the past five days | Please note that there is a family history of … | I would appreciate your urgent assessment
+kept: The hallucinations, delusions and disorganised speech, because they suggest schizophrenia. The family history and young children in the home are important.
+left: The first visit's normal examination and exercise advice, and the fact that she does not smoke, drink or use drugs.
 L: Dr Peta Cassimatis
 L: Psychiatrist
 L: 1414 Logan Road
@@ -167,9 +183,9 @@ L: 10 February 2010
 L: Dear Dr Cassimatis,
 L: Re: Mrs Alison Martin, aged 28
 L: I am writing to refer Mrs Martin, a 28-year-old teacher who is showing signs of schizophrenia, for urgent assessment and further management.
-L: Mrs Martin first presented on 9 January 2010 with tiredness, a low-grade temperature and a lack of motivation at work. Her examination was normal, and she was advised to relax and exercise regularly. On 20 January, she returned with poor concentration, anxiety, poor sleep and frequent headaches. She also felt that her mother-in-law was turning her husband against her. As her mood was mildly depressed and she made little eye contact, I suspected early depression or schizophrenia. I recommended relaxation therapy and counselling, and prescribed diazepam 10 mg at night and paracetamol as required.
+L: Mrs Martin first presented on 9 January 2010 with tiredness, a low-grade temperature and a lack of motivation at work. On 20 January, she returned with poor concentration, anxiety, poor sleep and frequent headaches. She also felt that her mother-in-law was turning her husband against her. As her mood was mildly depressed and she made little eye contact, I suspected early depression or schizophrenia. I recommended relaxation therapy and counselling, and prescribed diazepam 10 mg at night and paracetamol as required.
 L: Today, she attended with her husband, who reported that she has been avoiding eye contact, speaking less and having difficulty with planning. For the past five days, she has also had delusions and visual hallucinations. On examination, her mood was depressed, her speech was disorganised and her behaviour was bizarre. Her physical examination was normal.
-L: Mrs Martin lives with her husband, his parents and two children, aged four years and ten months. She does not smoke, drink or use recreational drugs. Please note that there is a family history of schizophrenia, which is controlled with risperidone.
+L: Mrs Martin lives with her husband, his parents and two children, aged four years and ten months. Please note that there is a family history of schizophrenia, which is controlled with risperidone.
 L: I would appreciate your urgent attention to this patient.
 L: Yours sincerely,
 L: Dr Ivan Henjak
@@ -181,6 +197,8 @@ title: Referral to a gynaecologist — difficulty conceiving and growing anxiety
 source: Larissa Zaneeta infertility · Medicine writing task, 2 February 2007
 shas: 4fa44a75
 phrases: who has been unable to conceive since … | She has become increasingly anxious about … | Investigations to date have been normal | I would appreciate your assessment and advice
+kept: How long she has tried to conceive, the examination and Pap smear, and her husband's normal tests, because the specialist will continue from there.
+left: How tired or pale she looked at each visit, normal blood pressure, Valium and general advice about conception.
 L: Dr Elvira Sterinberg
 L: Gynaecologist
 L: 123 Church Street
@@ -190,8 +208,8 @@ L: Dear Dr Sterinberg,
 L: Re: Mrs Larissa Zaneeta, aged 38
 L: I am writing to refer Mrs Zaneeta, a marketing manager who has been unable to conceive since stopping the oral contraceptive pill approximately ten months ago, for your assessment and advice.
 L: Mrs Zaneeta is married with a four-year-old son. In July 2005, she presented with tiredness and difficulty sleeping caused by stress at work, and she mentioned that she was planning another child. She was advised to use relaxation techniques and reduce her working hours, and was prescribed sleeping tablets.
-L: In August 2006, four months after stopping the pill, she was worried that she was still menstruating. We discussed the nature of conception, the frequency of intercourse, and the temperature and cycle methods.
-L: On 18 January 2007, she was tearful and felt that she was "too old" to conceive. Her general examination was normal, and a pelvic examination and Pap smear were performed. I prescribed one to two Valium tablets twice daily. A week later, she attended with her husband, who is very supportive. He has no erectile dysfunction, his libido is normal, and his sperm count has since been found to be normal.
+L: In August 2006, four months after stopping the pill, she was worried that she was still menstruating. We discussed the temperature and cycle methods.
+L: On 18 January 2007, she was tearful and felt that she was "too old" to conceive. Her general examination was normal, and a pelvic examination and Pap smear were performed. A week later, she attended with her husband, who is very supportive. He has no erectile dysfunction, his libido is normal, and his sperm count has since been found to be normal.
 L: Mrs Zaneeta has no significant medical history. Given her age and increasing distress, I would appreciate it if you could investigate and advise the couple on the options available to them.
 L: Yours sincerely,
 L: Doctor
@@ -202,6 +220,8 @@ title: Referral for investigation — persistent epigastric pain and weight loss
 source: Marques abdominal pain · Medicine writing task, 7 October 2006
 shas: 5b777f49
 phrases: for further investigation and a definitive diagnosis of … | The pain is constant and is not related to … | Of note, he had … in 2003 | Please find … below
+kept: The site and course of the pain, weight loss and aspirin use, because aspirin can harm the stomach. His heart disease matters before any procedure.
+left: His grandchildren, the long list of symptoms he denied, and the fact that he does not smoke or drink.
 L: Dr Ivan Gonz
 L: Willington Hospital
 L: Central Building
@@ -211,9 +231,9 @@ L: 7 October 2006
 L: Dear Dr Gonz,
 L: Re: Mr Marques, aged 65
 L: I am writing to refer Mr Marques, a retired lecturer with persistent abdominal pain and weight loss, for further investigation and a definitive diagnosis.
-L: Mr Marques presented today with a sharp pain in the epigastric region and left upper quadrant, which has gradually become worse over the past one to two months. The pain is relatively constant throughout the day and night and reaches six out of ten at its worst. It does not radiate and is not associated with food, although he has occasional heartburn. He has also felt nauseated, but has not vomited, and he has lost 5 lb during this period. There is no history of abdominal trauma, and he has not taken anything for the pain.
+L: Mr Marques presented today with a sharp pain in the epigastric region and left upper quadrant, which has gradually become worse over the past one to two months. The pain is relatively constant throughout the day and night and reaches six out of ten at its worst. It does not radiate and is not associated with food, although he has occasional heartburn. He has also felt nauseated, but has not vomited, and he has lost 5 lb during this period. There is no history of abdominal trauma.
 L: Regarding his medical history, Mr Marques had a myocardial infarction in 2003, followed by cardiac catheterisation. He also has hypertension, which is well controlled, and depression, which remains poorly controlled. His current medications are aspirin 81 mg, metoprolol 100 mg and Prozac 20 mg, all taken once daily. Prozac was started two months ago. He has no known allergies.
-L: He does not smoke or drink. His father died of a heart attack, but there is no known family history of colon cancer.
+L: His father died of a heart attack, but there is no known family history of colon cancer.
 L: I would be grateful if you could investigate the cause of his pain and advise on treatment.
 L: Yours sincerely,
 L: Doctor
@@ -224,6 +244,8 @@ title: Emergency transfer by air — liver abscess needing drainage
 source: Ammar Moustafawy liver abscess · Medicine writing task, 20 October 2017
 shas: 5bf4bb99
 phrases: is being transferred by … escorted by … | An ultrasound revealed … | He has been commenced on … | requires urgent assessment, including …
+kept: The fever, jaundice, scan result and treatment already started, because drainage is urgent. Recent travel may explain the infection.
+left: His work pattern, water sports, daily walks, his parents and sister, and the vitamins and diet advice first given.
 L: Surgical Registrar
 L: Emergency Department
 L: Perth General Hospital
@@ -233,7 +255,7 @@ L: 20 October 2017
 L: Dear Doctor,
 L: Re: Mr Ammar Moustafawy, DOB 15 January 1961
 L: I am writing to refer Mr Moustafawy, a 56-year-old process technician with a liver abscess, for urgent assessment and ultrasound-guided drainage. He is being transferred by the Flying Doctor Service, escorted by a registered nurse.
-L: Mr Moustafawy first presented on 18 October with a three-day history of poor appetite, weakness and nausea. He was afebrile and not jaundiced, but there was tenderness in the right hypochondrium. Investigations were ordered, and he was prescribed vitamin supplements and advised to follow a low-fat diet.
+L: Mr Moustafawy first presented on 18 October with a three-day history of poor appetite, weakness and nausea. He was afebrile and not jaundiced, but there was tenderness in the right hypochondrium.
 L: Today, his condition has deteriorated. He can tolerate only fruit juice and has noticed dark urine, chills and rigors. On examination, he was jaundiced and dehydrated, with a temperature of 39°C and a palpable, tender liver. Blood tests showed leucocytosis, raised bilirubin and abnormal liver enzymes, and his urine contained excess urobilinogen. An ultrasound revealed an enlarged liver with a 10 x 10 cm cystic lesion in the right lobe.
 L: He has been commenced on intravenous fluids, Rocephin 1 g intravenously twice daily and Flagyl 500 mg three times daily.
 L: Of note, Mr Moustafawy returned from a holiday in the Philippines two weeks ago. He had typhoid fever in 2009, smokes and drinks alcohol, takes no regular medication and has no known allergies.
@@ -248,6 +270,8 @@ title: Referral to a neurology hospital — sudden double vision, drooping eyeli
 source: Mark Henry double vision · Medicine writing task, July 2009
 shas: 68e05af5
 phrases: with an acute onset of … | He rated the pain as … | This headache differs from his usual migraines | I would appreciate your urgent investigation
+kept: The double vision, drooping eyelid, eye pain and a headache unlike his usual migraine, because together they may have a serious cause.
+left: Normal heart findings, social drinking, and the details of his mother's death. Negative findings are cut to the few that matter.
 L: Dr Martin
 L: National Hospital for Neurology
 L: 33 Queen Square
@@ -256,8 +280,8 @@ L: (Today's date)
 L: Dear Dr Martin,
 L: Re: Mr Mark Henry, aged 53
 L: I am writing to refer Mr Henry, a car mechanic with an acute onset of double vision and drooping of the right eyelid, for further investigation and a definitive diagnosis.
-L: On 9 July 2009, while sitting in his room, Mr Henry noticed an unusual sensation in his eyelids, followed by blurred vision. He then began to see objects side by side and developed pain in both eyes. He also has an intermittent, pounding headache across his forehead, which he rates as seven or eight out of ten. He has had no vomiting, numbness, weakness, photophobia or loss of vision.
-L: On examination, he was significantly overweight. His temperature was 37.6°C, his blood pressure 130/60 and his pulse 85 and regular. There was no scalp or neck tenderness, and there were no bruits. There was also no proptosis, lid swelling or conjunctival injection.
+L: On 9 July 2009, Mr Henry noticed an unusual sensation in his eyelids, followed by blurred vision. He then began to see objects side by side and developed pain in both eyes. He also has an intermittent, pounding headache across his forehead, which he rates as seven or eight out of ten. He has had no vomiting, numbness, weakness, photophobia or loss of vision.
+L: On examination, he was significantly overweight. His temperature was 37.6°C, his blood pressure 130/60 and his pulse 85 and regular. There was no scalp or neck tenderness, proptosis or lid swelling.
 L: Mr Henry has a history of depression and occasional migraines; however, this headache differs from his usual attacks. He takes Zoloft 50 mg daily, and ibuprofen 600 mg and Vicodin a few times a week. He has no allergies, diabetes or hypertension. His mother had migraines, and his grandfather had a stroke at the age of 67.
 L: As these symptoms may indicate a serious underlying cause, I would appreciate your urgent assessment.
 L: Yours sincerely,
@@ -269,6 +293,8 @@ title: Referral to an IVF specialist — a couple unable to conceive after 18 mo
 source: Karen and William Conway · Medicine writing task
 shas: 8720e723
 phrases: who have been trying to conceive for … without success | In confidence, … | At her request, I am referring … | The results will be forwarded to you
+kept: How long they have tried, the tests done on both partners and the confidential termination, because the specialist must know it without telling her husband.
+left: His work travel, her sister's IVF treatment, normal abdominal findings and the general reassurance given.
 L: Dr John Expert
 L: Gynaecologist and IVF Specialist
 L: St Mary's Infertility Centre
@@ -278,10 +304,10 @@ L: 15 March
 L: Dear Dr Expert,
 L: Re: Mrs Karen Conway, aged 32, and Mr William Conway, aged 33
 L: I am writing to refer Mrs Conway, a solicitor, and her husband, an accountant, who have been trying to conceive for approximately 18 months without success.
-L: Mrs Conway first consulted me on 15 February. She stopped taking Microgynon 30 after five years in order to become pregnant. Her periods are regular, and she has no history of gynaecological problems or sexually transmitted diseases. Apart from a body mass index of 28, her examination was normal, and her cervical smear was negative. Her baseline blood tests were also normal. Although her ovulation test was borderline, a home test was positive.
-L: Mr Conway has no significant medical problems and, like his wife, does not smoke. He says that he drinks 10 units of alcohol per week, whereas his wife reports that he drinks heavily. He works away from home for about two weeks in four. He declined an examination but has reluctantly agreed to a semen analysis, the results of which will be forwarded to you.
+L: Mrs Conway first consulted me on 15 February. She stopped taking Microgynon 30 after five years in order to become pregnant. Her periods are regular, and she has no history of gynaecological problems or sexually transmitted diseases. Apart from a body mass index of 28, her examination, cervical smear and blood tests were normal. Although her ovulation test was borderline, a home test was positive.
+L: Mr Conway has no significant medical problems and, like his wife, does not smoke. He says that he drinks 10 units of alcohol per week, whereas his wife reports that he drinks heavily. He declined an examination but has reluctantly agreed to a semen analysis, and the results will be forwarded.
 L: In confidence, Mrs Conway had a pregnancy terminated ten years ago. Her husband is not aware of this, and she is anxious that it should not be revealed to him.
-L: Mrs Conway has been advised to lose weight and is taking folic acid 400 micrograms daily. She is very anxious, and her sister has recently had IVF treatment. I would therefore appreciate your assessment and advice.
+L: Mrs Conway has been advised to lose weight and is taking folic acid 400 micrograms daily. She is very anxious. I would therefore appreciate your assessment and advice.
 L: Yours sincerely,
 L: Dr Claire Black
 L: General Practitioner
@@ -292,6 +318,8 @@ title: Emergency referral — acute deterioration of left ventricular failure
 source: Dave Cochrane · Medicine writing task, 30 September 2017
 shas: 80d40fe6
 phrases: requires urgent admission for stabilisation | He initially responded well to … | Today, he presented with … | Your immediate attention would be appreciated
+kept: Today's chest pain, breathlessness and signs of fluid overload, because admission is urgent. The first episode and current medicines show what has already been tried.
+left: His children, lack of exercise, the length of the antibiotic course and the mild findings at the August review.
 L: Emergency Registrar
 L: Emergency Department
 L: QE11 Hospital
@@ -302,7 +330,7 @@ L: Dear Doctor,
 L: Re: Mr Dave Cochrane, DOB 20 November 1964
 L: I am writing to refer Mr Cochrane, a 52-year-old man with deteriorating left ventricular failure, who requires urgent admission to the Cardiology Unit for stabilisation.
 L: Today, Mr Cochrane presented with a two-hour history of severe shortness of breath, chest pain and sweating. He was anxious and breathless. On examination, his jugular venous pressure was high, his apex beat was displaced to the sixth intercostal space, lateral to the mid-clavicular line, and he had bilateral ankle oedema and crepitations in both lung bases. There were no murmurs. His blood pressure was 120/60 and his pulse 66.
-L: Mr Cochrane was diagnosed with left ventricular failure on 12 August, when he presented with shortness of breath, chest tightness and a cough, which were worse when lying down. An ECG showed cardiomegaly, and a chest X-ray showed features of infection. He was prescribed a seven-day course of a broad-spectrum antibiotic, frusemide 40 mg daily and digoxin 0.25 mg daily. He had improved by 25 August, with only mild ankle oedema and a few crepitations, and his medication was continued.
+L: Mr Cochrane was diagnosed with left ventricular failure on 12 August, when he presented with shortness of breath, chest tightness and a cough, which were worse when lying down. An ECG showed cardiomegaly, and a chest X-ray showed features of infection. He was prescribed an antibiotic, frusemide 40 mg daily and digoxin 0.25 mg daily, and had improved by 25 August.
 L: Mr Cochrane is retired and lives with his wife. He has reduced his smoking from 20 to 10 cigarettes a day and drinks approximately 10 units of alcohol per week.
 L: Your immediate attention to this patient would be greatly appreciated.
 L: Yours faithfully,
@@ -314,6 +342,8 @@ title: Referral to an orthopaedic surgeon — damaged medial cartilage of the le
 source: David Taylor damaged cartilage · Medicine writing task, 7 November 2010
 shas: 7bbe9cb2 ad4c542a
 phrases: for surgical removal of … | An MRI has confirmed … | His injury is affecting his ability to … | An appointment has been arranged for …
+kept: The injury, the limp, the MRI result and the appointment time, because the surgeon needs them. His income worries show why an early operation matters.
+left: Normal pulse and blood pressure, the X-ray request, his beer intake and mortgage details.
 L: Dr James Brown
 L: Orthopaedic Surgeon
 L: 1238 Gympie Road
@@ -322,10 +352,10 @@ L: 7 November 2010
 L: Dear Dr Brown,
 L: Re: Mr David Taylor, aged 38
 L: Thank you for agreeing to see Mr Taylor, a landscape gardener with a damaged medial cartilage in his left knee, at 8 am on 21 November. I am referring him for surgical removal of the cartilage.
-L: Mr Taylor first presented on 12 August with pain and swelling in his left knee and difficulty in straightening the leg. He had twisted the joint six months earlier while playing tennis. On examination, he had a limp, slight swelling and tenderness on the medial side of the joint. A knee X-ray was ordered, and he was prescribed Voltaren 50 mg twice daily for one week.
-L: On 25 August, he reported intermittent attacks of pain and swelling. His flexion and extension were normal, but his range of power was impaired. An MRI was therefore ordered, and Voltaren was repeated for another week.
+L: Mr Taylor first presented on 12 August with pain and swelling in his left knee and difficulty in straightening the leg. He had twisted the joint six months earlier while playing tennis. On examination, he had a limp, slight swelling and tenderness on the medial side of the joint. He was prescribed Voltaren 50 mg twice daily for one week.
+L: On 25 August, he reported intermittent attacks of pain and swelling. His flexion and extension were normal, but his range of power was impaired. Voltaren was repeated for another week.
 L: Today, his pain has decreased, but the limp and swelling remain, and he has gained 5 kg. The MRI has confirmed damage to the medial cartilage.
-L: Mr Taylor is married with three children. He runs his own business and has no personal injury insurance; as a result, he is very anxious about being unable to work full-time. He has reduced his smoking to 15 cigarettes a day and drinks one to two beers daily. He had a left inguinal hernia repair in 2008.
+L: Mr Taylor is married with three children. He runs his own business and has no personal injury insurance; as a result, he is very anxious about being unable to work full-time. He had a left inguinal hernia repair in 2008.
 L: I would appreciate your assessment and management of his condition.
 L: Yours sincerely,
 L: Dr Peter Perfect
@@ -337,6 +367,8 @@ title: Referral for pulmonary rehabilitation — COPD and hospital-acquired pneu
 source: Doreen Watson COPD · Medicine writing task, July 2018
 shas: 8f0edaec
 phrases: is being discharged today and requires … | Her recovery was complicated by … | She responded well to … | She will be reviewed by her GP in a week
+kept: COPD, the pneumonia and how it was treated, her stable condition and current inhalers, because the rehabilitation team will plan exercise around them.
+left: Catheter and dressing care, repeated blood results, her tonsillectomy, intensive care details, morphine and the normal ECG.
 L: Dr Peter Carr
 L: Chest Physician
 L: Bayview Private Clinic
@@ -346,10 +378,10 @@ L: 13 July 2018
 L: Dear Dr Carr,
 L: Re: Mrs Doreen Watson, DOB 1 April 1962
 L: I am writing to refer Mrs Watson, a 56-year-old receptionist with chronic obstructive pulmonary disease, for regular pulmonary rehabilitation sessions. She is recovering from hospital-acquired pneumonia and is being discharged from our hospital.
-L: Mrs Watson was admitted on 30 June after a road traffic accident in which she sustained a hairline fracture of the femur and lost a large amount of blood from a deep cut to her right thigh. After a period in intensive care, she was moved to the ward, where she received a blood transfusion for a low haemoglobin level and morphine for pain.
-L: During her stay, she developed chest pain on coughing, nausea and vomiting. Her temperature was 38.4°C and her oxygen saturation was 94%. A chest X-ray revealed dense white patches, and hospital-acquired pneumonia was suspected. She was given oxygen and intravenous vancomycin, to which she responded well. Her ECG was normal.
+L: Mrs Watson was admitted on 30 June after a road traffic accident in which she sustained a hairline fracture of the femur and lost a large amount of blood from a deep cut to her right thigh. She received a blood transfusion for a low haemoglobin level.
+L: During her stay, she developed chest pain on coughing, nausea and vomiting. Her temperature was 38.4°C and her oxygen saturation was 94%. A chest X-ray revealed dense white patches, and hospital-acquired pneumonia was suspected. She was given oxygen and intravenous vancomycin, to which she responded well.
 L: Mrs Watson is now stable. Her antibiotic therapy has been completed and her wound has healed.
-L: She has had COPD since 2005 and has been advised to continue her fluticasone and budesonide inhalers. She is also taking an oral iron supplement. Of note, her father had asthma and her mother died of lung cancer. Her GP will review her in a week and repeat her full blood count.
+L: She has had COPD since 2005 and has been advised to continue her fluticasone and budesonide inhalers. She is also taking an oral iron supplement. Her GP will review her in a week and repeat her full blood count.
 L: I would be grateful if you could arrange a suitable rehabilitation program for her.
 L: Yours sincerely,
 L: Doctor
@@ -360,6 +392,8 @@ title: Referral to a diabetologist/podiatrist — type 2 diabetes with celluliti
 source: Antonite Scott · Medicine writing task
 shas: 929d09f5
 phrases: has been provisionally diagnosed with … | His blood sugar levels are increasing continuously | In addition, he has … | I would be grateful if you could …
+kept: Rising blood sugar, infected legs, urinary symptoms, smoking and alcohol, because they all affect diabetic care. Hepatitis B is a safety point.
+left: His height and weight, his children, his mother's pneumonia and most grandparents' illnesses.
 L: Dr Britto
 L: Diabetologist/Podiatrist
 L: City Hospital
@@ -369,9 +403,9 @@ L: Dear Dr Britto,
 L: Re: Mr Antonite Scott, DOB 18 March 1950
 L: I am writing to refer Mr Scott, a bartender who has been provisionally diagnosed with type 2 diabetes mellitus, for further treatment.
 L: Mr Scott's blood sugar levels have been increasing continuously. In addition, both of his legs are swollen and painful as a result of cellulitis, and he has symptoms of a urinary tract infection, including burning on passing urine and incontinence. As poorly controlled diabetes may delay his recovery and lead to foot complications, early specialist care is important.
-L: Regarding his medical history, Mr Scott had typhoid followed by jaundice in 1990, and he tested positive for hepatitis B surface antigen in 1996. He was diagnosed with depression in 2006, which is controlled with medication. Please note that he is allergic to shellfish. He is 160 cm tall and weighs 74 kg.
-L: Mr Scott lives with his wife, and their children all live away from home. He smokes and is dependent on alcohol, both of which increase his risk of complications. His father recently died of a stroke, and there is also a family history of hypertension, pulmonary disease and depression.
-L: I would be grateful if you could assess Mr Scott, advise on the management of his blood sugar levels and examine his legs and feet. He would also benefit from education about diet, foot care, smoking and alcohol. Please contact me if you need further details.
+L: Regarding his medical history, Mr Scott had typhoid followed by jaundice in 1990, and he tested positive for hepatitis B surface antigen in 1996. He was diagnosed with depression in 2006, which is controlled with medication. Please note that he is allergic to shellfish.
+L: Mr Scott lives with his wife. He smokes and is dependent on alcohol, both of which increase his risk of complications. His father recently died of a stroke, and there is also a family history of hypertension, pulmonary disease and depression.
+L: I would be grateful if you could assess Mr Scott, advise on the management of his blood sugar levels and examine his legs and feet. He would also benefit from education about diet, foot care, smoking and alcohol.
 L: Yours sincerely,
 L: Doctor
 
@@ -381,6 +415,8 @@ title: Referral to a kidney centre — urinary tract infection with obstruction
 source: Abora Qualin UTI · Medicine writing task
 shas: 9c89a0e3
 phrases: who has a confirmed … with evidence of … | An ultrasound revealed … | Please note that she is allergic to … | for further analysis and treatment
+kept: The pain, fever, blocked urinary tract and diabetes, because infection behind a blockage can harm the kidneys. The sulfa allergy affects the choice of antibiotic.
+left: Her date of birth, height and weight, which do not affect urgent treatment.
 L: Dr Katherine Mathel
 L: Marino Kidney Center
 L: 3/77 South Terrace
@@ -392,7 +428,7 @@ L: I am writing to refer Ms Qualin, who has a confirmed urinary tract infection 
 L: Ms Qualin presented with severe back and groin pain, painful urination, fever, chills, nausea and vomiting. A urine sample contained a large number of white blood cells, and an ultrasound revealed obstructions in the urinary tract. Her blood pressure was 124/76, her pulse 89, her respiratory rate 18 and her temperature 37.2°C.
 L: Ms Qualin has a complex medical history. She has had hypertension since 2001 and type 2 diabetes since 2007, and was diagnosed with dyslipidaemia and constipation a year ago. She also had a previous urinary tract infection in 2003.
 L: Her current medications are Lantus 10 units at bedtime, glipizide XL 7.5 mg, lisinopril 10 mg, hydrochlorothiazide 12.5 mg, aspirin 81 mg and simvastatin 80 mg, with docusate 100 mg as required. Please note that she is allergic to sulfa drugs, which should be considered when an antibiotic is chosen.
-L: Ms Qualin lives with her son. She stopped smoking three months ago but drinks heavily. She is 179 cm tall and weighs 81 kg.
+L: Ms Qualin lives with her son. She stopped smoking three months ago but drinks heavily.
 L: As an obstructed, infected urinary tract may damage her kidneys, particularly given her diabetes, I would appreciate your urgent assessment and management.
 L: Yours sincerely,
 L: Doctor
@@ -403,6 +439,8 @@ title: Urgent admission — right lower lobar pneumonia with mitral regurgitatio
 source: May Hong pneumonia · Medicine writing task, 10 February 2014
 shas: ad6f82a4
 phrases: Thank you for accepting … for urgent admission | Her condition has deteriorated despite … | Sputum culture revealed … resistant to … | Please note that her prothrombin ratio was …
+kept: The X-ray, the resistant bacteria and the antibiotics that should work, because treatment must change now. Her valve disease, louder murmur and warfarin raise the risk.
+left: Normal ear, nose and throat findings, observations at earlier visits and the advice about smoking.
 L: Dr L Roberts
 L: Admitting Officer
 L: Newtown Hospital
@@ -412,8 +450,8 @@ L: 10 February 2014
 L: Dear Dr Roberts,
 L: Re: Mrs May Hong, aged 43
 L: As discussed by telephone, I am writing to refer Mrs Hong, who has right lower lobar pneumonia, for urgent admission, further assessment and treatment. She is being transferred by ambulance.
-L: Mrs Hong first presented on 7 February with a three-day history of a productive cough and fever. I diagnosed acute bronchitis, prescribed amoxicillin 500 mg three times daily and advised her to stop smoking. Two days later, she had thick yellow phlegm, a temperature of 38.5°C and crackles at the right lung base, so further tests were arranged.
-L: Today, her condition has deteriorated. She is febrile and breathless, with right-sided pleuritic chest pain. Her pulse is 110 and irregular, her blood pressure 110/75 and her temperature 38°C. Her right lower lobe is dull to percussion with overlying crackles, and there are also crackles at the left base. A chest X-ray showed opacity of the right lower lobe, and her white cell count was 11.0. Sputum culture revealed Streptococcus pneumoniae, which is resistant to amoxicillin but sensitive to clarithromycin and erythromycin.
+L: Mrs Hong first presented on 7 February with a three-day history of a productive cough and fever. I diagnosed acute bronchitis and prescribed amoxicillin 500 mg three times daily. Two days later, she had a temperature of 38.5°C and crackles at the right lung base.
+L: Today, her condition has deteriorated. She is febrile and breathless, with right-sided pleuritic chest pain. Her pulse is 110 and irregular. Her right lower lobe is dull to percussion, and there are crackles at both bases. A chest X-ray showed opacity of the right lower lobe, and her white cell count was 11.0. Sputum culture revealed Streptococcus pneumoniae, which is resistant to amoxicillin but sensitive to clarithromycin and erythromycin.
 L: Mrs Hong had rheumatic carditis in childhood, resulting in mitral regurgitation and atrial fibrillation. Of concern, her murmur is louder today. She takes digoxin 0.125 mg in the morning and warfarin 4 mg at night. Her prothrombin ratio was 2.4, just below the target range. She has no known allergies.
 L: Thank you for your urgent attention to this patient.
 L: Yours sincerely,
@@ -425,6 +463,8 @@ title: Referral to a paediatrician — post-streptococcal nephritis with early r
 source: Peter Ludovic · Medicine writing task, 18 January 2007
 shas: bca8e18c
 phrases: whose test results indicate … | His mother reported that … | Although he is now asymptomatic, … | I would appreciate your urgent assessment
+kept: The sore throat followed by brown urine, rising blood pressure, kidney tests and antibody result, because this sequence supports the diagnosis.
+left: The urinary symptoms and injuries he did not have. The routine advice about rest and fluids is kept to one phrase.
 L: Dr Xavier Flannery
 L: Paediatrician
 L: 567 Church Street
@@ -434,9 +474,9 @@ L: Dear Dr Flannery,
 L: Re: Peter Ludovic, aged 8
 L: I am writing to refer Peter, an eight-year-old boy whose test results indicate post-streptococcal nephritis with early renal failure, for your urgent assessment and management.
 L: Peter first presented on 22 December 2006 with a sore throat, a hoarse voice, fever and irritability. On examination, he had a temperature of 39.5°C, enlarged tonsils with exudate and large, tender cervical lymph nodes. I diagnosed tonsillitis and prescribed penicillin V 250 mg four times daily for seven days.
-L: On 15 January, his mother reported that his urine had been brown four days earlier and that he had become lethargic. There was no history of trauma, urinary frequency or pain on passing urine. His tonsils were still enlarged, his blood pressure was 90/60, and urinalysis showed macroscopic haematuria. I suspected either post-streptococcal nephritis or a urinary tract infection. I therefore ordered blood and urine tests, and recommended fluids and rest.
+L: On 15 January, his mother reported that his urine had been brown four days earlier and that he had become lethargic. His tonsils were still enlarged, his blood pressure was 90/60, and urinalysis showed macroscopic haematuria. I suspected either post-streptococcal nephritis or a urinary tract infection. I therefore ordered blood and urine tests, and recommended fluids and rest.
 L: Today, although Peter is asymptomatic, he still has macroscopic haematuria, and his blood pressure has risen to 110/90. His full blood count is normal; however, his urea and creatinine are raised, and his antistreptolysin-O titre is markedly elevated. The red blood cells in his urine were found to be of renal origin.
-L: In view of these findings, I would appreciate it if you could see Peter as soon as possible. Please contact me if you require further information.
+L: In view of these findings, I would appreciate it if you could see Peter as soon as possible.
 L: Yours sincerely,
 L: Doctor
 
@@ -446,6 +486,8 @@ title: Referral to a general physician — provisional diagnosis of pancreatitis
 source: Stephen Brook pancreatitis · Medicine writing task
 shas: cbb79451
 phrases: with a provisional diagnosis of … | The pain radiates to … and occurs mainly … | He discontinued the treatment after … | I would appreciate your further assessment
+kept: The site, timing and spread of the pain, the earlier episode and the unfinished treatment, because these guide investigation. His father's ulcer suggests another possible cause.
+left: His height and weight, marital status, workplace and his grandmothers' health.
 L: Dr Mario
 L: General Physician
 L: City Hospital
@@ -457,7 +499,7 @@ L: Re: Mr Stephen Brook, DOB 9 December 1987
 L: I am writing to refer Mr Brook, a gym instructor with a provisional diagnosis of pancreatitis, for further assessment and treatment.
 L: Mr Brook presented with a burning sensation and pain in the region of the xiphoid process. The pain radiates to his back, occurs during the middle of the night and is accompanied by vomiting.
 L: He had similar symptoms in 2011, when he experienced the same burning pain together with regurgitation and vomiting. He was treated at that time but discontinued his treatment after six months for reasons that are unknown. In 2010, he was also treated for food poisoning with vomiting. He has no other significant medical history.
-L: Mr Brook is single and works at an international school. He is 168 cm tall and weighs 66 kg. Please note that he is allergic to barley. With regard to his family history, his father had a peptic ulcer, his mother had jaundice and his maternal grandfather had prostate cancer.
+L: Please note that he is allergic to barley. With regard to his family history, his father had a peptic ulcer, his mother had jaundice and his maternal grandfather had prostate cancer.
 L: As his symptoms have returned and his earlier treatment was not completed, I believe that further investigation is needed to confirm the diagnosis and to exclude other causes, such as a peptic ulcer. I would be grateful if you could assess Mr Brook, provide appropriate treatment and stress the importance of completing it.
 L: Please do not hesitate to contact me if you have any questions.
 L: Yours sincerely,
@@ -469,6 +511,8 @@ title: Referral to a gynaecologist — menorrhagia and suspected polycystic ovar
 source: Agnes Rosario PCOS · Medicine writing task
 shas: d08fe48e
 phrases: with suspected … | She has a strong family history of … | She was previously treated for … | Your assessment and further management would be appreciated
+kept: The bleeding, pain, earlier irregular periods with acne and strong family history, because they support the suspected diagnosis.
+left: Her height, weight and workplace, and relatives' illnesses that have no link with her symptoms.
 L: Dr Amanda
 L: Gynaecologist and Obstetrician
 L: Whitus Hospital
@@ -479,9 +523,9 @@ L: Dear Dr Amanda,
 L: Re: Mrs Agnes Rosario, DOB 5 September 1972
 L: I am writing to refer Mrs Rosario, an English teacher with suspected polycystic ovarian disease, for your assessment and further treatment.
 L: Mrs Rosario presented with heavy menstrual bleeding and severe pain in her lower back and abdomen, for which she has been taking painkillers.
-L: She has a long history of menstrual problems. In 1998, she was treated for two months for irregular menstruation and acne. The following year, she had an episode of heavy bleeding which lasted for approximately 25 days. She has no other significant medical history and no known allergies. She is 152 cm tall and weighs 56 kg.
+L: She has a long history of menstrual problems. In 1998, she was treated for two months for irregular menstruation and acne. The following year, she had an episode of heavy bleeding which lasted for approximately 25 days. She has no other significant medical history and no known allergies.
 L: Please note that there is a strong family history of polycystic ovarian disease, as both her mother and her maternal grandmother were affected. Her paternal grandmother had diabetes, and her father had asthma.
-L: Mrs Rosario is married and has no children. She works at an international school, and her symptoms may therefore be affecting her daily life and work.
+L: Mrs Rosario is married and has no children.
 L: Based on her history and current symptoms, I have made a provisional diagnosis of polycystic ovarian disease. I would appreciate it if you could examine Mrs Rosario, arrange the investigations needed to confirm this and advise her on the most suitable treatment. It may also be helpful to discuss whether she has any concerns about her fertility.
 L: If you require any further information, please contact me.
 L: Yours sincerely,
@@ -493,6 +537,8 @@ title: Referral to a pulmonologist — stage 2A lung cancer
 source: Jennet Berritto bronchogenic carcinoma · Medicine writing task
 shas: d4f2c045
 phrases: who has been diagnosed with … | A CT scan revealed … | Although she does not smoke, … | I would be grateful if you could take over …
+kept: The cancer stage, tumour size, lymph nodes and lung disease, because they decide which treatment is possible.
+left: Her height, weight and an old ankle injury.
 L: Dr Bryan Hardy
 L: Pulmonologist
 L: EMR Hospital
@@ -504,7 +550,7 @@ L: Re: Mrs Jennet Berritto, DOB 22 April 1971
 L: I am writing to refer Mrs Berritto, who has been diagnosed with stage 2A lung cancer, for urgent further treatment.
 L: Mrs Berritto presented with an intense cough, shortness of breath and pain in her chest, shoulder and back. She had also noticed a change in her voice, harsh sounds with each breath, and a change in the colour and volume of her sputum.
 L: As her chest X-ray was abnormal, a CT scan was performed. This revealed a tumour measuring 5.5 cm, with cancer cells in the lymph nodes.
-L: Regarding her medical history, Mrs Berritto has had type 2 diabetes since 2001, hypertension since 2006 and chronic obstructive pulmonary disease since 2011. She also had stomach ulcers in 2007 and an ankle injury in 2008. These conditions, particularly her lung disease, may need to be considered when her treatment is planned. She has no known allergies, and there is no relevant family history. She is 163 cm tall and weighs 75 kg.
+L: Regarding her medical history, Mrs Berritto has had type 2 diabetes since 2001, hypertension since 2006 and chronic obstructive pulmonary disease since 2011. She also had stomach ulcers in 2007. These conditions, particularly her lung disease, may need to be considered when her treatment is planned. She has no known allergies, and there is no relevant family history.
 L: Mrs Berritto lives with her husband and enjoys gardening. Although she does not smoke or drink, she sometimes chews betel leaves.
 L: In view of the above, I would be grateful if you could see Mrs Berritto at your earliest convenience and take over the management of her condition. Please contact me if you need any further details.
 L: Yours sincerely,
@@ -516,6 +562,8 @@ title: Referral to an oncologist — bilateral breast pain and lumps, suspected 
 source: Suzanne Mario · Medicine writing task
 shas: db36da8e
 phrases: for further examination and treatment of suspected … | On … she can feel … | Of particular concern is her family history of … | at your earliest convenience
+kept: The breast pain and lumps, her past cyst and the family cancers, because they make early tests important. Living alone affects her support.
+left: Her height, weight, dentures, her father's accident and her grandfathers' illnesses.
 L: Dr Ansari
 L: Oncologist
 L: Lake Hospital
@@ -527,8 +575,8 @@ L: Re: Ms Suzanne Mario, DOB 5 January 1978
 L: I am writing to refer Ms Mario, an assistant manager with suspected breast cancer, for further examination and treatment.
 L: Ms Mario presented with pain in the sides of both breasts, where she can also feel lumps. Based on these symptoms and her history, I have made a provisional diagnosis of breast cancer, which requires urgent confirmation.
 L: Of note, Ms Mario had a cyst removed from her right breast in 2008. She also had irregular menstruation in 2000. She has a peptic ulcer, which is controlled with medication, and takes sleeping pills. Please note that she is allergic to dust and vinegar.
-L: There is a family history of cancer: her mother had cervical cancer, and her maternal grandmother also had cancer. Her father died in an accident two years ago.
-L: Ms Mario works for a non-profit organisation. She is single and lives alone, so she may need additional support while she is being investigated and treated. She smokes and drinks alcohol occasionally. She is 158 cm tall and weighs 60 kg.
+L: There is a family history of cancer: her mother had cervical cancer, and her maternal grandmother also had cancer.
+L: Ms Mario works for a non-profit organisation. She is single and lives alone, so she may need additional support while she is being investigated and treated. She smokes and drinks alcohol occasionally.
 L: In view of her symptoms, her previous breast cyst and her family history, I would appreciate it if you could see Ms Mario at your earliest convenience, arrange any imaging and biopsy that you consider necessary, and begin appropriate treatment. Please do not hesitate to contact me if you have any queries.
 L: Yours sincerely,
 L: Doctor
@@ -539,6 +587,8 @@ title: Referral to a cardiologist — deteriorating heart failure and angina
 source: Jing Zu ischaemic heart disease · Medicine writing task, 19 January 2007
 shas: e79f7c32
 phrases: for assessment and management of … | His condition deteriorated on … | His Lasix was increased to … | An ECG showed possible …
+kept: The change from stable to breathless, neck vein pressure, ECG and the larger Lasix dose, because the cardiologist must judge how fast he is worsening.
+left: Normal heart sounds and abdomen, standing and lying blood pressures, dizziness and his unremarkable family history.
 L: Dr George Isaacson
 L: Cardiologist
 L: 45 Inkerman Street
@@ -548,9 +598,9 @@ L: Dear Dr Isaacson,
 L: Re: Mr Jing Zu, aged 72
 L: I am writing to refer Mr Zu, a retired school teacher with ischaemic heart disease and recently deteriorating congestive cardiac failure, for your assessment and management.
 L: Mr Zu has had hypertension for 18 years, ischaemic heart disease for 10 years and cardiac failure for 5 years. He had an acute myocardial infarction in 1999.
-L: On 3 January, he reported angina while gardening, which was relieved by rest and Anginine, and mild dizziness on standing. He had bilateral basal crepitations and mild ankle oedema, and his blood pressure was 160/90 lying and 145/80 standing. His condition was considered stable. However, on 15 January, he returned with increased breathlessness and was sleeping on four pillows. His jugular venous pressure was raised at 6 cm, his crepitations extended to the mid zones and his oedema had reached his knees. I ordered an ECG and increased his Lasix to 80 mg each morning.
+L: On 3 January, he reported angina while gardening, which was relieved by rest. He had mild ankle oedema, and his condition was considered stable. However, on 15 January, he returned with increased breathlessness and was sleeping on four pillows. His jugular venous pressure was raised at 6 cm, his crepitations extended to the mid zones and his oedema had reached his knees. I ordered an ECG and increased his Lasix to 80 mg each morning.
 L: Today, his breathing is slightly better; however, he had a ten-minute episode of angina on mild exertion yesterday. His jugular venous pressure is now 4 cm, and the ECG shows possible ischaemic changes anterolaterally.
-L: His other medications are enalapril 10 mg in the morning, Slow-K two tablets twice daily, nifedipine 10 mg three times daily and sublingual Anginine as required. He is married and does not smoke.
+L: His other medications are enalapril 10 mg in the morning, Slow-K two tablets twice daily, nifedipine 10 mg three times daily and sublingual Anginine as required.
 L: I would appreciate your early review of Mr Zu and your advice on his treatment.
 L: Yours sincerely,
 L: Doctor
@@ -561,6 +611,8 @@ title: Urgent referral to a neurosurgeon — suspected subdural haematoma after 
 source: Arthur Benson subdural haematoma · Medicine writing task, 12 September 2017
 shas: edae19e3
 phrases: for an urgent MRI scan and assessment of … | following a car accident three months ago | His symptoms have not responded to … | Please note that he is allergic to …
+kept: The accident, the worsening headache, swollen optic disc and weakness, because they suggest pressure inside the skull. Penicillin allergy matters before surgery.
+left: His long working hours, weight advice, his mother's diabetes, his children and the normal findings at earlier visits.
 L: Dr J Howe
 L: Neurosurgeon
 L: Spirit Hospital
@@ -569,9 +621,9 @@ L: 12 September 2017
 L: Dear Dr Howe,
 L: Re: Mr Arthur Benson, DOB 15 April 1992
 L: I am writing to refer Mr Benson, a 25-year-old computer programmer with a suspected subdural haematoma, for an urgent MRI scan and further management.
-L: Mr Benson was involved in a car accident three months ago. He was observed in hospital for 24 hours, and a CT scan was normal. On 25 August, he presented with a two-month history of headaches and a mild sensation of pins and needles. Apart from mild weakness in his left hand, his neurological examination was normal. He was advised to rest and take Panadol. By 6 September, he was feeling better and was able to return to work.
+L: Mr Benson was involved in a car accident three months ago. A CT scan was normal at the time. On 25 August, he presented with a two-month history of headaches and a mild sensation of pins and needles. Apart from mild weakness in his left hand, his neurological examination was normal. By 6 September, he was feeling better.
 L: Today, however, he reports a three-day history of worsening headaches, dizziness, nausea and blurred vision. The pain has not responded to Panadol and has responded only slightly to Panadeine Forte. On examination, his blood pressure was 160/70 and his pulse 98. He could not read the second line of the eye chart, and fundoscopy showed swelling of the optic disc. He also has mild weakness and loss of sensation in the medial part of his left hand, and his wrist reflexes are absent.
-L: Mr Benson has had asthma since childhood and uses a steroid inhaler. Please note that he is allergic to penicillin. He is overweight, does not smoke and is married with twin sons. His father died of a stroke.
+L: Mr Benson has had asthma since childhood and uses a steroid inhaler. Please note that he is allergic to penicillin. His father died of a stroke.
 L: Your urgent attention to this patient would be greatly appreciated.
 L: Yours sincerely,
 L: Doctor
@@ -582,6 +634,8 @@ title: Referral for a second dermatology opinion — resistant atopic dermatitis
 source: Dr Ashgan task, 29 May 2021 · Medicine writing task
 shas: ee66e456
 phrases: for a second opinion regarding … | Cyclosporine was discontinued because of … | He has requested …; however, … | He is distressed and embarrassed about …
+kept: Each treatment and why it stopped, the raised creatinine and the missed injection, because the next doctor must choose a safe alternative.
+left: An old arm fracture, his children, his smoking and drinking history and the list of blood tests ordered.
 L: Dr Janet Hitts
 L: Dermatologist
 L: Newtown Dermatology Clinic
@@ -590,10 +644,10 @@ L: 29 May 2021
 L: Dear Dr Hitts,
 L: Re: Mr James Gunn, DOB 19 April 1976
 L: I am writing to refer Mr Gunn, a 45-year-old engineer with worsening atopic dermatitis, for a second opinion on his management.
-L: Mr Gunn was diagnosed with atopic dermatitis in 1991 and treated with topical betamethasone 0.1%. In March 2020, he had a flare-up on his face and neck, which was treated with a topical emollient and oral triamcinolone. The rash later extended to his elbows, with itching of his face and arms. He was therefore referred to a dermatologist and was prescribed cyclosporine twice daily with oral triamcinolone.
-L: On 21 April 2021, his blood pressure was 140/90 and his creatinine level was high. Cyclosporine was stopped because of these side effects, and subcutaneous dupilumab was prescribed for six weeks.
+L: Mr Gunn was diagnosed with atopic dermatitis in 1991 and treated with topical betamethasone 0.1%. In March 2020, he had a flare-up on his face and neck, which was treated with a topical emollient and oral triamcinolone. The rash later extended to his elbows, and he was referred to a dermatologist and was prescribed cyclosporine with oral triamcinolone.
+L: On 21 April 2021, his blood pressure was 140/90 and his creatinine level was high. Cyclosporine was stopped because of these side effects, and subcutaneous dupilumab was prescribed.
 L: Today, his condition has worsened. According to the dermatologist's report, he did not attend his fourth session for the injection because he believes that it causes flare-ups. Mr Gunn would like to return to his previous medications; however, his creatinine remains high, and I have explained that this could lead to renal failure. He feels distressed and embarrassed by his condition.
-L: His medical history includes hypertension, diagnosed in 2019. He is married with three children, does not smoke or drink, and has no known allergies.
+L: His medical history includes hypertension, diagnosed in 2019. He has no known allergies.
 L: I would be grateful if you could assess Mr Gunn, recommend a safe alternative treatment and encourage him to comply with it.
 L: Yours sincerely,
 L: Doctor
@@ -604,6 +658,8 @@ title: Referral to a hypertension specialist — transient ischaemic attack with
 source: Christian Aula TIA · Medicine writing task
 shas: f074b1bc
 phrases: who has recently had a confirmed … | Her blood pressure was elevated at … | She has several significant comorbidities, including … | to reduce the risk of a stroke
+kept: The stroke-like symptoms, blood pressure, heart and lung disease and full medicine list, because new treatment must be safe alongside them.
+left: Her height, weight, hobbies, and the fact that she does not smoke or drink.
 L: Dr Sally Anderson
 L: Hypertension Specialist
 L: Community Hospital
@@ -613,10 +669,10 @@ L: (Today's date)
 L: Dear Dr Anderson,
 L: Re: Mrs Christian Aula, DOB 12 September 1975
 L: I am writing to refer Mrs Aula, who has hypertension and has had a confirmed transient ischaemic attack, for further treatment.
-L: Mrs Aula presented with weakness and numbness on the left side of her face, slurred speech and difficulty in understanding others. She also had double vision, dizziness, and a loss of balance and coordination. Her blood pressure was elevated at 150/95 mmHg.
+L: Mrs Aula presented with weakness and numbness on the left side of her face, slurred speech and difficulty in understanding others. She also had double vision, dizziness, and a loss of balance and coordination. Her blood pressure was 150/95 mmHg.
 L: Mrs Aula has several significant conditions, including benign essential hypertension, heart failure, allergic rhinitis, chronic respiratory failure and advanced chronic obstructive pulmonary disease, for which she depends on home oxygen.
 L: Her current medications are carvedilol 3.125 mg, bumetanide 2 mg and potassium chloride 20 mEq, all twice daily; prednisone 5 mg and montelukast 10 mg daily; fluticasone-salmeterol 500/50, two puffs twice daily; and tiotropium 18 mcg each morning. She also uses an albuterol-ipratropium inhaler or nebuliser every four hours when she is short of breath. She has no known allergies.
-L: Mrs Aula lives with her daughter and son-in-law and enjoys walking. She does not smoke or drink. Of note, her mother had a transient ischaemic attack and died of a heart attack.
+L: Mrs Aula lives with her daughter and son-in-law. Of note, her mother had a transient ischaemic attack and died of a heart attack.
 L: In view of her high risk of a stroke, I would appreciate your urgent assessment and a review of her antihypertensive treatment, taking her cardiac and respiratory conditions into account.
 L: Yours sincerely,
 L: Doctor
@@ -627,6 +683,8 @@ title: Referral for investigation — adult-onset asthma symptoms
 source: Joseph Malcolm dyspnoea · Medicine writing task
 shas: f54c9965
 phrases: with symptoms suggestive of … | His symptoms are provoked by … | are often worse between … | to confirm the diagnosis and advise on …
+kept: The daily pattern, night symptoms, triggers and response to an inhaler, because these point to asthma. His allergies and eczema support it.
+left: Loose stools during stress and his general good health, which do not help to diagnose a breathing problem.
 L: Dr Robert Frances
 L: St George's Hospital
 L: Blackshaw Road
@@ -637,7 +695,7 @@ L: Re: Mr Joseph Malcolm, aged 42
 L: I am writing to refer Mr Malcolm, an office manager with symptoms suggestive of adult-onset asthma, for further investigation and a definitive diagnosis.
 L: Mr Malcolm recently began to complain of breathlessness, difficulty in breathing and a cough. He now has daily episodes of breathlessness, and he occasionally wheezes when he increases his exercise or is under stress. His symptoms are often worse between 3 and 5 am, when his coughing increases.
 L: He reports that his symptoms are provoked by exercise, emotional or physical stress, cigarette smoke and seasonal respiratory allergies. They are temporarily relieved by a prescribed bronchial inhaler.
-L: Regarding his medical history, Mr Malcolm has seasonal upper respiratory allergies and occasional episodes of mild eczema, both of which may be relevant to his current condition. He also has occasional loose stools when he is under stress. He reports that he has otherwise always been healthy.
+L: Regarding his medical history, Mr Malcolm has seasonal upper respiratory allergies and occasional episodes of mild eczema, both of which may be relevant to his current condition.
 L: As his symptoms now occur every day and disturb him at night, I am concerned that they are not adequately controlled. I would therefore be grateful if you could carry out the necessary investigations, including lung function and allergy tests, in order to confirm the diagnosis and exclude other causes. I would also appreciate your advice on long-term treatment and on how he can avoid his triggers.
 L: Please contact me if you require any further information.
 L: Yours sincerely,
@@ -649,6 +707,8 @@ title: Referral to a cardiologist — medication side effects after a heart atta
 source: OET Medicine sample 5 (2021) · Medicine writing task, 15 May 2021
 shas: 4a1d1972
 phrases: for advice and a review of her medication | She has requested that … be discontinued | She has not attended … | I would appreciate your advice on ways to encourage …
+kept: The side effects, current doses, the stent and her risk factors, because the cardiologist has to change treatment and prevent another heart attack.
+left: Where the heart attack happened, the long flight and her relationship with her mother. They do not affect the medicine review.
 L: Dr James Banerjee
 L: Consultant Cardiologist
 L: Sanditon City Hospital
@@ -657,9 +717,9 @@ L: 15 May 2021
 L: Dear Dr Banerjee,
 L: Re: Ms Eleanor Bennet, DOB 6 December 1975
 L: I am writing to refer Ms Bennet, a 45-year-old lawyer who is experiencing side effects from captopril following a heart attack in February, for your advice and a review of her medication.
-L: On 8 February, Ms Bennet had a heart attack at an airport after a long flight. She was treated with a defibrillator at the scene and was then admitted to Oakville General Hospital, where a stent was inserted through the groin. She was discharged on 15 February on captopril 50 mg twice daily and atorvastatin 80 mg daily.
+L: On 8 February, Ms Bennet had a heart attack. She was treated with a defibrillator at the scene and was then admitted to Oakville General Hospital, where a stent was inserted through the groin. She was discharged on 15 February on captopril 50 mg twice daily and atorvastatin 80 mg daily.
 L: Today, she reports dizziness, light-headedness, headaches and episodes of diarrhoea, which she finds stressful. She has asked to stop taking captopril but is reluctant to start a new medication.
-L: Ms Bennet has several risk factors. She smokes 20 cigarettes a day and drinks 40 units of alcohol a week. Her BMI is 29, and she rarely exercises. Her father died of heart disease at the age of 53. Although she has received lifestyle counselling, she has not attended her cardiac rehabilitation sessions. She is also under considerable stress because of a dispute over the custody of her two daughters and a difficult relationship with her mother, who is now caring for her.
+L: Ms Bennet has several risk factors. She smokes 20 cigarettes a day and drinks 40 units of alcohol a week. Her BMI is 29, and she rarely exercises. Her father died of heart disease at the age of 53. Although she has received lifestyle counselling, she has not attended her cardiac rehabilitation sessions. She is also under considerable stress because of a dispute over the custody of her two daughters.
 L: I would be grateful if you could review her medication and advise on ways to encourage her to change her lifestyle.
 L: Yours sincerely,
 L: Doctor
@@ -670,6 +730,8 @@ title: Referral to a breast surgeon — second opinion on a benign fibroadenoma
 source: Heidi Walsh · E2 Medicine writing task, 19 January 2020
 shas: 3bcf6cc2@2-4 85d31345
 phrases: for a second opinion regarding … | has been confirmed as benign by … | Despite reassurance, she insists … | She has specifically requested …
+kept: The scan and biopsy results, the first surgeon's advice, her anxiety and her request for a female surgeon, because these are the reason for a second opinion.
+left: Shoulder surgery, ear grommets, her periods, mild asthma, her job and her sister.
 L: Dr Deborah Chambers
 L: Surgeon
 L: Department of Surgical Oncology
@@ -679,10 +741,10 @@ L: 19 January 2020
 L: Dear Dr Chambers,
 L: Re: Ms Heidi Walsh, aged 20
 L: I am writing to refer Ms Walsh, who has a confirmed benign fibroadenoma in her right breast, for a second opinion regarding its surgical removal.
-L: Ms Walsh first presented on 27 December 2019 with a tender, lumpy right breast, which she described as a dull, painful heaviness. She also had some tenderness in her left breast. Her physical examination was normal. An ultrasound of both breasts revealed a solid, well-defined lesion in the right breast, which was 1 cm in diameter and could not be felt.
+L: Ms Walsh first presented on 27 December 2019 with a tender, lumpy right breast, which she described as a dull, painful heaviness. Her physical examination was normal. An ultrasound of both breasts revealed a solid, well-defined lesion in the right breast, which was 1 cm in diameter and could not be felt.
 L: Although she was told that the lesion was benign and common in her age group, Ms Walsh was distressed about a possible link to cancer. She was therefore referred to a breast surgeon, Dr Anthony Hargreaves. A core biopsy confirmed a benign fibroadenoma, and he advised regular ultrasound monitoring rather than surgery.
 L: Today, Ms Walsh remains very anxious. She insists that the lesion be removed and has requested a referral to a female surgeon.
-L: Her concern may be related to her family history: her mother was treated for stage 1 breast cancer in 2014, and her paternal aunt died of uterine cancer. Ms Walsh has mild seasonal asthma, takes no regular medication and has no known allergies. She does not smoke.
+L: Her concern may be related to her family history: her mother was treated for stage 1 breast cancer in 2014, and her paternal aunt died of uterine cancer. She has no known allergies.
 L: I would be grateful if you could assess Ms Walsh, discuss her options and address her concerns.
 L: Yours sincerely,
 L: Doctor
@@ -693,6 +755,8 @@ title: Referral to an endocrinologist — poorly controlled type 2 diabetes
 source: 2019 writing recalls, pages 3–4 · Medicine writing task, 30 March 2018
 shas: a42f1a82@3-4
 phrases: whose … remains poorly controlled despite … | Her HbA1c was …, indicating very poor control | She feels that her concerns are not being taken seriously | for further management of her blood sugar levels
+kept: HbA1c, fasting sugar, blood pressure and each change of medicine, because the specialist must see why control is still poor. Her concerns show how to approach her.
+left: Her address, her son, the detailed cholesterol fractions and the normal physical examination.
 L: Dr Maria Foreman
 L: Endocrinologist
 L: Endocrinology Department
@@ -703,10 +767,10 @@ L: 30 March 2018
 L: Dear Dr Foreman,
 L: Re: Miss Erika Stone, DOB 6 April 1980
 L: I am writing to refer Miss Stone, whose type 2 diabetes remains poorly controlled despite changes to her medication, for further management of her blood sugar levels.
-L: Miss Stone was diagnosed with type 2 diabetes in 1999. On 5 February, she was concerned that her glucose levels, which ranged from 6 to 18, were not controlled. Her physical examination was normal, and candesartan 4 mg each morning was added to her treatment.
+L: Miss Stone was diagnosed with type 2 diabetes in 1999. On 5 February, she was concerned that her glucose levels, which ranged from 6 to 18, were not controlled. Candesartan 4 mg each morning was added to her treatment.
 L: Pathology results on 16 February showed an HbA1c of 10%, which indicates very poor control, and a raised cholesterol level of 6.2. Her kidney and liver function tests were normal. Her metformin regimen was therefore changed, atorvastatin 10 mg was started and glipizide 5 mg, two tablets each morning, was prescribed.
-L: On 20 March, her home blood pressure readings were approximately 155/100 and her blood sugar levels were still high. The latest results show that her cholesterol has improved to 3.2; however, her fasting blood sugar is usually above 16, with other readings of 7 to 8.
-L: Miss Stone is a single mother with a ten-year-old son. Both of her parents have diabetes. Please note that she feels that her concerns have not been taken seriously at her health centre. Her last eye check, in 2012, was normal, so she is due for another.
+L: On 20 March, her home blood pressure readings were approximately 155/100 and her blood sugar levels were still high. The latest results show that her cholesterol has improved to 3.2; however, her fasting blood sugar is usually above 16.
+L: Both of her parents have diabetes. Please note that she feels that her concerns have not been taken seriously at her health centre. Her last eye check, in 2012, was normal, so she is due for another.
 L: I would appreciate your assessment and advice on her treatment.
 L: Yours sincerely,
 L: Doctor
