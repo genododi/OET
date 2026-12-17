@@ -5338,10 +5338,10 @@
     "Dear Dr Smith,",
     "Re: Mrs Priya Sharma, DOB 08/05/1958",
     "I am writing to refer Mrs Sharma, who has had type 2 diabetes since 1999, for further management of her blood sugar levels.",
-    "On 29 December 2018, Mrs Sharma presented with concerns about her glucose control. Her recent readings had ranged from 6 to 18 mmol/L while she was taking metformin 500 mg twice daily and glipizide 10 mg each morning. Her blood pressure was 155/100, so candesartan 4 mg daily was started. The rest of her examination was normal, with no peripheral neuropathy.",
-    "Subsequent tests showed an HbA1c of 10%, a total cholesterol of 6.2 and an LDL cholesterol of 3.7. Her kidney and liver function were normal. Metformin was therefore increased to 750 mg twice daily, and atorvastatin 20 mg daily was added.",
+    "On 29 December 2018, Mrs Sharma presented with concerns about her glucose control. Her recent readings had ranged from 6 to 18 mmol/L while she was taking metformin 500 mg twice daily and glipizide 10 mg each morning. Her blood pressure was 155/100, so candesartan 4 mg daily was started. There was no peripheral neuropathy.",
+    "Subsequent tests showed an HbA1c of 10% and a total cholesterol of 6.2. Her kidney function was normal. Metformin was therefore increased to 750 mg twice daily, and atorvastatin 20 mg daily was added.",
     "When she was reviewed on 30 January, her home blood pressure readings were within range and her cholesterol had fallen to 3.2. Although her other blood sugar levels have improved to 7–8 mmol/L, her fasting levels usually remain above 16 mmol/L.",
-    "Mrs Sharma has a strong family history of type 2 diabetes. She is allergic to penicillin and has never smoked or drunk alcohol. Her weight is steady, with a BMI of 24, and she eats well but does no formal exercise. Her last eye check, in October 2017, was normal.",
+    "Mrs Sharma has a strong family history of type 2 diabetes. She is allergic to penicillin. Her BMI is 24, and she eats well but does no formal exercise. Her last eye check, in October 2017, was normal.",
     "I would appreciate your advice on controlling her fasting blood sugar levels.",
     "Yours sincerely,",
     "Doctor"
@@ -5424,7 +5424,9 @@
      17
     ]
    },
-   "file": "0972f123d3b02d8bdff239ebd061aa30fbb4c54bf24df11ca3149a18eff3bf1f"
+   "file": "0972f123d3b02d8bdff239ebd061aa30fbb4c54bf24df11ca3149a18eff3bf1f",
+   "kept": "The glucose readings, HbA1c, each medicine change and the response, which lead to the one unsolved problem: high fasting sugar.",
+   "left": "Children and grandchildren, former job, menopause, normal bowel and urine habits, her liver tests, and the fact that she does not smoke or drink."
   },
   "letter-marjorie-jackson-depressive-psychosis": {
    "id": "letter-marjorie-jackson-depressive-psychosis",
@@ -5630,7 +5632,7 @@
     "Dear Admission Officer,",
     "Re: Mrs Julia Smith, aged 21, and her newborn son",
     "I am writing to request the urgent transfer of Mrs Smith and her premature baby, who was born at our clinic this morning at 30 weeks' gestation and needs neonatal intensive care.",
-    "Mrs Smith presented in active labour with severe episodic abdominal and back pain, slight vaginal bleeding and a six-hour history of ruptured membranes. At 8.04 am, her cervix was 6 cm dilated and her blood pressure was 140/90. She was given intravenous hydralazine until her blood pressure had settled to 130/90, and she declined an epidural. She delivered a boy at 9.10 am without vaginal lacerations and is now stable.",
+    "Mrs Smith presented in active labour with severe abdominal and back pain, slight vaginal bleeding and a six-hour history of ruptured membranes. Her blood pressure, initially 140/90, settled to 130/90 with intravenous hydralazine, and she declined an epidural. She delivered a boy at 9.10 am without vaginal lacerations and is now stable.",
     "At birth, the baby was cyanosed and not crying, with an Apgar score of 5. After stimulation, warming and nasal suctioning, his score improved to 7 at five minutes. However, he remains hypothermic and cyanosed. His weight is 4.1 kg.",
     "This was Mrs Smith's first pregnancy. She is visiting Australia from Cyprus, where she saw a midwife monthly but never attended a hospital. She has had no vaccinations, her allergies are unknown, and there is a strong family history of diabetes and hypertension.",
     "Please arrange for a paediatrician to resuscitate and fully examine the baby. Mrs Smith requires an obstetrician to manage her risk factors and counsel her about future pregnancies.",
@@ -5649,7 +5651,9 @@
      308
     ]
    },
-   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9"
+   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9",
+   "kept": "The premature birth, the baby's Apgar scores and continuing cyanosis, and the mother's blood pressure, because the receiving team must act on these at once. The lack of records, vaccinations and known allergies is included because nobody else can tell the hospital.",
+   "left": "The stages of labour (effacement, station, contractions), the relatives' individual illnesses and the hernia, because they do not change what the hospital does next."
   },
   "letter-kathy-shawn-pre-eclampsia": {
    "id": "letter-kathy-shawn-pre-eclampsia",
@@ -5671,9 +5675,9 @@
     "Dear Dr Arora,",
     "Re: Mrs Kathy Jonnas Shawn, aged 26",
     "I am writing to refer Mrs Shawn, who is 20 weeks pregnant, for urgent management of suspected pre-eclampsia.",
-    "Mrs Shawn presented today with a 24-hour history of headache, dizziness, blurred vision, nausea, vomiting, abdominal pain and vaginal spotting. On examination, she was confused but oriented. Her blood pressure was 152/90, her pulse 90 and her respiratory rate 22. She had pitting oedema of both legs, facial puffiness and mild right upper quadrant tenderness. The fundal height was 23 cm, the uterus was tender, and the fetal heart sounds were audible but faint.",
+    "Mrs Shawn presented today with a 24-hour history of headache, dizziness, blurred vision, nausea, vomiting, abdominal pain and vaginal spotting. On examination, she was confused but oriented. Her blood pressure was 152/90. She had pitting oedema of both legs, facial puffiness and mild right upper quadrant tenderness. The fundal height was 23 cm, the uterus was tender, and the fetal heart sounds were audible but faint.",
     "Her obstetric history is significant for pre-eclampsia in her first pregnancy, which ended in miscarriage at 12 weeks in July 2019. Antiphospholipid syndrome was diagnosed afterwards but was not treated because she had no symptoms. In this pregnancy, she was prescribed aspirin 100 mg daily at five weeks and advised to attend weekly, but she was lost to follow-up.",
-    "Mrs Shawn also has intermittent asthma, for which she uses albuterol when needed, and she is allergic to penicillin. Her BMI is 31. She smokes ten cigarettes a day and occasionally uses alcohol and crack cocaine. Her mother has diabetes and hypertension.",
+    "Mrs Shawn also has intermittent asthma, for which she uses albuterol when needed, and she is allergic to penicillin. Her BMI is 31. She smokes ten cigarettes a day and occasionally uses alcohol and crack cocaine.",
     "I would be grateful if you could monitor her closely and control her blood pressure to prevent progression to eclampsia.",
     "Yours sincerely,",
     "Doctor"
@@ -5690,7 +5694,9 @@
      310
     ]
    },
-   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9"
+   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9",
+   "kept": "Her blood pressure, oedema, neurological symptoms and weak fetal heart sounds, followed by the earlier pre-eclampsia and antiphospholipid syndrome, because together they explain the urgency. Penicillin allergy and drug use affect her care.",
+   "left": "Her education, job, husband's occupation, appendectomy, past pelvic infection, dust allergy and father's cancer. They are true but do not help an obstetrician treat her today."
   },
   "letter-peter-berry-head-injury-rehabilitation": {
    "id": "letter-peter-berry-head-injury-rehabilitation",
@@ -5712,10 +5718,9 @@
     "Re: Mr Peter Berry, DOB 26/03/1991",
     "I am writing to transfer Mr Berry, an accountant who is recovering from a severe head injury and now has suicidal thoughts, into your care for physical and mental health rehabilitation.",
     "Mr Berry was admitted to our hospital on 26 June 2021 after a serious car accident, in which he sustained a subdural haematoma and a fractured right femur. Two days later, he underwent a craniotomy and repair of the fracture. He did not regain consciousness after surgery and was treated in intensive care until early September, when he emerged from his coma with delirium and speech problems.",
-    "By 11 October, he was alert and oriented, with a Glasgow Coma Scale score of 13, and physical rehabilitation and speech therapy were started. His speech has since improved, but he still needs a wheelchair and assistance.",
+    "By 11 October, he was alert and oriented, and physical rehabilitation and speech therapy were started. His speech has since improved, but he still needs a wheelchair and assistance.",
     "Of concern, Mr Berry has become socially withdrawn and hopeless, and he has expressed suicidal ideation. His mother, Ms Amelia Andy, has therefore requested his transfer.",
-    "He requires an urgent psychiatric assessment for depression, with close supervision until this has been completed. Please also continue his speech therapy and physical rehabilitation. In addition, he would benefit from counselling about speeding, for which he has often been fined, as well as about smoking and alcohol.",
-    "Please contact me if you need any further information.",
+    "He requires an urgent psychiatric assessment for depression, with close supervision until this has been completed. Please also continue his speech therapy and physical rehabilitation. He would also benefit from counselling about speeding, smoking and alcohol.",
     "Yours sincerely,",
     "Doctor"
    ],
@@ -5730,7 +5735,9 @@
      312
     ]
    },
-   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9"
+   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9",
+   "kept": "The injury, the length of the coma, his present speech and mobility, and his suicidal thoughts, because these decide the rehabilitation he needs.",
+   "left": "Daily vital signs, the first-day resuscitation, coma-scale figures, antibiotics and his family background. Six months of hospital notes are reduced to the turning points."
   },
   "letter-henry-mathews-secondary-syphilis": {
    "id": "letter-henry-mathews-secondary-syphilis",
@@ -5752,9 +5759,9 @@
     "Dear Dr Kumar,",
     "Re: Mr Henry Mathews, aged 24",
     "Thank you for referring Mr Mathews, who was seen today and has been diagnosed with secondary syphilis. He now needs follow-up in your practice.",
-    "Mr Mathews presented with a rash, fever, sore throat, headache, malaise and joint pain. On examination, his temperature was 101°F. He had a symmetrical, non-itchy maculopapular rash on his trunk and limbs, including his palms and soles, as well as flat, painless genital lesions and swollen, tender knuckles.",
-    "The diagnosis was confirmed by a positive RPR and TPPA and by dark-field microscopy. Tests for HIV, hepatitis B and C, and glandular fever were negative. His haemoglobin was low, at 10.5 g/dL, as was his platelet count, at 103,000/mm³.",
-    "Because he is allergic to penicillin, he was prescribed doxycycline 100 mg twice daily for 14 days, with paracetamol for fever and joint pain. He was advised to avoid sexual contact until the rash has healed completely and to report any severe new symptoms immediately. The local health department will be notified.",
+    "Mr Mathews presented with a rash, fever, sore throat, headache and joint pain. On examination, he had a symmetrical, non-itchy maculopapular rash on his trunk and limbs, including his palms and soles, as well as flat, painless genital lesions and swollen, tender knuckles.",
+    "The diagnosis was confirmed by a positive RPR and TPPA and by dark-field microscopy. Tests for HIV and hepatitis B and C were negative. His haemoglobin (10.5 g/dL) and platelet count (103,000/mm³) were low.",
+    "Because he is allergic to penicillin, he was prescribed doxycycline 100 mg twice daily for 14 days, with paracetamol for fever and joint pain. He was advised to avoid sexual contact until the rash has healed and to report any severe new symptoms. The local health department will be notified.",
     "I would be grateful if you could monitor his response and his compliance with treatment, and explain the long-term complications of syphilis. Please also reinforce safe sexual practices, as he has a new partner and occasional casual partners. All possible contacts need to be informed and assessed confidentially. Finally, please arrange his hepatitis vaccination.",
     "Yours sincerely,",
     "Doctor"
@@ -5771,7 +5778,9 @@
      314
     ]
    },
-   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9"
+   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9",
+   "kept": "The confirmed diagnosis, the treatment and why doxycycline was chosen, the abnormal blood count, and every task the GP is asked to take over.",
+   "left": "Family background, ADHD, past meningitis and surgery, and his regular tablets. The GP already knows these, so repeating them wastes the reader's time."
   },
   "letter-ruth-james-maxillary-fracture": {
    "id": "letter-ruth-james-maxillary-fracture",
@@ -5792,10 +5801,10 @@
     "25 July 2021",
     "Dear Dr Perkins,",
     "Re: Mrs Ruth James, DOB 12/02/1986",
-    "I am writing to refer Mrs James, a computer programmer who sustained a maxillary fracture today, for urgent surgical management.",
-    "Mrs James fell from a ladder while cleaning a ceiling and injured her face. She lost consciousness for five minutes but was fully oriented on arrival. She had a dish-face deformity with a floating maxilla, and she was bleeding heavily from her nose and mouth. Both nostrils were blocked, and she was breathing through her mouth with difficulty. Her oxygen saturation was 80%, her blood pressure 130/100 and her pulse 86.",
-    "Further examination revealed periorbital swelling, malocclusion and displacement of both central incisors. She had a 3 cm laceration on the nasal bridge and a 4 cm laceration extending from her upper lip. Her vision and eye movements were normal.",
-    "CT scans revealed fractures of the pterygoid plate and orbital floor, as well as a frontal contusion and haemorrhage. Her blood tests were normal.",
+    "I am writing to refer Mrs James, who sustained a maxillary fracture today, for urgent surgical management.",
+    "Mrs James fell from a ladder and injured her face. She lost consciousness for five minutes but was fully oriented on arrival. She had a dish-face deformity with a floating maxilla, and she was bleeding heavily from her nose and mouth. Both nostrils were blocked, and she was breathing through her mouth with difficulty. Her oxygen saturation was 80%.",
+    "Further examination revealed periorbital swelling, malocclusion and displacement of both central incisors. There were lacerations on her nasal bridge and upper lip. Her vision and eye movements were normal.",
+    "CT scans revealed fractures of the pterygoid plate and orbital floor, as well as a frontal contusion and haemorrhage.",
     "The plan is to secure her airway by nasotracheal intubation over a flexible bronchoscope and to control the bleeding. She is also receiving Ringer's lactate and intravenous Augmentin 1.2 g every eight hours. Mrs James has asthma, for which she uses salmeterol twice daily, and she has no known drug allergies.",
     "I would be grateful if you could restore her occlusion and facial contour, with intermaxillary followed by rigid fixation.",
     "Yours sincerely,",
@@ -5807,7 +5816,9 @@
      16
     ]
    },
-   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9"
+   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9",
+   "kept": "The airway problem, low oxygen level, facial findings and CT results, then the treatment already started, because the surgeon needs these to operate safely. Asthma matters for the anaesthetic.",
+   "left": "Her job, family history, what she was cleaning, the size of each cut and the normal blood results."
   },
   "letter-sabrina-jagosh-mi-discharge": {
    "id": "letter-sabrina-jagosh-mi-discharge",
@@ -5830,10 +5841,10 @@
     "Dear Mr Abbas,",
     "Re: Mrs Sabrina Jagosh, aged 53",
     "Mrs Jagosh is being discharged into your care today following an anterior wall myocardial infarction.",
-    "Mrs Jagosh was admitted on 14 November with sudden left-sided chest heaviness radiating to her left arm, jaw and upper abdomen, accompanied by sweating, vomiting and breathlessness. She was given oxygen and morphine and was transferred to the Coronary Care Unit. The next day, her chest pain increased and her speech became slurred. A repeat ECG showed ST elevation, so she was treated with thrombolysis, clopidogrel and aspirin 150 mg.",
-    "By 17 November, her speech was normal and her symptoms had improved. An echocardiogram showed an anterior wall motion abnormality, but her chest X-ray was clear. She is now stable, with an ejection fraction above 50%, and has asked to go home.",
-    "She should continue aspirin and clopidogrel for life, in addition to her usual Rovista 20 mg at night and Atacand 10 mg daily. She is allergic to penicillin.",
-    "Mrs Jagosh has had hypertension and hyperlipidaemia for ten years. She smokes 14 cigarettes a day and drinks 17 units of alcohol a week, so please support her in stopping both. She has also been advised to follow the DASH diet and walk for 15 to 30 minutes daily. As she is widowed and her only son lives abroad, she may need extra support.",
+    "Mrs Jagosh was admitted on 14 November with sudden left-sided chest heaviness radiating to her left arm, jaw and upper abdomen, accompanied by sweating, vomiting and breathlessness. She was given oxygen and morphine. The next day, her chest pain increased and her speech became slurred. A repeat ECG showed ST elevation, so she was treated with thrombolysis, clopidogrel and aspirin 150 mg.",
+    "By 17 November, her speech was normal and her symptoms had improved. An echocardiogram showed an anterior wall motion abnormality. She is now stable, with an ejection fraction above 50%, and has asked to go home.",
+    "She should continue aspirin and clopidogrel for life, in addition to her usual Rovista 20 mg at night for hyperlipidaemia and Atacand 10 mg daily for hypertension. She is allergic to penicillin.",
+    "Mrs Jagosh smokes 14 cigarettes a day and drinks 17 units of alcohol a week, so please support her in stopping both. She has also been advised to follow the DASH diet and walk for 15 to 30 minutes daily. She is widowed and her only son lives abroad.",
     "Please review her in one week with a repeat ECG.",
     "Yours sincerely,",
     "Cardiologist"
@@ -5845,7 +5856,9 @@
      20
     ]
    },
-   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9"
+   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9",
+   "kept": "The diagnosis and key treatment, her heart function at discharge, long-term medicines, penicillin allergy, risk factors and the one-week review with an ECG.",
+   "left": "The blow-by-blow ward record: each set of vital signs, the normal abdominal scan, the clear chest X-ray and early ECG details. A GP needs the outcome, not the ward chart."
   },
   "letter-olivia-grace-schizophrenia-discharge": {
    "id": "letter-olivia-grace-schizophrenia-discharge",
@@ -5865,9 +5878,9 @@
     "27 December 2021",
     "Dear Dr Gregory,",
     "Re: Ms Olivia Grace, DOB 17/09/1988",
-    "Your patient, Ms Grace, is being discharged today after a ten-day admission for decompensated schizophrenia. This was her seventh admission since her diagnosis in 2015, and she now needs your ongoing care.",
-    "Ms Grace was brought to the emergency department on 17 December in a combative state. She was hallucinating, hostile towards staff and her brother, and refusing food and drink. Her brother reported that she had not been taking her treatment. She was given intramuscular diazepam and haloperidol, together with intravenous fluids.",
-    "Risperidone 2 mg twice daily, procyclidine and lorazepam were started the next day. As there was no improvement, risperidone was increased to three times daily on 20 December. Her paranoia and hallucinations then gradually subsided, and she began to eat, drink and sleep well.",
+    "Ms Grace is being discharged today after a ten-day admission for decompensated schizophrenia. This was her seventh admission since 2015, and she now needs your ongoing care.",
+    "Ms Grace was brought to the emergency department on 17 December in a combative state. She was hallucinating, hostile and refusing food and drink. Her brother reported that she had not been taking her treatment. She was treated with diazepam, haloperidol and intravenous fluids.",
+    "Risperidone, procyclidine and lorazepam were started the next day, and risperidone was increased to 2 mg three times daily on 20 December. Her symptoms then gradually subsided, and she is eating, drinking and sleeping well.",
     "Because of her history of non-compliance, she was started on Clopixol depot 200 mg on 25 December, to be given intramuscularly every two weeks. Her next injection is due on 9 January 2022. She should also continue procyclidine 5 mg twice daily, as she has previously had a drug-induced movement disorder.",
     "At discharge, she can follow commands and denies delusions and hallucinations, but her speech is still irrelevant at times. She lives with her brother and has little other support.",
     "I would be grateful if you could arrange rehabilitation and psychosocial skills training, and reinforce the importance of compliance.",
@@ -5888,7 +5901,9 @@
      318
     ]
    },
-   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9"
+   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9",
+   "kept": "The relapse and its cause, how she responded, the new depot injection with its next date, and her condition today. Past movement disorder explains why procyclidine continues.",
+   "left": "Her marriage, parents' illnesses, siblings, smoking and the daily intravenous fluid details, which the psychiatrist knows or does not need."
   },
   "letter-bisma-saleem-lupus": {
    "id": "letter-bisma-saleem-lupus",
@@ -5909,11 +5924,11 @@
     "14 January 2022",
     "Dear Dr Elsworth,",
     "Re: Ms Bisma Saleem, aged 17",
-    "Thank you for referring Ms Saleem, a high school student, whom I saw today. Her presentation is consistent with systemic lupus erythematosus.",
-    "Ms Saleem reported a facial rash, recurrent mouth ulcers, a persistent low-grade fever, fatigue, body aches and frothy urine. She has lost 4 kg in two months and has had two tonic-clonic seizures in the last 24 hours. On examination, she had a butterfly rash, hair loss at the temples, multiple oral ulcers, and cold extremities with bluish fingers. Her wrists and finger joints were mildly swollen, red and tender. Her blood pressure was 97/74 and her BMI 18.",
+    "Thank you for referring Ms Saleem, whom I saw today. Her presentation is consistent with systemic lupus erythematosus.",
+    "Ms Saleem reported a facial rash, recurrent mouth ulcers, a persistent low-grade fever, fatigue, body aches and frothy urine. She has lost 4 kg in two months and has had two tonic-clonic seizures in the last 24 hours. On examination, she had a butterfly rash, hair loss at the temples and cold, bluish fingers. Her wrists and finger joints were mildly swollen, red and tender.",
     "Investigations showed anaemia and a low platelet count. Her ANA, anti-dsDNA and direct Coombs tests were positive. Her creatinine was 1.3 mg/dL, and proteinuria and white cell casts suggest kidney involvement. The results of her brain MRI and EEG are awaited.",
     "She has been started on hydroxychloroquine 200 mg daily, prednisone 10 mg daily and ibuprofen 400 mg three times daily. I will review her response in seven days. An echocardiogram and arthrocentesis are being arranged, and a lumbar puncture may be needed.",
-    "Her history includes chronic anaemia, for which she received transfusions in 2014 and 2016, and her mother and sister have thyroid disease.",
+    "Her history includes chronic anaemia, for which she received transfusions in 2014 and 2016.",
     "Please monitor her electrolytes and any further seizures, and support her family, who will need counselling about this diagnosis.",
     "Yours sincerely,",
     "Consultant Rheumatologist"
@@ -5925,7 +5940,9 @@
      27
     ]
    },
-   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9"
+   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9",
+   "kept": "The features and tests that support lupus, the seizures, signs of kidney involvement, treatment started, and which results and procedures are still awaited.",
+   "left": "Her parents' countries and jobs, her BMI, relatives' thyroid disease, normal white cell count and old medicines. Ulcers are mentioned once, not under both history and examination."
   },
   "letter-aron-steve-ocd-cbt": {
    "id": "letter-aron-steve-ocd-cbt",
@@ -5948,9 +5965,9 @@
     "Re: Mr Aron Steve, DOB 07/10/1996",
     "I am writing to refer Mr Steve, a chemistry laboratory assistant with obsessive compulsive disorder, for cognitive behavioural therapy.",
     "Mr Steve presented on 16 June with frequent, unavoidable thoughts about contamination, washing his hands 20 to 30 times a day. He was also severely anxious and having problems at work. He was started on sertraline 25 mg daily, which was increased to 50 mg two weeks later. Today, his obsessions are slightly better controlled, but his compulsions are just as intense, his anxiety remains severe and he is functioning less well at work. Sertraline has therefore been increased to 100 mg daily, and alprazolam 0.5 mg at night has been added.",
-    "His psychiatric history includes dyslexia, diagnosed in childhood, and moderate depression, diagnosed in 2016. He responded well to escitalopram, but in September 2017 he was admitted with a high risk of suicide. He was discharged in a stable condition after nine days.",
-    "Mr Steve is single and was raised by his mother, who is hemiplegic and has struggled with heroin addiction. His father left before he was born. He smokes and drinks four to five cans of beer a day.",
-    "As therapy combined with medication is more effective than medication alone, I would be grateful if you could provide CBT and address any underlying psychological conflicts. Please contact me promptly if his mood deteriorates. I will review him in one month.",
+    "His psychiatric history includes dyslexia, diagnosed in childhood, and moderate depression, diagnosed in 2016. He responded well to escitalopram, but in September 2017 he was admitted with a high risk of suicide.",
+    "Mr Steve was raised by a single mother, who is hemiplegic and has struggled with heroin addiction. He smokes and drinks four to five cans of beer a day.",
+    "As therapy combined with medication is more effective than medication alone, I would be grateful if you could provide CBT and address any underlying psychological conflicts. I will review him in one month.",
     "Yours sincerely,",
     "Psychiatrist"
    ],
@@ -5960,7 +5977,9 @@
      30
     ]
    },
-   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9"
+   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9",
+   "kept": "The obsessions, compulsions and their effect on work, the current medicines, past depression with suicide risk, and the family background a psychologist would explore.",
+   "left": "Bronchitis, appendectomy, depression score figures and each past dose. Psychological history is kept; unrelated physical history is not."
   },
   "letter-beatrice-angel-diabetes": {
    "id": "letter-beatrice-angel-diabetes",
@@ -5983,10 +6002,10 @@
     "Dear Mr Stevens,",
     "Re: Ms Beatrice Angel, aged 60",
     "I am writing to refer Ms Angel for management of poorly controlled type 2 diabetes and its complications.",
-    "Ms Angel was diagnosed in November 2019, when she presented with increased appetite, polyuria and fatigue. Her fasting blood sugar was 7.2 mmol/L and her HbA1c 7%. She was advised to change her lifestyle and monitor her blood sugar, and metformin 500 mg twice daily was started soon afterwards. Despite repeated advice, she has not complied with her medication or the recommended lifestyle changes.",
-    "On 11 December 2021, she was admitted in a hyperosmolar hyperglycaemic state, with a glucose level of 30 mmol/L. She was treated with intravenous fluids, electrolytes and insulin, and was discharged on 17 December with an HbA1c of 6.1%. She declined insulin, so her metformin was increased to three times daily.",
+    "Ms Angel was diagnosed in November 2019. Lifestyle changes were advised, and metformin 500 mg twice daily was started soon afterwards. Despite repeated advice, she has not complied with her medication or the recommended lifestyle changes.",
+    "On 11 December 2021, she was admitted in a hyperosmolar hyperglycaemic state, with a glucose level of 30 mmol/L. She was treated with intravenous fluids and insulin, and was discharged on 17 December with an HbA1c of 6.1%. She declined insulin, so her metformin was increased to three times daily.",
     "Today, she has signs of an early infection in her right foot, with fever, swelling, redness and pain. Cephalexin 500 mg twice daily and paracetamol have been prescribed.",
-    "Ms Angel also has hypertension and hypercholesterolaemia, treated with losartan 50 mg and atorvastatin 10 mg daily, and she had a myocardial infarction in October 2020. She is obese, inactive and smokes 20 cigarettes a day. She is widowed and lives in an old age home with little social support.",
+    "Ms Angel also has hypertension and hypercholesterolaemia, treated with losartan 50 mg and atorvastatin 10 mg daily, and she had a myocardial infarction in October 2020. She is obese, inactive and smokes 20 cigarettes a day. She lives in an old age home with little social support.",
     "I would be grateful for your assessment and advice on her treatment. I will review her in one month.",
     "Yours sincerely,",
     "Doctor"
@@ -5999,7 +6018,9 @@
      61
     ]
    },
-   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9"
+   "file": "a6ce378357ca706e99e2f2fbf79385e52a83033f545f59d10b44f740a4254fa9",
+   "kept": "The recent hyperosmolar admission, refusal of insulin, non-compliance and today's foot infection, because they are the reason for referral. Her heart attack and other risks follow briefly.",
+   "left": "Early blood results from 2019, insulin infusion rates, the heart attack treatment, her hobby and her sister's details."
   },
   "elbow-surgery-slow-recovery": {
    "id": "elbow-surgery-slow-recovery",
@@ -7846,6 +7867,38 @@
     ]
    },
    "file": "f9276738129ce76daafb2a4c2487a4a47b439de5b7a46d6b2e0bb0721768d1d6"
+  },
+  "letter-anne-hall-official-sample-1": {
+   "id": "letter-anne-hall-official-sample-1",
+   "kind": "letter",
+   "title": "Referral to a gastroenterologist — two weeks of dysphagia to solids with epigastric pain",
+   "source": "Official OET Medicine paper sample 1 (Ms Anne Hall, 18 June 2018)",
+   "phrases": [
+    "I am writing to refer … for further investigation and a definitive diagnosis of …",
+    "Of note, she has recently …",
+    "My provisional diagnosis is …",
+    "I would be grateful for your opinion"
+   ],
+   "letter": [
+    "Dr Jason Roberts",
+    "Gastroenterologist",
+    "Newtown Hospital",
+    "111 High Street",
+    "Newtown",
+    "18 June 2018",
+    "Dear Dr Roberts,",
+    "Re: Ms Anne Hall, DOB 19/09/1972",
+    "I am writing to refer Ms Hall, a 45-year-old teacher, for further investigation and a definitive diagnosis of dysphagia.",
+    "Ms Hall presented today with a two-week history of difficulty swallowing solids, which began after an upper respiratory tract infection. She treated the infection with an over-the-counter Chinese herbal product of unknown contents. The dysphagia has been constant, and she does not feel a lump in her throat. She also has epigastric pain radiating to her back at the level of T12, and she has lost 1 to 2 kg.",
+    "Of note, she has recently increased her coffee intake, drinks spirits socially and takes aspirin two or three times a month. Her BMI is 28.2.",
+    "Her history includes dyspepsia in 2012 and dermatitis in 2014, which was treated with oral and topical corticosteroids. Her father had a peptic ulcer. She is allergic to codeine, dust mites and sulphur dioxide.",
+    "My provisional diagnosis is gastro-oesophageal reflux, possibly with a stricture. She has been advised to reduce her coffee and alcohol intake and to stop the herbal product. Pantoprazole 40 mg daily has been prescribed.",
+    "I would be grateful for your opinion, and for an endoscopy if you consider it necessary.",
+    "Yours sincerely,",
+    "Doctor"
+   ],
+   "kept": "The swallowing problem, its onset, the epigastric pain and weight loss, then what could irritate her stomach: coffee, spirits and aspirin. Past dyspepsia, her father's ulcer, allergies and treatment started complete the picture.",
+   "left": "Childhood illnesses, tonsillectomy, hepatitis, the cyst, whiplash, divorce and depression, and most relatives' illnesses. None of them helps a gastroenterologist investigate dysphagia."
   },
   "diabetes-checkup": {
    "id": "diabetes-checkup",
@@ -13282,7 +13335,7 @@
     "However, at review on 13 January, his stools remained hard, and he had begun waking every half hour at night, crying and drawing his legs up, and pulling away from the breast during feeds. Hard faeces were palpable, although he had gained weight to 4200g. Coloxyl drops were therefore started.",
     "Today, Joshua has not passed a bowel action for five days, is refusing feeds, has vomited once and has had no wet nappies. On examination, he was irritable and mildly dehydrated with dry mucous membranes, although his capillary return was normal. His abdomen was mildly tender without guarding, and his weight has fallen to 4100g.",
     "I would be grateful if you could rehydrate Joshua and investigate the cause of his persistent constipation.",
-    "Yours sincerely,",
+    "Yours faithfully,",
     "Doctor"
    ],
    "pages": {
@@ -16603,7 +16656,7 @@
     "Despite this treatment, her condition has deteriorated. Today she is short of breath at rest and feels feverish and unwell. On examination, her respiratory rate was 25, with obvious accessory muscle use, her pulse was 112, her blood pressure 100/65 and her temperature 37.7°C. She had widespread wheeze and bibasal crepitations. She was given 5 mg of nebulised salbutamol at 10.30 am, but there has been no improvement, and she remains in obvious respiratory distress.",
     "Her other medications are fluticasone 250, two puffs daily, ramipril 2.5 mg daily for hypertension and paroxetine 20 mg daily for depression. She has no known allergies.",
     "I would appreciate your urgent assessment and treatment.",
-    "Yours sincerely,",
+    "Yours faithfully,",
     "Doctor"
    ],
    "pages": {
@@ -22249,6 +22302,44 @@
   ],
   "ffc4b4ca9c3c5fe82a56d50a293b043ba1b3c132f26ba404d944607c0e1d1204": [
    "letter-tracy-bowen-pcos"
+  ]
+ },
+ "byTest": {
+  "benchmark:writing-1": [
+   "letter-julia-smith-preterm-delivery"
+  ],
+  "benchmark:writing-2": [
+   "letter-kathy-shawn-pre-eclampsia"
+  ],
+  "benchmark:writing-3": [
+   "letter-peter-berry-head-injury-rehabilitation"
+  ],
+  "benchmark:writing-4": [
+   "letter-henry-mathews-secondary-syphilis"
+  ],
+  "benchmark:writing-5": [
+   "letter-ruth-james-maxillary-fracture"
+  ],
+  "benchmark:writing-6": [
+   "letter-sabrina-jagosh-mi-discharge"
+  ],
+  "benchmark:writing-7": [
+   "letter-olivia-grace-schizophrenia-discharge"
+  ],
+  "benchmark:writing-8": [
+   "letter-bisma-saleem-lupus"
+  ],
+  "benchmark:writing-9": [
+   "letter-aron-steve-ocd-cbt"
+  ],
+  "benchmark:writing-10": [
+   "letter-beatrice-angel-diabetes"
+  ],
+  "official:1": [
+   "letter-anne-hall-official-sample-1"
+  ],
+  "official:2": [
+   "letter-priya-sharma-diabetes"
   ]
  },
  "writingTasks": {

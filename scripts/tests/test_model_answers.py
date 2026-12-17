@@ -27,6 +27,22 @@ class ModelAnswerTests(unittest.TestCase):
         self.assertEqual(answers['referral']['kind'], 'letter')
         self.assertEqual(answers['referral']['letter'], ['Dear Dr Smith,', 'Re: Mr Brown'])
 
+    def test_a_letter_can_belong_to_a_writing_test_without_a_published_file(self):
+        answers, by_sha = self.parse('=== hall\nkind: letter\ntitle: Hall\ntests: official:1\nkept: Her symptoms.\nleft: Her tonsillectomy.\nL: Dear Dr Roberts,\n')
+        self.assertEqual((answers['hall']['kept'], answers['hall']['left']), ('Her symptoms.', 'Her tonsillectomy.'))
+        self.assertEqual(by_sha, {})
+        tests, missing = answers_module.link_tests(answers, by_sha, [], ['official:1', 'official:2'])
+        self.assertEqual(tests, {'official:1': ['hall']})
+        self.assertEqual(missing, ['official:2'])
+
+    def test_collection_tests_find_their_letter_by_book_page(self):
+        answers, by_sha = self.parse('=== one\nkind: letter\ntitle: One\nshas: d4fb0462@3-5\nL: Dear Dr A,\n'
+                                     '=== two\nkind: letter\ntitle: Two\nshas: d4fb0462@6-8\nL: Dear Dr B,\n')
+        entries = [{'id': f'writing-{n}', 'skill': 'writing', 'sourceSha256': SHA, 'startPage': first, 'endPage': last} for n, first, last in ((1, 3, 5), (2, 6, 9), (3, 10, 11))]
+        tests, missing = answers_module.link_tests(answers, by_sha, entries, [])
+        self.assertEqual(tests, {'benchmark:writing-1': ['one'], 'benchmark:writing-2': ['two']})
+        self.assertEqual(missing, ['benchmark:writing-3'])
+
     def test_links_must_name_one_published_file(self):
         with self.assertRaises(SystemExit):
             self.parse('=== x\ntitle: X\nshas: ffffffff\n')

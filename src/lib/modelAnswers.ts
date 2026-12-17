@@ -4,6 +4,8 @@ export type ModelAnswerTurn = { role: 'doctor' | 'patient'; text: string };
 export type ModelAnswer = {
   id: string; kind?: 'dialogue' | 'letter'; title: string; source: string; phrases: string[];
   turns?: ModelAnswerTurn[]; letter?: string[];
+  /** Which case notes the drafted letter keeps and leaves out, and why. */
+  kept?: string; left?: string;
   /** Pages of a multi-card file that hold this card, by file sha256; absent = the whole file. */
   pages?: Record<string, number[]>;
   /** The published file that holds the card itself; other linked files are copies or replies. */
@@ -11,7 +13,7 @@ export type ModelAnswer = {
 };
 /** A file that holds case notes: its page count, pages of any letter it prints, and whether it is for another profession. */
 export type WritingTask = { pages: number; letters?: number[]; otherProfession?: boolean };
-export type ModelAnswerFile = { version: number; answers: Record<string, ModelAnswer>; bySha: Record<string, string[]>; writingTasks?: Record<string, WritingTask> };
+export type ModelAnswerFile = { version: number; answers: Record<string, ModelAnswer>; bySha: Record<string, string[]>; /** Letters for in-app writing tests, by test id. */ byTest?: Record<string, string[]>; writingTasks?: Record<string, WritingTask> };
 
 export const modelAnswersPath = 'material-practice/model-answers.json';
 let cached: Promise<ModelAnswerFile | null> | null = null;

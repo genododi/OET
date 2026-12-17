@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { loadModelAnswers, type ModelAnswer, type ModelAnswerFile } from '../lib/modelAnswers';
+import { LetterCriteria } from './LetterCriteria';
 import { OriginalLink } from './OriginalLink';
 import { answersFor } from '../lib/cardAnswers';
 
@@ -18,13 +19,13 @@ interface Props {
   format?: string;
 }
 
-function AnswerBody({ answer }: { answer: ModelAnswer }) {
+export function AnswerBody({ answer }: { answer: ModelAnswer }) {
   const letter = answer.kind === 'letter';
   return <>
-    <p className="meta">{answer.source}. {letter ? 'Write your own letter first, then compare.' : 'Try the role-play yourself first, then compare.'} This is an original practice answer drafted for you, not official OET material{letter ? '.' : "; the doctor's lines are yours to say."}</p>
+    <p className="meta">{answer.source.replace(/\.$/, '')}. {letter ? 'Write your own letter first, then compare.' : 'Try the role-play yourself first, then compare.'} This is an original practice answer drafted for you, not official OET material{letter ? '.' : "; the doctor's lines are yours to say."}</p>
     {answer.phrases.length > 0 && <div className="material-model-phrases"><strong>Useful phrases</strong><ul>{answer.phrases.map(phrase => <li key={phrase}>{phrase}</li>)}</ul></div>}
     {letter
-      ? <div className="material-model-letter">{(answer.letter ?? []).map((paragraph, index) => <p key={index}>{paragraph}</p>)}</div>
+      ? <><div className="material-model-letter">{(answer.letter ?? []).map((paragraph, index) => <p key={index}>{paragraph}</p>)}</div><LetterCriteria paragraphs={answer.letter ?? []} kept={answer.kept} left={answer.left} /></>
       : <ol className="material-model-dialogue">{(answer.turns ?? []).map((turn, index) => <li key={index} className={`material-model-turn ${turn.role}`}><span className="tag">{turn.role === 'doctor' ? 'Doctor (you)' : 'Patient / carer'}</span> {turn.text}</li>)}</ol>}
   </>;
 }

@@ -1,0 +1,27 @@
+# Model letters written for the dated versions of the official samples used in the timed tests.
+# "tests:" links a letter to an in-app writing test; it needs no published card file.
+
+=== letter-anne-hall-official-sample-1
+kind: letter
+tests: official:1
+title: Referral to a gastroenterologist — two weeks of dysphagia to solids with epigastric pain
+source: Official OET Medicine paper sample 1 (Ms Anne Hall, 18 June 2018)
+phrases: I am writing to refer … for further investigation and a definitive diagnosis of … | Of note, she has recently … | My provisional diagnosis is … | I would be grateful for your opinion
+kept: The swallowing problem, its onset, the epigastric pain and weight loss, then what could irritate her stomach: coffee, spirits and aspirin. Past dyspepsia, her father's ulcer, allergies and treatment started complete the picture.
+left: Childhood illnesses, tonsillectomy, hepatitis, the cyst, whiplash, divorce and depression, and most relatives' illnesses. None of them helps a gastroenterologist investigate dysphagia.
+L: Dr Jason Roberts
+L: Gastroenterologist
+L: Newtown Hospital
+L: 111 High Street
+L: Newtown
+L: 18 June 2018
+L: Dear Dr Roberts,
+L: Re: Ms Anne Hall, DOB 19/09/1972
+L: I am writing to refer Ms Hall, a 45-year-old teacher, for further investigation and a definitive diagnosis of dysphagia.
+L: Ms Hall presented today with a two-week history of difficulty swallowing solids, which began after an upper respiratory tract infection. She treated the infection with an over-the-counter Chinese herbal product of unknown contents. The dysphagia has been constant, and she does not feel a lump in her throat. She also has epigastric pain radiating to her back at the level of T12, and she has lost 1 to 2 kg.
+L: Of note, she has recently increased her coffee intake, drinks spirits socially and takes aspirin two or three times a month. Her BMI is 28.2.
+L: Her history includes dyspepsia in 2012 and dermatitis in 2014, which was treated with oral and topical corticosteroids. Her father had a peptic ulcer. She is allergic to codeine, dust mites and sulphur dioxide.
+L: My provisional diagnosis is gastro-oesophageal reflux, possibly with a stricture. She has been advised to reduce her coffee and alcohol intake and to stop the herbal product. Pantoprazole 40 mg daily has been prescribed.
+L: I would be grateful for your opinion, and for an endoscopy if you consider it necessary.
+L: Yours sincerely,
+L: Doctor

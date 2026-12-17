@@ -40,7 +40,7 @@ L: Ms McConville presented on 10 September with a viral upper respiratory tract 
 L: Despite this treatment, her condition has deteriorated. Today she is short of breath at rest and feels feverish and unwell. On examination, her respiratory rate was 25, with obvious accessory muscle use, her pulse was 112, her blood pressure 100/65 and her temperature 37.7°C. She had widespread wheeze and bibasal crepitations. She was given 5 mg of nebulised salbutamol at 10.30 am, but there has been no improvement, and she remains in obvious respiratory distress.
 L: Her other medications are fluticasone 250, two puffs daily, ramipril 2.5 mg daily for hypertension and paroxetine 20 mg daily for depression. She has no known allergies.
 L: I would appreciate your urgent assessment and treatment.
-L: Yours sincerely,
+L: Yours faithfully,
 L: Doctor
 
 === letter-lucy-clarke-unstable-angina

@@ -9,6 +9,9 @@ import offline from '../data/benchmarkOffline.json';
 import { RecordingTranscriptPlayer } from '../components/RecordingTranscriptPlayer';
 import { VoiceRecorder } from './MaterialsPage';
 import { SourcePracticeCoach } from '../components/SourcePracticeCoach';
+import { TestModelLetter } from '../components/TestModelLetter';
+import { materialUrl } from '../lib/materialPractice';
+import { modelAnswersPath } from '../lib/modelAnswers';
 import { SaveStudyOffline } from '../components/SaveStudyOffline';
 import type { NavSection, OetSubtest } from '../types';
 import './materials.css';
@@ -158,7 +161,7 @@ function BenchmarkWorkspace({ entry }: { entry: Entry }) {
   const answers = <BenchmarkAnswers entry={entry} part={part} onPart={nextPart => { setPart(nextPart); setPartSelection(request => request + 1); }} sheet={sheet} failed={failed} />;
   const offlineAssets = [
     { url: asset(entry.textPath), label: 'Complete paper text and case notes' },
-    ...(entry.skill !== 'writing' ? [{ url: asset(`benchmark/questions/${entry.id}.json`), label: 'Questions, passages and printed answers' }] : []),
+    ...(entry.skill !== 'writing' ? [{ url: asset(`benchmark/questions/${entry.id}.json`), label: 'Questions, passages and printed answers' }] : [{ url: materialUrl(modelAnswersPath), label: 'Model letters', optional: true }]),
     { url: asset(entry.assetPath), label: 'Original paper PDF', optional: true },
     ...(entry.keyPath ? [{ url: asset(entry.keyPath), label: 'Original key PDF', optional: true }] : []),
   ];
@@ -182,7 +185,7 @@ function BenchmarkWorkspace({ entry }: { entry: Entry }) {
         </div>
         <p className="meta">Complete extracted text for Part {part}. Check the original PDF for diagrams and tables.</p>
       </section>{answers}
-    </div></> : entry.skill === 'writing' ? <div className="benchmark-writing-layout"><BenchmarkPaper entry={entry} /><div className="benchmark-writing-practice">{answers}</div></div> : <><BenchmarkPaper entry={entry} />{answers}</>}
+    </div></> : entry.skill === 'writing' ? <div className="benchmark-writing-layout"><BenchmarkPaper entry={entry} /><div className="benchmark-writing-practice">{answers}<TestModelLetter test={`benchmark:${entry.id}`} /></div></div> : <><BenchmarkPaper entry={entry} />{answers}</>}
   </div></ReadingEvidenceProvider>;
 }
 function BenchmarkSpeaking() {

@@ -12,6 +12,7 @@ import type {
   WritingCriteria,
   WritingRubricItem,
 } from '../types/session';
+import { writingModelLetters } from './writingModelLetters';
 import { hashString } from './generators/uniqueness';
 import listeningTaskAudioDefinitions from './listeningTaskAudio.json';
 import { getReadingPassage } from './readingPassages';
@@ -402,7 +403,7 @@ function writing(
     instructions: `${subtestInstructions.writing}\n\nLetter type: ${letterType}`,
     prompt: `Case notes:\n\n${caseNotes}`,
     sampleAnswer: `Model opening:\n\n${sampleOpening}`,
-    modelAnswer: sampleOpening,
+    modelAnswer: writingModelLetters[id] ?? sampleOpening,
     rubricChecklist: defaultWritingRubric(letterType),
     writingCriteria: writingCriteriaByTaskId[id] ?? deriveWritingCriteria(title, caseNotes),
     checklist: [
@@ -2987,7 +2988,7 @@ Following our discussion, an ADAMTS13 sample will be obtained before transfer wi
 
 Please contact me if you require any further information.
 
-Yours sincerely,
+Yours faithfully,
 
 Dr Maya Hassan`,
     difficulty: 'advanced',
@@ -3037,7 +3038,7 @@ Lithium has been withheld, intravenous 0.9% saline commenced and cardiac monitor
 
 Please contact me if further information is required.
 
-Yours sincerely,
+Yours faithfully,
 
 Dr Maya Hassan`,
     difficulty: 'advanced',
@@ -3062,7 +3063,7 @@ All serotonergic agents have been withheld. Intravenous crystalloid and diazepam
 
 Mr Cole’s family has been informed of the transfer. Please contact me if further information is required.
 
-Yours sincerely,
+Yours faithfully,
 
 Dr Maya Hassan`,
     difficulty: 'advanced',
@@ -3112,7 +3113,7 @@ Following discussion with your team, please assess her urgently for an inherited
 
 Ms Farouk understands the concern and the need for prompt assessment. Please contact me if further information is required.
 
-Yours sincerely,
+Yours faithfully,
 
 Dr Maya Hassan`,
     difficulty: 'advanced',
@@ -3212,7 +3213,7 @@ Please accept her immediately for plasma exchange, consideration of caplacizumab
 
 Please contact me if further information is required.
 
-Yours sincerely,
+Yours faithfully,
 
 Dr Maya Hassan`,
     difficulty: 'advanced',
@@ -3237,7 +3238,7 @@ Please accept him immediately for continued acetylcysteine, transplant assessmen
 
 Please contact me if further information is required.
 
-Yours sincerely,
+Yours faithfully,
 
 Dr Maya Hassan`,
     difficulty: 'advanced',
@@ -3264,7 +3265,7 @@ Please assess her immediately for surgery to control the root infection, with ne
 
 Please contact me if further information is required.
 
-Yours sincerely,
+Yours faithfully,
 
 Dr Maya Hassan`,
     difficulty: 'advanced',
@@ -3291,7 +3292,7 @@ Please accept him immediately for catheter thrombectomy versus surgical embolect
 
 Please contact me if further information is required.
 
-Yours sincerely,
+Yours faithfully,
 
 Dr Maya Hassan`,
     difficulty: 'advanced',
@@ -3318,7 +3319,7 @@ Please accept her urgently for continuous EEG, neurocritical support and coordin
 
 Please contact me if further information is required.
 
-Yours sincerely,
+Yours faithfully,
 
 Dr Maya Hassan`,
     difficulty: 'advanced',
@@ -3343,7 +3344,7 @@ Heparin was stopped and protamine administered after cardiothoracic advice. Arte
 
 Please accept him immediately for emergency repair with coronary and limb-perfusion planning. His wife understands the critical diagnosis and operative urgency.
 
-Yours sincerely,
+Yours faithfully,
 
 Dr Maya Hassan`,
     difficulty: 'advanced',

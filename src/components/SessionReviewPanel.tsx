@@ -5,6 +5,7 @@ import { getReadinessLevel, readinessLabel } from '../lib/oetScoring';
 import type { SpeakingEvaluationResult } from '../lib/speakingEvaluation';
 import { speakingPassClass } from '../lib/speakingEvaluation';
 import { SubtestBadge } from './SubtestBadge';
+import { LetterCriteria } from './LetterCriteria';
 import { AiFeedbackPanel } from './AiFeedbackPanel';
 
 interface TaskReviewPanelProps {
@@ -117,10 +118,11 @@ export function TaskReviewPanel({
         )}
         {task.modelAnswer || task.sampleAnswer ? (
           <details className="session-review-details">
-            <summary>Model answer snippet</summary>
+            <summary>Show / hide model letter</summary>
             <div className="session-sample">
               <pre>{task.modelAnswer ?? task.sampleAnswer}</pre>
             </div>
+            <LetterCriteria paragraphs={(task.modelAnswer ?? task.sampleAnswer ?? '').split('\n\n')} left={task.writingCriteria?.irrelevantTerms?.length ? `${task.writingCriteria.irrelevantTerms.join(', ')}.` : undefined} />
           </details>
         ) : null}
         {userDraft && (

@@ -20,8 +20,10 @@ for (const format of ['pdf', 'jpg', 'jpeg', 'png', 'docx', 'pptx', 'html']) {
   });
 }
 
-test('the Writing list shows every drafted letter', async ({ page }) => {
-  const letters = Object.values<{ kind: string }>(answers.answers).filter(answer => answer.kind === 'letter').length;
+test('the Writing list shows every drafted letter that belongs to a file', async ({ page }) => {
+  // Letters written for an in-app test only are shown in that test instead.
+  const linked = new Set(Object.values<string[]>(answers.bySha).flat());
+  const letters = Object.values<{ id: string; kind: string }>(answers.answers).filter(answer => answer.kind === 'letter' && linked.has(answer.id)).length;
   await page.goto('#materials/writing');
   await expect(page.getByText(`Writing cards with a model letter · ${letters}`)).toBeVisible();
 });

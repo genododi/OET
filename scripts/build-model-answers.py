@@ -9,6 +9,10 @@ so drafted answers can never point at private (unpublished) originals.
 Blocks are role-play dialogues (``D:``/``P:`` lines) or, with ``kind: letter``, writing-task
 model letters (``L:`` paragraph lines).
 
+Letters can also belong to the app's own writing tests. Benchmark tests find theirs by book page;
+other tests are named with a ``tests: official:1`` line, which needs no published file. ``kept:`` and
+``left:`` explain which case notes the letter uses and which it omits.
+
 ``--pending FILE`` also writes the Telegram speaking cards and writing tasks that still have
 no drafted answer, so new cards fetched by the daily sync are flagged for drafting.
 """
@@ -25,6 +29,8 @@ OUT = ROOT / 'public/material-practice/model-answers.json'
 ROLES = {'D': 'doctor', 'P': 'patient'}
 RECENT = ROOT / 'public/recent-materials.json'
 CATALOG = ROOT / 'public/imported-resources/catalog.json'
+BENCHMARK = ROOT / 'src/data/benchmarkCollection.json'
+OFFICIAL_TESTS = [f"official:{path.name.split('-')[1]}" for path in sorted((ROOT / 'public/official-exam-text').glob('sample-*-writing.json'))]
 
 
 def parse(path, published):
@@ -50,7 +56,7 @@ def parse(path, published):
         if paragraph:
             current['letter'].append(paragraph.group(1))
             continue
-        key = re.match(r'^(title|source|shas|phrases|kind):\s*(.+)$', line)
+        key = re.match(r'^(title|source|shas|phrases|kind|tests|kept|left):\s*(.+)$', line)
         if not key:
             sys.exit(f'{where}: unrecognised line {line[:60]!r}')
         name, value = key.groups()
@@ -72,6 +78,8 @@ def parse(path, published):
                 if first:
                     pages = current['pages'].setdefault(matches[0], [])
                     pages.extend(n for n in range(int(first), int(last or first) + 1) if n not in pages)
+        elif name == 'tests':
+            current['tests'] = value.split()
         elif name == 'kind':
             if value not in ('dialogue', 'letter'):
                 sys.exit(f'{where}: kind must be dialogue or letter')
@@ -79,6 +87,24 @@ def parse(path, published):
         else:
             current[name] = value
     return answers, by_sha
+
+
+def link_tests(answers, by_sha, entries, named):
+    """The model letters for each in-app writing test, and the tests that still have none."""
+    tests = {}
+    for entry in entries:
+        if entry['skill'] != 'writing':
+            continue
+        sha, pages = entry['sourceSha256'], set(range(entry['startPage'], entry['endPage'] + 1))
+        tests[f"benchmark:{entry['id']}"] = [card for card in by_sha.get(sha, ()) if answers[card]['kind'] == 'letter' and pages & set(answers[card]['pages'].get(sha, ()))]
+    for test in named:
+        tests[test] = []
+    for card_id, answer in answers.items():
+        for test in answer.pop('tests', ()):
+            if test not in tests:
+                sys.exit(f'{card_id}: unknown writing test {test}')
+            tests[test].append(card_id)
+    return {test: ids for test, ids in tests.items() if ids}, [test for test, ids in tests.items() if not ids]
 
 
 CANDIDATE = re.compile(r'candidate (card|cue)|role ?pl\w*\W{0,3}(card|yer)', re.I)
@@ -235,7 +261,7 @@ TASK_START = re.compile(r'time allowed|read the cases? ?notes|\btask \d+\b|candi
 
 def link_same_cases(files, answers, by_sha):
     """Link each drafted letter to every published copy of its case: duplicates, photos, Word files and collections."""
-    identities = {card_id: identity for card_id, answer in answers.items() if answer['kind'] == 'letter' and (identity := case_identity(answer))}
+    identities = {card_id: identity for card_id, answer in answers.items() if answer['kind'] == 'letter' and ('file' in answer or 'tests' not in answer) and (identity := case_identity(answer))}
     people = [identity['name'] for identity in identities.values()]
     for identity in identities.values():
         # One patient can appear in two tasks (a transfer and a discharge); then the recipient must decide.
@@ -291,6 +317,8 @@ def main():
             by_sha.setdefault(sha, []).extend(ids)
     files = [file for path in (DESKTOP, CATALOG) if path.exists() for file in json.loads(path.read_text())['files'] if file['sha256'] in published]
     linked = link_same_cases(files, answers, by_sha)
+    by_test, tests_without_letter = link_tests(answers, by_sha, json.loads(BENCHMARK.read_text())['entries'], OFFICIAL_TESTS)
+    in_tests = {card_id for ids in by_test.values() for card_id in ids}
     for card in answers.values():
         if not card['title']:
             sys.exit(f"{card['id']}: needs a title")
@@ -304,19 +332,19 @@ def main():
             del card['letter']
         else:
             del card['turns']
-        if not any(card['id'] in ids for ids in by_sha.values()):
-            sys.exit(f"{card['id']}: not linked to any published card file")
+        if card['id'] not in in_tests and not any(card['id'] in ids for ids in by_sha.values()):
+            sys.exit(f"{card['id']}: not linked to any published card file or writing test")
     tasks = writing_tasks(files, by_sha, answers)
-    payload = {'version': 1, 'kind': 'drafted-model-answers', 'answers': answers, 'bySha': dict(sorted(by_sha.items())), 'writingTasks': tasks}
+    payload = {'version': 1, 'kind': 'drafted-model-answers', 'answers': answers, 'bySha': dict(sorted(by_sha.items())), 'byTest': by_test, 'writingTasks': tasks}
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     summary = {'modelAnswers': len(answers), 'letters': sum(a['kind'] == 'letter' for a in answers.values()), 'cardFiles': len(by_sha), 'linkedCopies': len(linked), 'writingTasks': len(tasks),
-               'withoutLetter': sum(1 for sha, task in tasks.items() if not task.get('letters') and not task.get('otherProfession')
+               'writingTests': len(by_test), 'testsWithoutLetter': len(tests_without_letter), 'withoutLetter': sum(1 for sha, task in tasks.items() if not task.get('letters') and not task.get('otherProfession')
                                     and not any(answers[card]['kind'] == 'letter' for card in by_sha.get(sha, ())))}
     if args.pending:
         pending = pending_cards(published, answers, by_sha)
         args.pending.parent.mkdir(parents=True, exist_ok=True)
-        args.pending.write_text(json.dumps({'version': 1, 'files': pending}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
-        summary.update(pendingFiles=len(pending), pendingCards=sum(len(f['pages']) for f in pending))
+        args.pending.write_text(json.dumps({'version': 1, 'files': pending, 'tests': tests_without_letter}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+        summary.update(pendingFiles=len(pending), pendingCards=sum(len(f['pages']) for f in pending) + len(tests_without_letter))
     print(json.dumps(summary))
 
 

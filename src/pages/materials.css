@@ -124,3 +124,10 @@
 .material-answer-cards li button:hover, .material-answer-cards li button:focus-visible { border-color: #126e75; background: #f0f9f8; }
 .material-answer-cards li span { display: block; margin-top: 4px; font-size: 12px; font-weight: 400; color: #637780; }
 .material-earlier-work { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; line-height: 1.6; max-height: 320px; overflow: auto; padding: 12px; border-radius: 10px; background: #f6f8f8; }
+.letter-criteria { margin-top: 1rem; }
+.letter-criteria h4 { margin: 0 0 .6rem; }
+.letter-criteria dl { display: grid; gap: .6rem; margin: 0; }
+.letter-criteria dl > div { border-left: 3px solid #126e75; padding-left: .8rem; }
+.letter-criteria dt { font-weight: 700; }
+.letter-criteria dt small { font-weight: 400; opacity: .8; }
+.letter-criteria dd { margin: .15rem 0 0; line-height: 1.5; overflow-wrap: anywhere; }
