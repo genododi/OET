@@ -36,6 +36,8 @@ export interface PracticeModule {
   sourceHint?: string;
   /** Stable private source-map record used to shape this catalog entry. */
   sourceFileId?: string;
+  /** Opens this one task instead of drawing from the bank. */
+  taskId?: string;
 }
 
 export interface GuideSection {

@@ -5096,10 +5096,13 @@ function isPhysicianTask(task: SessionTask): boolean {
   return !NON_PHYSICIAN_SCENARIO.test(content);
 }
 
+/** Letters a doctor writes to, or that mention, community and care teams; the word filter above would hide them. */
+export const careTeamLetterIds = ['write-2', 'write-3', 'write-5', 'write-11', 'write-18', 'write-26', 'write-30'];
+
 export const bankBySubtest: Record<OetSubtest, SessionTask[]> = {
   listening: listeningTasks.filter(isPhysicianTask).map(asAdvancedTask),
   reading: readingTasks.filter(isPhysicianTask).map(asAdvancedTask),
-  writing: writingTasks.filter(isPhysicianTask).map(asAdvancedTask),
+  writing: writingTasks.filter((task) => careTeamLetterIds.includes(task.id) || isPhysicianTask(task)).map(asAdvancedTask),
   speaking: speakingTasks.filter(isPhysicianTask).map(asAdvancedTask),
 };
 
@@ -5137,7 +5140,8 @@ export function pickTasks(
   seed: string,
   difficultyFilter?: Difficulty,
 ): SessionTask[] {
-  const bank = bankBySubtest[subtest];
+  // Fixed sessions keep the letter they always had; these letters have their own practice entries.
+  const bank = bankBySubtest[subtest].filter((task) => !careTeamLetterIds.includes(task.id));
   if (bank.length === 0 || count <= 0) return [];
 
   let pool = bank;

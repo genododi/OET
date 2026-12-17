@@ -219,15 +219,19 @@ export function buildPracticeSession(module: PracticeModule): SessionConfig {
         `${workload.taskCount} task(s)`,
       ],
     },
-    ...tasksForSubtest(
-      module.subtest,
-      module.id,
-      module.tasksCount,
-      module.title,
-      module.durationMinutes,
-      module.topic,
-      module.difficulty,
-    ),
+    ...(module.taskId
+      ? bankBySubtest[module.subtest]
+          .filter((task) => task.id === module.taskId)
+          .map((task) => withProvenance({ ...task, id: `${module.id}-${task.id}` }, module.subtest))
+      : tasksForSubtest(
+          module.subtest,
+          module.id,
+          module.tasksCount,
+          module.title,
+          module.durationMinutes,
+          module.topic,
+          module.difficulty,
+        )),
   ];
 
   return {

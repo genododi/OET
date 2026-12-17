@@ -1552,7 +1552,33 @@ function promoteToAdvanced(module: PracticeModule): PracticeModule {
   };
 }
 
+const careTeamLetters: PracticeModule[] = (
+  [
+    ['write-2', 'copd-pneumonia', 'Discharge Letter: Pneumonia and COPD', 'Community nurse — home visits after pneumonia'],
+    ['write-3', 'diabetes-warfarin', 'Transfer Letter: Diabetes, Neuropathy and Warfarin', 'Community health nurse — monitoring and support'],
+    ['write-5', 'retirement-home', 'Discharge Letter: Return to a Retirement Home', 'Retirement home nurse — recovery from pneumonia'],
+    ['write-11', 'heart-failure', 'Discharge Letter: Heart Failure', 'GP — medication changes and blood tests'],
+    ['write-18', 'wound-infection', 'Discharge Letter: Wound Infection After Surgery', 'Community nurse — wound care and antibiotics'],
+    ['write-26', 'stroke-dysphagia', 'Transfer Letter: Stroke With Swallowing Difficulty', 'Rehabilitation unit — safe feeding plan'],
+    ['write-30', 'aspiration-pneumonia', 'Referral Letter: Recurrent Aspiration Pneumonia', 'Community speech pathology team — swallowing assessment'],
+  ] as const
+).map(([taskId, slug, title, topic]) => ({
+  id: `prac-care-team-${slug}`,
+  subtest: 'writing',
+  title,
+  topic,
+  durationMinutes: 45,
+  difficulty: 'advanced',
+  description: `Write one letter as the doctor, choosing what this reader needs. ${topic}.`,
+  tasksCount: 1,
+  profession: 'Medicine',
+  tags: ['writing', 'community-care', slug],
+  sourceHint: 'Original OET-style case notes; Official OET timing blueprint',
+  taskId,
+}));
+
 export const practiceModules: PracticeModule[] = [
+  ...careTeamLetters,
   ...curatedPracticeModules
     .filter(isPhysicianPractice)
     .map((module) => ({ ...module, profession: 'Medicine' })),

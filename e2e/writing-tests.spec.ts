@@ -22,3 +22,11 @@ test('a finished official writing test shows its model letter', async ({ page })
   await expect(page.getByText('Re: Ms Anne Hall, DOB 19/09/1972')).toBeVisible();
   if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/practice-writing.png`, fullPage: true });
 });
+test('letters to community and care teams have their own practice entries', async ({ page }) => {
+  await page.goto('./#drills/writing');
+  const card = page.locator('article.exam-card', { hasText: 'Discharge Letter: Pneumonia and COPD' });
+  await card.getByRole('button', { name: 'Practise' }).click();
+  await page.getByRole('button', { name: /start|begin|next|continue/i }).first().click();
+  await expect(page.getByText(/community nurse/i).first()).toBeVisible();
+  if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/care-team.png`, fullPage: true });
+});
