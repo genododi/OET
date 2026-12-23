@@ -1,0 +1,18 @@
+.virtual-patient { display: grid; gap: 1rem; }
+.virtual-patient > .card { padding: 1.25rem 1.5rem; }
+.virtual-patient h2, .virtual-patient h3 { margin: .25rem 0 .5rem; }
+@media (max-width: 640px) { .virtual-patient > .card { padding: 1rem; } }
+.virtual-patient label select { display: block; margin-top: .35rem; max-width: 100%; }
+.vp-role { font-weight: 600; }
+.vp-stage { display: grid; gap: .75rem; }
+.vp-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; }
+.vp-clock { font-variant-numeric: tabular-nums; font-size: 1.4rem; font-weight: 700; }
+.vp-transcript { display: grid; gap: .5rem; max-height: 26rem; overflow-y: auto; padding: .25rem; }
+.vp-turn { margin: 0; padding: .6rem .8rem; border-radius: 12px; max-width: 46rem; line-height: 1.45; }
+.vp-turn span { display: block; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; opacity: .7; }
+.vp-doctor { justify-self: end; background: var(--color-primary-soft, #e2f3ef); }
+.vp-patient { justify-self: start; background: var(--color-surface-muted, #f2f4f7); }
+.vp-composer textarea { width: 100%; box-sizing: border-box; }
+.vp-actions { display: flex; gap: .5rem; justify-content: flex-end; margin-top: .5rem; flex-wrap: wrap; }
+.vp-error { color: var(--color-danger, #b42318); }
+@media (prefers-color-scheme: dark) { .vp-doctor { background: rgba(45, 160, 135, .22); } .vp-patient { background: rgba(255, 255, 255, .08); } }

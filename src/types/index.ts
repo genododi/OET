@@ -169,7 +169,8 @@ export type NavSection =
   | 'experiences'
   | 'books'
   | 'experience-pdfs'
-  | 'usmle';
+  | 'usmle'
+  | 'patient';
 
 export type {
   DiagnosticProfile,

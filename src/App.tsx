@@ -12,6 +12,7 @@ const StartPage = lazy(() => import('./pages/StartPage').then(m => ({ default: m
 const PracticeChoicePage = lazy(() => import('./pages/StartPage').then(m => ({ default: m.PracticeChoicePage })));
 const WalkthroughPage = lazy(() => import('./pages/WalkthroughPage').then(m => ({ default: m.WalkthroughPage })));
 const NotebookPage = lazy(() => import('./pages/NotebookPage').then(m => ({ default: m.NotebookPage })));
+const VirtualPatientPage = lazy(() => import('./pages/VirtualPatientPage').then(m => ({ default: m.VirtualPatientPage })));
 const AuthenticListeningPage = lazy(() => import('./pages/AuthenticListeningPage').then(m => ({ default: m.AuthenticListeningPage })));
 const RecentMaterialsPage = lazy(() => import('./pages/RecentMaterialsPage').then(module => ({ default: module.RecentMaterialsPage })));
 const MaterialsPage = lazy(() => import('./pages/MaterialsPage').then((module) => ({ default: module.MaterialsPage })));
@@ -96,6 +97,7 @@ const pageMeta: Record<NavSection, { title: string; subtitle?: string }> = {
     title: 'USMLE Study',
     subtitle: 'Step 1 and Step 2 CK sources, with your own saved study progress',
   },
+  patient: { title: 'Live virtual patient', subtitle: 'Timed OET Speaking role-plays with a patient who talks back' },
 };
 
 function App() {
@@ -185,6 +187,7 @@ function App() {
         return <ResourcesPage onNavigate={navigate} />;
       case 'usmle':
         return <UsmlePage />;
+      case 'patient': return <VirtualPatientPage key={route.itemId ?? 'card'} itemId={route.itemId} />;
     }
   };
 

@@ -33,6 +33,7 @@ const validSections = new Set<string>([
   'books',
   'experience-pdfs',
   'usmle',
+  'patient',
 ]);
 
 const subtests = new Set<string>(['listening', 'reading', 'writing', 'speaking']);

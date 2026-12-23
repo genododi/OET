@@ -1,0 +1,3 @@
+.external-lesson-list { display: grid; gap: .45rem; padding-left: 1.1rem; }
+.external-lesson-list .tag { margin-left: .4rem; }
+.external-lesson-list .meta { display: block; }

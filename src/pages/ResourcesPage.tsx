@@ -8,6 +8,7 @@ import { usePagination } from '../hooks/usePagination';
 import { canConnectLocalSource, localSourceFileUrl } from '../lib/localSourceGateway';
 import suppliedMaterials from '../data/desktopMaterials.generated.json';
 import { isDesktop } from '../lib/desktop';
+import { EngVidLessons } from '../components/ExternalLessons';
 import { MaterialDone, CompletionFilter } from '../components/MaterialDone';
 import { useMaterialCompletion } from '../lib/materialCompletion';
 
@@ -122,6 +123,8 @@ export function ResourcesPage({ onNavigate }: Props) {
           {localSourceSummary.overGithubBlobLimitFiles.toLocaleString()} files exceed GitHub's 100 MiB Git-blob limit. Their checksums and learning routes are included here, while the raw private bytes remain on GENODODI.
         </p>
       </section>
+
+      <EngVidLessons />
 
       <section className="source-vault-overview" aria-label="Local source folder status">
         <div className="source-vault-copy">
