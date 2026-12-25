@@ -3,176 +3,266 @@ title: Hashimoto's thyroiditis — whether to tell adult children
 source: OET November 2014 · Candidate card 5 (Suburban Clinic)
 shas: adf2117d6786 d4fb0462@42 6eaad48b@36 3859d3d9@42 556ed8dc@7
 phrases: Your records remain confidential | The decision is yours, and there's no rush | Early awareness can help them | A genetic counsellor can guide you
-D: Hello. The endocrinologist mentioned you have some concerns about telling your children. What's on your mind?
-P: I'm worried about telling them. Do I have to? Will it go on my records for anyone to see?
-D: Let me reassure you: your medical records remain confidential, and nobody can access them without your consent. As Hashimoto's thyroiditis isn't life-threatening and can't be prevented, there's no urgency and nobody can force you to tell them. It's your decision.
+D: Hello, I'm Dr Ahmed. The endocrinologist mentioned that you have some concerns about telling your children about your thyroid condition. I'd like to hear them, and then give you the information you need to decide. What's on your mind?
+P: I don't want to frighten them. Do I have to tell them? Will it go on my records for anyone to see?
+D: I can understand that. Your records are confidential, and nobody can see them without your consent. Nobody can force you to tell them, either. It's your decision.
 P: That's a relief.
-D: That said, I would encourage you to consider telling them, because the condition can run in families. If they know, they can look out for symptoms like tiredness, weight gain or low mood, and careful lifestyle management might delay the onset. It also means that if they do develop symptoms, their doctor can diagnose it quickly and accurately, with a simple blood test, and treatment with a daily thyroid tablet works very well.
+D: What have you been told about Hashimoto's thyroiditis so far?
+P: That my immune system attacks my thyroid, and I'll need a tablet every day.
+D: That's exactly right. It isn't usually life-threatening, but it can run in families. If your children know, they can look out for symptoms like tiredness, weight gain or low mood. Their doctor could then find it quickly with a simple blood test, and the daily tablet works very well.
+P: So one of them might get it because of me? But you can't prevent it. Isn't it better not to know? Ignorance is bliss, as they say.
+D: Many people feel that way. Their risk is a little higher, but many never develop it, and it isn't your fault. We can't always prevent it, but if they know, it can be found and treated before they feel ill for months.
 P: What about their insurance? Could it affect them?
-D: I'm afraid I can't advise on insurance policies, as that's outside my expertise. But I do think there are many health benefits for them in knowing.
-P: I'm still not sure.
-D: That's completely understandable; it's a big decision. Would you like me to refer you to a genetic counsellor? They specialise in exactly these questions and can help you decide how and when to talk to your children.
+D: I'm afraid I can't advise on insurance, as that's outside my expertise. They could ask their insurance company in general terms, without mentioning you. But I do think knowing would help their health.
+P: I'm still not sure. My daughter's expecting a baby, and she worries about everything.
+D: Congratulations, and thank you for telling me. That does make a difference. Thyroid problems are important in pregnancy, and her doctor can easily check for them. Would you like me to refer you to a genetic counsellor? They can help you decide how and when to talk to your children.
 P: Yes, I think that would help.
-D: I'll arrange it today.
+D: I'll arrange it today. So, to summarise: your records are private, the choice is yours, and telling them could help them to get treatment early. If you did decide to tell your daughter, how might you put it?
+P: I'd say I have a common thyroid problem, it's easy to treat, and she should ask her doctor for a blood test.
+D: That's a calm, clear way to say it. Please keep taking your tablet every day, and we'll check your blood again in six weeks. Is there anything else you'd like to ask?
+P: No. I think I'll ring her tonight, actually.
 
 === lactose-intolerance
 title: Secondary lactose intolerance after gastroenteritis — 35-year-old
 source: OET November 2014 · Candidate card 6 (Medical Clinic)
 shas: de39077edba5 d4fb0462@43 4001b042@19 6eaad48b@37 3859d3d9@43
 phrases: Have you had any bloating, wind or diarrhoea? | Have you had a stomach bug recently? | It's not inherited — it's temporary | It should settle within a few weeks
-D: Hello. I understand milk products have been upsetting your stomach recently. Apart from the cramps and nausea, have you noticed any bloating, wind or diarrhoea?
-P: Yes, quite a lot of wind, and diarrhoea after milk.
-D: Thank you. Have you had any stomach problems recently, like gastroenteritis or a stomach bug?
-P: Yes, about a month ago I had a bad stomach bug.
-D: That's very helpful. I think you have secondary lactose intolerance. Lactose is the sugar in milk, and it's broken down by an enzyme in the lining of the small bowel. Gastroenteritis can damage that lining, so you temporarily don't make enough of the enzyme. The undigested lactose then causes cramps, wind and diarrhoea.
+D: Hello, I'm Dr Ahmed. I understand milk products have been upsetting your stomach recently. I'd like to ask some questions, and then explain what I think is going on. What happens when you have them?
+P: I get cramps and feel sick, and I have quite a lot of wind and diarrhoea.
+D: That sounds unpleasant. Have you had a stomach bug recently?
+P: Yes, about a month ago I had a really bad one.
+D: Thank you. Have you lost any weight, or seen any blood?
+P: No, nothing like that.
+D: That's very helpful. I think you have secondary lactose intolerance. What do you know about lactose?
+P: Only that it's in milk, and some people are born unable to have it.
+D: That's one type. Lactose is the sugar in milk, and an enzyme in the lining of the bowel breaks it down. A stomach bug can damage that lining, so for a while you don't make enough of the enzyme. The sugar isn't digested, and that causes your symptoms.
 P: But I can't be lactose intolerant. Nobody in my family is.
-D: That's a good point, but this type is different. The secondary type isn't inherited; it's caused by the damage to the gut from the infection, not by your genes. So a family history isn't relevant here.
-P: Will it last forever?
-D: No, it's usually temporary. As the lining of the gut heals, the enzyme returns, typically within several weeks. In the meantime, try reducing milk and dairy, or use lactose-free milk. Hard cheeses and yoghurt are often tolerated better. Then you can gradually reintroduce dairy.
-P: That's a relief.
-D: If your symptoms haven't improved in six to eight weeks, please come back and we'll investigate further.
+D: That's a good point, but this type isn't inherited. It's caused by the infection, not by your genes.
+P: Will it last forever? I run a café. I taste milk all day long.
+D: I can see why that would worry you. It's usually temporary. As the lining heals, the enzyme returns, typically within several weeks. In the meantime, use lactose-free milk. Hard cheese and yoghurt are often easier to manage. Then you can gradually bring back normal milk.
+P: That's a relief. How will I know when to try it?
+D: Wait about four weeks, and then start with a small amount, such as a splash in your tea. If that's fine, have a little more every few days. If your symptoms come back, stop and try again two weeks later.
+P: So nothing's permanently wrong with me?
+D: I don't think so. Let me recap: it's temporary, you'll use lactose-free milk for now, and you'll bring back dairy slowly. How would you explain it to your family?
+P: The bug damaged my gut, so I can't digest milk until it heals.
+D: That's perfect. If you're no better in six to eight weeks, or you lose weight or see any blood, please come back. Do you have any other questions?
+P: No, that's great. Thank you.
 
 === hip-pain-76
 title: Worsening hip pain — overweight 76-year-old using a walking stick
 source: OET February 2015 · Candidate card 2 (Suburban Medical Clinic)
 shas: 16479bcf736d d4fb0462@45 4001b042@21 6eaad48b@39 3859d3d9@45
 phrases: There are several possible causes | It's very common over the age of 65 | We'll need an examination and an X-ray | Treatment depends on the diagnosis
-D: Hello. I understand your right hip has been getting more painful. You seem a little anxious — what's worrying you most?
-P: It's been getting worse for years, and now I need a stick. What's causing it? Will I need an operation?
-D: Let me reassure you that hip pain is very common in people over 65, and the most common cause is arthritis — osteoarthritis, which is wear and tear of the joint. There are other possible causes, such as bursitis, which is inflammation of a small cushion near the joint, tendinitis, or pain coming from the back.
-P: Why is it getting worse?
-D: If the underlying cause hasn't been treated, it can gradually progress, and extra weight puts more pressure on the joint.
+D: Hello, I'm Dr Ahmed. I understand your right hip has been getting more painful. I'd like to ask about it, examine you, and then talk about what we can do. You seem a little anxious. What's worrying you most?
+P: That I'll need an operation. It's been getting worse for years, and now I need a stick.
+D: I can understand that. What does the pain stop you from doing?
+P: Climbing the stairs, and walking to my daughter's. I hate asking for lifts.
+D: That must be frustrating when you value your independence. Have you had any falls, or any pain at night?
+P: No falls. It does ache in bed sometimes. What's causing it?
+D: Hip pain is very common at your age, and the usual cause is osteoarthritis, which is wear and tear of the joint. What do you know about that?
+P: My mother had it. She ended up in a wheelchair. Why is it getting worse?
+D: I'm sorry, that must have been hard to see. Treatment is much better now. It can slowly progress without treatment, and extra weight puts more pressure on the joint.
 P: What happens now?
 D: To make a diagnosis, I'll examine your hip today and arrange an X-ray, which will show whether there's arthritis.
 P: And the treatment?
-D: That depends on the diagnosis. If it's osteoarthritis, there's a lot we can do. Losing some weight reduces the load on your hip. We can adjust your activities, use pain relief such as paracetamol or anti-inflammatory tablets, and physiotherapy can strengthen the muscles. Only if these don't help would we consider referring you for a hip replacement, which is a very successful operation.
-P: That's reassuring.
-D: After the X-ray, I'll see you again to confirm the diagnosis, agree a treatment plan and monitor how it works.
+D: If it's osteoarthritis, there's a lot we can do. Losing some weight reduces the load on your hip, and physiotherapy strengthens the muscles around it. Regular paracetamol can ease the pain. We'd only think about a hip replacement if these didn't help, and it's a very successful operation.
+P: That's reassuring. How would I lose weight when I can hardly walk?
+D: That's a fair question. Exercising in water is easy on the joints, and small changes to your meals add up. I can refer you to a dietitian as well, if you'd like.
+P: Yes, I'd like that. I used to swim.
+D: Wonderful. So, to summarise: I'll examine you now, you'll have the X-ray this week, and we'll meet again to agree a treatment plan. Could you tell me what we'd try before an operation?
+P: Losing weight, exercises with the physio, and paracetamol.
+D: That's exactly right. If you have a fall, or suddenly can't put weight on that leg, please get help the same day. What else would you like to ask?
+P: Nothing else, dear. I'm glad I came.
 
 === lipoma-pre-op
 title: Before removal of a large benign lipoma — surgical resident
 source: OET Speaking · Medicine · Candidate card 1 (Operating Theatre Suite)
 shas: a7dba7b779a1 d4fb0462@17 4001b042@8 6eaad48b@11 3859d3d9@17
 phrases: The risk of cancer is extremely low | It will be examined under the microscope | There will be a scar, but it will fade | It's unlikely to come back
-D: Hello, I'm Dr Ahmed, one of the surgical residents. I understand you have some questions before your operation?
-P: Yes. Could this lump be cancer?
-D: That's a very natural worry. The lump is a lipoma, which is a growth of fat cells. The risk of it being cancer is extremely low. To be completely sure, after it's removed it will be sent to the laboratory and examined under the microscope.
-P: When will I find out?
-D: You're already booked into the outpatient clinic in two weeks. You'll normally get the results then, and we'll check your wound at the same time.
-P: Will there be a scar?
-D: Because it's quite a large lump, yes, there will be a scar. But it will fade with time. Keeping the area covered with thin tapes called steri-strips for about a month can help minimise it. The surgeon will discuss this further with you.
-P: Could it grow back?
-D: Once it's completely removed, it's unlikely to come back. The operation itself is very routine.
-P: That's a relief.
-D: Is there anything else you'd like to ask before the surgeon comes to see you?
+D: Hello, I'm Dr Ahmed, one of the surgical residents. I'd like to go through your operation and answer your questions before the surgeon comes. What have you been told about it so far?
+P: That it's a fatty lump and you're taking it out. But could it be cancer?
+D: That's a very natural worry. Is there something in particular that made you think of it?
+P: It's got so big. And my aunt had a lump that turned out to be cancer.
+D: I'm sorry to hear that. Yours is a lipoma, which is a harmless growth of fat cells, and the risk of it being cancer is extremely low. To be completely sure, the laboratory will examine it under the microscope.
+P: That's good. When will I find out?
+D: At your outpatient appointment in two weeks. We'll check your wound at the same time. If anything needed attention sooner, we'd phone you.
+P: Two weeks? Why does it take so long? And will there be a scar?
+D: The laboratory needs time to prepare the sample and look at it carefully, and then you'll know for certain. As for the scar, yes, there will be one, because it's quite a large lump. It will fade with time. Covering it with thin tapes called steri-strips for about a month can help. How do you feel about that?
+P: I don't mind too much. It's on my back, so I won't see it. Could it grow back?
+D: Once it's completely removed, it's unlikely to come back. As with any operation, there's a small risk of bleeding or infection, or fluid collecting under the skin.
+P: Okay. How will I know if it's infected?
+D: The wound would become red, hot, swollen or more painful, or you might have a fever. If you notice any of those, please phone the ward straight away.
+P: All right. When can I go back to work? I'm a builder.
+D: You'll need to avoid heavy lifting for at least two weeks, and I can give you a certificate. We'll decide the exact date at your appointment.
+P: Good. I was worried about losing work.
+D: I understand. So, to recap: it's very likely to be harmless, you'll have a scar, and the results come in two weeks. Can you tell me when you'd phone us before then?
+P: If it gets red or hot, if it hurts more, or if I have a fever.
+D: That's exactly right. Before I go, do you have any allergies?
+P: No, none.
+D: Thank you. Is there anything else you'd like to ask before the surgeon comes to see you?
+P: No, I feel much calmer now.
 
 === migraine-teacher
 title: One-sided headaches with nausea — migraine in a 24-year-old teacher
 source: OET August 2014 · Candidate card 3 (Suburban Clinic)
 shas: d6a8c8025b00 d4fb0462@22 4001b042@12 6eaad48b@16 3859d3d9@22
 phrases: Could you describe the headaches for me? | I'd like to do a neurological examination | The pattern fits migraine | Preventive and acute treatment
-D: Hello. I understand you've been having severe headaches. Could you describe them for me?
-P: They're on one side of my head and very painful. I feel sick with them. It's been happening for about three months.
-D: How long do they last, and does anything seem to bring them on?
-P: Several hours. I've noticed they often come after I drink red wine. My mother gets bad headaches too.
-D: Thank you. Do you have any problems with your vision before them, any weakness or numbness?
+D: Hello, I'm Dr Ahmed. I understand you've been having severe headaches. I'd like to ask about them, examine you, and then talk about treatment. Could you describe them for me?
+P: They're throbbing headaches on the left side, around my temple. I feel sick with them, and paracetamol doesn't help. It's been happening for about three months.
+D: That sounds horrible. How long do they usually last?
+P: Several hours. They're so painful that I have to lie down.
+D: What seems to bring them on?
+P: They seem to come after I've been drinking red wine. My mother had similar headaches. She died ten years ago.
+D: I'm sorry about your mother. Thank you for telling me. Do you notice any changes in your vision before the headaches start?
 P: Sometimes I see flashing lights first.
-D: Thank you. I'd like to do a neurological examination now, checking your eyes, reflexes, strength and coordination, to make sure there are no signs of a problem with the brain or nerves.
-P: Do you think it's something serious?
-D: Your examination is normal, which is very reassuring. The pattern you describe — one-sided headaches with nausea, flashing lights beforehand, a trigger like red wine and a family history — is very typical of migraine, rather than anything serious.
+D: Have you had any weakness, or trouble with your speech?
+P: No, never.
+D: That's good. Now I'd like to check your eyes, reflexes, strength and coordination, to make sure there are no signs of a problem with the brain or nerves.
+P: All right. I've been scared it's a tumour, to be honest.
+D: I'm glad you told me. Your examination is completely normal, which is very reassuring. Headaches on one side, nausea, flashing lights beforehand and a family history are very typical of migraine. What do you know about migraine?
+P: I thought it was just a word for a bad headache. Is it hereditary, then?
+D: Yes, it often runs in families. It's a condition where the brain becomes over-sensitive for a while, and certain things can trigger it.
 P: How can it be treated?
-D: There are two approaches. Acute treatment stops an attack once it starts: painkillers like paracetamol or anti-inflammatories, anti-sickness tablets, or medicines called triptans taken at the start. If you get frequent attacks, preventive tablets taken every day can reduce how often they happen. Avoiding triggers like red wine and keeping regular sleep and meals also helps.
-P: A friend said barbiturates work. Could I have those?
-D: I wouldn't recommend them. Barbiturates are habit-forming and rarely used nowadays, because safer and more effective options exist.
-P: Okay. I'll try what you suggest.
-D: Keep a headache diary, and let's review in a month.
+D: There are two approaches. The first is to stop an attack early, with a painkiller, an anti-sickness tablet or a medicine called a triptan. If attacks are frequent, the second is a tablet every day to prevent them. Avoiding red wine and keeping regular sleep and meals will help too.
+P: My mother took a strong medicine with a barbiturate in it, and it worked for her. Could I have the same?
+D: I can see why you'd ask, since it helped her. I wouldn't recommend it, though, because barbiturates are habit-forming and are rarely used now. We have safer medicines that work better.
+P: Okay. I'll try what you suggest. I just can't keep missing lessons.
+D: I understand, and this should help. Let me recap: take the tablets as soon as an attack starts, avoid red wine, and keep a headache diary. We'll review it in a month. Could you tell me what you'll write in the diary?
+P: When it starts, how long it lasts, and what I ate or drank before it.
+D: Perfect. If you ever have a sudden, very severe headache, weakness, or a fever with a stiff neck, go straight to the emergency department. Do you have any other questions?
+P: No. I'm just relieved it isn't a tumour.
 
 === dog-bite-face-child
 title: Small dog bite on a 5-year-old's face — visiting from overseas (talking to the parent)
 source: OET August 2014 · Candidate card 4 (Hospital Emergency Department)
 shas: 74f45232e984 d4fb0462@23 5a964e9e@2 6eaad48b@17 3859d3d9@23
 phrases: She's in safe hands | Can you tell me what happened? | It only needs cleaning and closing | The face has an excellent blood supply
-D: Hello, I'm Dr Ahmed. I know this is very upsetting, but your daughter is in safe hands, and she's doing well. Can you tell me what happened?
-P: We were visiting friends, and their dog bit her when she tried to hug it. We washed it with water and put a cloth on it.
-D: You did exactly the right thing. I've examined the wound, and I'm pleased to say it's small and superficial. It only needs cleaning and closing. I'll clean it thoroughly with saline, and then close it with special skin glue or small stitches after numbing it, so she won't feel pain.
-P: Does she need antibiotics?
-D: No, they aren't necessary here. The risk of infection is low because the wound is very recent, it's being cleaned properly, and the face has an excellent blood supply, which helps it heal and fight infection.
-P: What about tetanus — and rabies?
-D: Is her tetanus vaccination up to date?
-P: Yes, she's had all her childhood vaccines.
-D: Then she won't need a booster. And there's no need to worry about rabies, because Australia is free of rabies.
-P: That's a relief.
-D: Keep the wound clean and dry for the next few days. I'd like her to be reviewed after 48 hours to check that it's healing. Please come back sooner if you notice redness, swelling, pus or a fever.
-P: Thank you.
-D: And one last thing: young children should always be supervised around dogs, even friendly ones, because they can't always read the warning signs.
+D: Hello, I'm Dr Ahmed. I know this is very upsetting, but your daughter is in safe hands. I'd like to hear what happened, and then I'll explain how we'll treat her. Can you tell me about it?
+P: Our friends' dog bit her about two hours ago, when she tried to hug it. We're staying with them. We washed it under cold running water and covered it with a sterile dressing.
+D: You did exactly the right thing. I've examined the wound, and I'm pleased to say it's small, and it hasn't gone deep. What worries you most?
+P: That she'll have a scar on her face for the rest of her life.
+D: Of course. It's a small cut and faces heal very well, so any mark should fade a lot. I'll clean it thoroughly, numb it, and then close it with skin glue or tiny stitches. She shouldn't feel any pain.
+P: Does she need antibiotics? Dogs eat filthy things.
+D: I don't think so. The wound is very recent and shallow, we're cleaning it properly, and the face has an excellent blood supply, which helps to fight infection. We'll check it again in 48 hours, and I'd start them straight away if I saw any sign of infection.
+P: What about tetanus? And rabies? We're only visiting, and people die of rabies where we live.
+D: I can see why that frightens you. Australia's dogs don't carry rabies, so you don't need to worry about that. Is her tetanus vaccination up to date?
+P: I think she had a tetanus injection last year.
+D: Then she won't need a booster. What do you know about looking after a wound like this?
+P: Only to keep it dry. Is that right?
+D: Yes, keep it clean and dry for the next few days, and try to stop her from touching it. Please come back sooner if you notice redness, swelling, pus or a fever.
+P: All right. She keeps asking whether the dog hates her.
+D: Poor little girl. You could tell her that the dog was frightened, and that she did nothing bad. If she has nightmares or stays very scared of dogs, please tell us, because we can help with that too.
+P: Thank you. I hadn't thought of that.
+D: One more thing: young children should always be watched around dogs, even friendly ones, because they can't read the warning signs. So, to summarise, we'll clean and close the wound now, and see her in 48 hours. Which signs would bring you back before that?
+P: Redness, swelling, pus or a fever.
+D: That's exactly right. Is there anything else you'd like to ask before I begin?
+P: No. Can she sit on my lap while you do it?
+D: Of course she can.
 
 === wilms-tumour-results
 title: Breaking bad news — Wilms' tumour in an 8-year-old (talking to the parent)
 source: OET August 2014 · Candidate card 6 (Suburban Medical Clinic)
 shas: b2351c60e76e d4fb0462@25 8e6c6fb5@2 6eaad48b@19 3859d3d9@25
 phrases: I'm afraid the news isn't good | I'm so sorry | It's very treatable, and most children do well | I'll arrange the appointment straight away
-D: Hello, please have a seat. Is anyone with you today?
+D: Hello, I'm Dr Ahmed. Please have a seat. Is anyone with you today?
 P: No, just me. Do you have the ultrasound results?
-D: Yes, I do. I'm afraid the news isn't what we'd hoped. The scan shows that the lump I felt is a tumour on your daughter's kidney. It's a type of kidney cancer called Wilms' tumour.
+D: I do, and I'd like to go through them with you. First, could you tell me what you've understood so far about why we did the scan?
+P: You felt a lump in her tummy. I've been hoping it's just a cyst.
+D: Thank you. I'm afraid the news isn't what we'd hoped. The scan shows that the lump is a tumour on your daughter's kidney. It looks like a type of kidney cancer called Wilms' tumour.
 P: Cancer? Oh no...
-D: I'm so sorry. I know this is a huge shock. Take your time. (pause) Would you like a glass of water?
-P: Is she going to die?
-D: I understand that's your first fear. I want you to know that Wilms' tumour is the most common kidney cancer in children, so doctors have a lot of experience treating it. It can be treated effectively in most cases, and the outlook is good for most children.
+D: I'm so sorry. I know this is a huge shock. Please take your time. Would you like a glass of water?
+P: No. Is she going to die?
+D: I understand that's your first fear. Wilms' tumour is the most common kidney cancer in children, so doctors have a lot of experience with it. I can't promise anything until we have more tests, but it can be treated effectively in most cases.
+P: Should I have noticed it sooner? I feel so guilty.
+D: Please don't blame yourself. These tumours often cause no symptoms, and nothing you did caused it.
 P: What happens now?
-D: She needs to see a specialist in children's cancer, a paediatric oncologist, as soon as possible. They'll do some more tests and plan her treatment, which usually involves surgery and medicine.
+D: She needs to see a specialist in children's cancer, a paediatric oncologist. They'll do some more tests and then plan her treatment, which usually involves surgery and medicine.
 P: How soon?
-D: I'll arrange the appointment with the specialist straight away, today. I'll call them myself after we finish.
+D: Straight away. I'll call them myself as soon as we finish. Until then, please try to avoid any pressure or knocks on her tummy, so no rough play. If she has bad pain, a fever or blood in her urine, take her to the emergency department.
 P: Thank you. I don't know how to tell her.
-D: That's completely understandable. The specialist team has nurses and counsellors who will help you explain it to her in a way she can understand. You won't be on your own. Is there someone I can call to be with you now?
+D: That's completely understandable. The team has nurses and counsellors who'll help you to explain it in a way she can understand. What worries you most about telling her?
+P: That I'll cry, and she'll be frightened.
+D: It's all right for her to see that you're sad. You could tell her that there's a lump that's making her poorly, and that the doctors know how to help.
+P: I think I could say that.
+D: I know it's a lot to take in, so let me go over the main points. It's a kidney tumour, it's usually treatable, and the specialist will see her very soon. Could you tell me what you'll look out for before then?
+P: Pain, a fever, or blood in her urine. And no rough play.
+D: That's right. I'll write it all down for you. Is there someone I can call to be with you now?
+P: My mother. She's at home with her.
+D: I'll ring her now. Please write down any questions that come to you, and call me at any time.
 
 === flu-vaccine-workplace
 title: Flu vaccination ordered by an employer — anxious 39-year-old factory worker
 source: OET October 2014 · Candidate card (Suburban Clinic)
 shas: a714ceffb291 d4fb0462@33 6eaad48b@27 3859d3d9@33 556ed8dc@6
 phrases: It's especially recommended for people at higher risk | Serious reactions are very rare | Your boss can't see your records without your consent | The decision is yours alone
-D: Hello. How can I help today?
+D: Hello, I'm Dr Ahmed. How can I help today?
 P: My boss has ordered everyone to have the flu vaccine, but my uncle had a bad reaction five years ago. I'm anxious about it, but I've applied for a promotion, so I don't want to upset my boss.
-D: I can see you're in a difficult position. Let me give you some information. Anyone can have the flu vaccine, but it's especially recommended for people at higher risk: young children, pregnant women, the elderly, people with reduced immunity and healthcare workers.
+D: I can see you're in a difficult position. Let's go through the facts, and then you can decide. What happened to your uncle?
+P: His arm swelled up, and he was in bed for two days. I'm scared the same will happen to me.
+D: I can understand that. What do you know about the flu vaccine itself?
+P: Somebody at work said it gives you the flu.
+D: That's something I hear a lot, but it can't. There's no live virus in the injection. It's especially recommended for people at higher risk, such as young children, pregnant women and older people, but anyone can have it.
 P: Will it stop me getting colds at work?
-D: Not completely. Most flu-like illnesses aren't actually influenza, so even vaccinated workers still get coughs and colds.
-P: What about my uncle's reaction?
-D: I'm sorry to hear about that. The vaccine is considered relatively safe. Most people just have a sore arm or feel a bit unwell for a day; serious reactions are very rare. Flu itself can have serious complications, such as pneumonia or inflammation of the brain or heart. Your uncle's reaction doesn't mean you would react the same way.
+D: Not completely. It protects against influenza, but many coughs and colds are caused by other viruses.
+P: So is it safe for me, after what happened to my uncle?
+D: Most people just have a sore arm or feel a bit unwell for a day. Serious reactions are very rare, and we'd watch you for 15 minutes afterwards. Your uncle's reaction doesn't mean you'd react the same way. Have you ever had a serious allergy yourself?
+P: No, never.
+D: That's good. On the other side, flu itself can cause serious complications, such as pneumonia.
 P: Will my boss know if I don't have it?
-D: Your boss cannot access your medical records without your consent. Whether you've been vaccinated is your private medical information.
+D: Your boss can't see your medical records without your consent. Whether you've been vaccinated is private.
 P: So should I have it?
-D: This is a decision only you can make, and it shouldn't be because of pressure from work. It's your body and your choice. Take some time to think about what we've discussed, and if you decide to go ahead, I'm happy to give it to you here.
-P: Thank you. That really helps.
+D: This is a decision only you can make, and it shouldn't be because of pressure from work. You could also talk to your human resources department about the rules. There's no need to decide today.
+P: That really helps. I felt I had no choice.
+D: You do have a choice. Let me summarise. The vaccine can't give you the flu, side effects are usually mild, and your information stays private. How would you explain it to a colleague who was worried?
+P: You might get a sore arm, but you can't catch flu from it. And the boss can't see your records.
+D: That's exactly right. If you decide to go ahead, I'm happy to give it to you here. Is there anything else you'd like to ask?
+P: Could I have something to read, and come back on Friday?
+D: Of course. Here's a leaflet, and I'll book you in.
 
 === asthma-new-diagnosis
 title: New diagnosis of moderate asthma — 52-year-old teacher
 source: OET Practice Test · Candidate card 5 (General Practice Clinic)
 shas: 6e1f987758ae
 phrases: Your results confirm asthma | How do you feel about that? | The preventer is used every day | Asthma can be very well controlled
-D: Hello. Your chest X-ray and breathing test results have come back. Your X-ray is clear, but the breathing test shows the airways narrowing, and together with your cough and breathlessness this confirms moderate asthma.
+D: Hello, I'm Dr Ahmed. Your chest X-ray and breathing test results have come back, and I'd like to explain them and then talk about treatment. Your X-ray is clear. The breathing test shows that your airways are narrowed and, together with your cough, that confirms moderate asthma.
 P: Asthma? At my age? I thought it was a childhood illness.
-D: It's quite common to develop it as an adult. How do you feel about the diagnosis? Is there anything worrying you?
-P: I'm worried it will affect my teaching — I talk all day.
-D: That's an understandable concern. Let me explain what's happening. In asthma, the airways in your lungs are inflamed and sensitive, so they narrow in response to triggers like dust, cold air or exercise. That's what causes the dry cough and shortness of breath.
+D: Many people think so, but it's quite common to develop it as an adult. What do you know about it?
+P: I've had pupils with inhalers. I once saw a child have an attack, and it was awful.
+D: That must have been frightening. How do you feel about the diagnosis yourself?
+P: I'm worried it will affect my teaching. I talk all day.
+D: That's an understandable concern, and I'll come back to it. Let me explain what's happening first. In asthma, the airways in your lungs are inflamed and sensitive, so they narrow in response to triggers like dust, cold air or exercise. That's what causes your cough and breathlessness.
 P: How is it treated?
-D: Treatment is with two inhalers. A preventer inhaler, a low-dose steroid, is used every day, even when you feel well, to reduce the inflammation. A reliever inhaler, usually blue, opens the airways quickly when you have symptoms. Avoiding your triggers, such as chalk dust or cold air, also helps.
-P: Will I be able to work normally?
-D: Yes. With regular treatment, asthma can be very well controlled, and most people live completely normal lives, including teaching. I'd like to see you again in four weeks to check your inhaler technique and how your symptoms are.
-P: Thank you. That's reassuring.
+D: With two inhalers. The preventer is a low-dose steroid that you use every day, even when you feel well, to reduce the inflammation. The reliever, which is usually blue, opens the airways quickly when you have symptoms. Avoiding triggers such as chalk dust also helps.
+P: Every day? Even if I'm not coughing?
+D: Yes, because it works by preventing symptoms. If you stop when you feel well, they're likely to come back. With regular treatment, most people live completely normal lives, and that includes teaching.
+P: That's reassuring. I was afraid I'd have to stop.
+D: I don't think that's likely at all. Now, let me show you how to use the inhaler, and then you can try. Rinse your mouth after the preventer, so that it doesn't get sore.
+P: Like this? Breathe out, press, and breathe in slowly?
+D: That's very good, and then hold your breath for ten seconds. So, to recap: the preventer every day, the reliever for symptoms, and keep the reliever with you at school. When would you call an ambulance?
+P: If the blue one isn't helping, or I can't finish a sentence.
+D: Exactly. I'll write that in a plan for you. I'd like to see you again in four weeks. Do you have any other questions?
+P: No, thank you. I feel ready to go back on Monday.
 
 === post-mi-activity
 title: Recovery after a mild heart attack — exercise and return to work
 source: OET Sample Test · Candidate card 1 (Local Medical Clinic)
-shas: 06c56fe9dec3 17f9d4e7@7
+shas: 06c56fe9dec3 17f9d4e7@7 6536ab95cf63
 phrases: Feeling tired is completely normal | Recovery is gradual | Cardiac rehabilitation lets you exercise safely under supervision | Most people return to a desk job within four to six weeks
-D: Hello. How are you feeling since you came out of hospital?
+D: Hello, I'm Dr Ahmed. It's two weeks since your heart attack, so I'd like to see how you're recovering and talk about exercise and work. How are you feeling since you came out of hospital?
 P: I'm okay, but I get tired easily. I'm not sure how much activity I should be doing.
-D: Feeling tired is completely normal after a heart attack. It usually takes four to six weeks for your energy levels to return fully. Recovery is gradual, and lifestyle changes together with your medication will help your heart heal.
-P: I'm scared exercise might cause another heart attack.
-D: That's a very common fear. Actually, exercise is one of the most important parts of your recovery. It strengthens your heart, lowers your cholesterol and improves your overall health. Because your recovery has been uncomplicated and it's already two weeks since your heart attack, moderate activity, like walking a little further each day, is safe for you.
-P: Okay.
-D: I'd also strongly recommend joining a cardiac rehabilitation programme. You'll gradually increase your exercise under the supervision of nurses and physiotherapists, which many people find reassuring. What kind of work do you do?
+D: Feeling tired is completely normal after a heart attack. It usually takes four to six weeks for your energy to return. What did the hospital tell you about exercise?
+P: To be active, but not how much. I'm scared it might cause another heart attack.
+D: That's a very common fear. Exercise is actually one of the most important parts of your recovery, because it strengthens your heart and lowers your cholesterol. Your recovery has been uncomplicated, so moderate activity, like walking a little further each day, is safe for you.
+P: Okay. How would I know if I was doing too much?
+D: You should be able to talk while you walk. If you feel breathless, dizzy or have chest pain, stop and rest. If the pain doesn't go within a few minutes, call an ambulance.
+P: Right. That's easier to follow.
+D: I'd also strongly recommend a cardiac rehabilitation programme. You'll build up your exercise with nurses and physiotherapists watching, which many people find reassuring. What kind of work do you do?
 P: I work in an office. When can I go back?
-D: For a desk job, most people return within four to six weeks. It's important to be physically and emotionally ready and not to rush back. It might help to plan your return with your employer, for example starting with shorter days. Is there anything worrying you about going back?
+D: For a desk job, most people return within four to six weeks. It might help to plan it with your employer, for example starting with shorter days. Is there anything worrying you about going back?
 P: I'm worried it will happen again.
-D: That's completely normal and appropriate. There's a lot you can do to prevent another heart attack: a diet rich in vegetables and wholegrains, low in saturated fat; staying physically active; not smoking; and taking your medication every day.
+D: I understand. Many people feel that way after a heart attack. There's a lot you can do to prevent another one: eat plenty of vegetables and wholegrains, stay active, don't smoke, and take your medication every day.
 P: That's reassuring. Thank you.
+D: Good. Let me summarise. You'll walk a little more each day, join the rehabilitation programme, and plan to go back to work in a few weeks. Could you tell me what you'd do if you had chest pain on a walk?
+P: Stop and rest. If it doesn't go in a few minutes, call an ambulance.
+D: That's exactly right. I'd like to see you again in two weeks. Is there anything else you'd like to ask?
+P: No, thank you. I'll start with the park this afternoon.

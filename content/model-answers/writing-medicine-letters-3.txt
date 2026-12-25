@@ -112,7 +112,7 @@ L: Dear Dr Jones,
 L: Re: Mrs Katherine Walter, DOB 26/11/1975
 L: I am writing to refer Mrs Walter, a 39-year-old mother of two, for urgent assessment and treatment of severe depression with suicidal thoughts and possible bipolar disorder.
 L: Today Mrs Walter reported feeling unable to cope and wanting to die. She feels overwhelmed by her responsibilities, sleeps badly and has no energy to cook, clean or look after her children. She has also lost her appetite. Her weight has fallen to 50 kg, giving a BMI of 17.3, compared with 69.5 kg two months ago and 82 kg last November.
-L: In retrospect, her presentation in May may be significant. At that time, she described herself as well and energetic, was training at the gym every day, had become president of her children's school parents' association, and had not attended her scheduled review because she felt it was unnecessary.
+L: In retrospect, her presentation in May may be significant. At that time, she described herself as well and energetic, and was training at the gym every day. She had become president of her children's school parents' association, and had missed her scheduled review because she felt it was unnecessary.
 L: She has a strong family history of depression, affecting her father, sister, aunt and uncle. She also has asthma, treated with budesonide, and recurrent fungal infections of both feet. Her family lives interstate, so she has limited support.
 L: I will contact her husband to discuss childcare and help at home. I would be grateful if you could see Mrs Walter as a matter of urgency.
 L: Yours sincerely,

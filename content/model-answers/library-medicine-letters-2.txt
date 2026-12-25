@@ -282,11 +282,11 @@ L: Auckland 2025
 L: 12 January 2018
 L: Dear Dr Thomas,
 L: Re: Mrs Jennifer Haydon, DOB 20 August 1960
-L: I am writing to refer Mrs Haydon, a 57-year-old woman who was treated for breast cancer last year and now has signs of spread to the lumbar spine. I would be grateful for your urgent assessment and palliative care.
+L: I am writing to refer Mrs Haydon, a 57-year-old woman who was treated for breast cancer last year and now has signs of spread to the lumbar spine. She requires urgent assessment and palliative care.
 L: Today, Mrs Haydon reported the sudden onset of severe low back pain. The pain is constant, radiates down the back of her left leg, is worse on movement and keeps her awake at night. She has lost her appetite and 5 kg in weight. On examination, there was sensory loss over the front of the thigh and the knee jerk was absent.
 L: She first attended in June 2017 with a 1.5 cm lump in her right breast. Although her mammogram was normal, a biopsy confirmed adenocarcinoma. She had a local excision and axillary clearance, followed by radiotherapy. The tumour was grade 2 and hormone receptor negative. At her review on 7 July, there was no evidence of metastases and chemotherapy was planned.
 L: Mrs Haydon was very anxious when she was first diagnosed and will need support. She is married with two children and smokes heavily.
-L: I suggest a bone scan, CT scans of her chest and abdomen, and radiotherapy for pain control.
+L: I would be grateful if you could arrange a bone scan and CT scans of her chest and abdomen, and consider radiotherapy for pain control.
 L: Yours sincerely,
 L: Doctor
 
@@ -311,7 +311,7 @@ L: Mrs Miro first presented on 19 April with three weeks of worsening pain, swel
 L: When she returned yesterday, there had been no improvement. The breast was swollen and tender, with diffuse redness, peau d'orange and nipple retraction. A mammogram and an ultrasound showed skin thickening, a deep, spiculated mass about 4 mm in diameter and two enlarged axillary nodes. A core biopsy has confirmed infiltrating ductal carcinoma.
 L: Mrs Miro is shocked and finding the diagnosis difficult to accept. She feels hopeless, and also guilty because she supports her family. She had depression in 2015, so I have restarted fluoxetine 20 mg daily and referred her to her psychiatrist, Dr Sara Anderson.
 L: Her mother had ovarian cancer and a maternal aunt died of breast cancer. Mrs Miro had mastitis in the same breast in 2017, and her last normal mammogram was in 2015.
-L: I have ordered baseline blood tests and will forward the results to you.
+L: I have ordered baseline blood tests. I would appreciate your urgent assessment.
 L: Yours sincerely,
 L: Doctor
 

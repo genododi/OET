@@ -121,10 +121,10 @@ L: Doctor
 
 === letter-susan-forrest-uncontrolled-asthma
 kind: letter
-title: Referral to a pulmonologist — poorly controlled asthma and poor compliance
+title: Referral to a pulmonologist — poorly controlled asthma and missed preventer doses
 source: Susan Forrest · Medicine writing task, 2 September 2017
 shas: 5e348672 201f997a
-phrases: whose asthma has become poorly controlled | She admits that she often forgets … | She was counselled about … | I would be grateful for your assessment and advice on …
+phrases: whose asthma has become poorly controlled | She often forgets to use … | She was counselled about … | I would be grateful for your assessment and advice on …
 kept: Night cough, more frequent Ventolin, missed preventer doses and smoking, because these explain why control has been lost.
 left: A leg fracture, food poisoning, her brother and grandfather, social drinking and exact observations.
 L: Dr Jan Walker
@@ -138,7 +138,7 @@ L: Re: Ms Susan Forrest, DOB 19 May 1997
 L: I am writing to refer Ms Forrest, a graphic designer whose long-standing asthma has become poorly controlled, for your assessment and advice on further management.
 L: She has had asthma since the age of four and has been admitted to hospital twice because of it, most recently in 2015. On 25 August, she presented with ongoing shortness of breath. She had been coughing every night of the week and using her Ventolin more often than usual.
 L: Today, her observations were normal. Her chest X-ray was clear and her full blood count was normal. Her peak expiratory flow was 400 L/min.
-L: Ms Forrest is prescribed Symbicort twice daily, Ventolin and Zyrtec. However, she admits that she often forgets to use her preventive inhaler. In addition, she has smoked 10 to 15 cigarettes a day for seven years. We have discussed ways of giving up, including nicotine patches and support services.
+L: Ms Forrest is prescribed Symbicort twice daily, Ventolin and Zyrtec. However, she often forgets to use her preventive inhaler. In addition, she has smoked 10 to 15 cigarettes a day for seven years. We have discussed ways of giving up, including nicotine patches and support services.
 L: Her medical history also includes allergic rhinitis, eczema and an anxiety disorder. Her father has asthma.
 L: I have advised her to continue her current medications. I would be grateful if you could assess Ms Forrest, review her treatment and reinforce the importance of using her preventer and stopping smoking.
 L: Yours sincerely,
@@ -300,7 +300,7 @@ L: Gynaecologist and IVF Specialist
 L: St Mary's Infertility Centre
 L: Wickham Terrace
 L: Brisbane
-L: 15 March
+L: 15 March 2010
 L: Dear Dr Expert,
 L: Re: Mrs Karen Conway, aged 32, and Mr William Conway, aged 33
 L: I am writing to refer Mrs Conway, a solicitor, and her husband, an accountant, who have been trying to conceive for approximately 18 months without success.
@@ -577,7 +577,7 @@ L: Ms Mario presented with pain in the sides of both breasts, where she can also
 L: Of note, Ms Mario had a cyst removed from her right breast in 2008. She also had irregular menstruation in 2000. She has a peptic ulcer, which is controlled with medication, and takes sleeping pills. Please note that she is allergic to dust and vinegar.
 L: There is a family history of cancer: her mother had cervical cancer, and her maternal grandmother also had cancer.
 L: Ms Mario works for a non-profit organisation. She is single and lives alone, so she may need additional support while she is being investigated and treated. She smokes and drinks alcohol occasionally.
-L: In view of her symptoms, her previous breast cyst and her family history, I would appreciate it if you could see Ms Mario at your earliest convenience, arrange any imaging and biopsy that you consider necessary, and begin appropriate treatment. Please do not hesitate to contact me if you have any queries.
+L: In view of her symptoms, her previous breast cyst and her family history, I would appreciate it if you could see Ms Mario at your earliest convenience. Please arrange any imaging and biopsy that you consider necessary, and begin appropriate treatment. Please do not hesitate to contact me if you have any queries.
 L: Yours sincerely,
 L: Doctor
 
@@ -648,7 +648,7 @@ L: Mr Gunn was diagnosed with atopic dermatitis in 1991 and treated with topical
 L: On 21 April 2021, his blood pressure was 140/90 and his creatinine level was high. Cyclosporine was stopped because of these side effects, and subcutaneous dupilumab was prescribed.
 L: Today, his condition has worsened. According to the dermatologist's report, he did not attend his fourth session for the injection because he believes that it causes flare-ups. Mr Gunn would like to return to his previous medications; however, his creatinine remains high, and I have explained that this could lead to renal failure. He feels distressed and embarrassed by his condition.
 L: His medical history includes hypertension, diagnosed in 2019. He has no known allergies.
-L: I would be grateful if you could assess Mr Gunn, recommend a safe alternative treatment and encourage him to comply with it.
+L: I would be grateful if you could assess Mr Gunn, recommend a safe alternative treatment and discuss with him why it is important.
 L: Yours sincerely,
 L: Doctor
 
@@ -743,7 +743,7 @@ L: Re: Ms Heidi Walsh, aged 20
 L: I am writing to refer Ms Walsh, who has a confirmed benign fibroadenoma in her right breast, for a second opinion regarding its surgical removal.
 L: Ms Walsh first presented on 27 December 2019 with a tender, lumpy right breast, which she described as a dull, painful heaviness. Her physical examination was normal. An ultrasound of both breasts revealed a solid, well-defined lesion in the right breast, which was 1 cm in diameter and could not be felt.
 L: Although she was told that the lesion was benign and common in her age group, Ms Walsh was distressed about a possible link to cancer. She was therefore referred to a breast surgeon, Dr Anthony Hargreaves. A core biopsy confirmed a benign fibroadenoma, and he advised regular ultrasound monitoring rather than surgery.
-L: Today, Ms Walsh remains very anxious. She insists that the lesion be removed and has requested a referral to a female surgeon.
+L: Today, Ms Walsh remains very anxious. She would like the lesion to be removed and has requested a referral to a female surgeon.
 L: Her concern may be related to her family history: her mother was treated for stage 1 breast cancer in 2014, and her paternal aunt died of uterine cancer. She has no known allergies.
 L: I would be grateful if you could assess Ms Walsh, discuss her options and address her concerns.
 L: Yours sincerely,

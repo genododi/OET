@@ -5,11 +5,13 @@ title: One week after elbow surgery — 32-year-old afraid the arm won't recover
 source: Medicine Speaking Tests 6–10 · Test 6, pages 1–2 (Alpha Hospital)
 shas: 8b34eba5@1-2
 phrases: It's still very early days | You were lucky to avoid … | Little and often is better than … | Stop if you feel sharp pain | I'll ask the physiotherapist to see you
-D: Good morning. It's been a week since your operation. How's the arm feeling?
+D: Good morning, I'm Dr Ahmed. It's been a week since your operation, so I'd like to see how you're doing and talk about your recovery. How's the arm feeling?
 P: Not good. I still can't move it, and it hurts if I lift my hand even a little. I'm scared it'll never be the same.
-D: I can understand that. It's still very early days, though. Have you noticed any numbness, or any change in the colour of your fingers?
+D: I can understand that. It's still very early days, though. Have you noticed any numbness in your fingers?
 P: No, it's just painful and stiff.
-D: That's reassuring. It was a serious injury, but you were lucky to avoid a much worse one. The operation on your elbow went well. You also have small fractures in the elbow and near the shoulder, and those need time to heal. That's why you can't move the arm yet.
+D: That's reassuring. The operation on your elbow went well. What have you been told about your other injuries?
+P: I don't remember much. I was on strong painkillers.
+D: That's very common, so let me explain. You also have small fractures in the elbow and near the shoulder, and those need time to heal. That's why you can't move the arm yet.
 P: The shoulder as well? So how long will it take?
 D: Bones usually need about six to eight weeks to heal. Getting your full strength and movement back can take a few months. We'll follow your progress with X-rays.
 P: Months? Is there anything I can do to speed it up?
@@ -21,18 +23,25 @@ D: Certainly. I'll ask one to visit you today. They'll show you the right exerci
 P: That would make me feel safer.
 D: Good. It's also important to take your medicine on time. If the pain is well controlled, you'll find it easier to exercise. Are the tablets helping?
 P: They do, but I often wait until it's really bad.
-D: Try taking them regularly instead, as they're prescribed. Tell us straight away if you have numb fingers, a fever or more swelling. What else is worrying you?
+D: Try taking them regularly instead, as they're prescribed. Tell us straight away if you have numb or blue fingers, a fever or more swelling. What else is worrying you?
+P: My job, really. I'm a carpenter. I need this arm.
+D: Of course you do. We'll plan your return to work together once we see how the bones are healing. To recap, it's early, the bones need six to eight weeks, and gentle movement will help. Could you tell me which exercises you'll start today?
+P: Opening and closing my fingers, then raising my hand slowly, a little at a time.
+D: That's perfect. Is there anything you'd like me to go over again?
+P: No, thank you. I feel more hopeful.
 
 === sinus-surgery-discharge-smoker
 title: Going home after sinus surgery (FESS) — precautions for a 43-year-old smoker
 source: Medicine Speaking Tests 6–10 · Test 7, pages 2–3 (LEO Hospital)
 shas: 8b34eba5@2-3
 phrases: You're ready to go home | It only happens in one or two people in a hundred | Lean forward and pinch … | Avoid … for at least ten days | Could you use this as a chance to …?
-D: Good morning. I'm pleased to say that you're ready to go home today. How are you feeling about it?
+D: Good morning, it's Dr Ahmed. I'm pleased to say that you're ready to go home today. I'd like to go through how to look after yourself, and answer your questions. How are you feeling about it?
 P: Happy, but nervous. What do I do if my nose starts bleeding?
-D: That's a sensible question. It only happens in one or two people in a hundred. If it does, sit up, lean forward and pinch the soft part of your nose for ten minutes. If it doesn't stop, or it's heavy, go to the emergency department.
+D: That's a sensible question, and I'm glad to say it's uncommon. If it does happen, sit up, lean forward and pinch the soft part of your nose for ten minutes. If it doesn't stop, or it's heavy, go to the emergency department.
 P: Okay. And how do I avoid an infection?
-D: Rinse your nose with salt water, as the nurse showed you, and then blow it very gently. Don't blow hard for at least ten days. It's also best to stay away from smoky or dusty places, and to avoid hot baths and showers, because heat can start a bleed.
+D: What has the nurse already told you about that?
+P: She showed me how to rinse my nose with salt water.
+D: Good. Keep doing that, and then wipe your nose gently. Don't blow hard for at least ten days. It's also best to stay away from smoky or dusty places, and to avoid hot baths and showers, because heat can start a bleed.
 P: Will I be on antibiotics for a long time?
 D: No, just until you finish this course. Please take every dose on time, even if you feel well.
 P: I usually go running. Can I carry on with that?
@@ -42,21 +51,28 @@ D: Most people feel much better within two to three weeks, although the inside o
 P: One more thing. I smoke. Can I start again in a week or so?
 D: I'd strongly advise you not to. Smoke irritates the lining of the nose, slows healing and makes infection more likely. You'd need to stop for at least a couple of months.
 P: That's going to be difficult. I've smoked for twenty years.
-D: I know it isn't easy. But you've already managed a week in hospital. Could you use this as a chance to stop for good? I can arrange nicotine replacement and a support service.
+D: I know it isn't easy. What worries you most about stopping?
+P: The first few days. I get so bad-tempered.
+D: That's a very common worry, and we can make it easier. You've already managed a week in hospital. Could you use this as a chance to stop for good? I can arrange nicotine replacement and a support service.
 P: I suppose I could give it a try.
-D: That's great. Just to check that I've explained everything clearly, could you tell me what you'd do if your nose bled?
+D: That's great. So, to summarise: rinse with salt water, finish the antibiotics, no hard exercise, no smoking, and see me in two weeks. Just to check that I've explained everything clearly, could you tell me what you'd do if your nose bled?
+P: Sit up, lean forward and pinch the soft part for ten minutes. If it doesn't stop, go to the emergency department.
+D: That's exactly right. Do you have any other questions before you go?
+P: No, thank you. I feel ready now.
 
 === appendix-wound-drainage
 title: Back in hospital with a draining wound after appendix surgery
 source: Medicine Speaking Tests 6–10 · Test 8, pages 4–5 (London Hospital)
 shas: 8b34eba5@4-5
 phrases: Tell me what you've noticed | It's uncommon, but it can be treated | It will delay your recovery a little | Foods that help the wound to heal | It shouldn't affect you in the long term
-D: Hello. I'm sorry that you've had to come back. Can you tell me what you've noticed?
+D: Hello, I'm Dr Ahmed. I'm sorry that you've had to come back. I'd like to ask what's happened, look at the wound, and then explain the treatment. Can you tell me what you've noticed?
 P: Fluid's been coming out of the cut since this morning. It's red, swollen and warm, and it really hurts. I think I've got a fever too.
-D: Thank you, that's very clear. What colour is the fluid? And did you lift anything or knock the wound?
-P: It's yellowish. I did carry some shopping upstairs yesterday.
-D: I see. Drainage like this is uncommon. It can happen if a sudden movement or an injury strains the wound. In your case, the redness, warmth and fever suggest that the wound has also become infected.
-P: Infected? Is that dangerous? Is it going to affect the rest of my life?
+D: Thank you, that's very clear. What colour is the fluid?
+P: It's yellowish.
+D: I see. Did you lift anything or knock the wound?
+P: I did carry some shopping upstairs yesterday. Did I cause this?
+D: Please don't blame yourself. A strain can make a wound leak, but the redness, warmth and fever suggest that it has become infected, and that can happen to anyone. What were you told about wound infections when you went home?
+P: They gave me a leaflet, but I didn't really read it. Is it dangerous? Is it going to affect the rest of my life?
 D: I can see that you're worried. It needs treatment now, because an infection can spread or the wound can open. But we've found it early, and it shouldn't affect you in the long term.
 P: So what are you going to do?
 D: I'll examine the wound and send a sample of the fluid to the laboratory. Then we'll clean it, put on a fresh dressing and start antibiotics. We may need to scan your abdomen to make sure that there's no infection deeper inside.
@@ -67,62 +83,81 @@ D: Protein helps the wound to heal, so have eggs, fish, chicken or beans. Fruit 
 P: All right. And what if it starts leaking again at home?
 D: Cover it with a clean dressing, wash your hands and phone us the same day. If you have a high fever, severe pain or the wound opens, come straight to the emergency department.
 P: Okay, I will.
-D: Please also take the antibiotics on time and finish the course, even when you feel better. Is there anything else you'd like to ask before I examine you?
+D: Please also take the antibiotics on time and finish the course, even when you feel better. Let me recap: we'll clean the wound today, start antibiotics, and you'll avoid lifting for two to three weeks. What would make you come straight to the emergency department?
+P: A high fever, really bad pain, or if the wound opens.
+D: Exactly. Is there anything else you'd like to ask before I examine you?
+P: No. I'm just relieved it can be treated.
 
 === bypass-surgery-recovery
 title: Recovering from heart bypass surgery — 54-year-old asking about precautions
 source: Medicine Speaking Tests 6–10 · Test 9, pages 5–6 (CWC Hospital)
 shas: 8b34eba5@5-6
 phrases: What would you most like to know? | It's completely normal to … | Not for the first six weeks | Contact us immediately if … | Build up gradually
-D: Good morning. You're making good progress after your operation. What would you most like to know before you go home?
+D: Good morning, it's Dr Ahmed. You're making good progress after your operation. Today I'd like to talk about looking after yourself at home. What would you most like to know?
 P: How long will it take me to recover? And is there anything I can do to speed things up?
-D: Most people need about six to twelve weeks. You can't rush the healing, but you can avoid problems that would slow it down. Let's start with the wound. Keep it clean and dry, wash it gently with mild soap, and don't put cream or powder on it.
+D: I can understand wanting to get back to normal. Most people need about six to twelve weeks. You can't rush the healing, but you can avoid problems that would slow it down. What has the nurse told you about looking after the wound?
+P: Just to keep it dry.
+D: That's right. Wash it gently with mild soap, pat it dry, and don't put cream or powder on it.
 P: Okay. Can I drive?
 D: Not for the first six weeks. Your breastbone is still healing, and a sudden stop could damage it. For the same reason, don't lift, push or pull anything heavy.
 P: I used to go for a walk every morning. Could I do that again in a month?
 D: Yes, and you can start sooner than that. Begin with five minutes on flat ground, and build up gradually. By the end of a month, you may be walking for 20 to 30 minutes. If you feel breathless or dizzy, stop and rest.
 P: That's good news. What about food? To be honest, I don't feel like eating.
 D: It's completely normal to have a poor appetite after this operation, and it usually comes back within a few weeks. Try small meals more often. Choose fish, chicken, vegetables, fruit and wholegrains, and cut down on salt, butter and fried food.
-P: My wife will be pleased to hear that. What should I be worried about?
-D: Contact us immediately if the wound becomes red, tight, swollen or numb, if it leaks, or if you have a fever. Also call if you have a lot of pain in your legs. If you have chest pain or trouble breathing, call an ambulance.
+P: My wife will be pleased to hear that. She worries more than I do.
+D: It's been a frightening time for both of you. Is there anything that worries you in particular?
+P: Going home and not knowing if something's wrong.
+D: Then let me tell you exactly what to look for. Contact us immediately if the wound becomes red, swollen or starts to leak, if you have a fever, or if you have a lot of pain or swelling in your legs. If you have chest pain or trouble breathing, call an ambulance.
 P: And how do I stop this from happening again?
 D: Take your tablets at the same time every day, and don't stop them without asking us. Regular heart check-ups are important, so that we can check your blood pressure and cholesterol. Do you smoke?
 P: I stopped on the day of the operation.
 D: Well done. That's one of the best things you could do for your heart. I'd also recommend a cardiac rehabilitation programme, where you can exercise safely with other people. Would you be interested?
 P: Yes, I would. I feel more confident now.
-D: I'm glad. I'll give you all of this in writing, so your wife can read it too. Is there anything you'd like me to go over again?
+D: I'm glad. So, in short: look after the wound, no driving or lifting for six weeks, walk a little more each day, and take your tablets. Which signs would make you call an ambulance?
+P: Chest pain, or if I can't get my breath.
+D: That's exactly right. I'll give you all of this in writing, so your wife can read it too. Is there anything you'd like me to go over again?
+P: No, that's very clear. Thank you, doctor.
 
 === tonsillectomy-ear-pain
 title: Ear pain and sickness two days after tonsil surgery — Mark Surry, 23
 source: Medicine Speaking Tests 6–10 · Test 10, pages 7–8 (ENT Hospital)
 shas: 8b34eba5@7-8
 phrases: The operation went well | The throat and the ears share the same nerves | It doesn't mean that you have … | The most serious one is bleeding | Eating normally helps you to heal
-D: Good morning, Mark. The operation went well. How have you been feeling since then?
+D: Good morning, Mark. I'm Dr Ahmed. The operation went well, and I'd like to check how you're recovering and answer your questions. How have you been feeling?
 P: Not great. My ears really hurt and I feel sick. Has something gone wrong?
-D: No, nothing has gone wrong. Both of those are common after this operation. Is the pain in both ears? And have you actually been sick?
-P: Both ears. I was sick once yesterday, but not today.
+D: I'm sorry you're feeling so rough. Nothing has gone wrong, and both of those are common after this operation. Is the pain in both ears?
+P: Yes, both.
+D: Thank you. Have you actually been sick?
+P: Once yesterday, but not today.
 D: Thank you. The throat and the ears share the same nerves, so pain in your throat can be felt in your ears. It doesn't mean that you have an ear infection. I'll have a quick look, just to be sure.
 P: That's a relief. What about the sickness?
-D: That's often caused by the anaesthetic, and it should settle down quickly. If it doesn't, we can give you something for it.
-P: Are there any other complications I should know about?
-D: The most serious one is bleeding. It happens in about one in every hundred patients, and some of them need a second operation. If you see fresh blood from your mouth or nose, go to the emergency department straight away.
-P: Okay. Will it change my voice? I sing in a band.
-D: Your voice may sound a little different while your throat is swollen. That should go away, and we don't expect any lasting effect. Rest it for a couple of weeks before you sing again.
+D: That's often caused by the anaesthetic, and it should settle quickly. If it doesn't, we can give you something for it. What did they tell you before the operation about the risks?
+P: They went through a list, but I was too nervous to listen. What should I know about?
+D: That's very common. The most serious one is bleeding, which affects a small number of patients, and some of them need a second operation. If you see fresh blood from your mouth or nose, go to the emergency department straight away.
+P: Okay. What I'm really worried about is my voice. I sing in a band.
+D: I can see why that matters to you. Your voice may sound a little different while your throat is swollen. That should go away, and we don't expect any lasting effect. Rest it for a couple of weeks before you sing again.
 P: Good. And what can I eat? Just ice cream?
 D: Ice cream's fine, but try to eat normal food as soon as you can. Chewing and swallowing keep the throat clean and help it to heal. Avoid spicy food and acidic drinks such as orange juice, because they'll sting. Drink plenty of water.
 P: It hurts to swallow, though.
 D: Then take your painkillers regularly, about half an hour before you eat. The pain often gets a bit worse around the fifth day before it improves, so don't be alarmed.
 P: How long until I'm back to normal?
-D: About two weeks. Stay at home, rest and keep away from crowded or smoky places, so that you don't pick up an infection. Don't worry about white patches in your throat. They're part of the healing. Is there anything else on your mind?
+D: About two weeks. Stay at home, rest and keep away from crowded or smoky places, so that you don't pick up an infection. Don't worry about white patches in your throat. They're part of the healing.
+P: I'm glad you warned me. I'd have panicked.
+D: Let me go over the main points. Regular painkillers, normal food, plenty of water, and two weeks of rest. What would you do if you saw fresh blood?
+P: Go straight to the emergency department, even if it's only a little.
+D: That's exactly right. Is there anything else on your mind?
+P: No, that's everything. Thanks, doctor.
 
 === father-angina-explained
 title: Son or daughter asks about a 68-year-old father's new diagnosis of angina
 source: Speaking notes · OET sample role-play 1, page 16 (Suburban Clinic)
 shas: 572ff286@16
 phrases: What do you already know about it? | It's a warning sign, not a heart attack | He can carry on with his normal activities | Having a parent with it does increase your risk | The same advice applies to you
-D: Hello. I understand that you'd like to talk about your father. Is he happy for us to discuss his health?
+D: Hello, I'm Dr Ahmed. I understand that you'd like to talk about your father. Before we start, is he happy for us to discuss his health?
 P: Yes, he asked me to come. He's been told he's got angina. I don't know what that is, but it sounds serious and I'm really worried.
-D: I can see that you care about him a lot. Angina is chest pain that comes when the heart muscle isn't getting enough blood. The blood vessels to the heart have become narrow, so the pain usually comes with effort.
+D: I can see how worried you are about him. What has he told you about it so far?
+P: Just that it's his heart, and that he's got a spray.
+D: Thank you. Let me explain it, then. Angina is chest pain that comes when the heart muscle isn't getting enough blood. The blood vessels to the heart have become narrow, so the pain usually comes with effort.
 P: So is it a heart attack?
 D: No. It's a warning sign, and it doesn't usually damage the heart. The good news is that your father's attacks are infrequent and he's otherwise well. He's already started on medication.
 P: Why has he got it?
@@ -138,38 +173,51 @@ D: Then helping him to stop smoking would make the biggest difference. You could
 P: I can do that. Am I likely to get it too?
 D: Having a parent with heart disease does increase your risk a little. But you can do a lot about it. The same advice applies to you: don't smoke, stay active, eat well and have your blood pressure and cholesterol checked. Would you like to arrange that?
 P: Yes, please. I feel much calmer now.
+D: I'm pleased to hear that. To summarise, angina is a warning sign that can be managed, and stopping smoking would help him most. Could you tell me what you'd do if he had chest pain at home?
+P: Get him to stop and rest, and use his spray. If it lasts more than ten minutes, call an ambulance.
+D: That's exactly right. Is there anything else you'd like to ask on his behalf?
+P: No, thank you. I'll bring him to his next check-up.
 
 === chronic-bronchitis-denial-golfer
 title: Breathless smoker in their fifties who insists it's only a bad cold
 source: Speaking notes · OET sample role-play 2, page 16 (Suburban Clinic)
 shas: 572ff286@16
 phrases: When do you notice it most? | I don't think this is just a cold | The damage can't be reversed, but … | I'd rather be honest with you | It's never too late to stop
-D: Good morning. What can I do for you today?
+D: Good morning, I'm Dr Ahmed. What can I do for you today?
 P: It's nothing much. I get a bit short of breath when I play golf or go upstairs. I've probably just got a bad cold.
-D: I see. How long has this been going on?
+D: I see. I'd like to ask a few questions so I can understand it better. How long has this been going on?
 P: A couple of months. I had it last winter as well.
-D: And do you cough, or bring anything up? Does anything make it better or worse?
-P: I cough up some phlegm two or three times a day, and I wheeze sometimes. It's worse in the cold. I tried cough mixture, but it did nothing.
+D: Thank you. Do you cough, or bring anything up?
+P: I cough up some phlegm two or three times a day, and I wheeze sometimes.
+D: What makes it better or worse?
+P: It's worse in the cold. I tried cough mixture, but it did nothing.
 D: What about at night?
 P: I do wake up coughing and a bit breathless. But everybody coughs in winter, don't they?
 D: It's common, but waking up breathless isn't something to ignore. Do you smoke?
 P: Thirty a day, for thirty years. I've always been fine, though.
-D: Thank you for telling me. From what you've described, I don't think this is just a cold. I believe you have chronic bronchitis and emphysema. The airways are swollen and full of phlegm, and some of the tiny air sacs in the lungs are damaged.
-P: Are you sure? Can't you give me something strong for the cold?
-D: I can understand why you'd prefer that. I'll listen to your chest and arrange a breathing test and an X-ray to confirm it. But a cold doesn't last for months, or come back each winter like this. I'd rather be honest with you. It's a serious condition, and without treatment it'll get worse.
+D: Thank you for telling me. Let me put this together: a cough with phlegm for months, two winters running, and breathlessness at night. I don't think this is just a cold. I believe you may have chronic bronchitis and emphysema. Have you heard of those?
+P: My uncle had emphysema. He ended up on oxygen. Are you sure? Can't you just give me something strong for the cold?
+D: I'm sorry about your uncle. That must make this frightening to hear.
+P: It does. That's not going to be me, is it?
+D: We've a good chance of preventing it if we act now. In this condition, the airways are swollen and full of phlegm, and some of the tiny air sacs are damaged. I'll listen to your chest and arrange a breathing test and an X-ray to confirm it.
 P: How much worse?
 D: In time, you could become breathless just getting dressed. The damage can't be reversed, but we can slow it down. The most important step is to stop smoking. It's never too late to benefit.
 P: I've smoked all my life. I don't think I can.
 D: It's hard, and you won't have to do it alone. Nicotine patches, tablets and a support programme can all help. I'll also give you antibiotics for the phlegm and an inhaler to open your airways. You'll need to use them exactly as prescribed.
 P: And I could keep playing golf?
-D: That's what I'd like to see. Shall we set a date for stopping smoking, and meet again when your test results are back?
+D: That's what I'd like to see. So, to recap: a breathing test and an X-ray, an inhaler and antibiotics, and help to stop smoking. Shall we set a date for stopping, and meet again when your results are back?
+P: All right. The first of the month. I'll give it a go.
+D: Well done. Before you go, could you tell me why stopping matters more than anything else I've suggested?
+P: Because the medicine can't repair the damage, but stopping slows it down.
+D: Exactly. Any other questions?
+P: No. Thanks for being straight with me.
 
 === asthma-after-flu-ventolin-worry
 title: New asthma after flu — patient worried about Ventolin and dying from an attack
 source: OET practice book 1 · Medicine role-play 1, page 54 (Suburban Clinic)
 shas: 6e5eb05b@54
 phrases: What do you know about asthma? | A combination of things | It isn't addictive | Let me explain how it works | With good control, …
-D: Hello again. You came to see me with flu recently. How's your breathing now?
+D: Hello again, it's Dr Ahmed. You came to see me with flu recently, so I'd like to check how your breathing is now. How have you been?
 P: It's got worse. I suddenly couldn't catch my breath last night. I thought I was going to die.
 D: That must have been frightening. I've listened to your chest, and I believe you have asthma. What do you know about it?
 P: Only that people die from it. What causes it? I've never had it before.
@@ -185,23 +233,27 @@ D: If you need it more than twice a week, come and see me. You may need a second
 P: But people still die from asthma attacks. I've read about it.
 D: It does happen, but it's rare, and it's often because the asthma wasn't treated or help came too late. With good control, most people work, play sport and live normally.
 P: How would I know if it was a dangerous attack?
-D: If Ventolin isn't helping, if you can't finish a sentence or if your lips turn blue, call an ambulance. I'll write all of this in a plan for you. Now, shall I show you how to use the inhaler?
-P: Yes, please. I feel a bit better about it now.
+D: If Ventolin isn't helping, if you can't finish a sentence or if your lips turn blue, call an ambulance. I'll write all of this in a plan for you. Now, let me show you how to use the inhaler, and then you can show me.
+P: Shake it, breathe out, press once as I breathe in slowly, and hold my breath. Like that?
+D: That was very good. To summarise, the flu has probably set off asthma, Ventolin relaxes your airways, and we'll add a daily inhaler if you need it often. When would you call an ambulance?
+P: If the inhaler isn't working, if I can't finish a sentence, or if my lips go blue.
+D: Exactly right. I'd like to see you again in two weeks. Do you have any more questions?
+P: No. I feel a bit better about it now.
 
 === chickenpox-six-year-old
 title: Chickenpox in a 6-year-old — itching, school and a baby at home
 source: OET practice book 1 · Medicine role-play 2, page 55 (Suburban Clinic)
 shas: 6e5eb05b@55
 phrases: It's usually mild in children | It spreads very easily | Until all the spots have formed scabs | To reduce the itching, … | Bring her back if …
-D: Good morning. I've examined your daughter, and I can tell you what the rash is. She has chickenpox.
-P: I wondered if it was that. Is it dangerous?
-D: It's usually mild in children. She has a slight fever, but I can't see any signs of complications. What else would you like to know?
-P: Is she contagious? I've got a ten-month-old son at home.
+D: Good morning, I'm Dr Ahmed. I've examined your daughter, and I'd like to explain what the rash is and how to look after her. She has chickenpox. What do you already know about it?
+P: I had it as a child, but I don't remember much. Is it dangerous?
+D: It's usually mild in children. She has a slight fever, but I can't see any signs of complications. Is there anything in particular that worries you?
+P: Yes, is she contagious? I've got a ten-month-old son at home.
 D: Yes, it spreads very easily, through the air and by touching the spots. Your son has been in close contact with her, so there's a good chance that he'll catch it.
 P: Oh no. Is it dangerous for a baby?
-D: Most babies of his age have a mild illness too, but they need to be watched more carefully. If he gets spots, a fever or feeds poorly, please bring him to see me. Is he healthy otherwise?
+D: I understand why that worries you. Most babies of his age have a mild illness too, but they need to be watched more carefully. If he gets spots, a fever or feeds poorly, please bring him to see me. Is he healthy otherwise?
 P: Yes, he's fine. What can I do about her scratching? She won't stop.
-D: Dress her in loose cotton clothes, so that her skin can breathe. Put calamine lotion on the spots, and keep her nails short. An antihistamine such as Benadryl can also help her to sleep. I'll tell you the right dose for her age.
+D: That must be hard for both of you. Dress her in loose cotton clothes, so that her skin can breathe. Put calamine lotion on the spots, and keep her nails short. An antihistamine can also help her to sleep. I'll tell you the right one and the right dose for her age.
 P: And for the fever? Can I give her aspirin?
 D: No, please never give aspirin to a child, because it can cause a rare but serious illness. Don't give her ibuprofen either while she has chickenpox. Paracetamol is the safest choice.
 P: I'm glad I asked. When can she go back to school?
@@ -209,43 +261,54 @@ D: When all the spots have formed scabs, which usually takes about a week. The w
 P: My sister's pregnant. She was coming this weekend.
 D: Then it's best to cancel the visit. Has she seen your daughter in the last few days?
 P: No, not for a month.
-D: That's good. Bring your daughter back if the spots become hot, very red or full of pus, if she's unusually sleepy, or if she has trouble breathing. Offer her plenty of drinks, even if she isn't eating. Is there anything you'd like me to repeat?
+D: That's good. Bring your daughter back if the spots become hot, very red or full of pus, if she's unusually sleepy, or if she has trouble breathing. Offer her plenty of drinks, even if she isn't eating.
+P: Right. That's a lot to remember.
+D: It is, so let me go over it, and I'll give you a leaflet too. Calamine and cotton for the itching, paracetamol for the fever, and home until every spot has a scab. Which medicines did we say to avoid?
+P: Aspirin and ibuprofen.
+D: That's exactly right. Is there anything you'd like me to repeat?
+P: No, that's clear. I'll ring my sister now.
 
 === stomach-ulcer-gastroscopy
 title: Ulcer found on a barium meal — urgent gastroscopy and fear of cancer
 source: OET practice book 2 · Medicine role-play 1, page 41 (Suburban General Practice)
 shas: 52b0f84a@41
 phrases: I have the result of your test | It's one possibility, and we need to rule it out | Most ulcers aren't cancer | Let me explain what's involved | I'll mark the referral as urgent
-D: Good morning. Please have a seat. I have the result of your barium meal. How has the pain been?
+D: Good morning, I'm Dr Ahmed. Please have a seat. I have the result of your barium meal, and I'd like to go through it with you. How has the pain been?
 P: Still there, every day. What did the test show?
 D: It shows an ulcer, which is a sore area, in the lining of your stomach. Have you ever had this kind of pain before?
 P: Yes, five years ago. My doctor gave me some tablets. I only took them for two weeks, because I felt better. Did I cause this?
-D: Please don't blame yourself. A longer course might have helped the first one to heal, but we can't say that stopping early caused this one. Have you lost weight, vomited or noticed any black stools?
+D: Please don't blame yourself. A longer course might have helped the first one to heal, but we can't say that stopping early caused this one. Have you lost any weight or noticed any black stools?
 P: No, nothing like that. Why? You don't think it's cancer, do you?
 D: I want to be open with you. Most ulcers aren't cancer. However, the position of this one means that cancer is a possibility, and we need to rule it out quickly.
 P: Oh my God. I knew it.
 D: I know that's frightening to hear. We don't have a diagnosis yet. There are several other causes, such as a common infection in the stomach, or painkillers like aspirin and ibuprofen. Do you take any of those?
 P: I take ibuprofen for my knee, most days.
-D: That could well be the reason. Please stop taking it for now, and use paracetamol instead. To find out for certain, I'd like to refer you urgently for a gastroscopy.
-P: What's that, exactly? I don't like the sound of it.
+D: That could well be the reason. Please stop taking it for now, and use paracetamol instead. To find out for certain, I'd like to refer you urgently for a gastroscopy. Do you know what that is?
+P: No. What is it, exactly? I don't like the sound of it.
 D: A doctor passes a thin, flexible tube with a camera through your mouth into your stomach. They can see the ulcer clearly and take a tiny sample to test. You won't feel the sample being taken.
 P: Down my throat? I'd choke!
 D: Many people worry about that. Your throat would be numbed, and you can have an injection to make you sleepy. You can breathe normally, and it takes about ten minutes.
 P: And if it is cancer?
 D: Then we'd have found it, and a specialist would plan your treatment straight away. If it isn't, we can usually heal the ulcer with tablets, and this time we'd make sure that you had the full course. I'll mark the referral as urgent today. Is there someone you'd like to bring with you?
 P: My husband will come. I just want to know as soon as possible.
+D: Of course. So, to recap: you have an ulcer, you'll stop the ibuprofen, and the camera test will tell us the cause. If you vomit blood or your stools turn black, go to the emergency department. Could you tell me which painkiller you'll use for your knee?
+P: Paracetamol, not ibuprofen or aspirin.
+D: That's right. I'll call you as soon as I have the result. What else would you like to ask?
+P: Nothing now. Thank you for being honest with me.
 
 === eczema-food-allergy-theory
 title: Parent convinced that a child's eczema is caused by food allergy
 source: OET practice book 2 · Medicine role-play 2, page 42 (Suburban Clinic)
 shas: 52b0f84a@42
 phrases: What have you heard about it? | You're right that there can be a link | For most children, it isn't the main cause | Rather than cutting out foods, … | We can test that properly
-D: Good morning. I understand that you're concerned about your child's eczema. What would you like to know?
+D: Good morning, I'm Dr Ahmed. I understand that you're concerned about your child's eczema. I'd like to answer your questions and then agree on a plan. What would you like to know?
 P: Everything, really. What is it, exactly? And will it go away?
 D: Eczema is a condition that makes the skin dry, red and itchy. Children who have it are born with sensitive skin, and it often runs in families. We can't cure it, but we can control it, and many children grow out of it.
 P: I've read that it's caused by food allergies. I think we should be looking at that.
-D: I'm glad you've brought it up. What have you read, and have you noticed anything yourself?
-P: A website said that milk and eggs cause it. I haven't noticed anything definite, but it makes sense to me.
+D: I'm glad you've brought it up. What have you read about it?
+P: A website said that milk and eggs cause it.
+D: Have you noticed anything like that yourself?
+P: Nothing definite, but it makes sense to me.
 D: You're right that there can be a link. In some children, certain foods make the eczema worse. But for most, food isn't the main cause.
 P: So you're just dismissing it? Lots of parents say it worked for them.
 D: Not at all. I take it seriously, and we can look into it properly. Does your child get a rash, swelling or vomiting soon after eating anything?
@@ -256,17 +319,25 @@ D: Because growing children need the protein and calcium. Cutting out foods with
 P: All right, that's fair. So what should I do in the meantime?
 D: Use a plain moisturiser several times a day, even when the skin looks good. Use a soap-free wash, and keep baths short and lukewarm. Choose cotton rather than wool next to the skin, and keep the nails short to limit the damage from scratching.
 P: I've been using bubble bath. Is that bad?
-D: It can dry the skin, so I'd stop that first. If there's a bad flare-up, I can prescribe a mild steroid cream for a few days. Let's meet again in four weeks and look at your diary together. Does that sound reasonable?
-P: Yes, it does. Thank you for listening.
+D: It can dry the skin, so I'd stop that first. If there's a bad flare-up, I can prescribe a mild steroid cream for a few days.
+P: I'd be a bit nervous about steroids.
+D: Many parents are. A mild cream, used for a short time as I'll show you, is very safe for children. We'd only use it if the moisturiser wasn't enough.
+P: All right, that's reassuring.
+D: So, to summarise: moisturiser several times a day, no bubble bath, and a food diary for four weeks. What will you do about milk and eggs for now?
+P: Keep giving them, and write everything down.
+D: Perfect. Let's meet again in four weeks and look at the diary together. Is there anything else you'd like to ask?
+P: No. Thank you for listening.
 
 === mild-shingles-after-cold
 title: Itchy, blistering rash after a cold — mild shingles in a 45-year-old
 source: OET practice book 2 · Medicine role-play 1, page 89 (Suburban General Practice)
 shas: 52b0f84a@89
 phrases: It's a mild case of … | The virus stays asleep in the body | It isn't a sign of something more serious | It usually fades by itself | Come back if …
-D: Good morning. I've finished examining you. Could you tell me again when you noticed the rash?
+D: Good morning, I'm Dr Ahmed. I've finished examining you, so I'd like to explain what the rash is and how we can treat it. First, could you tell me again when you noticed it?
 P: This morning. I've had a cold for five days, and then these tiny blisters appeared on my chest. They're itchy and sore. What is it?
-D: You have a mild case of shingles. Did you have chickenpox as a child?
+D: You have a mild case of shingles. What do you know about it?
+P: Only that it's painful and older people get it.
+D: It's more common in older people, but it can happen at any age. Did you have chickenpox as a child?
 P: Yes, I did. What's that got to do with it?
 D: It's the same virus. After chickenpox, it stays asleep in the nerves for years. Sometimes it wakes up and causes a rash along one nerve. That's why yours is in a small line over one rib.
 P: So is it because of my cold?
@@ -280,24 +351,31 @@ D: It usually fades by itself over two to four weeks. As you've come so early, a
 P: Can I pass it on to my family?
 D: They can't catch shingles from you. But someone who's never had chickenpox could catch that by touching the blisters. Keep them covered until they're dry, and stay away from pregnant women and newborn babies.
 P: Okay. When should I come back?
-D: Come back if the rash spreads, if the pain isn't controlled or if the blisters become infected. Is there anything else that would put your mind at rest?
+D: Come back if the rash spreads, if it reaches your face, if the pain isn't controlled or if the blisters become infected. So, in short: it's mild, it should fade within a few weeks, and you'll keep it covered until it's dry. Who will you need to keep away from?
+P: Pregnant women and new babies, until the blisters dry up.
+D: That's right. Is there anything else that would put your mind at rest?
+P: No, that's all I needed to hear. Thank you.
 
 === fussy-eater-toddler
 title: Two-year-old who won't eat — anxious parent of an only child
 source: OET practice book 2 · Medicine role-play 2, page 90 (Suburban General Practice)
 shas: 52b0f84a@90
 phrases: Tell me about a typical day | He's a normal weight and height for his age | It's very common at this age | Milk and sweet drinks fill him up | Let's see him again in four weeks
-D: Good morning. What's brought you and your little boy in today?
+D: Good morning, I'm Dr Ahmed. What's brought you and your little boy in today?
 P: He hardly eats anything. He never finishes his food, and there are so many things he won't touch. I'm worried about his weight.
 D: I can see why that's a concern. Could you tell me what he eats and drinks on a typical day?
 P: A few bites of toast, maybe some pasta. But he drinks plenty. He has about five bottles of milk, and juice in between.
-D: Thank you. And how is he apart from that? Is he active? Has he had any vomiting, diarrhoea or tummy pain?
+D: Thank you, that's helpful. Has he had any vomiting, diarrhoea or tummy pain?
 P: No, he runs around all day. He's never been ill, really.
 D: That's a good sign. I've examined him, and he looks perfectly healthy. He's a normal weight and height for his age.
 P: But he can't be healthy if he isn't eating! Doesn't he need some tests?
-D: I understand why you'd want to be sure. If he were losing weight or seemed unwell, I'd arrange tests. At the moment, they'd mean a needle for him without telling us anything useful.
+D: I understand why you'd want to be sure. What is it that worries you most?
+P: That he's missing something important and it'll affect his growth. He's our only one.
+D: That's a very natural worry. If he were losing weight or seemed unwell, I'd arrange tests. At the moment, they'd mean a needle for him without telling us anything useful.
 P: So why won't he eat?
-D: Refusing food is very common at this age. Children grow more slowly after their first year, so they need less food than we expect. They also like to make their own choices. In his case, the milk and juice are probably filling him up too.
+D: I'll explain what I think. First, what have you read or been told about it?
+P: My mother says I'm too soft on him.
+D: I don't think that's it at all. Refusing food is very common at this age. Children grow more slowly after their first year, so they need less food than we expect. In his case, the milk and juice are probably filling him up too.
 P: I don't want to cut those down. What if he stops eating altogether?
 D: That's a natural fear, but a healthy child won't let himself go hungry. When he drinks less, he'll have more room for food. Too much milk can also lead to low iron, and sweet drinks can damage his teeth.
 P: How much should he have, then?
@@ -305,18 +383,22 @@ D: About two cups of milk a day, after meals rather than before. Offer water ins
 P: And if he doesn't eat it?
 D: Just offer food again at the next snack or meal. Try not to force him or bribe him. He may need to see a new food ten times before he tries it. I'd like to weigh and measure him again in four weeks. Would that reassure you?
 P: Yes, it would. All right, I'll try it.
+D: Well done. Let me recap: two cups of milk after meals, water instead of juice, small portions and no pressure. What will you do if he pushes his dinner away tonight?
+P: Take it away after 20 minutes, stay calm, and not give him a bottle instead.
+D: That's perfect. If he loses weight, seems tired or starts vomiting, bring him in sooner. Do you have any other questions?
+P: No, thank you. I feel less guilty now.
 
 === mild-croup-tom-11pm
 title: Barking cough at 11 pm — mild croup in 4-year-old Tom
 source: OET sample materials · Medicine card, page 5 (Suburban Clinic)
 shas: abcc2fc6@5 3b64f0c8@5
 phrases: It sounds worse than it is | It's caused by a virus | It usually gets better by itself | Keep him calm and upright | Call an ambulance if …
-D: Good evening. I can see that you're both worried. What's happened tonight?
+D: Good evening, I'm Dr Ahmed. I can see that you're both worried. I'd like to hear what's happened, and then I'll explain what we can do. What did you notice tonight?
 P: It's Tom. He only had a runny nose today, but he woke up with a terrible cough. He sounds like a dog barking! I'm scared he can't breathe.
-D: That must have given you a fright. You did the right thing to bring him in. Has he had any trouble swallowing, or has he been dribbling?
+D: That must have given you a fright. You did the right thing to bring him in. Has he had any trouble swallowing?
 P: No. He had a drink in the car.
-D: That's good. I've examined him, and his breathing and his colour are fine. Tom has mild croup.
-P: Croup? Is it dangerous?
+D: That's good. I've examined him, and his breathing and his colour are fine. Tom has mild croup. Have you come across croup before?
+P: I've heard the word, but I don't know what it is. Is it dangerous?
 D: It's common in young children, and it's usually harmless. A virus causes swelling around the voice box and the windpipe. The air has to pass through a narrower space, and that makes the barking sound. It sounds worse than it is.
 P: So what medicine does he need? Antibiotics?
 D: Antibiotics don't work against a virus. As Tom's croup is mild, he doesn't need any treatment. It usually gets better by itself within two to three days.
@@ -329,4 +411,6 @@ D: The most important thing is to keep him calm, because crying makes it worse. 
 P: Will it happen again tomorrow night?
 D: It might. Croup is often worse at night, so don't be surprised if the cough comes back. Just so I know I've been clear, could you tell me when you'd call an ambulance?
 P: If he's struggling to breathe, if he goes blue, or if he's very sleepy or can't swallow.
-D: That's exactly right. And if you're worried at any time, please ring us or come back.
+D: That's exactly right. So, to summarise, it's mild, keep him calm and upright, and it should pass in two or three days. If you're worried at any time, please ring us or come back. Do you have any other questions?
+P: No, thank you. I'm sorry we came in so late.
+D: Please don't be. That's what we're here for.

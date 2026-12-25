@@ -113,7 +113,7 @@ L: Newtown
 L: 7 July 2019
 L: Dear Dr Silvester,
 L: Re: Mr Peter Sullivne, DOB 15/08/1963
-L: I am writing to refer Mr Sullivne, a 56-year-old livestock farmer, for urgent assessment and biopsy of two suspicious moles.
+L: I am writing to refer Mr Sullivne, a livestock farmer, for urgent assessment and biopsy of two suspicious moles.
 L: Mr Sullivne presented to the Emergency Department today after being kicked by a horse. An X-ray confirmed an ulnar fracture, which has been treated with a sling, a splint and paracetamol, and he will be reviewed in two weeks.
 L: While examining him, I noticed a large mole on his right shoulder measuring 6 by 7 mm, with irregular edges, variable colour from light to dark brown and some irritation. He also has a raised, dark red mole on his neck, measuring 5 by 7 mm, with no oozing or bleeding.
 L: His history is significant for the excision of a malignant melanoma in 2006 and of a compound naevus in 2011. He works long hours in the sun. He also had two fractured ribs in 2015 and a forearm fracture in 2016. He takes no regular medication.
@@ -164,8 +164,8 @@ L: Dear Dr Barnett,
 L: Re: Mr John Elvin, aged 48
 L: I am writing to refer Mr Elvin, who is being transferred by ambulance with a likely anterior myocardial infarction and an acute exacerbation of asthma.
 L: Mr Elvin presented today with sudden crushing central chest pain which was not relieved by Anginine. This followed a recent upper respiratory tract infection and worsening asthma. On examination, he had an audible wheeze, bilateral crackles and a third heart sound, and his oxygen saturation was 86% on room air. His ECG showed mild ST elevation in the anterior leads, with a heart rate of 120. Mild acute pulmonary oedema is also possible.
-L: Before transfer, he was given oxygen at 15 litres via a non-rebreather mask, as he does not retain carbon dioxide, a GTN patch, 5 mg of IV morphine, 40 mg of frusemide and 500 micrograms of nebulised ipratropium bromide, which was chosen because of his tachycardia.
-L: His background includes angina, diagnosed in May after a positive exercise stress test, for which he takes Lipitor, Imdur, aspirin and Anginine as needed. He also has mild asthma treated with Seretide and salbutamol, but his compliance is poor because of alcohol dependence. He smokes a pack a day.
+L: Before transfer, he was given oxygen at 15 litres via a non-rebreather mask, as he does not retain carbon dioxide, and a GTN patch. He also received 5 mg of IV morphine, 40 mg of frusemide and 500 micrograms of nebulised ipratropium bromide, which was chosen because of his tachycardia.
+L: His background includes angina, diagnosed in May after a positive exercise stress test, for which he takes Lipitor, Imdur, aspirin and Anginine as needed. He also has mild asthma treated with Seretide and salbutamol, but he often misses doses because of alcohol dependence. He smokes a pack a day.
 L: Thank you for your urgent assessment and management.
 L: Yours sincerely,
 L: Doctor

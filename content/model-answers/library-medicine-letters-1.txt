@@ -269,7 +269,7 @@ L: House Medical Officer, Emergency Department, Spirit Hospital
 kind: letter
 title: Discharge letter to a GP — 18-year-old after an above-knee amputation, with phantom limb pain and PTSD risk
 source: Ling Wu case notes (Medicine version)
-shas: dc020d6a
+shas: dc020d6a bdbc14e0dbb5
 phrases: … who is being discharged today after … | Her recovery was complicated by phantom limb pain | She has become withdrawn and is afraid of being seen in public | Please monitor her for signs of post-traumatic stress disorder | She will be reviewed at the Trauma Clinic on …
 kept: Her mental state, because it is the main reason for follow-up, then healing, mobility, phantom pain, medicines and the clinic date.
 left: Her university course, housing details, emergency observations, coma score and normal head scan.
@@ -282,10 +282,10 @@ L: Dear Dr Edmondson,
 L: Re: Ms Ling Wu, DOB 1 March 2001
 L: Your patient, Ms Wu, is being discharged into your care today following an above-knee amputation of her left leg. I would be grateful if you could monitor her recovery, particularly her mental health.
 L: Ms Wu was admitted on 8 April after a car skidded and collided with her bicycle. She had an open fracture of the left tibia and fibula with near amputation, and surgery was performed the same day.
-L: Her wound has almost healed, the sutures have been removed and there is no sign of infection. She developed phantom limb pain, which has since improved. She can transfer independently and walk short distances with a rolling walker. She has been taught to bandage the stump, and her parents will help her with daily activities.
+L: Her wound has almost healed without infection, and the sutures have been removed. She developed phantom limb pain, which has since improved. She can transfer independently and walk short distances with a rolling walker. She has been taught to bandage the stump, and her parents will help her with daily activities.
 L: However, Ms Wu has been anxious and withdrawn, and she is afraid of being seen in public. Please monitor her for signs of post-traumatic stress disorder and arrange trauma-focused cognitive behavioural therapy if required.
 L: Her discharge medications are Neurontin 100 mg every eight hours, amitriptyline 10 mg three times daily, tramadol 100 mg at night, and Paracetamol Osteo 665 mg every eight hours as needed.
-L: She will be reviewed at our Trauma Clinic on 17 May.
+L: She will be reviewed at our Trauma Clinic on 17 May. Please contact us with any concerns.
 L: Yours sincerely,
 L: Doctor
 L: Orthopaedic Surgeon, Spirit Hospital
@@ -356,7 +356,8 @@ L: I am writing to refer Ruth, a 10-year-old schoolgirl who has an enlarging goi
 L: On 9 December, Ruth was increasingly tired and had cold limbs, and the swelling in her neck had noticeably increased. Today, her thyroid gland was enlarged and smooth, with no lymphadenopathy. Her pulse, blood pressure and reflexes were normal. An ultrasound showed a non-specific goitre and thyroglossal cysts. Her TSH has risen to 5.09 mIU/L, while her T4 (13.2 pmol/L) and T3 (6.1 pmol/L) remain normal.
 L: Ruth's mother first noticed the swelling a year ago, when Ruth was also constipated. In December 2018, an ultrasound showed a gland at the upper limit of normal size. Her TSH was 3.24 mIU/L, but her thyroid antibodies were strongly positive. A specialist advised by telephone that she should be referred if she developed symptoms.
 L: Her vitamin D level was low at 35 and is now 48. She takes OsteVit-D, and I have advised her to increase the dose.
-L: Ruth has had eczema since birth. A recent infected flare-up has settled with Keflex and Elocon ointment. Her paternal grandmother and aunts have rheumatoid arthritis.
+L: Ruth has had eczema since birth. Her paternal grandmother and aunts have rheumatoid arthritis.
+L: I would be grateful for your advice on treatment.
 L: I look forward to receiving your opinion and advice.
 L: Yours sincerely,
 L: Dr Vera Nice

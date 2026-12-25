@@ -76,7 +76,7 @@ kind: letter
 title: Referral to a respiratory specialist — poorly controlled asthma in a young smoker
 source: WRITING TASKS_ · Medicine, OET October 2014, pages 35–36
 shas: a91ea113@35-36 ee2446e1 c87f44dd 42382680 1ad5d314@40-41
-phrases: I am writing to refer … for lung function testing and advice on … | His symptoms have worsened over … | Unfortunately, he remains non-compliant with … | I would value your advice on his ongoing management
+phrases: I am writing to refer … for lung function testing and advice on … | His symptoms have worsened over … | He often forgets to take his … | I would value your advice on his ongoing management
 kept: Night symptoms, missed Pulmicort, smoking and reflux, because each could explain why his asthma is unstable.
 left: His address, his sister's asthma, the normal abdominal examination and the date of each piece of advice.
 L: Dr Tanya Williams
@@ -90,7 +90,8 @@ L: Re: Mr Zach Foster, DOB 25/10/1991
 L: I am writing to refer Mr Foster, a 22-year-old builder with unstable asthma, for lung function testing and advice on the further management of his asthma.
 L: Mr Foster has had asthma since the age of three and has been admitted to hospital twice, most recently three years ago. Over the past three weeks, he has become short of breath when playing sport and has had a wheeze and cough that wake him at night, so he has been using more Ventolin.
 L: When I saw him on 11 October, his chest was clear and his peak flow was 500 L/min. He also described a burning sensation in his lower chest after meals, consistent with gastro-oesophageal reflux disease, which may be triggering his asthma. A trial of pantoprazole has been effective, and he will continue it for another seven weeks. His chest X-ray and full blood examination were normal.
-L: Unfortunately, he remains non-compliant with his Pulmicort, as he forgets to take it, and he continues to smoke 10 to 20 cigarettes a day despite advice on quitting. He is also allergic to cats and has hay fever and eczema.
+L: He often forgets to take his Pulmicort, and he smokes 10 to 20 cigarettes a day. He has been given advice on quitting. He is also allergic to cats and has hay fever and eczema.
+L: I would be grateful for your assessment and advice.
 L: I would value your advice on his ongoing management.
 L: Yours sincerely,
 L: Doctor
@@ -113,7 +114,7 @@ L: Dear Dr Clarke,
 L: Re: Mrs Maria Santini, DOB 08/01/1948
 L: I am writing to refer Mrs Santini, a 67-year-old widow, for assessment and management of worsening osteoarthritis in both knees and a Baker's cyst in her right knee.
 L: Mrs Santini has a six-week history of progressive pain in both knees, especially on flexion and extension, and has noticed a soft lump behind her right knee for four weeks. She has restricted joint mobility and persistent mild to moderate pain. This has significantly affected her daily activities: she has stopped walking to the local shops and visiting friends, and she now has difficulty climbing the stairs in her two-storey home, where she lives alone. She has also become withdrawn and irritable, suggesting depression.
-L: On examination, there was crepitus in both knees, with no swelling or deformity. An MRI showed degeneration consistent with osteoarthritis. Her blood tests were reported as normal, with a serum creatinine of 145 µmol/L.
+L: On examination, there was crepitus in both knees, with no swelling or deformity. An MRI showed degeneration consistent with osteoarthritis. Her blood tests were reported as normal, although her serum creatinine was 145 µmol/L.
 L: Her medical history is significant for a lumbar laminectomy in 2008, bilateral hip replacements in 2010, hypertension, hyperlipidaemia and paroxysmal atrial fibrillation, for which she takes flecainide and digoxin.
 L: I am also referring her to a physiotherapist and considering a home assessment. I would appreciate your opinion on whether a steroid injection would be appropriate.
 L: Yours sincerely,

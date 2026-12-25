@@ -8,6 +8,10 @@ from unittest.mock import patch
 SPEC = importlib.util.spec_from_file_location('build_model_answers', Path(__file__).resolve().parents[1] / 'build-model-answers.py')
 answers_module = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(answers_module)
+CRITERIA_SPEC = importlib.util.spec_from_file_location('answer_criteria', Path(__file__).resolve().parents[1] / 'answer_criteria.py')
+criteria = importlib.util.module_from_spec(CRITERIA_SPEC)
+CRITERIA_SPEC.loader.exec_module(criteria)
+CONTENT = Path(__file__).resolve().parents[2] / 'content/model-answers'
 SHA = 'd4fb0462' + 'a' * 56
 OTHER = 'b2a4a76c' + 'b' * 56
 
@@ -131,6 +135,35 @@ class ModelAnswerTests(unittest.TestCase):
                 answers_module.link_same_cases(files, answers, by_sha)
         self.assertEqual(by_sha, {'photo': ['knee'], 'word': ['knee'], 'book': ['knee']})
         self.assertEqual(answers['knee']['pages'], {'book': [5, 6]})
+
+
+class AnswerCriteriaTests(unittest.TestCase):
+    def blocks(self, *roles):
+        for path in sorted(CONTENT.glob('*.txt')):
+            for block in path.read_text(encoding='utf-8').split('\n=== '):
+                lines = [line for line in block.splitlines() if line[:3] in roles]
+                if lines:
+                    yield block.removeprefix('=== ').split()[0], lines
+
+    def test_every_speaking_answer_meets_the_official_criteria(self):
+        gaps = {name: found for name, turns in self.blocks('D: ', 'P: ') if (found := criteria.speaking_gaps(turns))}
+        self.assertEqual(gaps, {}, f'{len(gaps)} speaking answers fall short')
+
+    def test_every_letter_meets_the_official_criteria(self):
+        gaps = {name: found for name, lines in self.blocks('L: ') if (found := criteria.letter_gaps([line[3:] for line in lines]))}
+        self.assertEqual(gaps, {}, f'{len(gaps)} letters fall short')
+
+    def test_a_brief_or_rushed_consultation_is_reported(self):
+        gaps = criteria.speaking_gaps(['D: Take these tablets.', 'P: Why?', 'D: Where does it hurt? Is it sharp?', 'D: Rest at home.'])
+        self.assertIn('introduces the doctor', gaps)
+        self.assertIn('checks understanding', gaps)
+        self.assertIn('only 14 words', gaps)
+        self.assertIn('one speaker twice in a row', gaps)
+        self.assertIn('more than one question at once: Where does it hurt? Is it sharp?', gaps)
+
+    def test_a_short_or_judgemental_letter_without_a_request_is_reported(self):
+        self.assertEqual(criteria.letter_gaps(['Dear Dr Smith,', 'Re: Mr Brown', 'He is non-compliant with treatment.', 'Yours sincerely,', 'Doctor']),
+                         ['5 words, not about 180–200', 'no clear request', 'judgemental wording: non-compliant'])
 
 
 if __name__ == '__main__':

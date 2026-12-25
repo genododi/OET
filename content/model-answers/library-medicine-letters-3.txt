@@ -112,7 +112,8 @@ L: Re: Mr Andy Williams, aged 65
 L: I am writing to refer Mr Williams, a 65-year-old radiologist with severe obesity, for evaluation and advice on treatment, including surgery.
 L: Mr Williams is at his highest adult weight of 155.5 kg, with a height of 183 cm and a BMI of 46.6. He was obese as a child and has gained weight every decade. He has consulted a dietitian and completed several commercial and medical weight-loss programmes, but regained the weight within months. In the past, he was concerned about the complications of bariatric surgery. However, he now wants to learn about his options and will consider an operation if you recommend it.
 L: He has type 2 diabetes, hypertension, gout and sleep apnoea. His HbA1c is 6.1% and his triglycerides are 201 mg/dL. He takes NPH insulin (30 and 70 units), metformin 850 mg twice daily, atorvastatin 10 mg, lisinopril, nifedipine, allopurinol and vitamin B12.
-L: He reports binge eating about once a month when he is stressed. He does not drink alcohol. He is depressed about financial problems and changes at work, and was recently divorced, but his partner is supportive and encourages him to seek help. His father and older sister are also obese.
+L: He reports binge eating about once a month when he is stressed. He is depressed about financial problems and changes at work, and was recently divorced, but his partner is supportive and encourages him to seek help. His father and older sister are also obese.
+L: I would be grateful for your assessment.
 L: I look forward to receiving your recommendations.
 L: Yours sincerely,
 L: Doctor
@@ -181,7 +182,7 @@ L: 20 September 2019
 L: Dear Dr Hill,
 L: Re: Mr Joy Fernandes, DOB 14 October 1998
 L: I am writing to update you on Mr Fernandes, who attended the practice twice with worsening asthma during your annual leave. He will need a review in three weeks.
-L: Mr Fernandes first saw me on 12 September. He had increasing breathlessness on exertion, a night-time cough that was keeping him awake. He was not confident with his inhaler technique. He had a mild wheeze, and his peak flow was 350 L/min (ideal 400). I diagnosed an infective exacerbation of asthma and prescribed a short course of steroids and antibiotics. The asthma nurse taught him how to use his inhaler with a spacer, and we discussed ways to stop smoking.
+L: Mr Fernandes first saw me on 12 September. He had increasing breathlessness on exertion and a night-time cough that was keeping him awake. He was not confident with his inhaler technique. He had a mild wheeze, and his peak flow was 350 L/min (ideal 400). I diagnosed an infective exacerbation of asthma and prescribed a short course of steroids and antibiotics. The asthma nurse taught him how to use his inhaler with a spacer, and we discussed ways to stop smoking.
 L: When I saw him today, his technique had improved and his blood count was normal. However, he still has headaches and wheezing at work and has been unable to stop smoking. I have therefore referred him to the smoking cessation clinic and the occupational health team, as his asthma may be work-related.
 L: If there is no improvement in three weeks, please consider referring him to the difficult asthma clinic. He has had two previous intensive care admissions. He is allergic to aspirin, penicillin and dog hair.
 L: Yours sincerely,
@@ -304,9 +305,10 @@ L: Dear Dr Fraser,
 L: Re: Ms Grace Yi, aged 35
 L: Thank you for accepting Ms Yi, a 35-year-old lawyer with suspected COVID-19 and respiratory failure. She is now ventilated and requires urgent transfer to your intensive care unit.
 L: Ms Yi presented at 7 am today with shortness of breath, a cough and a fever. She had returned two days ago from a business trip to a region with known COVID-19 cases, and became ill 24 hours later. On arrival, her temperature was 39.2°C, her pulse was 140, her blood pressure was 100/60 and her oxygen saturation was 90% on room air. Air entry was reduced in both lungs, with wheezing.
-L: She was isolated immediately, and staff used airborne precautions. By 7.30 am, her oxygen saturation had fallen to 84% and her respiratory rate had risen to 28. A chest X-ray, an ECG, blood tests, and influenza and coronavirus swabs have been performed.
-L: At 7.50 am, Ms Yi became agitated and more hypoxic, and was intubated without difficulty. Her oxygen saturation is now 92% on 100% oxygen. She is sedated and is receiving further fluids.
-L: Ms Yi weighs 60 kg and has no allergies. She had asthma in childhood. She is a single parent with a nine-year-old daughter. Her brother, David, has been informed.
+L: She was isolated immediately. By 7.30 am, her oxygen saturation had fallen to 84% and her respiratory rate had risen to 28. A chest X-ray, an ECG, blood tests and viral swabs have been performed.
+L: At 7.50 am, Ms Yi became agitated and more hypoxic, and was intubated without difficulty. Her oxygen saturation is now 92% on 100% oxygen. She is sedated and receiving further fluids.
+L: Ms Yi weighs 60 kg and has no allergies. She had childhood asthma. She is a single parent with a nine-year-old daughter. Her brother, David, has been informed.
+L: Please continue her isolation and follow up her pending swab results.
 L: Yours sincerely,
 L: Doctor
 

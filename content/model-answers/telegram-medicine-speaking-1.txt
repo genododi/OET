@@ -10,239 +10,326 @@ shas: 8072c86f18ff 868a655c6074
 phrases: What brings you in today? | Diabetes is only one possible explanation | It can be managed very well | The next step would be a simple blood test
 D: Good morning, I'm Dr Ahmed. Please have a seat. What brings you in today?
 P: I've been feeling tired and unwell lately, and with all this news about diabetes I thought I'd better get checked.
-D: That's a sensible decision. Could you tell me a bit more about how you've been feeling? Have you noticed any other symptoms?
+D: That's a sensible decision. I'd like to ask about your symptoms first, and then we'll decide what to check. What have you noticed?
 P: Sometimes I feel dizzy and really thirsty, I get a bit breathless, and my skin is itchy.
-D: Thank you, that's very helpful. And how about your daily routine — do you get much chance to exercise?
+D: Thank you, that's very helpful. How much chance do you get to exercise?
 P: Not really. My office job is busy and stressful, and with three teenagers at home there's no time left. Do you think these symptoms mean I have diabetes?
-D: I can understand why you're worried. Tiredness, thirst and itching can be signs of diabetes, but they can also have other causes, such as stress, lack of sleep or a minor infection. So diabetes is only one possibility, and even if it is diabetes, it can be managed very well.
-P: If it is diabetes, how would it be treated?
-D: Let me explain briefly. Diabetes means the sugar level in the blood is too high. In type 1 diabetes, the body doesn't produce insulin, the hormone that moves sugar into the cells. In type 2, which is far more common in adults, the body still makes insulin but either not enough or it doesn't work properly. Treatment usually starts with a healthy diet and regular exercise, sometimes tablets, and occasionally insulin. We'd also teach you how to check your blood sugar at home.
+D: I can understand why you're worried. Tiredness, thirst and itching can be signs of diabetes, but stress, lack of sleep or a minor infection can cause them too. So diabetes is only one possibility. What do you already know about it?
+P: My aunt has it. She injects herself every day, and I'd hate that. Would I have to?
+D: Not necessarily. Diabetes means the sugar level in the blood is too high. Adults usually have type 2, where the body still makes insulin, but it doesn't work properly. Treatment normally starts with a healthy diet and exercise, and sometimes tablets. Many people never need injections.
 P: That's helpful, but I'm not sure what to do next.
-D: That's perfectly understandable. The first step is a simple fasting blood test to measure your sugar level. Once the results are back, I'd like to see you again to go through them together, and we can also look at your overall health and some realistic changes to your lifestyle. How does that sound?
-P: Fine, I'll do the blood test and make an appointment for the results.
-D: Excellent. The nurse will give you the form. Is there anything else you'd like to ask today?
+D: That's perfectly understandable. The first step is a simple fasting blood test to measure your sugar level. Once the results are back, we'll go through them together, and look at some realistic changes to your lifestyle. How does that sound?
+P: Fine. What does fasting mean, exactly?
+D: It means nothing to eat for eight hours beforehand, so early morning is easiest. You can still drink water. Let me recap: the blood test this week, and then we'll meet to talk about the result. Could you tell me how you'll prepare for the test?
+P: No food overnight, just water, and come in first thing.
+D: Excellent. If you become very thirsty, start vomiting or feel drowsy before then, please come straight in. Is there anything else you'd like to ask today?
+P: No, that's clear. Thank you.
 
 === back-strain-86
 title: Mild back strain — 86-year-old at chair exercise classes
 source: OET Sample Test · Candidate card 5 (Medical Clinic)
-shas: 08fb441cbe74 950c08984755
+shas: 08fb441cbe74 950c08984755 ea089081cb44
 phrases: Could you show me exactly where it is? | It's nothing to be alarmed about | I'd recommend a week off your classes | With your permission, I'd like to examine you
-D: Good morning, Mrs Hill. What can I do for you today?
+D: Good morning, Mrs Hill. I'm Dr Ahmed. What can I do for you today?
 P: When I got out of bed this morning I noticed some discomfort in my back. I'm worried I might have damaged it.
-D: I'm sorry to hear that. Could you show me exactly where it is? And would you call it pain, or more of a discomfort?
-P: It's my lower back. It's not really pain, more discomfort.
+D: I'm sorry to hear that. Let me ask you a little about it first. Could you show me exactly where it is?
+P: Here, in my lower back. It's not really pain, more discomfort.
 D: I see. Have you had any falls or injuries recently?
 P: No. I went to my chair exercise class yesterday, but nothing happened there. I only noticed it this morning.
-D: Thank you. From what you've described, I think this is most likely a mild back strain. That means some of the muscles or ligaments in your back have been slightly over-stretched, perhaps during the class, even if you didn't feel it at the time. It isn't a cause for concern, but I'd like to examine you to confirm it. I'd also recommend having one week off your exercise classes.
+D: Thank you. Have you had any numbness in your legs, or trouble with your bladder?
+P: No, nothing like that.
+D: That's reassuring. I think this is most likely a mild back strain. Some of the muscles in your back have been slightly over-stretched, perhaps during the class, even if you didn't feel it at the time. It isn't a cause for concern, but I'd like to examine you to confirm it. I'd also recommend one week off your classes.
 P: But I'm not in real pain. I don't think it's necessary to miss a whole week.
-D: I understand you enjoy the classes. The reason I suggest a week's rest is to prevent further strain and give your back time to recover. If we exercise while something hurts, we can turn a small problem into a bigger one, so it's important not to ignore it. In the meantime, a warm heat pack on your lower back and paracetamol if needed should help.
+D: I understand you enjoy them. What do you know about resting after a strain?
+P: I've always been told to keep moving, or you seize up.
+D: That's partly right, so please keep walking gently around the house. It's the stretching and twisting I'd like you to avoid for a week, so that a small problem doesn't become a bigger one. A warm heat pack and paracetamol, if you need it, should help.
 P: Now I'm wondering whether the classes are right for me at all. Maybe I should just give them up.
-D: Oh, I wouldn't recommend that. The classes are very good for you — they improve your posture, keep your muscles strong, boost your energy and mood, and they're a nice chance to see other people. The key is simply not to overdo it and to stop if something doesn't feel right. Once you've rested this week, you can go back gently.
-P: All right, I'll follow your advice. I'm happy for you to examine me.
-D: Thank you. Let's start the examination, and tell me straight away if anything is uncomfortable.
+D: Oh, I wouldn't recommend that. The classes are very good for you. They keep your muscles strong, lift your mood, and they're a nice chance to see other people. The key is not to overdo it, and to stop if something doesn't feel right.
+P: I would miss my friends. All right, I'll follow your advice.
+D: Thank you. So, to summarise: a week off the classes, gentle walking, a heat pack, and then back gently. Could you tell me what you'd do if the discomfort became worse?
+P: Ring you, I suppose, and not just put up with it.
+D: Exactly, and straight away if you have numbness, weakness in your legs or trouble passing urine. Do you have any other questions before I examine you?
+P: No, dear. I'm happy for you to go ahead.
+D: Thank you. Please tell me if anything is uncomfortable.
 
 === gastro-child-discharge
 title: Viral gastroenteritis — discharging a 4-year-old (talking to the parent)
 source: OET Sample Test · Candidate card 4 (Emergency Department)
 shas: c95d5850a483 8f96adc70404 03693b32e9af d4fb0462@77 088175ac@5 6eaad48b@71 3859d3d9@77
 phrases: He's well enough to go home today | It's an irritation of the stomach and bowel caused by a virus | Small, frequent sips are the key | Please bring him back straight away if...
-D: Hello, I'm Dr Ahmed. I've just reviewed your son, and I'm pleased to say he's tolerated the fluids well and is ready to go home. Before he does, do you have any questions or worries?
-P: To be honest, I still don't really understand what viral gastroenteritis is.
-D: That's a good question. Gastroenteritis is an irritation, or inflammation, of the stomach and intestines. In your son's case it's caused by a virus, which is why he has had vomiting and tummy pain. It's very common in young children and usually settles on its own within a few days.
+D: Hello, I'm Dr Ahmed. I've just reviewed your son, and I'm pleased to say he's kept his fluids down well and is ready to go home. Before he does, I'd like to go through how to look after him. What have you been told about his illness so far?
+P: Somebody said viral gastroenteritis, but to be honest, I don't really understand what that is.
+D: Thank you for telling me. It's an inflammation of the stomach and intestines. In your son's case it's caused by a virus, which is why he has had vomiting and tummy pain. It's very common in young children and usually settles on its own within a few days.
 P: But how did he get it?
-D: These viruses spread very easily. They're found in the vomit and stools of someone who is infected, so they pass on through hands — for example shaking hands or touching toys and door handles — or through contaminated food. That's why careful handwashing at home is so important, for everyone in the family.
+D: These viruses spread very easily, on hands, toys and door handles, or through contaminated food. That's why careful handwashing at home is so important, for everyone in the family.
 P: He looks so weak, though. I really think he should stay in hospital.
-D: I completely understand why you feel that way, and it's natural to be worried. But he has responded well to the oral rehydration fluids, which is the main treatment, and that works just as well at home. Children usually recover more comfortably in their own surroundings, too. Can I ask what worries you most about taking him home?
+D: I completely understand why you feel that way. But he has responded well to the rehydration fluids, which are the main treatment, and they work just as well at home. What worries you most about taking him home?
 P: I just don't know what to do if he gets worse.
-D: That's very reasonable. The most important thing is to keep him hydrated: give small, frequent sips of clear fluids such as oral rehydration drinks, or unsweetened fruit juice diluted with water. Avoid fizzy drinks and sugary juices. Please bring him back straight away if he becomes extremely thirsty, very sleepy or floppy, unusually irritable, if his eyes look sunken or he looks pale, or if he's passing very little urine. Those are signs of dehydration.
-P: That makes me feel much better about taking him home, now I know what to look for.
-D: I'm glad. I'll give you a leaflet with this information as well. Is there anything else I can help with?
+D: That's very reasonable, so let me tell you what to do. Give him small, frequent sips of oral rehydration drink, and avoid fizzy drinks and sugary juices. Please bring him back straight away if he's very sleepy or floppy, if his eyes look sunken, or if he's passing very little urine. Those are signs of dehydration.
+P: That's a lot clearer. How will I know he's getting better?
+D: He'll be more playful, and he'll start asking for food. Let me recap: small sips often, good handwashing, and bring him back if he shows any of those signs. Could you tell me which ones you'll look out for?
+P: If he's floppy or very sleepy, if his eyes look sunken, or if he hardly passes any urine.
+D: That's exactly right. I'll give you a leaflet with this information as well. Is there anything else I can help with?
+P: No, I feel much better about taking him home now.
 
 === tinnitus-journalist
 title: Tinnitus and a faint — music journalist
 source: OET May 2015 · Candidate card 3 (Suburban Clinic)
 shas: 09fe6f5076c1 d4fb0462@58 3859d3d9@58 4001b042@34 6eaad48b@52
 phrases: When did you first notice the ringing? | It may have been developing without you noticing | I'd like to refer you to an ENT specialist | Would you be willing to at least try ear plugs?
-D: Good afternoon. I understand you've been having some trouble with your ears. Could you tell me about it?
+D: Good afternoon, I'm Dr Ahmed. I understand you've been having some trouble with your ears. I'd like to hear about it, and then we'll talk about what can be done. What's been happening?
 P: I've had a loud ringing in my ears, and it's got worse over the past month. And yesterday I felt faint. I'm really worried.
-D: I can see why that's worrying. When did you first notice the ringing, and is it in one ear or both?
-P: Both, about a few months ago. I thought it would go away, but it hasn't. Why has it come on so quickly?
-D: The ringing you describe is called tinnitus. The most common cause is exposure to loud noise, which gradually damages the tiny hair cells in the inner ear. Often this damage builds up over months or years without you noticing, so it may only seem sudden. The inner ear also controls balance, which can sometimes explain feeling faint or unsteady.
+D: I can see why that's worrying. When did you first notice the ringing?
+P: A few months ago, in both ears. I thought it would go away, but it hasn't.
+D: Has your hearing changed at all in that time?
+P: A bit. I keep turning my music up. What is it?
+D: The ringing is called tinnitus. Have you heard of it?
+P: A few musicians I've interviewed have it. One had to give up. But how could it get worse so quickly?
+D: I see why you're anxious, then. The most common cause is loud noise, which gradually damages the tiny hair cells in the inner ear. It can build up for years, so it may only seem sudden. The inner ear also controls balance, which may explain why you felt faint.
 P: Can it be treated?
-D: I'd like to refer you to an ear, nose and throat specialist, who can test your hearing and balance properly and look for any other cause. I do need to be honest, though: tinnitus can't always be cured. What we can do is stop it getting worse, and the most important thing is to protect your ears from loud noise, because continued exposure can lead to permanent hearing loss.
+D: I'd like to refer you to an ear, nose and throat specialist, who can test your hearing and balance and look for any other cause. I do need to be honest, though: tinnitus can't always be cured. What we can do is stop it getting worse, by protecting your ears from loud noise.
 P: But I can't avoid loud music — I'm a music journalist. It's my job, and I love it.
-D: I appreciate that music is central to your work, and I'm not asking you to give it up. Modern musicians' ear plugs reduce the volume evenly, so the music still sounds natural, just quieter. Many professional musicians wear them for exactly this reason. Would you be willing to at least try them at your next concert?
+D: I appreciate that music is central to your work, and I'm not asking you to give it up. Musicians' ear plugs reduce the volume evenly, so the music still sounds natural, just quieter. Many professionals wear them. Would you be willing to try them at your next concert?
 P: Well... all right. I suppose I could try them.
-D: That's great. I'll write the referral today. In the meantime, if you feel faint again or lose consciousness, please come straight back.
+D: That's great. I'll write the referral today, and I'd like to check your blood pressure before you go because of the faint. So, to summarise: ear plugs at every concert, the music turned down at home, and the specialist appointment. What will you do if you feel faint again?
+P: Sit down, and come back here the same day.
+D: Exactly, and call an ambulance if you lose consciousness or have chest pain. Is there anything else you'd like to ask?
+P: No. I'm just relieved I don't have to stop working.
 
 === vegan-fainting
 title: Fainting on the train — possible arrhythmia and malnutrition
 source: OET August 2015 · Candidate card 6 (Private Medical Clinic)
 shas: 5eea63391e19 d4fb0462@69 4001b042@39 6eaad48b@63 3859d3d9@69
 phrases: Could you talk me through what happened? | Have you noticed any palpitations? | I'd like to rule out a few things with a blood test | Good sources of protein include...
-D: Good morning. I understand you fainted on the train yesterday. Could you talk me through what happened?
+D: Good morning, I'm Dr Ahmed. I understand you fainted on the train yesterday. I'd like to ask you about it and then explain what I'd suggest. Could you talk me through what happened?
 P: It was hot and crowded and I just passed out — only for a few seconds. I felt fine otherwise. My husband insisted I come.
-D: He did the right thing. Did you notice any warning signs before, like palpitations, or anything afterwards such as biting your tongue or losing control of your bladder?
+D: He did the right thing. It must have been frightening for you both. Did you notice your heart racing beforehand?
+P: Only a little fluttering. It was over in a second.
+D: Thank you. Did you bite your tongue or lose control of your bladder?
 P: No, nothing like that.
-D: That's reassuring. Can you tell me a little about your lifestyle — your diet, work and exercise?
-P: I'm very healthy. I eat mainly a vegan diet — no meat or dairy. I work hard, but I walk for an hour every day.
-D: That's great to hear. Have you been feeling tired or irritable lately, or had any problems with your bowels?
-P: Actually, I do often feel tired and irritable, and I sometimes get diarrhoea.
-D: Thank you. Putting this together, I'm concerned your faint may have been caused by an irregular heart rhythm, which we call an arrhythmia. One possible reason is that your diet may not be giving you all the nutrients you need, which can upset the balance of salts like potassium in the blood, and may cause low iron.
+D: That's reassuring. Now I'd like to ask about your lifestyle. What do you usually eat?
+P: I'm very healthy. I follow a vegan diet, so no meat or dairy. I work hard, but I walk for an hour every day.
+D: That's great to hear. How have your energy levels been lately?
+P: Actually, I often feel tired and irritable, and I sometimes get diarrhoea.
+D: Thank you. Let me put this together. You fainted after a fluttering feeling, and you've been tired for a while. An irregular heart rhythm, which we call an arrhythmia, may have caused it. One possible reason is that your diet isn't giving you all the nutrients you need, which can upset the balance of salts in the blood.
 P: Malnutrition? That's impossible. I eat mainly fresh fruit and vegetables!
-D: I understand it's surprising — you clearly look after yourself. Fruit and vegetables are very healthy, but they don't contain much protein, iron or vitamin B12, which usually come from meat and dairy. That's why I'd like to do some blood tests: to check for iron deficiency anaemia and to make sure your electrolytes are within normal limits.
-P: Well... I suppose a blood test can't hurt.
-D: Thank you. In the meantime, I'd encourage you to increase the protein in your diet — tofu, lentils, beans, nuts and seeds are all excellent vegan options. Then come back in two weeks so we can review the results together. Does that sound reasonable?
-P: Yes, I'll do that.
+D: I can tell that's a surprise, because you clearly look after yourself. What do you know about getting protein and vitamins on a vegan diet?
+P: I thought vegetables had everything.
+D: They're very healthy, but they don't contain much protein or iron, and no vitamin B12. That's why I'd like to do an ECG, which is a heart tracing, and some blood tests to look for anaemia and check your salts.
+P: Well, I suppose a tracing and a blood test can't hurt. I don't want to give up being vegan, though.
+D: You don't need to. Tofu, lentils, beans, nuts and seeds are all excellent sources of protein, and you can take a B12 supplement. So, the plan is the ECG and blood tests today, more protein, and a review in two weeks. Does that sound reasonable?
+P: Yes, I'll do that. Can I still drive?
+D: Please don't until we've seen the results. What would make you come back sooner?
+P: If I faint again, or if my heart starts racing.
+D: Exactly, and if you have chest pain, call an ambulance. Is there anything else you'd like to ask?
+P: No, that's all clear. Thank you.
 
 === rowing-back-pain
 title: Lower back pain from overtraining — 29-year-old rower
 source: OET October 2015 · Candidate card 5 (Clinic)
 shas: 859d59112695 d4fb0462@80 4001b042@41 6eaad48b@74 3859d3d9@80
 phrases: Could you describe the pain for me? | Have there been any changes in your training? | It's most likely an overuse injury | A physiotherapist can design a balanced programme
-D: Good morning. What can I do for you today?
+D: Good morning, I'm Dr Ahmed. What can I do for you today?
 P: I've got a tender spot in my lower back, especially when I'm sitting.
-D: I'm sorry to hear that. Could you describe the pain for me?
+D: I'm sorry to hear that. Let me ask a few questions first. Could you describe the pain for me?
 P: It's a dull pain, like a bruise, and it's worse when I sit down.
-D: I see. Have there been any recent changes in your routine — at work, in your leisure time or in sport?
+D: Does it go down your legs, or do you have any numbness?
+P: No, it stays in one spot.
+D: That's good. What's changed in your routine recently, at work or in sport?
 P: I've been training for a rowing competition for six weeks, three times a week. Lots of sit-ups, leg raises and the rowing machine.
-D: That's very useful. The most likely cause is an overuse injury. When we suddenly increase repetitive exercises like sit-ups and rowing, the joints and muscles of the lower back are put under extra strain, and they can become inflamed and tender.
-P: So what do you recommend?
-D: The most important thing is to reduce your training for a while to let the tissues heal. I'd also recommend seeing a physiotherapist, who can treat the area and design a well-balanced training programme so this doesn't happen again. If the symptoms continue for more than a month, please come back so we can investigate further.
+D: That's very useful. The most likely cause is an overuse injury. When we suddenly increase exercises like sit-ups and rowing, the joints and muscles of the lower back are under extra strain and become sore. What do you know about injuries like this?
+P: Not much. My coach says to push through the pain. What do you recommend?
+D: I'd do the opposite, I'm afraid. The most important thing is to reduce your training for a while to let the tissues heal. I'd also recommend a physiotherapist, who can treat the area and design a balanced training programme so this doesn't happen again.
 P: That's not really possible. I can't cut back before the competition, and I'm too busy to see a physio.
-D: I understand the competition is very important to you. But if you keep training at the same level, there's a real risk of a more serious injury that could stop you competing altogether. Reducing the load now is the best way to make sure you're on the boat on race day. A physiotherapist can also help you train smarter rather than harder — many athletes find it actually improves their performance.
+D: I can hear how much this means to you. What worries you most about cutting back?
+P: Losing my place in the boat. I've trained two years for this.
+D: That's a lot of work, and I'd like you to be on that boat. If you keep training at the same level, though, there's a real risk of a more serious injury that could stop you competing altogether. A physiotherapist can help you train smarter, and many see patients early in the morning or in the evening.
 P: I suppose you're right. I'll ease off and try to book a physio.
-D: I think that's a very wise decision.
+D: I think that's a very wise decision. Let me recap: no sit-ups or leg raises for now, lighter rowing only if it's comfortable, paracetamol if you need it, and a physiotherapist this week. How will you explain it to your coach?
+P: I'll say that easing off now is how I'll make race day.
+D: Perfect. If it lasts more than a month, please come back. If you get numbness, weakness in your legs or trouble passing urine, come in the same day. Do you have any other questions?
+P: No, that's really helpful. Thanks.
 
 === cricket-bursitis
 title: Shoulder bursitis — 41-year-old cricketer
 source: OET February 2015 · Candidate card 5 (Medical Clinic)
 shas: 3ed65885732f d4fb0462@48 4001b042@24 6eaad48b@42 3859d3d9@48
 phrases: When did you first notice the pain? | It's unlikely that you injured it during the game | Bursitis is inflammation of a small fluid-filled sac | Resting it now will speed up your recovery
-D: Hello. I've examined your right shoulder. Before I explain what I found, can I ask when you first noticed the pain?
+D: Hello, I'm Dr Ahmed. I've examined your right shoulder, and I'll explain what I found in a moment. First, when did you notice the pain?
 P: The day after I played cricket. I think I injured it while playing.
-D: I see. Did you feel any pain during the game itself?
-P: No, it was the next day.
-D: That's useful to know. If you had injured it during the game — for example, pulled a muscle — you would usually feel pain straight away. So an injury is unlikely.
+D: I see. How did it feel during the game itself?
+P: Fine. It only started the next day.
+D: That's useful to know. What do you think it might be?
+P: A torn muscle. I'm worried my season's over.
+D: I can understand that. If you'd torn a muscle, though, you'd usually feel it straight away, and your strength is normal today. So a tear is unlikely.
 P: Then what could be wrong with my shoulder?
-D: I believe you have bursitis. Around the shoulder there are small fluid-filled sacs, called bursae, that act as cushions between muscles, tendons and bones. When they're used repeatedly — for example by swinging a bat and throwing a ball — they can become inflamed and swollen, which causes pain.
+D: I believe you have bursitis. Around the shoulder there are small fluid-filled sacs, called bursae, that act as cushions between the muscles, tendons and bones. When you bat and throw repeatedly, they can become inflamed and swollen, and that causes pain.
 P: That's a relief! I thought I'd pulled a muscle. So when can I play again?
-D: I'd recommend resting the shoulder and not playing until the swelling has gone down completely.
+D: I'd recommend resting the shoulder and not playing until the pain and swelling have gone completely, which often takes a few weeks.
 P: Rest it? I don't see how resting will help.
-D: I understand it may seem like doing nothing, but rest is actually the treatment. The swelling comes from repeated pressure on the bursa; if you keep using the shoulder, the inflammation continues and can become long-term, which would keep you out of cricket for much longer. Resting now gives it the chance to settle quickly. An ice pack and anti-inflammatory tablets can help too.
-P: Hmm. All right, if it gets me back sooner.
-D: Exactly. In the longer term, a physiotherapist can strengthen the muscles around your shoulder and teach you joint protection techniques, such as warming up properly, to stop it coming back. Shall I arrange that for you?
+D: I understand it may seem like doing nothing, but rest is the treatment. If you keep using the shoulder, the inflammation continues and can become long-term, which would keep you out of cricket for much longer. An ice pack and anti-inflammatory tablets can help too. Have you ever had a stomach ulcer or kidney trouble?
+P: No, never. All right, if it gets me back sooner.
+D: I think it will. In the longer term, a physiotherapist can strengthen the muscles around your shoulder and teach you to warm up properly, so it doesn't come back. Shall I arrange that for you?
 P: Yes, please.
+D: I'll do that today. To summarise, it's bursitis, not a tear. You'll rest it, use ice and tablets with food, and see the physiotherapist. Could you tell me how you'll know when it's safe to play?
+P: When the pain and swelling have completely gone, and the physio agrees.
+D: That's exactly right. If the shoulder becomes hot and red, or you have a fever, please come back the same day. Is there anything else you'd like to ask?
+P: Can I still go for a run?
+D: Yes, that's a great way to stay fit in the meantime.
 
 === obesity-health-check
 title: Obesity and cardiovascular risk — 50-year-old at a routine health check
 source: OET Speaking · Medicine (Suburban Medical Practice)
 shas: ae5380ba9ae4 d4fb0462@50 4001b042@26 6eaad48b@44 3859d3d9@50
 phrases: Can you tell me about a typical day's eating? | Even small changes can make a big difference | I'm concerned about your risk of heart disease | A dietitian could tailor a plan to you
-D: Good morning. It's good to see you for your health check. I notice your weight has gone up quite a lot since your last visit. Could we talk about your diet and lifestyle?
-P: Sure. I work from home at a computer, long hours. It's boring, so I snack a lot — cakes, biscuits — and I eat takeaway often.
-D: Thank you for being honest. How have you been feeling in yourself — your mood and stress levels?
+D: Good morning, it's Dr Ahmed. It's good to see you for your health check. I'd like to go through your results, and then talk about how to keep you well. Before I do, could you tell me about your usual diet?
+P: Well, I work from home at a computer, long hours. It's boring, so I snack a lot on cakes and biscuits, and I eat takeaway often.
+D: Thank you for being honest. How have you been feeling in yourself lately?
 P: Fine, no problems there. Honestly, my weight is just beyond my control.
-D: I understand it can feel that way, especially with a busy job. Your BMI today is 35, which is in the obese range, and I'm genuinely concerned about it. I'd like to help you lose some weight, and even small changes can make a big difference.
+D: I understand it can feel that way, especially with a busy job. Your weight has gone up since last time, and your BMI is 35, which is in the obese range. I'm raising it because I'd like to help, and even small changes can make a big difference.
 P: Like what? I don't have time to exercise, and I've got arthritis in my knee.
-D: That's a fair point, but there are options that are kind to your knees, like swimming, cycling or walking in short bursts — even ten minutes between work tasks counts. On the diet side, keeping healthy snacks like fruit at your desk and cooking simple meals instead of takeaways would help a lot.
+D: That's a fair point, but some exercise is kind to your knees, like swimming or cycling, and even ten minutes between work tasks counts. With food, keeping fruit at your desk and cooking simple meals would help a lot.
 P: I don't think I need to change.
-D: I do need to be frank with you, because I care about your health. Carrying extra weight significantly increases the risk of heart disease, high blood pressure and type 2 diabetes. I'm aware your father died suddenly of a heart attack in his fifties, which also increases your own risk.
+D: Could you tell me what you understand about how weight affects your health?
+P: Bad knees, I suppose. I feel fine otherwise.
+D: It does affect the knees. It also increases the risk of heart disease, high blood pressure and type 2 diabetes, often without any symptoms. I know your father died suddenly of a heart attack in his fifties, which increases your own risk.
 P: What happened to my father won't happen to me.
-D: I really hope not, and the good news is that many of these risks can be reduced. That's exactly why I'd like to act now. I'd like to refer you to a specialist weight clinic — or, if you'd prefer, a dietitian, who can design a plan that suits your routine.
-P: I don't want a specialist... but I suppose I could see a dietitian.
-D: That's a great start. I'll arrange the referral today.
+D: I'm sorry, I know that's a painful subject. Does it ever worry you?
+P: Sometimes, at night. I'm nearly the age he was.
+D: Thank you for telling me. The good news is that many of these risks can be reduced, and that's why I'd like to act now. I can refer you to a specialist weight clinic or, if you'd prefer, to a dietitian who can design a plan that suits your routine.
+P: I don't want a specialist, but I suppose I could see a dietitian.
+D: That's a great start, and I'll arrange it today. So, to recap: the dietitian, some fruit at your desk, and short bursts of gentle exercise. I'd also like to check your cholesterol and blood sugar. Which change would you like to start with?
+P: Swapping the biscuits. And maybe swimming on Saturdays.
+D: That's excellent. If you ever have chest pain or unusual breathlessness, call an ambulance straight away. Is there anything else you'd like to ask?
+P: No. I'm glad we talked about Dad, actually.
 
 === asthma-annual-review
 title: Annual asthma review — stopped the preventer inhaler
 source: OET Sample Test (2022) · Candidate card 1 (Doctor's Clinic)
 shas: 3b7166fec777
 phrases: How has your asthma been since we last met? | Using the reliever often is a sign your asthma isn't controlled | The preventer works over weeks, not minutes | Let's review things in four weeks
-D: Hello, nice to see you again. This is your annual asthma review. How has your asthma been over the past year?
+D: Hello, it's Dr Ahmed. It's nice to see you again for your annual asthma review. I'd like to ask how things have been, and then look at your treatment. How has your asthma been over the past year?
 P: Not great. I've been waking up coughing and wheezing, I've stopped playing sport because it makes me wheeze, and I sometimes feel short of breath during the day.
 D: I'm sorry to hear that. Last year we found dust mites were a major trigger. Have you been able to reduce your exposure at home?
 P: I think so. I've got allergy covers on my mattress, I removed the carpets and I wipe down surfaces regularly.
-D: That's excellent, well done. And how are you using your inhalers at the moment?
+D: That's excellent, well done. How are you using your inhalers at the moment?
 P: I finished my preventer a few months ago and haven't bought a new one. I use the reliever when I have symptoms. It helps a bit.
-D: Thank you for telling me. How often are you using the reliever?
+D: Thank you for telling me. How often do you need the reliever?
 P: Most days. The preventer didn't seem to help much, so I don't think I need it.
-D: I understand why you felt that. But needing your reliever that often tells us your asthma isn't well controlled. Overusing salbutamol can actually make your airways more sensitive over time, and it increases the risk of a serious asthma attack and of being admitted to hospital.
-P: I didn't realise there were risks to using the reliever.
-D: Many people don't. The preventer works differently: it's a low-dose steroid that reduces the swelling and inflammation inside your airways, makes them less sensitive to triggers like dust mites, and reduces mucus. It doesn't give instant relief, which is why it can feel as if it isn't working, but used every day it prevents symptoms like the night-time coughing you've been having.
+D: I see. What's your understanding of what each inhaler does?
+P: They both open the airways, don't they? The blue one just works better.
+D: That's a very common idea, so I'm glad I asked. The reliever opens the airways quickly, but it doesn't treat the cause. Needing it most days tells us your asthma isn't well controlled, and relying on it increases the risk of a serious attack.
+P: I didn't realise there were risks. That's a bit frightening.
+D: I understand, but we can put it right. The preventer is a low-dose steroid that reduces the swelling inside your airways and makes them less sensitive to dust mites. It doesn't give instant relief, so it can feel as if it isn't working. Used every day, it prevents symptoms like your night-time coughing.
 P: All right, I'll follow your advice and buy a new preventer.
-D: Excellent. I'd like to see you again in four weeks to see how it's working and review your medication.
-P: I'll come back in four weeks.
+D: That's great. Do you have any concerns about using a steroid every day?
+P: Only putting on weight. A friend did, on steroid tablets.
+D: The dose in an inhaler is much smaller and goes straight to the lungs, so that's very unlikely. Just rinse your mouth after each use to prevent soreness.
+P: I didn't know that. I'll start brushing my teeth afterwards.
+D: Perfect. Let me recap: the preventer every day, even when you feel well, and the reliever only for symptoms. I'd like to see you in four weeks. Could you tell me when you'd need urgent help?
+P: If the reliever isn't working, or I can't talk properly, I'd call an ambulance.
+D: That's exactly right. Would you show me how you use your inhaler before you go?
+P: Of course. And I'd love to get back to playing sport.
+D: That's a very good goal, and I think it's realistic. Do you have any other questions?
+P: No, that's everything. See you in four weeks.
 
 === bipolar-stopping-medication
 title: Wanting to stop medication after a new diagnosis of bipolar disorder
 source: OET May 2015 · Candidate card 1 (Suburban Medical Clinic)
 shas: e6a1fee6bcf9 d4fb0462@56 4001b042@32 6eaad48b@50 3859d3d9@56
 phrases: How have you been getting on with the medication? | Feeling well is a sign that it's working | Stopping suddenly can bring the symptoms back | Your health information is confidential
-D: Good to see you again. How have you been getting on with the medication since our last appointment?
-P: I feel great — so much better since I started the Zoloft.
-D: I'm really pleased to hear that. Have you had any side effects at all — trouble sleeping, for example — or any thoughts of harming yourself?
-P: No, none at all. It's worked really well. In fact, I feel completely normal again, so I don't think I need to keep taking it.
-D: I understand why you'd think that. But feeling well is actually a sign that the medication is working. Bipolar disorder is a long-term condition, and if the treatment is stopped, especially suddenly, the symptoms are very likely to come back.
+D: Hello, it's Dr Ahmed. It's good to see you again. Today I'd like to hear how you've been getting on with the medication and make sure it still suits you. How have you been since our last appointment?
+P: I feel great, so much better since I started the Zoloft.
+D: I'm really pleased to hear that. Have you had any side effects, such as trouble sleeping?
+P: No, none at all. In fact, I feel completely normal again, so I don't think I need to keep taking it.
+D: Thank you for telling me. I ask everyone this next question: have you had any thoughts of harming yourself?
+P: No, not at all.
+D: That's good to know. I understand why you'd want to stop now that you feel well. What have you been told about how long treatment lasts?
+P: Nobody said. I thought it was like antibiotics, until you're better.
+D: Many people think so. Feeling well is actually a sign that the medication is working. Bipolar disorder is a long-term condition, and if treatment stops suddenly, the symptoms are very likely to come back.
 P: I'd still rather stop.
-D: Could I ask what's making you want to stop?
+D: That's all right, and it's your decision. Could I ask what's making you want to stop?
 P: I don't want people to find out I have a psychiatric disorder. They'd think differently of me.
-D: That's a very understandable worry, and thank you for sharing it. Please be reassured that your medical information is completely confidential; nobody — including your employer — can see it without your permission. Taking your medication is private, just like any other tablet. And bipolar disorder is far more common than many people realise; staying well is what allows you to carry on with your life as normal.
+D: That's a very understandable worry, and thank you for sharing it. Your medical information is confidential, and your employer can't see it without your permission. Bipolar disorder is also more common than many people realise, and staying well is what allows you to carry on with your life as normal.
 P: I hadn't thought of it like that.
-D: I'd strongly encourage you to continue the treatment exactly as prescribed for now. If you ever want to change or reduce it, we can discuss it together with your psychiatrist and do it safely. Would you be willing to continue for now?
+D: I'd encourage you to continue exactly as prescribed for now. If you ever want to change or reduce it, we can do it safely, together with your psychiatrist. Would you be willing to do that?
 P: All right, I'll keep taking it.
-D: That's great. Let's book a review in a few weeks, and please contact me sooner if anything changes.
+D: That's great. Let me summarise. You'll carry on with the tablets, we'll review things in four weeks, and nothing is shared without your permission. It also helps to know the early warning signs. Which changes would tell you that you were becoming unwell?
+P: Hardly sleeping, but with loads of energy. Or the opposite, not wanting to get out of bed.
+D: Those are exactly the ones to look for. Please call me straight away if you notice them. If you ever feel unsafe, call an ambulance or go to the emergency department. Is there anything else you'd like to talk about?
+P: No. I feel better knowing it's private.
 
 === diverticulitis-followup
 title: After an acute episode of diverticulitis — anxious elderly patient
 source: OET February 2015 · Candidate card 4 (Suburban Clinic)
 shas: 0452eaed2940 c30e68bc1472 d4fb0462@47 4001b042@23 6eaad48b@41 3859d3d9@47
 phrases: I've received the report from the hospital | There was no perforation or abscess | Fibre and fluids help prevent constipation | Please come back straight away if...
-D: Good morning. I've received your report from the hospital. How are you feeling now?
+D: Good morning, I'm Dr Ahmed. I've received your report from the hospital, and I'd like to go through it with you today. How are you feeling now?
 P: Better, but I'm really frightened. Nobody explained anything. I've heard people can die from a burst bowel.
-D: I'm sorry nobody explained things to you; that must have been very worrying. Let me reassure you straight away: the hospital report shows no perforation, no abscess, no infection of the abdominal lining and no fistula. Those are the serious complications, and you didn't have any of them.
-P: So what did they find? And will it happen again?
-D: You had diverticulitis. Diverticula are small pouches that can form in the wall of the bowel, often after many years of constipation. Sometimes one becomes inflamed or infected, which causes pain on the lower left side and sometimes bleeding. I do have to be honest that it can happen again, but there's a lot you can do to reduce that risk.
+D: I'm sorry nobody explained things to you. That must have been very worrying. Let me reassure you straight away: your bowel did not burst, and the report shows none of the serious complications.
+P: Oh, thank goodness. So what did they find?
+D: They found diverticulitis. Have you come across that word before?
+P: It was on my letter, but I couldn't even pronounce it.
+D: It is a difficult one. Small pouches can form in the wall of the bowel, often after years of constipation. Sometimes one becomes inflamed or infected, which causes pain on the lower left side. I do have to be honest that it can happen again, but there's a lot you can do to reduce that risk.
 P: What can I do?
-D: The most important thing is to avoid constipation. Gradually increase the fibre in your diet — vegetables, fruit, wholegrain bread and cereals — and drink plenty of water. However, I'd ask you not to rely too heavily on laxatives, because overusing them can cause other problems.
+D: The most important thing is to avoid constipation. Gradually increase the fibre in your diet, such as vegetables, fruit and wholegrain bread, and drink plenty of water. Please try not to rely on laxatives, because using them too much can cause other problems.
 P: Why did the hospital give me antibiotics?
 D: Because the inflamed pouch was infected with bacteria. The antibiotics treated that infection and helped it settle.
 P: I'm still scared it will come back.
-D: That's completely understandable after such a frightening experience. If you have rectal bleeding or bad abdominal pain again, please come back straight away. And if your bowel habits change or the bleeding returns, the next step might be a colonoscopy, a camera test to look inside the bowel. Would you like me to write these points down for you?
+D: That's completely understandable after such a frightening experience. If you have bleeding, a fever or bad abdominal pain again, please get help straight away. If your bowel habits change, the next step might be a colonoscopy, a camera test to look inside the bowel. Would you like me to write these points down for you?
 P: Yes, please. That would help.
+D: I'll do that now. To summarise, you had an infected pouch, the antibiotics have treated it, and fibre and water will help to prevent another attack. Could you tell me what you might change in your meals this week?
+P: Porridge in the morning instead of white toast, and more vegetables with my dinner.
+D: That's a very good start. Build it up slowly, or you may feel bloated. When would you get help straight away?
+P: If I bleed, if I have a fever, or if that terrible pain comes back.
+D: Exactly. I'd like to see you in four weeks. Is there anything else that's worrying you?
+P: No. I'll sleep tonight, thanks to you.
 
 === rheumatoid-arthritis-flare
 title: Rheumatoid arthritis flare — 49-year-old accountant who smokes
 source: OET October 2014 · Candidate card 1 (Suburban Clinic)
 shas: 2590b8ae6a31 c9b7faa550d6 d4fb0462@32 4001b042@14 6eaad48b@26 3859d3d9@32
 phrases: RA is a long-term condition | It tends to come and go in flares | Early treatment improves the outlook | Stopping smoking is one of the most helpful things you can do
-D: Hello. I understand you've had a flare of your arthritis this week. How can I help today?
-P: I'm confused. Why won't it just go away? Is there a cure for RA?
-D: That's a very fair question. Rheumatoid arthritis is a chronic, or long-term, condition. At the moment there isn't a cure, but it tends to go through periods of being quiet and periods of flaring up. This flare will probably settle on its own, but it settles more quickly with the right medication.
+D: Hello, I'm Dr Ahmed. I understand you've had a flare of your arthritis this week, so let's talk about how to get it under control. How has it been affecting you?
+P: I can't even hold a pen at work. Why won't it just go away? Is there a cure?
+D: I'm sorry, that must be very frustrating. Before I answer, what have you been told about rheumatoid arthritis?
+P: That my immune system is attacking my joints. That's about all.
+D: That's right. It's a long-term condition, and at the moment there isn't a cure. But it has quiet periods as well as flares, and good treatment makes the quiet periods longer. This flare should settle more quickly with the right medication.
 P: Then I want aggressive treatment to make it go away.
-D: I understand you want to get on top of it. Medication is important, and there are also several things that can really help you cope day to day: getting enough rest and sleep, a balanced diet, sensible exercise such as long walks, and things like massage or warm treatments on painful joints.
+D: I understand you want to get on top of it. Medication is important, and I'll come to that. Several other things also help day to day: enough rest, gentle exercise such as walking, and warm treatments on painful joints.
 P: I'm not interested in that. I just want strong medicine.
-D: That's okay, and I hear you. The good news is that you've been diagnosed early, and early diagnosis and treatment make a big difference to the long-term outcome. There's one more thing I do need to mention: smoking. It's linked to more severe RA and it makes some treatments work less well, so I'd strongly advise stopping completely.
+D: That's okay, and I hear you. You've been diagnosed early, and early treatment makes a big difference to the long-term outcome. There's one more thing I need to mention, which is smoking. It's linked to more severe arthritis, and it makes some treatments work less well.
 P: I've tried before and failed. My job is stressful, and smoking helps me relax.
-D: I appreciate how hard it is, and many people need several attempts before they succeed. There's support available, such as nicotine replacement and quit programmes, which doubles your chances. We can talk about that whenever you're ready.
-P: Hmm.
-D: Finally, I'd like to refer you to a rheumatologist, a specialist in this condition, who can discuss stronger treatment options, including possible cortisone treatment for flares. Would you be happy for me to do that?
-P: All right, I'll see the specialist.
+D: I appreciate how hard it is, and many people need several attempts. Nicotine replacement and a quit programme greatly improve your chances. We can talk about that whenever you're ready.
+P: Maybe. Let me get through this flare first.
+D: That's fair. I'd like to refer you to a rheumatologist, a specialist in this condition, who can discuss stronger treatment, including a short course of cortisone for flares. Would you be happy for me to do that?
+P: All right, I'll see the specialist. That's what I was hoping for.
+D: Good. I'll mark it as urgent today. In the meantime, I'll prescribe an anti-inflammatory to take with food. So, to recap: the tablets, rest and warmth for your hands, and the specialist. Could you tell me why I mentioned smoking?
+P: Because it makes the arthritis worse and the medicine weaker. I didn't know that.
+D: Exactly. If a joint becomes very hot and swollen, or you have a fever, please come in the same day. What else would you like to ask?
+P: Could I have a letter for work about the typing?
+D: Of course. I'll write it now.
 
 === tetanus-garden-wound
 title: Tetanus booster after a garden nail wound — 63-year-old
 source: OET February 2015 · Candidate card 1 (Community Health Centre)
 shas: 08608b9aa3e7 22eb3a05e3e0 d4fb0462@44 4001b042@20 6eaad48b@38 3859d3d9@44
 phrases: You're not bothering me at all | Have you noticed any stiffness in your jaw or neck? | Protection fades with time | Strong, closed shoes with thick soles
-D: Good morning. What brings you in today?
+D: Good morning, I'm Dr Ahmed. What brings you in today?
 P: I'm sorry to bother you, doctor. Six days ago a rusty nail went through my sandal into my foot while I was gardening. Then I read an article about people over 50 getting tetanus.
-D: You're not bothering me at all; I'm glad you came. Let me ask a few questions. Have you had any stiffness or spasms in your muscles, particularly your neck or jaw?
-P: No, just a little tenderness around the wound. Is tetanus serious?
-D: Tetanus is a serious disease, which is why it's worth taking precautions. The bacteria live in soil and can enter through a wound. They produce a toxin that affects the nerves, causing painful muscle stiffness and spasms, often starting in the jaw — that's why it's called lockjaw. Symptoms usually appear between 4 and 21 days after the injury.
-P: But I had a tetanus vaccine as a child. Wasn't that permanent? Was the article exaggerating?
-D: The article was right to raise awareness. Childhood vaccination doesn't last for life; we recommend a booster every ten years, and our immune system may not respond as strongly as we get older. When was your last tetanus injection?
+D: You're not bothering me at all. I'm glad you came, and I can understand why that article worried you. Let me ask a few questions, and then I'll look at your foot. Have you had any stiffness in your neck or jaw?
+P: No, just a little tenderness around the wound.
+D: Good. Your foot looks clean, and it's healing well. What do you know about tetanus?
+P: Only that it comes from rust. Is it serious?
+D: It is, so it's worth taking precautions, but it's actually not the rust. The bacteria live in soil and get in through a wound. They affect the nerves and cause painful muscle spasms, often starting in the jaw, which is why it's called lockjaw. Symptoms usually appear within three weeks.
+P: But I had a tetanus vaccine as a child. Wasn't that permanent?
+D: I'm afraid it doesn't last for life, and our protection gets weaker as we get older. When was your last tetanus injection?
 P: I honestly can't remember. Probably not since I was a child.
-D: Then I'd recommend a booster today. It's a simple injection.
-P: Is it safe for me to carry on gardening at my age?
-D: Absolutely — gardening is excellent exercise and very good for you, so please keep enjoying it. I'd just suggest wearing strong, closed shoes or boots with thick soles that cover your whole foot, rather than sandals, and gardening gloves for your hands.
-P: That makes sense. I'll do that.
-D: Wonderful. The nurse will give you the injection now.
+D: Then I'd recommend one today. It's a simple injection in the arm, which may be sore for a day or two. Have you ever reacted badly to a vaccine?
+P: No, never. And is it safe for me to carry on gardening at my age?
+D: Absolutely. Gardening is excellent exercise, so please keep enjoying it. I'd just suggest strong, closed shoes with thick soles rather than sandals, and gloves for your hands.
+P: That makes sense. I'll throw those sandals out.
+D: Wonderful. Let me recap. You'll have the vaccine today, keep the wound clean and dry, and wear proper shoes outside. Your symptoms so far are reassuring, but could you tell me which signs would bring you straight to hospital?
+P: A stiff jaw or neck, or muscle spasms.
+D: Exactly right, and see me if the foot becomes red, hot or swollen. As you can't remember any recent doses, we'll also plan the rest of the course. Is there anything else you'd like to ask?
+P: No, thank you. I feel much better about it now.

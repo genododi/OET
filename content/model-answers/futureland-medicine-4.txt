@@ -5,213 +5,274 @@ title: Admitted with diverticulitis — anxious 52-year-old whose mother died of
 source: SPEAKING FUTURE LAND · Medicine card, page 18 (OET June 2014, card 5)
 shas: d4fb0462@18 4001b042@9 6eaad48b@12 3859d3d9@18
 phrases: The CT scan confirmed … | Small pouches in the wall of the bowel | Your family history is important | You're already doing the right things | Early detection makes a real difference
-D: Good morning. I'm Dr Ahmed, one of the doctors looking after you. How are you feeling today?
+D: Good morning, I'm Dr Ahmed, one of the doctors looking after you. I've come to talk about your scan and answer your questions. How are you feeling today?
 P: Worried, to be honest. They keep saying diverticulitis, but I've never even heard of it. Are you sure that's what it is?
-D: Yes, I can confirm it. Your CT scan clearly showed diverticulitis. Would it help if I explained what that means?
-P: Please.
+D: Yes, I can confirm it. Your CT scan clearly showed diverticulitis. What have the other doctors told you about it?
+P: Only the name, and that I need antibiotics.
 D: As people get older, small pouches called diverticula can form in the wall of the large bowel. They're very common and usually cause no trouble. Diverticulitis is when one or more of those pouches becomes inflamed or infected, which causes the pain you've had. With antibiotics, it should settle within about a week.
 P: But how do you know it isn't cancer? My mother died of bowel cancer when she was only 55.
 D: I'm very sorry about your mother. That must make this especially frightening. Can I ask whether anyone else in your family has had bowel cancer or polyps?
 P: No, just her. But I think about it all the time.
-D: Your family history is important, and it does mean you should be checked more carefully. However, diverticulitis itself is not cancer and doesn't turn into cancer. Once this infection has settled, we'll arrange a colonoscopy, which lets us look at the whole bowel directly.
-P: What else can I do so I don't end up like her?
-D: From what you've told me, you're already doing a lot of the right things: you eat well, you notice changes in your body and you see your doctor regularly. Early detection makes a real difference, so keep having regular check-ups and colonoscopies when they're recommended, and tell your doctor promptly about any bleeding or change in bowel habit.
+D: Your family history is important, and it does mean you should be checked more carefully. However, diverticulitis is not cancer and doesn't turn into cancer. Once this infection has settled, we'll arrange a colonoscopy, which lets us look at the whole bowel directly. How do you feel about having that done?
+P: Nervous, but I'd rather know. What else can I do so I don't end up like her?
+D: You're already doing a lot of the right things: you eat well, you notice changes in your body and you see your doctor. Finding a problem early makes a real difference, so keep having regular check-ups, and tell your doctor promptly about any bleeding or change in your bowel habit.
 P: All right. Is there anything I should change in my diet?
-D: Yes. A high-fibre diet with plenty of fruit, vegetables and wholegrains, and drinking enough water, keeps your stools soft and helps prevent constipation. That lowers the pressure in the bowel and makes further attacks less likely.
-P: That's reassuring. Thank you for taking the time to explain it.
+D: Yes, once you've recovered. A high-fibre diet with plenty of fruit, vegetables and wholegrains, and enough water, keeps your stools soft. That makes further attacks less likely.
+P: That's reassuring.
+D: Let me summarise. This is an infection, not cancer. The antibiotics should settle it in about a week, and then we'll arrange the colonoscopy. When you're home, could you tell me which changes you'd ring your doctor about?
+P: Any bleeding, or if my bowels change. And I suppose if the pain comes back.
+D: Exactly, and a fever as well. Is there anything else you'd like me to go over?
+P: No. Thank you for taking the time to explain it.
 
 === blood-in-urine-8-year-old
 title: Blood in the urine of a well 8-year-old — parent who becomes increasingly uneasy
 source: SPEAKING FUTURE LAND · Medicine card, page 24 (OET August 2014, card 5)
 shas: d4fb0462@24 5a964e9e@3 6eaad48b@18 3859d3d9@24
 phrases: It isn't a common symptom in children | It may not be anything serious | It's too early to say | We'll start with a blood test today | Book an appointment as soon as the results are back
-D: Hello, please have a seat. What brings you in today?
+D: Hello, I'm Dr Ahmed. Please have a seat. What brings you in today?
 P: It's about my daughter, Emily. She's eight. I've noticed blood in her urine a few times. She seems perfectly fine, though, so I'm sure it's nothing.
-D: I'm glad you came in. Can you tell me a bit more? When did you first notice it, and has she complained of any pain when passing urine?
-P: About a week ago. No pain at all. She's full of energy, eating well, and she hasn't had any colds or infections lately.
-D: That's helpful to know. Has she had any knocks or falls, swelling around her eyes or ankles, or any rashes?
+D: I'm glad you came in. When did you first notice it?
+P: About a week ago. She's full of energy, eating well, and she hasn't had any colds or infections lately.
+D: That's good to hear. Does she have any pain when she passes urine?
+P: No pain at all.
+D: Thank you. Now I'd like to ask about a few other things. Has she had any falls, any rashes, or swelling around her eyes or ankles?
 P: No, nothing like that. Is it unusual? None of my friends have mentioned their children having it.
-D: You're right that it isn't a common symptom in young children, so it's worth looking into. The good news is that she's well in herself, and it may turn out to be nothing serious.
-P: What could it mean, then?
+D: It isn't a common symptom in young children, so it's worth looking into. The good news is that she's well in herself, with plenty of energy and no pain, and that's a reassuring sign. What had you thought it might be?
+P: I hoped it was something she'd eaten, like beetroot. What could it mean, then?
 D: At this stage, it's really too early to say. Sometimes it's caused by something minor, but blood in the urine can also be a sign that the kidneys aren't working quite as they should, so we need to check.
 P: Her kidneys? Now I'm getting worried.
-D: I understand, and it's natural to feel uneasy. Please try not to jump ahead. We're checking to be thorough, not because I've found anything worrying. I'd like Emily to have a blood test today, before you leave.
+D: I understand, and it's natural to feel uneasy. What worries you most when you hear that?
+P: My grandfather was on dialysis. I couldn't bear that for her.
+D: Thank you for telling me. I haven't found anything that points to that. We're checking to be thorough. I'd like Emily to have a blood test and give a urine sample today, before you leave.
 P: Today? And when will we know?
-D: The results will be ready in about 24 hours. Could you book an appointment for as soon as possible after that, so we can go through them together and decide on the next step?
-P: Yes, I'll do that on the way out. Thank you, doctor.
+D: The results will be ready in about 24 hours. Could you book an appointment for as soon as possible after that, so we can go through them together?
+P: Yes, I'll do that on the way out.
+D: Thank you. So, to recap, she looks well, the cause isn't clear yet, and the tests today will tell us more. If she has a fever, puffy eyes or passes very little urine tonight, take her to the emergency department. Can you tell me which signs you'll look for?
+P: A fever, puffiness around her eyes, or hardly any urine.
+D: That's right. Do you have any other questions for me?
+P: No. Thank you, doctor.
 
 === suspected-osteoporosis-dexa
 title: Slow-healing arm fracture on corticosteroids — suspected osteoporosis and DEXA scan
 source: SPEAKING FUTURE LAND · Medicine card, page 54 (OET March 2015, card 5)
 shas: d4fb0462@54 4001b042@30 6eaad48b@48 3859d3d9@54
 phrases: The bone is taking longer to heal than expected | Bones become thinner and more likely to break | A bone mineral density test | It's safe and painless | The only risk is a very small dose of radiation
-D: Hello again. I've looked at your latest X-ray. The fracture is healing, but more slowly than I'd expect after six weeks, so the cast needs to stay on a little longer.
-P: Oh no. Why is it so slow?
-D: There may be several reasons, and I'd like to ask you a few questions. You've been taking prednisolone for your asthma for the past three months. Does anyone in your family have thin or brittle bones?
+D: Hello again, it's Dr Ahmed. I've looked at your latest X-ray, and I'd like to explain what it shows. The fracture is healing, but more slowly than I'd expect after six weeks, so the cast needs to stay on a little longer.
+P: Oh no. I was counting the days. Why is it so slow?
+D: I'm sorry, I know that's disappointing. There may be several reasons, so I'd like to ask you a few questions. Does anyone in your family have thin or brittle bones?
 P: My mother developed osteoporosis at 55. I don't really know much about it, though.
-D: Thank you. And how much calcium do you get, for example milk, yoghurt or cheese? Do you spend much time outdoors in the sun?
-P: Not much of either. I don't drink milk, and I'm in the office all day.
-D: Taking those things together, the steroid tablets, your mother's history and low calcium and vitamin D, I suspect you may have osteoporosis.
-P: What exactly is that?
-D: Osteoporosis is a condition where the bones gradually lose density and become thinner and weaker, so they're more likely to break, even after a minor fall.
+D: Thank you. You've also been taking prednisolone for your asthma for the past three months. How much milk, yoghurt or cheese do you have in a normal day?
+P: Hardly any. I don't drink milk.
+D: I see. How much time do you spend outdoors in the sun?
+P: Very little. I'm in the office all day.
+D: Putting that together, the steroid tablets, your mother's history and low calcium and vitamin D, I suspect you may have osteoporosis yourself. How do you feel about hearing that?
+P: Worried. My mother is very bent over now. What exactly is it?
+D: I can understand why that's upsetting. Osteoporosis means the bones gradually become thinner and weaker, so they're more likely to break, even after a minor fall. The encouraging part is that it can be treated, especially when it's found early.
 P: How can you be sure I have it?
 D: We can't be sure yet, which is why I'd like to refer you for a bone mineral density test at the local hospital. It's called a DEXA scan.
 P: What does that involve? I'm a bit nervous about tests.
-D: It's very straightforward. You lie on a padded table while a scanner arm passes over your hip and spine. It uses two X-ray beams of different energy to tell bone and soft tissue apart and measure how dense your bones are. It's painless, you don't need any injections, and it usually takes only a few minutes.
+D: It's very straightforward. You lie on a padded table while a scanner passes over your hip and spine. It uses low-dose X-rays to measure how dense your bones are. It's painless, there are no injections, and it usually takes only a few minutes.
 P: Are there any complications?
 D: No, there are no real complications. The only risk is a very small dose of radiation, much less than a normal chest X-ray. Once we have the result, we can talk about treatment to strengthen your bones.
-P: That doesn't sound too bad. Thank you.
+P: That doesn't sound too bad.
+D: Good. So, to recap, the cast stays on and we'll arrange the scan. In the meantime, please don't stop the prednisolone on your own, as that could be dangerous. Could you tell me what's going to happen next, so I know I've been clear?
+P: The cast stays on, I have the scan at the hospital, and I keep taking my tablets.
+D: Exactly. I'll see you again when the result is back. Is there anything else you'd like to ask?
+P: No. Thank you for explaining it.
 
 === hypertension-not-taking-tablets
 title: Uncontrolled hypertension — overweight 55-year-old who hasn't started the prescribed tablets
 source: SPEAKING FUTURE LAND · Medicine card, page 62 (OET July 2015, card 2)
 shas: d4fb0462@62 4001b042@37 6eaad48b@56 3859d3d9@62
 phrases: I'm concerned about your reading today | Can you tell me how you've been getting on with the tablets? | I respect that you prefer natural approaches | Untreated high blood pressure can lead to … | Lifestyle changes and medication work best together
-D: Good morning. Thanks for coming back. Your blood pressure today is 160 over 100, which is still very high, and the nurse's last two readings were similar. I'm quite concerned. How have you been getting on with the atenolol I prescribed last month?
+D: Good morning, it's Dr Ahmed. Thanks for coming back. I'd like to talk about your blood pressure and see how things have been going. Today it's 160 over 100, which is still very high. How have you been getting on with the atenolol I prescribed last month?
 P: To be honest, I haven't started it. I don't like the idea of relying on tablets.
-D: Thank you for being honest with me. Can you tell me a bit more about your worries?
+D: Thank you for being honest with me. What worries you about taking them?
 P: Once you start, you're on them forever. And I believe natural therapies can sort this out. I know I need to lose weight and exercise more.
-D: I respect that, and you're right that weight loss and exercise are very important. They can lower blood pressure, and I'd like to help you with both. The problem is that your blood pressure is so high right now that lifestyle changes alone won't bring it down quickly enough.
-P: But I feel fine.
-D: That's what makes high blood pressure dangerous. It often causes no symptoms while it damages the blood vessels. Left untreated, it greatly increases the risk of a stroke, a heart attack, and kidney and eye damage. You were already admitted to hospital with it two months ago.
+D: I respect that, and you're right that weight loss and exercise are very important. I'd like to help you with both. What do you understand about what high blood pressure does to the body?
+P: Not much, really. I feel fine, so I assumed it couldn't be that bad.
+D: That's what makes it dangerous. It often causes no symptoms while it damages the blood vessels. Left untreated, it greatly increases the risk of a stroke, a heart attack and kidney damage. You were already in hospital with it two months ago, so I don't want to rely on lifestyle changes alone.
 P: I don't want to end up back there. But I still don't like it.
 D: I understand. Starting the tablets now doesn't necessarily mean you'll need them forever. If you lose weight and become more active, your blood pressure may improve enough for us to reduce the dose or even stop it.
 P: What about side effects?
-D: Most people take atenolol without any problems. Some feel a little tired or have cold hands at first. If anything bothers you, tell me and we can adjust it or try something else.
-P: I suppose I could give it a go.
-D: That's great. Could you start it today? I'll also refer you to a dietitian, and we'll check your blood pressure again in two weeks.
-P: All right. I'll start tonight.
+D: Most people take atenolol without any problems. Some feel a little tired or have cold hands at first. Do you have asthma or any breathing problems?
+P: No, never. I suppose I could give it a go.
+D: That's great. So, to summarise, you'll start one tablet a day, I'll refer you to a dietitian, and we'll check your blood pressure again in two weeks. Please don't stop suddenly without calling me first. When do you think you'll take the first one?
+P: I'll start tonight, after dinner.
+D: Perfect. Just to check I've explained it well, could you tell me why the tablets matter even though you feel fine?
+P: Because it's damaging my blood vessels quietly, and I could have a stroke.
+D: That's exactly it. Is there anything else you'd like to ask?
+P: No, that's clear. Thank you.
 
 === patellofemoral-pain-runner
 title: Knee pain after running — patellofemoral pain syndrome in an active 25-year-old
 source: SPEAKING FUTURE LAND · Medicine card, page 64 (OET August 2015, card 1)
 shas: d4fb0462@64 6eaad48b@58 3859d3d9@64 556ed8dc@8
 phrases: Can you tell me about your exercise routine? | It's often called runner's knee | Muscle imbalance or misalignment | It should improve with physiotherapy | A temporary switch to low-impact exercise
-D: Hello, come in. I understand you've been having trouble with your right knee.
-P: Yes, it aches around the kneecap, especially after running or playing sport.
+D: Hello, I'm Dr Ahmed. Come in and have a seat. I understand you've been having trouble with your right knee. I'd like to hear about it, examine you, and then talk about treatment. What have you noticed?
+P: It aches around the kneecap, especially after running or playing sport.
+D: How long has it been bothering you?
+P: About six weeks. It started when I increased my distance.
 D: Can you tell me about your exercise routine at the moment?
 P: I play basketball twice a week, go to the gym regularly, and I'm training for a marathon, so I'm running 20 to 30 kilometres a week.
-D: That's a lot of training. From what you've described and from my examination, I think you have patellofemoral pain syndrome. It's often called runner's knee.
-P: What causes it? And can it be treated?
-D: The pain comes from the joint between the kneecap and the thigh bone. It's often caused by an imbalance in the thigh and hip muscles, which means the kneecap doesn't glide quite straight, or by repeated high-impact exercise. The good news is that it usually improves well with physiotherapy, which strengthens those muscles and corrects the alignment.
+D: That's a lot of training. Thank you for letting me examine you. Your knee is stable and there's no swelling, which is good. I think you have patellofemoral pain syndrome, often called runner's knee. Have you heard of it?
+P: A friend at my running club had it, but I don't know what it is. Can it be treated?
+D: Yes, and it usually improves well. The pain comes from the joint between the kneecap and the thigh bone. If the thigh and hip muscles aren't balanced, the kneecap doesn't glide quite straight, and repeated impact makes it sore. Physiotherapy strengthens those muscles.
 P: That's a relief. So I can keep training?
 D: I'd recommend a temporary reduction in high-impact exercise, such as running and basketball, until you've seen a physiotherapist.
 P: Exercise is a really important part of my life. I don't think I can just stop.
-D: I completely understand, and I'm not asking you to stop exercising. You could switch to lower-impact activities, such as cycling, swimming or the rowing machine, which keep you fit without overloading the knee.
+D: I can hear how much it matters to you. What would be hardest about cutting back?
+P: Losing my fitness, and letting my team down.
+D: I understand, and I'm not asking you to stop exercising. You could switch to cycling, swimming or the rowing machine for now. They keep you fit without overloading the knee.
 P: And the marathon?
 D: Once the physiotherapist has assessed you, they can help you build your running back up gradually. Pushing through the pain now could make it last much longer.
 P: Okay. I'll see a physio and switch to the bike and the pool for now.
-D: That sounds like a good plan. I'll write you a referral today.
+D: That sounds like a good plan, and I'll write you a referral today. Let me recap: less impact, lower-impact training, and physiotherapy before you build up again. How will you know if you're doing too much?
+P: If the ache comes back around the kneecap, I suppose.
+D: Exactly. If your knee swells, locks or gives way, please come and see me sooner. Is there anything else you'd like to ask?
+P: No, that's really helpful. Thank you.
 
 === olecranon-fracture-time-off
 title: Undisplaced elbow fracture — aged care assistant reluctant to take time off work
 source: SPEAKING FUTURE LAND · Medicine card, page 65 (OET August 2015, card 2)
 shas: d4fb0462@65 8e6c6fb5@4 6eaad48b@59 3859d3d9@65
 phrases: The X-ray shows an undisplaced fracture | The bone hasn't moved out of place | I understand this is a worry for you financially | Alternative duties | I can provide a certificate and a review in two weeks
-D: Hello again. I have your X-ray results. Would you like me to go through them with you?
-P: Yes, please. What did it show?
-D: It shows a fracture of the olecranon, which is the tip of the ulna, one of the two bones in your forearm. It's the bony point of your elbow. Fortunately, it's undisplaced, which means the bone hasn't moved out of place, so you shouldn't need an operation.
+D: Hello again, it's Dr Ahmed. I have your X-ray results, and I'd like to explain them and then plan your recovery. Before I do, what do you think might have happened to your elbow?
+P: I'm hoping it's just a bad bruise. What did it show?
+D: I'm sorry, it's a little more than that. It shows a fracture of the olecranon, the bony point of your elbow. Fortunately, the bone hasn't moved out of place, so you shouldn't need an operation.
 P: How long will it take to heal? I have a family to support, and I need to get back to work.
 D: Fractures like this usually take about six weeks to heal. For the first two weeks, I'd like you to rest it completely.
-P: Two weeks off? I can't afford that. And my job involves lifting residents.
-D: I understand this is a real worry for you financially. But if you lift people with this elbow, the fracture could move, and then you might need surgery and a much longer time off work.
+P: Two weeks off? I can't afford that. I work in aged care, and my job involves lifting residents.
+D: I understand this is a real worry for you. If you lift people with this elbow, though, the fracture could move, and then you might need surgery and a much longer time off work.
 P: I didn't realise that. But I still can't stay home for six weeks.
 D: You wouldn't need to. After two weeks of full rest, you could return gradually, starting with alternative duties that don't involve lifting, such as office work or mentoring new staff, before going back to full duties.
 P: My manager might agree to that. What about the pain?
-D: We'll keep you comfortable with a sling, a splint to keep the elbow still, rest and regular pain relief. I'll write you a prescription for analgesics.
-P: Okay. I'll take the time off.
-D: Thank you. I'll give you a medical certificate for your employer, and I'd like to see you again in two weeks with a repeat X-ray.
+D: We'll keep you comfortable with a sling, a splint to keep the elbow still, and regular pain relief. Do you have any allergies to painkillers?
+P: No, none. Okay, I'll take the time off.
+D: Thank you, I know it isn't an easy decision. I'll give you a medical certificate that mentions alternative duties. So, to recap: two weeks of complete rest, a repeat X-ray, and then lighter work if it's healing well.
 P: All right. I'll book that on the way out.
+D: Good. There are some signs I'd like you to look out for: numb, cold or blue fingers, or pain that suddenly gets worse. What will you do if you notice any of those?
+P: Come straight back, not wait for the appointment.
+D: That's right. Do you have any other questions about work or the injury?
+P: No. The certificate will help a lot, thank you.
 
 === broken-little-toe-wants-cast
 title: Broken little toe — patient who demands a cast for the whole foot
 source: SPEAKING FUTURE LAND · Medicine card, page 67 (OET August 2015, card 4)
 shas: d4fb0462@67 088175ac@4 6eaad48b@61 3859d3d9@67
 phrases: Only your little toe is broken | It will heal by itself with proper care | A cast would make walking harder | Muscles in your leg can weaken | A splint is the better option
-D: Hello. I'm Dr Ahmed. I understand you dropped a weight on your foot this morning.
-P: Yes, at the gym. I lift every day, but I got distracted and dropped a 20-kilogram weight. It's definitely broken. I need a cast.
+D: Hello. I'm Dr Ahmed. I understand you dropped a weight on your foot this morning. I've got your X-ray here. First, I'd like to hear about it, and then I'll explain what it shows. How did it happen?
+P: I was at the gym. I lift every day, but I got distracted and dropped a 20-kilogram weight. It's definitely broken. I need a cast.
 D: That sounds very painful. I've examined your foot and looked at the X-ray. The good news is that only your little toe is broken.
 P: But my whole foot hurts, not just the toe. I want a cast on it.
-D: I understand the whole foot is sore. That's from bruising, and it should settle. The toe itself should heal on its own with proper care: rest, ice, keeping your foot raised and not putting too much weight on it.
+D: I understand the whole foot is sore. That's from bruising, and it should settle. The toe itself should heal on its own with rest, ice, keeping your foot raised and not putting too much weight on it.
 P: Rest and elevation aren't enough. A cast would support it while it recovers.
-D: I can see why you'd think that, but a cast wouldn't help the toe heal any faster. It would make walking difficult, and keeping your leg in a cast for weeks would weaken the muscles in your leg, which would make your recovery harder, especially for someone as active as you.
+D: Tell me what you know about casts. Have you had one before?
+P: Yes, I broke my ankle at school. It was in plaster for six weeks and healed perfectly.
+D: That makes sense for an ankle. For a little toe, though, a cast wouldn't make it heal any faster. It would make walking difficult and weaken the muscles in your leg, and that would slow you down, especially as you're so active.
 P: So what can you actually do for it, then?
 D: The best option is a splint. We tape the broken toe to the toe next to it, which supports it and keeps it in position while it heals.
 P: Fine, I'll have the splint. But what about the pain?
 D: Regular paracetamol should help, along with ice and keeping your foot up. Wear sturdy shoes with a firm sole until it's healed, which usually takes about six weeks.
-P: And the gym?
-D: Upper-body work while seated should be fine, but please avoid anything that puts weight through your foot until it feels better.
-P: Okay, thank you.
+P: And the gym? That's my biggest worry, to be honest.
+D: I can see why that worries you. Upper-body work while seated should be fine, but please avoid anything that puts weight through your foot until it feels better.
+P: Okay, that's better than nothing.
+D: Let me summarise. We'll tape the toe today, you'll rest and ice it, and you'll keep to seated exercises. I'll show you the taping now so you can change it at home. Could you tell me what would make you come back early?
+P: If it goes numb or a funny colour, I guess.
+D: Exactly, or if the pain gets worse or the toe looks crooked. Any other questions?
+P: No. Thanks for explaining why it isn't a cast.
 
 === late-toilet-training
 title: Toilet training a 3½-year-old — worried parent whose older children trained easily
 source: SPEAKING FUTURE LAND · Medicine card, page 68 (OET August 2015, card 5)
 shas: d4fb0462@68 5a964e9e@6 6eaad48b@62 3859d3d9@68
 phrases: Every child develops at their own pace | Has he had any other symptoms? | Later toilet training is quite normal | You might try a reward chart | He'll get there when he's ready
-D: Hello. What can I help you with today?
+D: Hello, I'm Dr Ahmed. What can I help you with today?
 P: It's my youngest son. He's three and a half, and he's still not toilet trained. My other two children had no problems, so I'm worried something might be wrong.
-D: I can understand why you're concerned. Has he had any other symptoms, like stomach pains, constipation or irregular bowel movements?
+D: I can understand why you're worried. Now I'd like to ask a few questions about his health. Has he had any other problems, like tummy pains or constipation?
 P: No, nothing. He's healthy and seems completely normal otherwise.
-D: That's very reassuring. Every child develops at their own pace, and many boys aren't fully toilet trained until after three, so later toilet training on its own is quite normal.
-P: But my other children were trained much earlier. Could something else be wrong?
-D: Brothers and sisters are often very different. As he's healthy and developing normally in every other way, there's no sign of an underlying problem. Can you tell me what you've been trying so far?
+D: That's very reassuring. What had you thought might be wrong?
+P: I read about bladder problems online, and I couldn't sleep.
+D: I'm sorry you've been carrying that around. Nothing you've described suggests a bladder problem. Every child develops at their own pace, and many boys aren't fully toilet trained until after three.
+P: But my other children were trained much earlier. Isn't that a sign?
+D: Brothers and sisters are often very different. He's healthy and developing normally in every other way. Can you tell me what you've been trying so far?
 P: I praise him and put him on the toilet at regular times every day. That worked with the others.
 D: Those are good techniques. Sometimes a different approach helps. You could try a reward chart with stickers, let him watch his older brother or sister, or read picture books or watch short videos about using the toilet together.
 P: I hadn't thought of using the older children.
 D: Children often copy their siblings. It's also important not to punish or nag him if he has an accident, because pressure can make him more reluctant.
 P: He's starting kindergarten next year. I'm worried he won't be ready.
-D: That's still quite a while away, and most children pick up the skills quickly once they're ready. If there's no progress in a few months, come back and we'll look at it again.
+D: That's still quite a while away, and most children pick up the skills quickly once they're ready. If there's no progress in three months, come back and we'll look at it again.
 P: Thank you. That makes me feel much better.
+D: I'm glad. Let me recap: he's healthy, you'll try the chart and the books, and there's no punishment for accidents. Could you tell me how you'll handle it when he does have one?
+P: Stay calm, change him, and say we'll try again next time.
+D: That's perfect. If he has pain, blood in his urine or stools, or becomes very constipated, please come sooner. Is there anything else you'd like to ask?
+P: No. I'll let his sister show him how it's done.
 
 === constipation-after-oxycodone
 title: Severe constipation from oxycodone after a child's tonsillectomy — parent who wants more pain relief
 source: SPEAKING FUTURE LAND · Medicine card, page 72 (OET September 2015, card 3)
 shas: d4fb0462@72 5a964e9e@9 6eaad48b@66 3859d3d9@72
 phrases: Constipation is a common side effect of oxycodone | Plenty of fluids and fibre | A gentle laxative | Paracetamol and ibuprofen | Eating normally helps the throat heal
-D: I've finished examining your daughter. Her tummy is a bit full, but otherwise she's fine. The constipation is very likely caused by the oxycodone she's been taking for the pain.
-P: Really? She's never had problems like this before. What can we do about it?
-D: Constipation is a very common side effect of strong painkillers like oxycodone, because they slow the bowel down. I'd suggest she drinks plenty of water, eats fruit, vegetables and other high-fibre foods, and moves around as much as she can. I'll also give you a gentle laxative to get things going.
+D: Hello, I'm Dr Ahmed. Thank you for waiting while I examined your daughter. I'll explain what I found, and then we'll talk about helping her. Her tummy is a bit full, but otherwise she's fine. What do you think may have caused it?
+P: I wondered if it was the food. She's never had problems like this before.
+D: That's a sensible guess, but it's very likely caused by the oxycodone. Constipation is a common side effect of strong painkillers, because they slow the bowel down. I'll give you a gentle laxative to get things going. Plenty of water, fruit and vegetables, and moving around will also help.
 P: Should we avoid oxycodone completely in future?
-D: Not necessarily. Side effects like this are common but usually mild and short-lived, and it can be very useful for severe pain. It's more about using it carefully and only when it's really needed.
-P: But she wouldn't need so much if she weren't in so much pain.
-D: I understand. Watching your child in pain is very hard. The good news is that tonsillectomy pain usually improves after the first few days, and she's now a week past the operation. Regular paracetamol and ibuprofen should control her pain well, so she'll need little or no oxycodone from now on.
+D: I can tell it's been a difficult week. What concerns you most about it?
+P: That I've harmed her by giving it to her.
+D: You haven't. You gave it exactly as you were told, and side effects like this are usually mild and short-lived. It's a useful medicine for severe pain, as long as it's used carefully and only when it's really needed.
+P: But she still needs something. She's in so much pain at night.
+D: I understand. Watching your child in pain is very hard. The good news is that this pain usually improves after the first week, and she's at that point now. Regular paracetamol and ibuprofen should control it well, so she'll need little or no oxycodone from now on.
 P: All right. Does gargling with salt water help?
 D: It can help soothe a sore throat. Use warm water with half a teaspoon of salt, and make sure she spits it out rather than swallowing it.
 P: And is ice cream good for her? Some people say it is and some say it isn't.
 D: Ice cream is fine and can be soothing. In fact, eating normally, including soft and slightly rough foods, helps the throat heal, so encourage her to eat whatever she can manage.
-P: That's good to know. Thank you.
+P: That's good to know.
+D: Let me go over the plan. The laxative today, plenty of water and fibre, and paracetamol and ibuprofen regularly instead of the oxycodone. If she vomits, has severe tummy pain, or you see any fresh bleeding from her throat, take her to the emergency department.
+P: All right. How soon should the laxative work?
+D: Usually within one to three days. Just so I know I've been clear, what will you give her if she wakes in pain tonight?
+P: Paracetamol or ibuprofen, whichever is due, and not the oxycodone unless it's really bad.
+D: Exactly right. Do you have any other questions?
+P: No, thank you. I feel much better about it.
 
 === bakers-cyst-dancer
 title: Baker's cyst in a 34-year-old dancer — continuing observation despite a busy schedule
 source: SPEAKING FUTURE LAND · Medicine card, page 74 (OET September 2015, card 5)
 shas: d4fb0462@74 7f0dbee9@3 6eaad48b@68 3859d3d9@74
 phrases: Have you noticed any new symptoms? | I'd like to keep observing it for now | Keep going with your current treatment | If it changes, there are further options | Let's review it again in three months
-D: Hello, it's good to see you again. You've come in a little earlier than planned. What's been happening?
+D: Hello, it's Dr Ahmed. It's good to see you again. You've come in a little earlier than planned, so I'd like to find out what's changed. What's been happening?
 P: I'm convinced my Baker's cyst has got bigger. As a dancer, how I look and how I perform really matter.
-D: I understand. Let me ask you a few questions. Have you noticed any new symptoms, such as pain, swelling in your calf, stiffness or difficulty bending the knee?
-P: No pain, really, and I can still dance. It just looks bigger to me.
+D: I can see that it's important to you. Let me ask you a few questions. Have you had any pain in the knee?
+P: No, not really, and I can still dance. It just looks bigger to me.
+D: Good. Have you noticed any swelling in your calf, or stiffness when you bend the knee?
+P: No, neither of those.
 D: Thank you. I've examined your knee and compared it with my notes from last time, and the cyst is about the same size. As it isn't causing any symptoms and hasn't grown, I'd like to keep observing it for now.
 P: But I have a busy performance schedule coming up. I need to be sure it won't grow any more.
-D: That's a fair concern. Baker's cysts often stay the same or even shrink on their own, and there's no sign that yours is getting worse.
-P: I'm doing everything you told me: physio, ice, supportive shoes. It isn't working. What are all my options?
-D: Keeping up the physio, ice and supportive footwear is the best way to stop it causing problems. If it does start to grow or cause pain, the next step would be a review by a sports physician or an orthopaedic surgeon. They might suggest a knee arthroscopy to look for and treat any underlying injury or wear in the joint, which is often what causes the cyst.
+D: That's a fair concern, and I can't promise that. But these cysts often stay the same or even shrink on their own, and there's no sign that yours is getting worse. What do you remember from last time about what the cyst is?
+P: That it's fluid behind the knee. But I'm doing everything you told me, the physio, the ice, the supportive shoes, and it isn't working. What are all my options?
+D: There are three. The first is to continue as you are, which I'd recommend because it's keeping you free of pain. If it grows or becomes painful, the second is a review by a sports physician. The third is a keyhole operation to treat any damage inside the joint, which is often what causes the cyst.
 P: I'd rather avoid surgery before my shows.
-D: I agree there's no need for that now. Please come back sooner if you notice pain, swelling in your calf or any change in the size of the cyst.
+D: I agree there's no need for that now. If you suddenly get pain, redness or swelling in your calf, though, please come the same day, because we'd need to rule out a blood clot.
 P: All right. I'll keep going with the physio.
-D: Good. Let's review it again in three months.
+D: Good. To summarise, the cyst is the same size, we'll keep watching it, and we'll review it again in three months. When would you come back sooner?
+P: If my calf swells or gets painful, or if the cyst is clearly bigger.
+D: That's exactly right. Is there anything else worrying you about the performances?
+P: Not now. I just needed to know it was safe to dance.
+D: It is. I hope the shows go very well.
 
 === sleep-apnoea-father
 title: Father who stops breathing at night — explaining sleep apnoea to a worried son or daughter
 source: SPEAKING FUTURE LAND · Medicine card, page 76 (OET October 2015, card 1)
 shas: d4fb0462@76 6eaad48b@70 3859d3d9@76 556ed8dc@10
 phrases: It sounds like sleep apnoea | A sleep study will confirm the diagnosis | Does he drink alcohol or take sedatives? | Effective treatment is available | Low mood can be a separate problem or a result of poor sleep
-D: Hello. What would you like to talk about today?
+D: Hello, I'm Dr Ahmed. What would you like to talk about today?
 P: It's my father. He's lived with us since my mother died two years ago. He's overweight and snores really loudly, and sometimes I hear him stop breathing. Then, after a long pause, he gasps. What if one night he doesn't start again?
-D: That must be very frightening to hear. What you're describing sounds like sleep apnoea. It's a condition where the throat relaxes and narrows during sleep, so breathing stops for a few seconds until the brain wakes the person enough to breathe again.
+D: That must be very frightening to hear. Losing your mother and now worrying about him is a lot to carry. What you're describing sounds like sleep apnoea. Have you heard of it?
+P: I've seen the name on a mask advert, but I don't know what it means.
+D: Let me explain. The throat relaxes and narrows during sleep, so breathing stops for a few seconds until the brain wakes the person enough to breathe again.
 P: Is it dangerous?
-D: The pauses themselves rarely stop someone breathing altogether, but untreated sleep apnoea can lead to tiredness, high blood pressure and heart problems, so it's definitely worth treating. Can I ask whether your father drinks alcohol or takes any sleeping tablets or sedatives?
+D: The body almost always wakes itself to breathe, so what you're afraid of is very unlikely. Untreated, though, it can lead to tiredness, high blood pressure and heart problems, so it's definitely worth treating. Does your father drink alcohol?
 P: No, he doesn't drink at all, and he doesn't take anything to help him sleep.
-D: That's helpful, as both can make it worse. To confirm the diagnosis, he'll need a sleep study, which monitors his breathing overnight. Perhaps you could encourage him to come and see me so I can arrange it.
+D: That's helpful, as both can make it worse. To confirm the diagnosis, he'll need a sleep study, which monitors his breathing overnight. Could you encourage him to come and see me so I can arrange it?
 P: Is it curable?
 D: Effective treatment is available. Many people use a CPAP machine, which gently blows air through a mask at night to keep the airway open. Most people sleep much better and feel more energetic once they start.
 P: How can we help him at home?
@@ -219,23 +280,33 @@ D: Losing weight often makes a big difference, so you could support him with hea
 P: He's also become withdrawn lately. He isn't interested in the grandchildren any more. Is that from the sleep apnoea?
 D: It may be. Poor sleep can cause tiredness and low mood. But depression is also common after losing a partner, so it may be a separate problem. I'd like to look into that too when I see him.
 P: Thank you. I'll bring him in next week.
+D: That's a big help. Let me recap. It sounds like sleep apnoea, it needs a sleep study, and it's very treatable. He shouldn't drive if he feels sleepy in the daytime. How will you explain the visit to him?
+P: I'll say his snoring means he isn't resting properly, and there's a simple test for it.
+D: That's a kind way to put it. Is there anything else you'd like to ask?
+P: No. I'll sleep better knowing what it is.
 
 === heart-attack-risk-medication
 title: Family history of heart attack — 50-year-old reluctant to start medication
 source: SPEAKING FUTURE LAND · Medicine card, page 78 (OET October 2015, card 3)
 shas: d4fb0462@78 4001b042@40 6eaad48b@72 3859d3d9@78
 phrases: What worries you most? | Your risk is higher than average | I'd strongly recommend starting medication | Side effects can usually be managed | Lifestyle changes remain crucial alongside medication
-D: Hello. I understand you'd like to talk about your heart health. What worries you most?
+D: Hello, I'm Dr Ahmed. I understand you'd like to talk about your heart health. I'd like to hear your concerns and then go through your check-up results. What worries you most?
 P: My sister had a heart attack last month. She's only 61. Heart problems run in our family, and I'm desperate not to end up the same way.
-D: I'm sorry to hear about your sister. It's completely understandable that you're worried. Your recent check-up showed that your cholesterol and blood pressure are both moderately raised. Together with your family history, that means your risk is higher than average.
+D: I'm sorry to hear about your sister. That must have been a shock for the whole family. What have you been told about your check-up results so far?
+P: Only that a couple of numbers were a bit high. Is it serious?
+D: Your cholesterol and blood pressure are both moderately raised. Together with your family history, that means your risk is higher than average. The good news is that we can lower it.
 P: So what can I do?
-D: I'd strongly recommend starting medication to lower your blood pressure and reduce your risk of heart disease. Something like a beta-blocker would be suitable for you.
+D: There are two parts to it: medication and lifestyle. I'd recommend starting a tablet to lower your blood pressure, such as a beta-blocker, which would be suitable for you.
 P: Medication? I've never needed long-term tablets. What about side effects?
-D: That's a reasonable concern. I've checked your history, and there's no reason you can't take a beta-blocker. Some people feel tired or have cold hands at first, but side effects can usually be managed by adjusting the dose or switching to a different medicine. We'll monitor you closely.
+D: That's a reasonable question. I've checked your history, and there's no reason you can't take one. Some people feel tired or have cold hands at first, but we can usually manage that by adjusting the dose or changing the medicine.
 P: I'd rather try changing my lifestyle first. Can't I just improve my diet and exercise?
 D: Lifestyle changes are crucial, and I'd like you to make them. Aim for at least 30 minutes of moderate exercise, such as brisk walking, on most days, and a diet low in saturated fat and salt, with plenty of vegetables, fruit, fish and wholegrains.
 P: Then why do I need tablets as well?
-D: With your family history and both readings raised, lifestyle changes alone are unlikely to lower your risk enough. The medication and the healthy habits work together, and research shows that the combination reduces the risk of heart attack and death.
+D: Because lifestyle changes alone are unlikely to lower your risk enough, with your family history and both readings raised. The tablets and the healthy habits work together.
 P: I'm still not keen.
-D: I understand. Why don't you take this information home and think about it? Come back in two weeks, and we'll check your blood pressure and decide together.
+D: That's all right, there's no need to decide today. Let me summarise. Your risk is raised but it can be reduced, tablets would help, and exercise and diet matter whatever you decide. Could you take this information home and come back in two weeks?
 P: All right. I'll think about it.
+D: Thank you. Just to check I've been clear, how would you explain to your family why I've suggested both?
+P: The exercise and diet help, but with our family history they may not be enough by themselves.
+D: That's exactly right. If you ever have chest pain, call an ambulance straight away. Is there anything else you'd like to ask?
+P: Not today. I'll bring my questions next time.

@@ -51,7 +51,7 @@ kind: letter
 title: Transfer letter to the orthopaedic ward — elective right knee arthroplasty
 source: Sydney Cherry.pdf. The notes give his age as 73, but his date of birth makes him 72 on 25 October 2019, so only the date of birth is used.
 shas: 2f7be2a0
-phrases: … is being admitted under your care on … for … | His pain is no longer relieved by … | He is understandably worried about … | Please do not hesitate to contact me
+phrases: I am writing to transfer the care of … | His pain is no longer relieved by … | He is understandably worried about … | Please do not hesitate to contact me
 kept: The X-ray, failed physiotherapy and medicines, because the ward team needs them before surgery. His active life explains the request for early rehabilitation.
 left: His dog's name, chess, Japanese lessons, past sciatica sessions and the normal findings at earlier visits.
 L: Dr James Robins
@@ -61,11 +61,11 @@ L: Birmingham
 L: 25 October 2019
 L: Dear Dr Robins,
 L: Re: Mr Sydney Cherry, DOB 17/04/1947
-L: Mr Cherry, who has severe osteoarthritis of the right knee, is being admitted to your ward on 19 November 2019 for an arthroplasty the following day.
+L: I am writing to transfer the care of Mr Cherry, who has severe osteoarthritis of the right knee. He will be admitted to your ward on 19 November 2019 for an arthroplasty the following day.
 L: Mr Cherry was diagnosed with osteoarthritis in 2007. In March 2019, he presented with increasing knee pain on walking, worse on the right, and some imbalance. An X-ray showed severe osteoarthritis of the right knee, with osteophytes and loss of joint space, but no fracture.
 L: Despite physiotherapy, exercises and regular analgesia, his pain had become severe by July and sometimes occurred at rest after a long walk. He was therefore referred to the consultant, Mrs Antonia Guardia, and has agreed to surgery.
 L: His medical history includes well-controlled hypertension, intermittent irritable bowel syndrome and sciatica. His current medications are co-tenidone 12.5 mg daily, Panadol Osteo two tablets three times daily and naproxen 250 mg twice daily.
-L: Mr Cherry is a retired civil engineer who lives in his own flat in an assisted-living complex with an on-call nurse. He plays tennis, gardens and walks his dog for at least 45 minutes regularly, and he is worried about losing this active lifestyle. He would therefore benefit from reassurance and early rehabilitation.
+L: Mr Cherry is a retired civil engineer who lives in his own flat in an assisted-living complex with an on-call nurse. He plays tennis, gardens and walks his dog, and he is worried about losing this active lifestyle. I would be grateful if your team could offer him reassurance and early rehabilitation.
 L: Yours sincerely,
 L: Doctor
 
@@ -330,10 +330,10 @@ L: Cardiologist
 
 === letter-olivia-grace-schizophrenia-discharge
 kind: letter
-title: Discharge letter to a psychiatrist — relapse of schizophrenia due to non-compliance
+title: Discharge letter to a psychiatrist — relapse of schizophrenia after stopping medication
 source: Benchmark Medicine case notes, study 7 (pages 21–23)
 shas: a6ce3783@21-23
-phrases: … is being discharged today after … | This relapse was due to … | Because of her history of non-compliance, … | Her next injection is due on …
+phrases: … is being discharged today after … | This relapse was due to … | Because she has previously stopped her medication, … | Her next injection is due on …
 kept: The relapse and its cause, how she responded, the new depot injection with its next date, and her condition today. Past movement disorder explains why procyclidine continues.
 left: Her marriage, parents' illnesses, siblings, smoking and the daily intravenous fluid details, which the psychiatrist knows or does not need.
 L: Dr Mark Gregory
@@ -345,9 +345,9 @@ L: Re: Ms Olivia Grace, DOB 17/09/1988
 L: Ms Grace is being discharged today after a ten-day admission for decompensated schizophrenia. This was her seventh admission since 2015, and she now needs your ongoing care.
 L: Ms Grace was brought to the emergency department on 17 December in a combative state. She was hallucinating, hostile and refusing food and drink. Her brother reported that she had not been taking her treatment. She was treated with diazepam, haloperidol and intravenous fluids.
 L: Risperidone, procyclidine and lorazepam were started the next day, and risperidone was increased to 2 mg three times daily on 20 December. Her symptoms then gradually subsided, and she is eating, drinking and sleeping well.
-L: Because of her history of non-compliance, she was started on Clopixol depot 200 mg on 25 December, to be given intramuscularly every two weeks. Her next injection is due on 9 January 2022. She should also continue procyclidine 5 mg twice daily, as she has previously had a drug-induced movement disorder.
+L: Because she has previously stopped her medication, she was started on Clopixol depot 200 mg on 25 December, given intramuscularly every two weeks. Her next injection is due on 9 January 2022. She should also continue procyclidine 5 mg twice daily, because of a previous drug-induced movement disorder.
 L: At discharge, she can follow commands and denies delusions and hallucinations, but her speech is still irrelevant at times. She lives with her brother and has little other support.
-L: I would be grateful if you could arrange rehabilitation and psychosocial skills training, and reinforce the importance of compliance.
+L: I would be grateful if you could arrange rehabilitation and psychosocial skills training, and reinforce the importance of continuing her medication.
 L: Yours sincerely,
 L: Doctor
 
