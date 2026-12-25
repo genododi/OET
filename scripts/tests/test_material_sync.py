@@ -1,5 +1,6 @@
 import runpy
 import json
+import subprocess
 import unittest
 import tempfile
 from pathlib import Path
@@ -76,5 +77,47 @@ class LibraryIntegrityTests(unittest.TestCase):
         self.assertFalse(generated(' M src/pages/MaterialsPage.tsx'))
         self.assertFalse(generated(' M public/material-practice-other/private.txt'))
         self.assertFalse(generated(' M public/material-practice/index.json\n M package.json'))
+
+class ReliablePublicationTests(unittest.TestCase):
+    """The daily job must survive a dropped connection, a slow Mac or a removed drive."""
+
+    def test_a_dropped_github_connection_is_tried_again(self):
+        attempts=[];pauses=[]
+        def flaky():
+            attempts.append(1)
+            if len(attempts)<3:raise subprocess.TimeoutExpired('git ls-remote',60)
+            return 'main'
+        self.assertEqual(sync['with_retries'](flaky,wait=pauses.append),'main')
+        self.assertEqual(len(attempts),3)
+        self.assertEqual(len(pauses),2)
+
+    def test_a_lasting_github_failure_is_still_reported(self):
+        def offline():raise subprocess.CalledProcessError(128,'git push')
+        with self.assertRaises(subprocess.CalledProcessError):sync['with_retries'](offline,attempts=3,wait=lambda seconds:None)
+
+    def test_a_mac_app_failure_does_not_stop_the_website_check(self):
+        done=[]
+        def broken():raise ValueError('codesign timed out')
+        problems=sync['run_independently']([('Mac app',broken),('Website',lambda:done.append('website'))])
+        self.assertEqual(done,['website'])
+        self.assertEqual(problems,['Mac app: codesign timed out'])
+
+    def test_an_interrupted_push_is_finished_only_for_generated_study_data(self):
+        with tempfile.TemporaryDirectory() as folder:
+            origin=Path(folder)/'origin.git';work=Path(folder)/'work'
+            def git(*arguments,cwd=work):return subprocess.run(['git',*arguments],cwd=cwd,check=True,capture_output=True,text=True).stdout.strip()
+            subprocess.run(['git','init','--bare','-b','main',str(origin)],check=True,capture_output=True)
+            subprocess.run(['git','clone',str(origin),str(work)],check=True,capture_output=True)
+            git('config','user.email','test@example.com');git('config','user.name','Test');git('checkout','-B','main')
+            (work/'public').mkdir();(work/'public/recent-materials.json').write_text('{}');git('add','.');git('commit','-m','start');git('push','origin','main')
+            self.assertFalse(sync['unpushed_generated_commit'](work))
+            (work/'public/recent-materials.json').write_text('{"new":1}');git('commit','-am','study data')
+            self.assertTrue(sync['unpushed_generated_commit'](work))
+            (work/'app.ts').write_text('code');git('add','.');git('commit','-m','source')
+            with self.assertRaisesRegex(ValueError,'review'):sync['unpushed_generated_commit'](work)
+
+    def test_new_files_are_published_before_the_slow_transcription_backlog(self):
+        source=(ROOT/'sync-study-library.py').read_text()
+        self.assertLess(source.index("'push','origin','main'"),source.rindex('transcription_command(args.library)'))
 
 if __name__=='__main__':unittest.main()

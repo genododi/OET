@@ -34,3 +34,12 @@ test('build preparation refuses changed or untracked source and checks the live 
     assert.throws(() => sourceRevision(root), /outstanding source changes/);
   } finally { fs.rmSync(root, { recursive: true, force: true }); }
 });
+
+test('the GitHub freshness check survives a dropped connection but reports a lasting outage', () => {
+  const pauses = [];
+  let calls = 0;
+  const query = () => { calls += 1; if (calls < 3) throw Error('Could not connect to server'); return `${'a'.repeat(40)}\trefs/heads/main\n`; };
+  assert.equal(githubRevision('/repo', { query, pause: ms => pauses.push(ms) }), 'a'.repeat(40));
+  assert.equal(pauses.length, 2);
+  assert.throws(() => githubRevision('/repo', { query: () => { throw Error('offline'); }, attempts: 2, pause: () => {} }), /offline/);
+});

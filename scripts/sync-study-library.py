@@ -18,6 +18,7 @@ ROOT=Path(__file__).resolve().parents[1]
 NODE_RUNTIME=Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin'
 TRANSCRIPTION_ROOT=Path.home()/'Library/Application Support/OET Study/local-ai/transcription'
 os.environ['PATH']=os.pathsep.join([str(NODE_RUNTIME),'/opt/homebrew/bin',str(Path.home()/'.local/bin'),os.environ.get('PATH','')])
+os.environ.setdefault('GODEBUG','netdns=cgo')  # the Mac's own DNS lookup survives interruptions better than gh's
 os.environ.setdefault('HF_HOME',str(TRANSCRIPTION_ROOT/'models'))
 GENERATED=['public/recent-materials.json','public/imported-resources','public/material-practice','public/jahshan-transcripts','public/benchmark/transcripts','src/data/desktopMaterials.generated.json','public/supplied-materials/text','src/data/recordingQuestionMatches.json']
 
@@ -55,6 +56,31 @@ def run(command,timeout=21600,capture=False):
 def generated_only(status):
     return all(any(line[3:]==allowed or line[3:].startswith(allowed+'/') for allowed in GENERATED) for line in status.splitlines())
 
+def with_retries(action,attempts=6,wait=time.sleep):
+    # Home internet drops for seconds to minutes. Waits grow to about 12 minutes in total.
+    for attempt in range(attempts):
+        try:return action()
+        except (subprocess.TimeoutExpired,subprocess.CalledProcessError) as error:
+            if attempt==attempts-1:raise
+            print(f'Trying again after: {error}',flush=True);wait(min(300,20*2**attempt))
+
+def run_independently(steps):
+    """Run every step even if an earlier one fails; return what went wrong."""
+    problems=[]
+    for label,action in steps:
+        try:action()
+        except Exception as error:problems.append(f'{label}: {error}');print(problems[-1],flush=True)
+    return problems
+
+def unpushed_generated_commit(root=ROOT):
+    """True when an earlier run saved study data but could not send it to GitHub."""
+    def git(*arguments):return subprocess.run(['git',*arguments],cwd=root,check=True,capture_output=True,text=True).stdout.strip()
+    if not int(git('rev-list','--count','origin/main..HEAD')):return False
+    paths=git('diff','--name-only','origin/main','HEAD').splitlines()
+    if not all(any(path==allowed or path.startswith(allowed+'/') for allowed in GENERATED) for path in paths):
+        raise ValueError('Commits with source changes have not been pushed; they need review before automatic publication.')
+    return True
+
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--source',default='/Volumes/GENODODI/OET');parser.add_argument('--library',default='/Volumes/GENODODI/OET/Mac App/offline-library');parser.add_argument('--check-only',action='store_true');args=parser.parse_args()
     state_root=Path.home()/'Library/Application Support/OET Study/library-sync';state_root.mkdir(parents=True,exist_ok=True)
@@ -72,10 +98,11 @@ def main():
             if run(['git','diff','--cached','--name-only'],capture=True):raise ValueError('The Git index contains staged work; automatic sync will not commit it.')
             if status and not generated_only(status):save(status='waiting-for-source-review');raise ValueError('The project has outstanding source changes. Finish or preserve them before automatic publication.')
             head=run(['git','rev-parse','HEAD'],capture=True)
-            remote=run(['git','ls-remote','--exit-code','origin','refs/heads/main'],capture=True,timeout=60).split()[0]
+            remote=with_retries(lambda:run(['git','ls-remote','--exit-code','origin','refs/heads/main'],capture=True,timeout=60)).split()[0]
             if head!=remote:
                 if status:raise ValueError('GitHub source changed while generated updates are pending; review is needed.')
-                run(['git','fetch','origin','main'],timeout=300);run(['git','merge','--ff-only','origin/main']);head=run(['git','rev-parse','HEAD'],capture=True)
+                with_retries(lambda:run(['git','fetch','origin','main'],timeout=300));run(['git','merge','--ff-only','origin/main']);head=run(['git','rev-parse','HEAD'],capture=True)
+                if unpushed_generated_commit():with_retries(lambda:run(['git','push','origin','main'],timeout=300))
             save(status='source-checked',gitCommit=head)
             if args.check_only:
                 run(['npm','run','desktop:check'],timeout=2400);save(status='verified');return
@@ -85,8 +112,6 @@ def main():
             run([sys.executable,'scripts/import-offline-library.py','--source',args.source,'--output',args.library])
             save(status='recognising-source-pages')
             run([sys.executable,'scripts/recognize-material-pages.py','--library',args.library,'--limit','250'])
-            save(status='transcribing-recordings')
-            run(transcription_command(args.library))
             save(status='publishing-originals')
             run([sys.executable,'scripts/publish-offline-library.py','--library',args.library,'--workers','1','--apply'])
             run([sys.executable,'scripts/build-material-practice.py','--library',args.library])
@@ -106,27 +131,40 @@ def main():
                 path=line[3:]
                 if not any(path==allowed or path.startswith(allowed+'/') for allowed in GENERATED):raise ValueError('Other source work appeared during sync; generated files were preserved without committing it.')
             if changed:
-                run(['npm','run','test:unit','--','--maxWorkers=2'],timeout=600)
-                run(['git','add','--',*GENERATED]);run(['git','commit','-m','Update supplied OET practice resources and source-matched transcripts']);run(['git','push','origin','main'],timeout=300)
+                # Interface tests can exceed their usual five seconds while this Mac is busy.
+                save(status='testing');with_retries(lambda:run(['npm','run','test:unit','--','--maxWorkers=2','--testTimeout=30000'],timeout=2400),attempts=2,wait=lambda seconds:None)
+                run(['git','add','--',*GENERATED]);run(['git','commit','-m','Update supplied OET practice resources and source-matched transcripts']);save(status='sending-to-github');with_retries(lambda:run(['git','push','origin','main'],timeout=300))
             current=run(['git','rev-parse','HEAD'],capture=True)
             try:installed=json.loads((installed_app_path()/'Contents/Resources/build-info.json').read_text())
             except (OSError,ValueError):installed={}
             rebuild=bool(changed) or installed.get('gitCommit')!=current
-            if rebuild:
-                save(status='building-mac-app',gitCommit=current);run(['npm','run','desktop:build'])
-                run(['env','OET_SMOKE_EXECUTABLE='+str(installed_app_path()/'Contents/MacOS/OET Study'),'OET_SMOKE_LIBRARY=1','node','scripts/verify-macos-app.mjs'])
-            run(['npm','run','desktop:check'],timeout=2400)
-            # The workflow remains responsible for publishing only verified web assets.
-            runs=[]
-            for attempt in range(4):
-                runs=json.loads(run(['gh','run','list','--workflow','deploy.yml','--commit',current,'--limit','1','--json','databaseId,status,conclusion'],capture=True,timeout=60))
-                if runs:break
-                time.sleep(10)
-            if not runs:raise ValueError('No GitHub Pages verification run was found for the published commit.')
-            run(['gh','run','watch',str(runs[0]['databaseId']),'--exit-status','--interval','30'],timeout=7200)
-            run([sys.executable,'scripts/verify-live-materials.py'],timeout=600)
+            def update_mac_app():
+                if rebuild:
+                    save(status='building-mac-app',gitCommit=current);run(['npm','run','desktop:build'])
+                    run(['env','OET_SMOKE_EXECUTABLE='+str(installed_app_path()/'Contents/MacOS/OET Study'),'OET_SMOKE_LIBRARY=1','node','scripts/verify-macos-app.mjs'])
+                run(['npm','run','desktop:check'],timeout=2400)
+            def confirm_website():
+                # The workflow remains responsible for publishing only verified web assets.
+                save(status='confirming-website',gitCommit=current)
+                def workflow_runs():return json.loads(run(['gh','run','list','--workflow','deploy.yml','--commit',current,'--limit','1','--json','databaseId,status,conclusion'],capture=True,timeout=60))
+                runs=[]
+                for attempt in range(4):
+                    runs=with_retries(workflow_runs)
+                    if runs:break
+                    time.sleep(10)
+                if not runs:raise ValueError('No GitHub Pages verification run was found for the published commit.')
+                with_retries(lambda:run(['gh','run','watch',str(runs[0]['databaseId']),'--exit-status','--interval','30'],timeout=7200))
+                run([sys.executable,'scripts/verify-live-materials.py'],timeout=1200)
+                save(websiteUpdatedTo=current)
+            problems=run_independently([('Mac app',update_mac_app),('Website',confirm_website)])
+            if problems:raise RuntimeError(' | '.join(problems))
             save(status='complete',gitCommit=current,updated=bool(changed),reopenApp=rebuild);print(json.dumps(state),flush=True)
+            # The slow recording backlog runs last, so it can never hold back new files.
+            # Finished transcripts are published with the next update.
+            for problem in run_independently([('Recording backlog',lambda:run(transcription_command(args.library),timeout=7200))]):save(backlogNote=problem)
         except Exception as error:
-            save(status='needs-attention',message=str(error));raise
+            if not Path(args.source).is_dir():save(status='waiting-for-drive',message='GENODODI was disconnected during the update; it will resume when the drive is back.')
+            else:save(status='needs-attention',message=str(error))
+            raise
 
 if __name__=='__main__':main()

@@ -6,9 +6,21 @@ export function sourceRevision(root) {
   return { gitCommit: git(['rev-parse', 'HEAD']), gitTree: git(['rev-parse', 'HEAD^{tree}']) };
 }
 
-export function githubRevision(root) {
+const lsRemote = root => execFileSync('git', ['ls-remote', '--exit-code', 'origin', 'refs/heads/main'], { cwd: root, encoding: 'utf8', timeout: 45000 });
+const sleep = milliseconds => Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, milliseconds);
+
+export function githubRevision(root, { query = lsRemote, attempts = 6, pause = sleep } = {}) {
   // Query the server, not a potentially stale origin/main tracking reference.
-  const output = execFileSync('git', ['ls-remote', '--exit-code', 'origin', 'refs/heads/main'], { cwd: root, encoding: 'utf8', timeout: 45000 }).trim();
+  // A short connection drop must not throw away a finished app build.
+  let output;
+  for (let attempt = 1; output === undefined; attempt += 1) {
+    try { output = query(root).trim(); }
+    catch (error) {
+      if (attempt >= attempts) throw error;
+      console.warn(`GitHub did not answer; trying again (${attempt} of ${attempts - 1}).`);
+      pause(Math.min(120000, 10000 * 2 ** (attempt - 1)));
+    }
+  }
   const revision = output.split(/\s+/)[0];
   if (!/^[a-f0-9]{40}$/.test(revision)) throw Error('GitHub did not return a valid main commit. Freshness is unverified.');
   return revision;
