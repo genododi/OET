@@ -4055,6 +4055,13 @@
     "Doctor",
     "Registrar, Rehabilitation Ward, Spirit Hospital"
    ],
+   "pages": {
+    "7c599e79acb9083c750ce3f01b2a7761de6b79c436ce7c4ce89bc1d18ceabb6c": [
+     8,
+     9,
+     10
+    ]
+   },
    "file": "3555d642d8e944fdb33a7adb1bd8ae2dee073fe6e39b52d52f893f4c627eb5b6",
    "kept": "His current breathing and mobility, the pressure ulcer, the immunosuppressants and his sister's help, because these shape his care in the community.",
    "left": "Each antimicrobial and its dose (a list is enclosed), his house and business, and the stages of reducing his oxygen."
@@ -21388,6 +21395,9 @@
   "7c5093b753032dd2779b06a039665bf298725d001447132a776ff6ba7b4a7855": [
    "letter-lucy-clarke-unstable-angina"
   ],
+  "7c599e79acb9083c750ce3f01b2a7761de6b79c436ce7c4ce89bc1d18ceabb6c": [
+   "letter-kenneth-phillips-lung-transplant"
+  ],
   "7c97e77caaf9308768145eaab80db8f82c256cff1d748c9a3f39831833e7178f": [
    "letter-gracy-williams-disc-protrusion"
   ],
@@ -24124,6 +24134,9 @@
   },
   "7c5093b753032dd2779b06a039665bf298725d001447132a776ff6ba7b4a7855": {
    "pages": 3
+  },
+  "7c599e79acb9083c750ce3f01b2a7761de6b79c436ce7c4ce89bc1d18ceabb6c": {
+   "pages": 38
   },
   "7c97e77caaf9308768145eaab80db8f82c256cff1d748c9a3f39831833e7178f": {
    "pages": 2
