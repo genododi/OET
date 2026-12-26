@@ -5,6 +5,8 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { runnerImport } from 'vite';
+import { extraTests } from './game-extra-tests.mjs';
+import { rolePlays, writingPapers } from './game-papers.mjs';
 
 // Usage: node scripts/build-game.mjs [folder] [--packs]. An artifact takes fewer files than a website, so --packs groups the tests.
 const packed = process.argv.includes('--packs'), out = process.argv.slice(2).find(x => !x.startsWith('--')) || 'dist/game';
@@ -26,6 +28,8 @@ const add = async (entry, test) => {
     if (packed) for (const s of [...(body.sound || []), ...body.parts.flatMap(p => p.sound || [])]) s.a = createHash('sha256').update(s.u).digest('hex').slice(0, 16);
     if (packed) { const size = JSON.stringify(body).length; if (!packs.length || packs.at(-1).size + size > 1.8e6) packs.push({ size: 0, tests: {} }); packs.at(-1).size += size; packs.at(-1).tests[entry.id] = body; entry.pack = packs.length; }
     else await fs.writeFile(path.join(out, 'tests', `${entry.id}.json`), JSON.stringify(body)); entry.n = test.parts.reduce((n, p) => n + p.qs.length, 0); entry.keyed = test.parts.reduce((n, p) => n + p.qs.filter(q => q.a).length, 0);
+    // Some papers came without any answers, so the list must not send the player to a printed key.
+    if (!entry.keyed && !test.parts.some(p => p.key)) entry.nokey = 1;
   }
   index.push(entry);
 };
@@ -114,7 +118,7 @@ for (const group of collection.groups) {
 const supplied = (await json('src/data/desktopMaterials.generated.json')).files, imported = (await json('public/imported-resources/catalog.json')).files, files = new Map();
 for (const f of [...supplied, ...imported]) if (!files.has(f.sha256)) files.set(f.sha256, f);
 const texts = new Map();
-const textOf = async file => { if (!texts.has(file.sha256)) texts.set(file.sha256, await json(`public/${file.textPath}`).then(d => d.pages ?? [], () => [])); return texts.get(file.sha256); };
+const textOf = async file => { if (!texts.has(file.textPath)) texts.set(file.textPath, await json(`public/${file.textPath}`).then(d => d.pages?.length ? d.pages : d.text && file.format !== 'zip' ? [{ number: 1, text: d.text }] : [], () => [])); return texts.get(file.textPath); };
 const models = await json('public/material-practice/model-answers.json'), forTest = Object.fromEntries(Object.entries(models.byTest).flatMap(([test, ids]) => ids.map(id => [id, test])));
 const usedIn = {}; for (const [sha, ids] of Object.entries(models.bySha)) for (const id of ids) (usedIn[id] ??= []).push(sha);
 const letters = [], cards = [];
@@ -135,6 +139,22 @@ for (const i of [1, 2]) {
   cards.push({ id: `official-speaking-${i}`, title, src: 'Official OET sample test, Medicine', original: `official-exam-papers/sample-${i}-speaking-candidate.pdf`, card: card.text.split('\n').map(x => x.trim()).join('\n').replace(/\n{3,}/g, '\n\n'), points: [], keys: [], say: [], turns: [] });
   index.push({ id: `official-speaking-${i}`, k: 'card', s: 'speaking', set: 'official', title });
 }
+/* Writing papers and role-play cards in the supplied files that have no model answer */
+// Some files draw their bullets with a symbol font, which has no meaning outside that font.
+const paperText = text => clean(text.replace(/[\uE000-\uF8FF\u007F]|(?![\t\n\r])[\u0000-\u001F]/g, '•'));
+const readable = await Promise.all([...files.values()].filter(f => f.textPath).map(async file => ({ file, pages: await textOf(file) })));
+const more = (kind, list, shape) => {
+  // Medicine first, because the game is for doctors.
+  const order = job => ['Medicine', '', 'Nursing'].indexOf(job) + 1 || 9, used = new Map();
+  for (const [x] of list.map((x, i) => [x, i]).sort(([a, i], [b, j]) => order(a.job) - order(b.job) || i - j)) {
+    const name = x.file.filename.replace(/\.\w{2,4}$/, '').replace(/[_\s]+/g, ' ').trim(), page = `more-${x.file.sha256.slice(0, 12)}-${x.page}`, again = used.get(page) ?? 0, id = again ? `${page}-${again + 1}` : page; used.set(page, again + 1);
+    const item = { id, src: name, original: `${x.file.assetPath}${x.file.format === 'pdf' ? `#page=${x.page}` : ''}`, ...(x.job ? { job: x.job } : {}), ...shape(x, name) };
+    (kind === 'letter' ? letters : cards).push(item); index.push({ id, k: kind, s: kind === 'letter' ? 'writing' : 'speaking', set: 'more', title: item.title, from: name, ...(x.job ? { job: x.job } : {}), ...(x.side === 'patient' ? { side: 'patient' } : {}) });
+  }
+};
+const modelLetters = letters.length, modelCards = cards.length;
+more('letter', writingPapers(readable, letters), (x, name) => ({ title: x.to ? `Letter to ${x.to}` : name, notes: paperText(x.text), model: '', say: [], need: [], skip: [] }));
+more('card', rolePlays(readable, cards), x => ({ title: x.title, card: paperText(x.text), ...(x.patient ? { patient: paperText(x.patient) } : {}), ...(x.side === 'patient' ? { side: 'patient' } : {}), points: [], keys: [], say: [], turns: [] }));
 await fs.writeFile(path.join(out, 'tests/letters.json'), JSON.stringify(letters));
 await fs.writeFile(path.join(out, 'tests/cards.json'), JSON.stringify(cards));
 
@@ -142,7 +162,8 @@ await fs.writeFile(path.join(out, 'tests/cards.json'), JSON.stringify(cards));
 const own = new Set(benchmark.entries.map(e => e.sourceSha256)), byQuestions = new Map();
 const keyLetter = text => /^\s*\(?([A-D])\)?(?:[).:\s]|$)/i.exec(text)?.[1].toUpperCase();
 for (const [sha, about] of Object.entries((await json('public/material-practice/index.json')).files)) {
-  if (own.has(sha) || !files.has(sha)) continue;
+  // The mini mock's Part C has one readable question here and all three in game-extra-tests.mjs.
+  if (own.has(sha) || !files.has(sha) || sha.startsWith('47a6498b')) continue;
   const sheet = await json(`public/${about.sheetPath}`), units = sheet.units.filter(u => u.questions.length), qs = units.flatMap(u => u.questions); if (!qs.length) continue;
   const same = qs.map(q => q.prompt.slice(0, 60)).join('|'), score = qs.filter(q => q.answer?.text).length * 2 + (units.some(u => u.recordings.length) ? 1 : 0), old = byQuestions.get(same);
   if (!old || score > old.score) byQuestions.set(same, { sha, sheet, units, score });
@@ -161,11 +182,12 @@ for (const { sha, sheet, units } of byQuestions.values()) {
   const skills = units.flatMap(u => u.skills), sound_ = parts.some(p => p.sound?.length), order = sound_ ? ['listening', 'reading'] : ['reading', 'listening'];
   ownTests.push([{ id: `file-${sha.slice(0, 16)}`, k: 'test', s: order.sort((a, b) => skills.filter(x => x === b).length - skills.filter(x => x === a).length)[0], set: 'files', title: files.get(sha).filename.replace(/\.\w{2,4}$/, '').replace(/[_\s]+/g, ' ').trim(), ...(sound_ ? { audio: 1 } : {}) }, { paper: files.get(sha).assetPath, parts }]);
 }
+ownTests.push(...await extraTests(start => [...files.values()].find(f => f.sha256.startsWith(start)), textOf));
 const share = ([, t]) => { const qs = t.parts.flatMap(p => p.qs); return qs.filter(q => q.a).length / qs.length; };
 for (const [entry, test] of ownTests.sort((a, b) => share(b) - share(a) || a[0].title.localeCompare(b[0].title, 'en', { numeric: true }))) await add(entry, test);
 
 for (const [i, p] of packs.entries()) await fs.writeFile(path.join(out, `tests/pack-${i + 1}.json`), JSON.stringify(p.tests));
 await fs.writeFile(path.join(out, 'tests/index.json'), JSON.stringify(index));
 const count = {}; for (const x of index) count[`${x.set} ${x.k} ${x.s}`] = (count[`${x.set} ${x.k} ${x.s}`] ?? 0) + 1;
-if ((count['benchmark test listening'] ?? 0) < 20 || (count['benchmark test reading'] ?? 0) < 20 || (count['jahshan test reading'] ?? 0) < 26 || (count['jahshan test listening'] ?? 0) < 25 || letters.length < 150 || cards.length < 120 || new Set(index.map(x => x.id)).size !== index.length) throw Error(`The game is missing tests: ${JSON.stringify(count)}`);
+if ((count['benchmark test listening'] ?? 0) < 20 || (count['benchmark test reading'] ?? 0) < 20 || (count['jahshan test reading'] ?? 0) < 26 || (count['jahshan test listening'] ?? 0) < 25 || modelLetters < 150 || modelCards < 120 || letters.length - modelLetters < 100 || cards.length - modelCards < 80 || new Set(index.map(x => x.id)).size !== index.length) throw Error(`The game is missing tests: ${JSON.stringify(count)}`);
 console.log(`Hospital Shift game prepared: ${index.length} full tests and cards.`, JSON.stringify(count));
