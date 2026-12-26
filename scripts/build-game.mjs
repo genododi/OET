@@ -22,8 +22,8 @@ const add = async (entry, test) => {
     for (const p of test.parts) { if (p.left) p.left = point(p.left); if (p.print) p.print = point(p.print); }
     test.pages = pages;
     const body = { ...entry, ...test };
-    // The artifact's own copy of each recording, made by build-game-sound.mjs.
-    if (packed) for (const s of [...(body.sound || []), ...body.parts.flatMap(p => p.sound || [])]) s.a = `sound/${createHash('sha256').update(s.u).digest('hex').slice(0, 16)}.mp3`;
+    // Names the artifact's own copy of each recording (build-game-sound.mjs).
+    if (packed) for (const s of [...(body.sound || []), ...body.parts.flatMap(p => p.sound || [])]) s.a = createHash('sha256').update(s.u).digest('hex').slice(0, 16);
     if (packed) { const size = JSON.stringify(body).length; if (!packs.length || packs.at(-1).size + size > 1.8e6) packs.push({ size: 0, tests: {} }); packs.at(-1).size += size; packs.at(-1).tests[entry.id] = body; entry.pack = packs.length; }
     else await fs.writeFile(path.join(out, 'tests', `${entry.id}.json`), JSON.stringify(body)); entry.n = test.parts.reduce((n, p) => n + p.qs.length, 0); entry.keyed = test.parts.reduce((n, p) => n + p.qs.filter(q => q.a).length, 0);
   }

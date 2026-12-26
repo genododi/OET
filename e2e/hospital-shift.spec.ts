@@ -63,10 +63,14 @@ test('the artifact version plays every full recording from its own files', async
   const sounds = readdirSync(path.join(app, 'tests')).filter(name => name.startsWith('pack-')).flatMap(name => Object.values<PackedTest>(JSON.parse(readFileSync(path.join(app, 'tests', name), 'utf8'))))
     .flatMap(item => [...(item.sound ?? []), ...item.parts.flatMap(part => part.sound ?? [])]);
   expect(sounds.length).toBeGreaterThan(250);
-  expect(sounds.filter(sound => !/^sound\/[0-9a-f]{16}\.mp3$/.test(sound.a ?? ''))).toEqual([]);
+  expect(sounds.filter(sound => !/^[0-9a-f]{16}$/.test(sound.a ?? ''))).toEqual([]);
+  // The recordings sit in the artifact's media store, listed in tests/sounds.json.
+  const stored = Object.fromEntries(sounds.map(sound => [sound.a, `id-${sound.a}`]));
+  await page.route('**/_blob/id-*', route => route.fulfill({ path: path.join(app, 'audio/lis-1.mp3') }));
   await page.route(/\/OET\/game\//, route => {
     const name = new URL(route.request().url()).pathname.replace('/OET/game/', '');
-    return route.fulfill({ path: path.join(app, name.startsWith('sound/') ? 'audio/lis-1.mp3' : name), headers: name === 'index.html' ? { 'content-type': 'text/html', 'content-security-policy': "media-src 'self' data: blob:" } : undefined });
+    if (name === 'tests/sounds.json') return route.fulfill({ json: stored });
+    return route.fulfill({ path: path.join(app, name), headers: name === 'index.html' ? { 'content-type': 'text/html', 'content-security-policy': "media-src 'self' data: blob:" } : undefined });
   });
   await page.goto('game/index.html#test-benchmark-listening-1');
   await page.locator('audio').evaluate((audio: HTMLAudioElement) => audio.play());
