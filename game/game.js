@@ -62,11 +62,11 @@ async function connect() {
       if (stable(both) !== stable(mine ?? null)) { store[d.id] = both; keep(d.id); changed = true; }
     }
     if (!snap.metadata.fromCache && !cloud.ready) { cloud.ready = true; cloud.state = 'on'; for (const k in store) queue(k, 300); }
-    if (changed) { hud(); if (['', 'home', 'records', 'mistakes'].includes(route()) && !document.activeElement?.matches('input,textarea,select')) render(false); applyOptions(); }
+    if (changed) { hud(); if (['', 'home', 'plan', 'records', 'mistakes'].includes(route()) && !document.activeElement?.matches('input,textarea,select')) render(false); applyOptions(); }
   }, () => { cloud.ready = false; cloud.state = 'off'; });
 }
 
-const DEFAULTS = { avatar: 0, goal: 2, exam: '', sound: false, calm: false, text: 100, transcripts: false, timed: false, endless: false };
+const DEFAULTS = { avatar: 0, goal: 2, exam: '', sound: false, calm: false, text: 100, transcripts: false, timed: false, endless: false, plan: false, days: [1, 1, 1, 1, 1, 0, 0], mins: 30, feel: { listening: 2, reading: 2, writing: 2, speaking: 2 } };
 const me = () => ({ ...DEFAULTS, ...store.me });
 const setMe = patch => { put('me', { ...me(), ...patch, t: Date.now() }); applyOptions(); hud(); };
 function applyOptions() { const m = me(); document.documentElement.style.fontSize = m.text + '%'; document.documentElement.classList.toggle('calm', m.calm); }
@@ -199,7 +199,7 @@ function next() {
 function finishRound() {
   const c = R.ans.filter(a => a.ok).length, n = R.ans.length, whole = n === R.ids.length;
   const xp = R.ans.reduce((s, a) => s + a.xp, 0) + (whole ? 20 : 0) + (whole && c === n && n >= 5 ? 30 : 0) + R.fixed * 5;
-  const got = award(R.id, { k: 'round', s: R.review ? undefined : R.skill, xp, c, n, m: R.max, ...(R.endless ? {} : { h: R.hearts }), ...(R.fixed ? { f: R.fixed } : {}) });
+  const got = award(R.id, { k: 'round', s: R.review || R.mixed ? undefined : R.skill, xp, c, n, m: R.max, ...(R.endless ? {} : { h: R.hearts }), ...(R.fixed ? { f: R.fixed } : {}) });
   R = { ...R, kind: 'over', whole, c, n, got }; saveRound(); go('play', true);
 }
 
@@ -247,7 +247,7 @@ function hud() {
   const l = events(), xp = xpOf(l), r = rankAt(xp), nextAt = RANKS[r + 1]?.[1], from = RANKS[r][1], st = streak(l), m = me(), at = route().split('-')[0] || 'home';
   const due = Object.keys(Q).length ? dueIds().length : 0;
   $('#hud').innerHTML = `<div class="hudrow"><a class="who" href="#records" aria-label="${RANKS[r][0]}, ${xp} XP. Open your record"><span class="face">${doctor(m.avatar)}</span><span><b>${RANKS[r][0]}</b><small>${xp} XP${nextAt ? ` of ${nextAt}` : ''}</small>${bar(nextAt ? xp - from : 1, nextAt ? nextAt - from : 1, 'Progress to the next rank')}</span></a>
-<nav aria-label="Main">${[['home', 'Hospital'], ['mistakes', `Recovery${due ? ` <em>${due}<span class="sr"> due</span></em>` : ''}`], ['library', 'Library'], ['tools', 'All tools'], ['records', 'My record'], ['options', 'Options']].map(([h, t]) => `<a href="#${h}"${at === h ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>
+<nav aria-label="Main">${[['home', 'Hospital'], ['plan', 'Exam plan'], ['mistakes', `Recovery${due ? ` <em>${due}<span class="sr"> due</span></em>` : ''}`], ['library', 'Library'], ['tools', 'All tools'], ['records', 'My record'], ['options', 'Options']].map(([h, t]) => `<a href="#${h}"${at === h ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>
 <div class="side"><span class="streak" title="Days in a row">${`<svg viewBox="-12 -14 24 27" aria-hidden="true"><path d="${GLYPH.flame}" fill="#f08a24"/><path d="M0 1C3 4 4 6 4 8C4 11 2 12 0 12S-4 11-4 8C-4 6-2 4 0 1Z" fill="#ffd95e"/></svg>`}<b>${st.n}</b><span class="sr">-day streak${st.today ? '' : ', nothing done yet today'}</span></span><button id="install" class="btn small" data-do="install" ${caps.install ? '' : 'hidden'}>${caps.install === 'installed' ? 'Open as app' : 'Install as app'}</button></div></div>`;
   const nav = $('#hud nav'), here = $('[aria-current]', nav); if (here) nav.scrollLeft = here.offsetLeft - nav.offsetLeft - 40;
 }
@@ -256,13 +256,54 @@ function hud() {
 const V = {};
 V.home = () => {
   const l = events(), st = streak(l), m = me(), qs = questsToday(l), due = dueIds().length, today = l.filter(e => dayKey(e.t) === dayKey() && e.k !== 'quest').length, live = R && ['round', 'mock'].includes(R.kind);
-  const days = m.exam ? Math.round((new Date(m.exam + 'T12:00') - new Date(dayKey() + 'T12:00')) / 864e5) : null;
+  const days = daysLeft(), jobs = m.plan ? planDay(dayKey()) : null;
   const door = s => { const [a, b] = mastered(s), k = SKILLS[s], extra = s === 'speaking' ? `${of(l, 'patient').length} of ${D.speaking.length} patients seen` : `${a} of ${b} mastered`; return `<a class="room" style="--ward:${k.colour}" href="#${s}">${room(s)}<span class="sign"><b>${k.name}</b><small>${k.blurb}</small>${s === 'speaking' ? bar(of(l, 'patient').length, D.speaking.length, extra) : bar(a, b, extra)}</span></a>`; };
-  return `<section class="scene">${skyArt()}<div class="town"><div class="intro"><h1 tabindex="-1">Hospital Shift</h1><p>Pick a ward and start a round.</p>${live ? `<a class="btn" href="#play">Resume your ${R.kind === 'mock' ? 'timed paper' : 'round'}</a>` : `<button class="btn" data-do="quick">${l.length ? 'Start a mixed round' : 'Start your first round'}</button>`}</div>
+  return `<section class="scene">${skyArt()}<div class="town"><div class="intro"><h1 tabindex="-1">Hospital Shift</h1><p>OET Medicine practice for doctors. Pick a ward and start a round.</p>${live ? `<a class="btn" href="#play">Resume your ${R.kind === 'mock' ? 'timed paper' : 'round'}</a>` : `<button class="btn" data-do="quick">${l.length ? 'Start a mixed round' : 'Start your first round'}</button>`}</div>
 <div class="building"><a class="roof" href="#papers">${roofArt()}<span class="sign"><b>Helipad: timed papers</b><small>Test-length practice, no hearts, no hints</small></span></a><div class="rooms">${Object.keys(SKILLS).map(door).join('')}</div>
 <div class="ground"><a class="room low" href="#mistakes">${room('mistakes', 1)}<span class="sign"><b>Recovery</b><small>${due ? plural(due, 'mistake') + ' to review' : 'Fix your mistakes'}</small></span></a><a class="room low" href="#library">${room('library', 1)}<span class="sign"><b>Library</b><small>Methods and tips</small></span></a><a class="room low" href="#tools">${room('tools', 1)}<span class="sign"><b>All tools</b><small>Your full OET site</small></span></a></div></div>
-<aside class="board" aria-labelledby="board-h"><h2 id="board-h">Today’s shift</h2><ul class="quests">${qs.map(q => `<li class="${q.done ? 'done' : ''}"><span class="tick">${q.done ? icon.ok : ''}</span><span>${q.name}<small>${q.done ? 'Done, +30 XP' : `${q.n} of ${q.goal}`}</small></span></li>`).join('')}</ul><dl><div><dt>Streak</dt><dd>${plural(st.n, 'day')}</dd></div><div><dt>Today’s goal</dt><dd>${today} of ${m.goal}</dd></div><div><dt>Exam</dt><dd>${days === null ? '<a href="#records">Set a date</a>' : days < 0 ? 'Date passed' : days === 0 ? 'Today' : plural(days, 'day') + ' left'}</dd></div></dl></aside></div><div class="road"></div></section>
+<aside class="board" aria-labelledby="board-h"><h2 id="board-h">Today’s shift</h2>${jobs ? `${jobList(jobs, 1)}<h3>Bonus quests</h3>` : '<p><a class="btn small" href="#plan">Plan for my exam</a></p>'}<ul class="quests">${qs.map(q => `<li class="${q.done ? 'done' : ''}"><span class="tick">${q.done ? icon.ok : ''}</span><span>${q.name}<small>${q.done ? 'Done, +30 XP' : `${q.n} of ${q.goal}`}</small></span></li>`).join('')}</ul><dl><div><dt>Streak</dt><dd>${plural(st.n, 'day')}</dd></div><div><dt>Today’s goal</dt><dd>${today} of ${m.goal}</dd></div><div><dt>Exam</dt><dd>${days === null ? '<a href="#plan">Set a date</a>' : days < 0 ? 'Date passed' : days === 0 ? 'Today' : plural(days, 'day') + ' left'}</dd></div></dl></aside></div><div class="road"></div></section>
 ${pearl()}`;
+};
+
+/* ---------- Exam plan: exam date, free days, minutes and weak skills become daily jobs ---------- */
+const WEEK = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+const dayNo = key => { const [y, m, d] = key.split('-').map(Number); return Math.floor(Date.UTC(y, m - 1, d) / 864e5); };
+const weekday = key => (dayNo(key) + 3) % 7;
+const daysLeft = (from = dayKey()) => /^\d{4}-\d\d-\d\d$/.test(me().exam) ? dayNo(me().exam) - dayNo(from) : null;
+const phase = left => left === null || left > 42 ? ['Build', 'Learn each question type and fix weak skills.'] : left > 14 ? ['Practise', 'Mixed practice, one timed paper a week and regular letters.'] : left > 1 ? ['Exam ready', 'Two timed papers a week and quick reviews of old mistakes.'] : left === 1 ? ['Day before', 'One light review, then rest.'] : left === 0 ? ['Exam day', 'Nothing to do here today. Good luck.'] : ['After the exam', 'Set a new date to plan again.'];
+/** How much time a skill needs: your own rating, moved by your accuracy up to yesterday so today’s list stays put. */
+function need(s) {
+  const past = events().filter(e => e.s === s && e.n && dayKey(e.t) !== dayKey()), n = sum(past, 'n'), acc = n >= 20 ? sum(past, 'c') / n : null;
+  return Math.max(1, 4 - (me().feel[s] || 2) + (acc === null ? 0 : acc < .6 ? 1 : acc > .85 ? -1 : 0));
+}
+function planDay(key) {
+  const m = me(), left = daysLeft(key), wd = weekday(key), jobs = [];
+  if (!m.days[wd] || (left !== null && left <= 0)) return jobs;
+  if (left === 1) return [{ k: 'round', s: 'listening', t: 'One light Listening round', mins: 10 }];
+  let room = m.mins; const add = j => { jobs.push(j); room -= j.mins; };
+  const free = m.days.map((on, i) => on ? i : -1).filter(i => i >= 0), n = dayNo(key), papers = left === null || left > 42 ? [] : left > 14 ? free.slice(-1) : [free[0], free[free.length - 1]];
+  if (papers.includes(wd)) { const r = (Math.floor(n / 7) + papers.indexOf(wd)) % 2; if (room >= 60 && r) add({ k: 'mock', s: 'reading', t: 'Timed Reading paper', mins: 60 }); else if (room >= 40) add({ k: 'mock', s: 'listening', t: 'Timed Listening paper', mins: 40 }); }
+  const names = Object.keys(SKILLS), w = names.map(need), total = w.reduce((a, b) => a + b, 0), bag = [], run = w.map(() => 0);
+  for (let i = 0; i < total; i++) { w.forEach((x, j) => { run[j] += x; }); const j = run.indexOf(Math.max(...run)); run[j] -= total; bag.push(names[j]); }
+  /* A step that shares no factor with the list length visits every skill in turn, weak ones more often. */
+  const gcd = (a, b) => b ? gcd(b, a % b) : a, letters = need('writing') > 2 ? 2 : 4; let step = Math.max(1, Math.round(m.mins / 15)); while (gcd(step, bag.length) > 1) step++;
+  const has = (s, part) => jobs.some(j => j.s === s && (!part || j.part === part));
+  if (room >= 45 && n % letters === 0) add({ k: 'letter', s: 'writing', t: 'Write one full letter', mins: 45 });
+  for (let i = 0; i < 24 && room >= 10 && jobs.length < 6; i++) {
+    const s = bag[(n * step + i) % bag.length], part = 'ABC'[(n + i) % 3], again = i >= bag.length;
+    if (has(s) && !(again && 'listening reading'.includes(s) && !has(s, part) && !jobs.some(j => j.k === 'mock' && j.s === s))) continue;
+    if (s === 'writing') add({ k: 'round', s, t: 'Sort one set of case notes', mins: 10 });
+    else if (s === 'speaking') add({ k: 'patient', s, t: 'See one patient', mins: 10 });
+    else if (room >= 15) add({ k: 'round', s, part, t: `${SKILLS[s].name} Part ${part} round`, mins: 15 });
+  }
+  return jobs;
+}
+/** Ticks jobs off against what was really finished that day. */
+function ticked(jobs, key = dayKey()) { const got = events().filter(e => dayKey(e.t) === key).map(e => `${e.k}-${e.s}`); return jobs.map(j => { const i = got.indexOf(`${j.k}-${j.s}`); if (i >= 0) got.splice(i, 1); return { ...j, done: i >= 0 }; }); }
+const jobList = (jobs, act) => jobs.length ? `<ul class="quests jobs">${(act ? ticked(jobs) : jobs).map(j => `<li class="${j.done ? 'done' : ''}">${act ? `<span class="tick">${j.done ? icon.ok : ''}</span>` : ''}<span>${act && !j.done ? `<button class="link" data-do="job" data-k="${j.k}" data-s="${j.s}" data-part="${j.part || 'all'}">${j.t}</button>` : j.t}<small>${j.done ? 'Done' : `About ${j.mins} minutes`}</small></span></li>`).join('')}</ul>` : `<p>${daysLeft() === 0 ? 'Exam day. Good luck.' : 'A free day in your plan.'}</p>`;
+const planView = () => {
+  const left = daysLeft(), [name, what] = phase(left), due = dueIds().length;
+  return `<h2>${left === null ? 'Set your exam date to shape the plan' : left < 0 ? 'Your exam date has passed' : left === 0 ? 'Your exam is today' : `${plural(left, 'day')} to your exam`}</h2><p><b>${name}.</b> ${what}</p>${left > 1 && left <= 42 && me().mins < 40 ? '<p>Timed papers need a study day of at least 45 minutes, so your plan has none yet.</p>' : ''}${due ? `<p><a href="#mistakes">Review ${plural(due, 'mistake')}</a> first. It takes a few minutes.</p>` : ''}<ol class="week">${Array.from({ length: 7 }, (_, i) => addDays(dayKey(), i)).map((d, i) => `<li class="${i ? '' : 'now'}"><h3>${i ? WEEK[weekday(d)] : 'Today'}</h3>${daysLeft(d) === 0 ? '<p><b>Exam day</b></p>' : daysLeft(d) < 0 && left !== null ? '<p>After the exam</p>' : planDay(d).length ? jobList(planDay(d), !i) : '<p>Free</p>'}</li>`).join('')}</ol>`;
 };
 const pearl = () => { const list = D.library.filter(x => x.kind === 'daily'), [y, mo, d] = dayKey().split('-').map(Number), p = list[Math.floor(Date.UTC(y, mo - 1, d) / 864e5) % list.length]; return `<section class="pearl"><div class="in"><h2>Pearl of the day: ${esc(p.title)}</h2><div class="three"><p><b>Do</b>${esc(p.text)}</p><p><b>Avoid</b>${esc(p.avoid)}</p><p><b>Try today</b>${esc(p.practice)}</p></div></div></section>`; };
 
@@ -436,8 +477,9 @@ V.records = () => {
   return head('', 'My record', `${RANKS[r][0]} with ${xp} XP${RANKS[r + 1] ? `. ${RANKS[r + 1][1] - xp} more to reach ${RANKS[r + 1][0]}` : ''}.`) + `<section class="in sheet"><ol class="ladder">${RANKS.map(([n, x], i) => `<li class="${i < r ? 'past' : i === r ? 'now' : ''}" ${i === r ? 'aria-current="step"' : ''}><b>${n}</b><small>${x} XP</small></li>`).join('')}</ol></section>
 <section class="in sheet two"><div><h2>Accuracy by skill</h2><ul class="parts">${acc.map(([n, t, c, col]) => `<li style="--ward:${col}"><b>${n}</b>${bar(c, t, t ? `${Math.round(c / t * 100)}% right` : 'No answers yet')}<span>${t ? `${Math.round(c / t * 100)}% of ${t} answers` : 'No answers yet'}</span></li>`).join('')}</ul><p>${plural(of(l, 'letter').length, 'letter')} written, ${plural(of(l, 'patient').length, 'patient')} seen, ${plural(of(l, 'mock').length, 'timed paper')} finished.</p><p class="note">This is practice accuracy. It does not predict an OET score.</p></div><div><h2>Last four weeks</h2><ul class="cal" aria-label="Days with practice">${days.map(d => `<li class="${st.days.has(d) ? 'on' : ''} ${d === dayKey() ? 'today' : ''}" ${d > dayKey() ? 'aria-hidden="true"' : ''}><span aria-hidden="true">${Number(d.slice(8))}</span><span class="sr">${d}: ${st.days.has(d) ? 'practised' : 'no practice'}</span></li>`).join('')}</ul><p>${st.n ? `${plural(st.n, 'day')} in a row.` : 'Finish one activity today to start a streak.'}</p></div></section>
 <section class="in sheet"><h2>Badges</h2><ul class="badges">${BADGES.map(([, n, d, g, c, t]) => { const on = t(l); return `<li class="${on ? 'on' : ''}">${badgeArt(g, c, on)}<b>${n}</b><small>${on ? 'Earned' : d}</small></li>`; }).join('')}</ul></section>
-<section class="in sheet two"><div><h2>Exam date and goal</h2><div class="filters"><label>Exam date<input type="date" id="exam" data-me="exam" value="${esc(m.exam)}"></label><label>Activities a day<input type="number" id="goal" data-me="goal" min="1" max="20" value="${m.goal}"></label></div><h2>Your doctor</h2><fieldset class="avatars"><legend class="sr">Choose your doctor</legend>${AVATARS.map((a, i) => `<label><input type="radio" name="avatar" id="av-${i}" data-me="avatar" value="${i}" ${m.avatar === i ? 'checked' : ''}><span>${doctor(i)}${a.n}</span></label>`).join('')}</fieldset></div><div><h2>Recent activity</h2><ul class="hist">${l.slice(-12).reverse().map(e => `<li><span>${KN[e.k] || 'Activity'}${e.s ? `, ${SKILLS[e.s].name}` : ''}${e.n ? `: ${e.c} of ${e.n}` : ''}</span><small>${new Date(e.t).toLocaleDateString(undefined, { day: 'numeric', month: 'short' })}, +${e.xp} XP</small></li>`).join('') || '<li>Your finished rounds will appear here.</li>'}</ul><h2>Keep a copy</h2><p>${cloud.state === 'on' ? 'Your progress is saved to your private space and follows you to other devices.' : storageOk ? 'Your progress is saved on this device only right now.' : 'This view cannot save progress. Download a copy before you leave.'}</p><div class="row">${caps.downloads ? '<button class="btn small" data-do="save">Download my progress</button>' : ''}</div>${picker()}</div></section>`;
+<section class="in sheet two"><div><h2>Exam and daily goal</h2><p><a href="#plan">Change your exam date and study plan</a></p><div class="filters"><label>Activities a day<input type="number" id="goal" data-me="goal" min="1" max="20" value="${m.goal}"></label></div><h2>Your doctor</h2><fieldset class="avatars"><legend class="sr">Choose your doctor</legend>${AVATARS.map((a, i) => `<label><input type="radio" name="avatar" id="av-${i}" data-me="avatar" value="${i}" ${m.avatar === i ? 'checked' : ''}><span>${doctor(i)}${a.n}</span></label>`).join('')}</fieldset></div><div><h2>Recent activity</h2><ul class="hist">${l.slice(-12).reverse().map(e => `<li><span>${KN[e.k] || 'Activity'}${e.s ? `, ${SKILLS[e.s].name}` : ''}${e.n ? `: ${e.c} of ${e.n}` : ''}</span><small>${new Date(e.t).toLocaleDateString(undefined, { day: 'numeric', month: 'short' })}, +${e.xp} XP</small></li>`).join('') || '<li>Your finished rounds will appear here.</li>'}</ul><h2>Keep a copy</h2><p>${cloud.state === 'on' ? 'Your progress is saved to your private space and follows you to other devices.' : storageOk ? 'Your progress is saved on this device only right now.' : 'This view cannot save progress. Download a copy before you leave.'}</p><div class="row">${caps.downloads ? '<button class="btn small" data-do="save">Download my progress</button>' : ''}</div>${picker()}</div></section>`;
 };
+V.plan = () => { const m = me(); return head('', 'Exam plan', 'For doctors fitting OET study around work. Tell the game what you have, and it sets a short list for each day.') + `<section class="in sheet planner"><div class="asks"><div class="filters"><label>Exam date<input type="date" id="exam" data-plan="exam" min="${dayKey()}" value="${esc(m.exam)}"></label><label>Time on a study day<select id="mins" data-plan="mins">${[[15, '15 minutes'], [30, '30 minutes'], [45, '45 minutes'], [60, '1 hour'], [90, '1 hour 30 minutes'], [120, '2 hours']].map(([v, t]) => `<option value="${v}" ${m.mins === v ? 'selected' : ''}>${t}</option>`).join('')}</select></label></div><fieldset class="seg"><legend>Days you can study</legend>${WEEK.map((d, i) => `<label><input type="checkbox" id="day-${i}" data-plan="day" value="${i}" ${m.days[i] ? 'checked' : ''}><span>${d.slice(0, 3)}<span class="sr">${d.slice(3)}</span></span></label>`).join('')}</fieldset>${Object.entries(SKILLS).map(([s, k]) => `<fieldset class="seg feel"><legend>${k.name}</legend>${[[1, 'Weak'], [2, 'Fair'], [3, 'Strong']].map(([v, t]) => `<label><input type="radio" name="feel-${s}" id="feel-${s}-${v}" data-plan="feel" data-s="${s}" value="${v}" ${m.feel[s] === v ? 'checked' : ''}><span>${t}</span></label>`).join('')}</fieldset>`).join('')}<p class="note">Your answers save as you change them. Weak skills come up more often, and your real accuracy adjusts the mix each day.</p></div><div id="planview">${planView()}</div></section><section class="in sheet"><h2>Before you book</h2><p>Many regulators ask doctors for 350 (grade B) or more in every skill, and some accept combined results. Check the rule for the country where you want to register.</p><p class="links">${outLink('planner', 'Study plan on your OET site')}${outLink('guide', 'Study guide')}${outLink('practice', 'Official papers')}</p></section>`; };
 V.options = () => { const m = me(), box = (k, a, b) => `<label><input type="checkbox" id="o-${k}" data-set="${k}" ${m[k] ? 'checked' : ''}><span>${a}<small>${b}</small></span></label>`; return head('', 'Options', 'Make the game comfortable to play.') + `<section class="in sheet"><fieldset class="seg"><legend>Text size</legend>${[[100, 'Standard'], [115, 'Large'], [130, 'Largest']].map(([v, t]) => `<label><input type="radio" name="text" id="text-${v}" data-me="text" value="${v}" ${m.text === v ? 'checked' : ''}><span>${t}</span></label>`).join('')}</fieldset><fieldset class="switches"><legend>Seeing and hearing</legend>${box('transcripts', 'Always show transcripts', 'Read each Listening clip as well as, or instead of, hearing it')}${box('sound', 'Sound effects', 'Short tones for right and wrong answers')}${box('calm', 'Less movement', 'Turns off animation and smooth scrolling')}</fieldset>${switches()}<h2>Keyboard</h2><dl class="keysheet">${[['1 to 4', 'Choose an answer'], ['Enter', 'Next question'], ['P', 'Play or stop the clip'], ['Tab', 'Move between controls']].map(([a, b]) => `<div><dt><kbd>${a}</kbd></dt><dd>${b}</dd></div>`).join('')}</dl><h2>Use it as an app</h2><p>${caps.desktop ? 'You are using the app.' : 'In the Claude desktop app, open this game’s menu and choose “Install as app”. It then has its own icon and window.'}</p></section>`; };
 
 /* ---------- Routing ---------- */
@@ -474,6 +516,7 @@ let sure = 0;
 const DO = {
   skip: (_, e) => { e.preventDefault(); $('#view').focus(); },
   quick: () => { const due = dueIds().slice(0, 3), pool = [...freshFirst(D.reading).slice(0, 5), ...freshFirst(D.listening).slice(0, 5)].map(q => q.id).filter(id => !due.includes(id)); startRound('reading', { ids: [...due, ...pool].slice(0, 10) }); R.mixed = 1; saveRound(); },
+  job: b => { const { k, s, part } = b.dataset; if (k === 'round') startRound(s, { part }); else if (k === 'mock') startMock(s); else if (k === 'letter') go('letter-' + freshLetter()); else { const l = events(); go('patient-' + (D.speaking.find(x => !l.some(e => e.d === x.id)) || D.speaking[0]).id); } },
   round: b => startRound(b.dataset.s, { part: partPick[b.dataset.s] || 'all' }),
   review: b => startRound(b.dataset.s || 'reading', { ids: dueIds(b.dataset.s).slice(0, 10), review: true }),
   again: () => R.mixed ? DO.quick() : startRound(R.skill, { part: R.part }),
@@ -512,10 +555,11 @@ document.addEventListener('input', e => {
 });
 document.addEventListener('change', e => {
   const t = e.target, d = t.dataset;
-  if (d.set) setMe({ [d.set]: t.checked });
+  if (d.plan) { const m = me(); setMe({ plan: true, ...(d.plan === 'exam' ? { exam: t.value } : d.plan === 'mins' ? { mins: +t.value } : d.plan === 'day' ? { days: m.days.map((x, i) => i === +t.value ? +t.checked : x) } : { feel: { ...m.feel, [d.s]: +t.value } }) }); $('#planview').innerHTML = planView(); }
+  else if (d.set) setMe({ [d.set]: t.checked });
   else if (d.part) partPick[d.part] = t.value;
   else if (d.lib && d.lib !== 'q') { lib[d.lib] = t.value; $('#shelf').innerHTML = shelf(); }
-  else if (d.me) setMe({ [d.me]: d.me === 'exam' ? t.value : d.me === 'goal' ? Math.min(20, Math.max(1, +t.value || 1)) : +t.value });
+  else if (d.me) setMe({ [d.me]: d.me === 'goal' ? Math.min(20, Math.max(1, +t.value || 1)) : +t.value });
   else if (d.why || d.rule) { const id = d.why || d.rule, x = stat(id); put('q', { items: { ...store.q.items, [id]: { ...x, [d.why ? 'r' : 'u']: t.value, l: Date.now() } } }); }
   else if (t.id === 'backup' && t.files[0]) importFile(t.files[0]);
   else if (t.id === 'voice') { C.voice = t.checked; if (!t.checked) caps.tts?.stop().catch(() => {}); }

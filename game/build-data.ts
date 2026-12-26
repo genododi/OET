@@ -62,7 +62,13 @@ const writing = bankBySubtest.writing.map(task => {
   return { id: task.id, title: task.title, notes, model, need, skip, sort: sort.some(s => !s.k) && sort.filter(s => s.k).length >= 3 ? sort : undefined };
 });
 save('writing', writing); console.log('case-note rounds', writing.filter(w => w.sort).length);
-save('speaking', bankBySubtest.speaking.map(task => ({ id: task.id, title: task.title, card: task.prompt, points: task.speakingCriteria?.checklist ?? task.checklist ?? [], keys: task.speakingCriteria?.expectedKeywords ?? [], say: task.speakingCriteria?.samplePhrases ?? [] })));
+/** The game is for doctors, so the two cards written for other professions become a doctor's conversation. */
+const asDoctor: Record<string, { title: string; from: string; to: string }> = {
+  'speak-11': { title: 'Recovery expectations after knee replacement', from: 'You are a physio. Patient', to: 'You are a GP. Patient had a total knee replacement and' },
+  'speak-18': { title: 'Home safety after a stroke', from: 'You are an OT. Patient', to: 'You are a hospital doctor planning discharge. Patient' },
+};
+const cardFor = (id: string, card: string) => { const change = asDoctor[id]; if (!change) return card; if (!card.includes(change.from)) throw Error(`${id} card changed`); return card.replace(change.from, change.to); };
+save('speaking', bankBySubtest.speaking.map(task => ({ id: task.id, title: asDoctor[task.id]?.title ?? task.title, card: cardFor(task.id, task.prompt!), points: task.speakingCriteria?.checklist ?? task.checklist ?? [], keys: task.speakingCriteria?.expectedKeywords ?? [], say: task.speakingCriteria?.samplePhrases ?? [] })));
 save('library', [
   ...walkthroughs.map(w => ({ kind: 'walkthrough', skill: w.skill, id: w.id, title: w.title, format: w.format, steps: w.steps, material: w.material, question: w.question, answer: w.answer, reasoning: w.reasoning, transfer: w.transfer })),
   ...dailyPearls.map((p, i) => ({ kind: 'daily', skill: p.skill, id: `daily-${i}`, title: p.title, text: p.pearl, avoid: p.pitfall, practice: p.practice })),
