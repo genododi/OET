@@ -60,12 +60,26 @@ describe('iOS offline media worker', () => {
     expect(respondWith).not.toHaveBeenCalled();
   });
 
-  it('waits for an explicit update action and keeps downloaded papers across releases', async () => {
-    const sw = worker(); let work;
-    sw.listeners.install({ waitUntil: value => { work = value; } }); await work;
+  it('takes over once the new version is fully saved, so a browser is never stuck on an old one', async () => {
+    const sw = worker(); let work; let saved;
+    sw.cache.addAll.mockImplementation(() => new Promise(resolve => { saved = resolve; }));
+    sw.listeners.install({ waitUntil: value => { work = value; } });
+    await new Promise(resolve => setTimeout(resolve, 0));
     expect(sw.self.skipWaiting).not.toHaveBeenCalled();
-    sw.listeners.message({ data: { type: 'unrelated' } }); expect(sw.self.skipWaiting).not.toHaveBeenCalled();
-    sw.listeners.message({ data: { type: 'OET_APPLY_UPDATE' } }); expect(sw.self.skipWaiting).toHaveBeenCalledOnce();
+    saved(); await work;
+    expect(sw.self.skipWaiting).toHaveBeenCalledOnce();
+  });
+
+  it('keeps the working version when a new one cannot be fully saved', async () => {
+    const sw = worker(); let work;
+    sw.cache.addAll.mockRejectedValue(new Error('offline'));
+    sw.listeners.install({ waitUntil: value => { work = value; } });
+    await expect(work).rejects.toThrow('offline');
+    expect(sw.self.skipWaiting).not.toHaveBeenCalled();
+  });
+
+  it('keeps downloaded papers and the versions other open windows still use', async () => {
+    const sw = worker(); let work;
     sw.listeners.activate({ waitUntil: value => { work = value; } }); await work;
     expect(sw.deleted).toEqual(['oet-shell-old1', 'oet-runtime-old']);
     expect(sw.deleted).not.toContain('oet-study-packs-v1');

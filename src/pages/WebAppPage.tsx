@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { isDesktop } from '../lib/desktop';
-import { applyWebAppUpdate, checkWebAppUpdate, standaloneApp, webAppError, webAppRegistration } from '../lib/webApp';
+import { checkWebAppUpdate, standaloneApp, webAppError, webAppRegistration, webAppUpdated } from '../lib/webApp';
 import { missingOfflineAssets, removeStudyPack, savedStudyPacks } from '../lib/offlineStudy';
 import { createWebProfile, importProfileBackup, profileBackup, selectWebProfile, webProfiles } from '../lib/webProfiles';
 import { ProgressSafety } from '../components/ProgressSafety';
@@ -38,14 +38,14 @@ function BrowserProfiles() {
 export function WebAppPage() {
   const [installed, setInstalled] = useState(standaloneApp);
   const [controlled, setControlled] = useState(() => !!navigator.serviceWorker?.controller);
-  const [waiting, setWaiting] = useState(false);
+  const [updated, setUpdated] = useState(webAppUpdated);
   const [coreError, setCoreError] = useState(webAppError);
   const [packs, setPacks] = useState(savedStudyPacks);
   const [missing, setMissing] = useState<Record<string, number>>({});
   const [storage, setStorage] = useState('');
   const [message, setMessage] = useState('');
   const [busy, setBusy] = useState(false);
-  const sync = () => { setInstalled(standaloneApp()); setControlled(!!navigator.serviceWorker?.controller); setWaiting(!!webAppRegistration()?.waiting); setCoreError(webAppError()); setPacks(savedStudyPacks()); };
+  const sync = () => { setInstalled(standaloneApp()); setControlled(!!navigator.serviceWorker?.controller); setUpdated(webAppUpdated()); setCoreError(webAppError()); setPacks(savedStudyPacks()); };
   useEffect(() => {
     window.addEventListener('oet-webapp-change', sync); window.addEventListener('oet-offline-packs-change', sync);
     navigator.serviceWorker?.addEventListener('controllerchange', sync);
@@ -63,7 +63,7 @@ export function WebAppPage() {
       {storage && <p className="meta">{storage}</p>}<button className="btn btn-secondary" onClick={() => { void navigator.storage?.persist?.().then(granted => setMessage(granted ? 'Persistent storage granted. Keep backups as well.' : 'This browser manages storage automatically. Keep profile backups and reopen the app regularly.')).catch(error => setMessage(String(error))); }}>Ask to keep offline storage</button><p className="meta">iOS can reclaim website data when storage is low. Keep a profile backup before clearing Safari data or removing the app. Large original recordings stay separate from the small core app.</p>
     </section>
     <BrowserProfiles />
-    <section className="card webapp-step"><span className="hero-eyebrow">4 · UPDATE WHEN YOU ARE READY</span><h2>App updates</h2><p>Updates wait while you study. Finish your letter or download any voice recording before applying an update.</p><div className="webapp-actions"><button className="btn btn-secondary" disabled={busy} onClick={() => { setBusy(true); void checkWebAppUpdate().then(() => { sync(); setMessage(webAppRegistration()?.waiting ? 'An update is ready. Apply it after saving your work.' : 'Update check finished. If an update is downloading, keep the app open and check again shortly.'); }).catch(() => setMessage('Updates need an internet connection. Your saved work is unchanged.')).finally(() => setBusy(false)); }}>Check for app update</button>{waiting && <button className="btn btn-primary" onClick={() => { if (window.confirm('Apply the update and reload this app? Finish your work and download voice recordings first. Saved profile data will stay.')) applyWebAppUpdate(); }}>Apply update & reopen</button>}</div></section>
+    <section className="card webapp-step"><span className="hero-eyebrow">4 · UPDATES</span><h2>App updates</h2><p>New versions load by themselves when you open the app online. If you are already studying, the page waits and offers a button instead. Saved answers, letters and profiles stay.</p><div className="webapp-actions"><button className="btn btn-secondary" disabled={busy} onClick={() => { setBusy(true); void checkWebAppUpdate().then(() => { sync(); setMessage(webAppUpdated() ? 'A new version is ready. Load it after saving your work.' : webAppRegistration()?.installing ? 'A new version is downloading. Keep the app open.' : 'You have the latest version.'); }).catch(() => setMessage('Updates need an internet connection. Your saved work is unchanged.')).finally(() => setBusy(false)); }}>Check for app update</button>{updated && <button className="btn btn-primary" onClick={() => window.location.reload()}>Load new version</button>}</div></section>
     <details className="card"><summary>Recording, feedback and moving between devices</summary><p>Keep the app open when recording a role-play. Download your recording before switching profiles or closing it.</p><p>Built-in review and guidance work without an API key. The Mac’s downloaded AI model runs on that Mac; it is not copied to your iPhone. Optional online services require internet.</p><p>Home Screen app data can be separate from your Safari tab. Import a profile backup into the installed app if you started studying in Safari. There is no automatic cross-device account sync.</p></details>
     {message && <p className="card" role="status">{message}</p>}
   </div>;

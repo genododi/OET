@@ -6,8 +6,10 @@ const SHELL = `oet-shell-${VERSION}`;
 const RUNTIME = `oet-runtime-${VERSION}`;
 const PACKS = 'oet-study-packs-v1';
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(SHELL).then(cache => cache.addAll(FILES.map(url => new Request(url, { cache: 'reload' })))));
-  // An update waits. Only the learner's explicit update action replaces it.
+  // Take over once every core file is saved. A waiting update left browsers on
+  // the old site for weeks. Open pages are not reloaded here: they keep their
+  // own files (see activate), and src/lib/webApp.ts decides when to reload.
+  event.waitUntil(caches.open(SHELL).then(cache => cache.addAll(FILES.map(url => new Request(url, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
@@ -19,6 +21,7 @@ self.addEventListener('activate', event => {
     await self.clients.claim();
   })());
 });
+// The installed iPhone app still sends this when it finds an update waiting.
 self.addEventListener('message', event => {
   if (event.data?.type === 'OET_APPLY_UPDATE') void self.skipWaiting();
 });
