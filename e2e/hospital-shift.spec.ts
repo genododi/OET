@@ -1,6 +1,10 @@
 import { expect, test } from '@playwright/test';
 import { execFileSync } from 'node:child_process';
+import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
+
+type Sound = { u: string; a?: string };
+type PackedTest = { sound?: Sound[]; parts: { sound?: Sound[] }[] };
 
 // The dev server does not hold the built game, so these checks build it and serve it at its live address.
 const built = path.resolve('tmp/hospital-shift');
@@ -50,4 +54,22 @@ test('every collection is listed', async ({ page }) => {
     await page.getByLabel('Collection').selectOption(set);
     await expect(page.locator('#testlist li').first()).toBeVisible();
   }
+});
+
+test('the artifact version plays every full recording from its own files', async ({ page }) => {
+  // An artifact blocks media from any other address, so one outside link means a silent test.
+  const app = path.resolve('tmp/hospital-shift-app');
+  execFileSync('node', ['scripts/build-game.mjs', app, '--packs'], { stdio: 'ignore' });
+  const sounds = readdirSync(path.join(app, 'tests')).filter(name => name.startsWith('pack-')).flatMap(name => Object.values<PackedTest>(JSON.parse(readFileSync(path.join(app, 'tests', name), 'utf8'))))
+    .flatMap(item => [...(item.sound ?? []), ...item.parts.flatMap(part => part.sound ?? [])]);
+  expect(sounds.length).toBeGreaterThan(250);
+  expect(sounds.filter(sound => !/^sound\/[0-9a-f]{16}\.mp3$/.test(sound.a ?? ''))).toEqual([]);
+  await page.route(/\/OET\/game\//, route => {
+    const name = new URL(route.request().url()).pathname.replace('/OET/game/', '');
+    return route.fulfill({ path: path.join(app, name.startsWith('sound/') ? 'audio/lis-1.mp3' : name), headers: name === 'index.html' ? { 'content-type': 'text/html', 'content-security-policy': "media-src 'self' data: blob:" } : undefined });
+  });
+  await page.goto('game/index.html#test-benchmark-listening-1');
+  await page.locator('audio').evaluate((audio: HTMLAudioElement) => audio.play());
+  await expect.poll(() => page.locator('audio').evaluate((audio: HTMLAudioElement) => audio.currentTime)).toBeGreaterThan(0.3);
+  await expect(page.locator('#nosound')).toBeHidden();
 });
