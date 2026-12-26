@@ -5,13 +5,14 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { runnerImport } from 'vite';
 
-const out = process.argv[2] || 'dist/game';
+// Usage: node scripts/build-game.mjs [folder] [--packs]. An artifact takes fewer files than a website, so --packs groups the tests.
+const packed = process.argv.includes('--packs'), out = process.argv.slice(2).find(x => !x.startsWith('--')) || 'dist/game';
 const json = async file => JSON.parse(await fs.readFile(file, 'utf8'));
 await fs.mkdir(path.join(out, 'tests'), { recursive: true });
 for (const name of ['index.html', 'style.css', 'art.js', 'game.js']) await fs.copyFile(`game/${name}`, path.join(out, name));
 for (const folder of ['data', 'audio']) await fs.cp(`game/${folder}`, path.join(out, folder), { recursive: true });
 
-const index = [];
+const index = [], packs = [];
 const tight = text => text.replace(/\n[ \t]*(?:\n[ \t]*)+/g, '\n');
 const add = async (entry, test) => {
   if (test) {
@@ -19,7 +20,9 @@ const add = async (entry, test) => {
     const pages = [], seen = new Map(), point = list => list?.map(p => { const k = `${p.u}|${p.x}`; if (!seen.has(k)) { seen.set(k, pages.length); pages.push(p); } return seen.get(k); });
     for (const p of test.parts) { if (p.left) p.left = point(p.left); if (p.print) p.print = point(p.print); }
     test.pages = pages;
-    await fs.writeFile(path.join(out, 'tests', `${entry.id}.json`), JSON.stringify({ ...entry, ...test })); entry.n = test.parts.reduce((n, p) => n + p.qs.length, 0); entry.keyed = test.parts.reduce((n, p) => n + p.qs.filter(q => q.a).length, 0);
+    const body = { ...entry, ...test };
+    if (packed) { const size = JSON.stringify(body).length; if (!packs.length || packs.at(-1).size + size > 1.8e6) packs.push({ size: 0, tests: {} }); packs.at(-1).size += size; packs.at(-1).tests[entry.id] = body; entry.pack = packs.length; }
+    else await fs.writeFile(path.join(out, 'tests', `${entry.id}.json`), JSON.stringify(body)); entry.n = test.parts.reduce((n, p) => n + p.qs.length, 0); entry.keyed = test.parts.reduce((n, p) => n + p.qs.filter(q => q.a).length, 0);
   }
   index.push(entry);
 };
@@ -158,6 +161,7 @@ for (const { sha, sheet, units } of byQuestions.values()) {
 const share = ([, t]) => { const qs = t.parts.flatMap(p => p.qs); return qs.filter(q => q.a).length / qs.length; };
 for (const [entry, test] of ownTests.sort((a, b) => share(b) - share(a) || a[0].title.localeCompare(b[0].title, 'en', { numeric: true }))) await add(entry, test);
 
+for (const [i, p] of packs.entries()) await fs.writeFile(path.join(out, `tests/pack-${i + 1}.json`), JSON.stringify(p.tests));
 await fs.writeFile(path.join(out, 'tests/index.json'), JSON.stringify(index));
 const count = {}; for (const x of index) count[`${x.set} ${x.k} ${x.s}`] = (count[`${x.set} ${x.k} ${x.s}`] ?? 0) + 1;
 if ((count['benchmark test listening'] ?? 0) < 20 || (count['benchmark test reading'] ?? 0) < 20 || (count['jahshan test reading'] ?? 0) < 26 || (count['jahshan test listening'] ?? 0) < 25 || letters.length < 150 || cards.length < 120 || new Set(index.map(x => x.id)).size !== index.length) throw Error(`The game is missing tests: ${JSON.stringify(count)}`);

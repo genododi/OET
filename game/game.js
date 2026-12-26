@@ -463,7 +463,7 @@ let T = null, X = null, fetching = '', broken = '';
 let pickT = { skill: 'all', set: 'all', q: '', keyed: false, show: 40 };
 const SETS = { all: 'All collections', official: 'Official OET', benchmark: 'Benchmark', jahshan: 'Jahshan', cards: 'Letters and role-plays', files: 'My OET & AMR files' };
 const letterOf = id => D.writing.find(x => x.id === id) || X?.letters?.find(x => x.id === id), cardOf = id => D.speaking.find(x => x.id === id) || X?.cards?.find(x => x.id === id);
-const getTest = async name => { const r = await fetch(`tests/${name}.json`); if (!r.ok) throw Error(name); return r.json(); };
+const getTest = async name => { const pack = X?.index?.find(x => x.id === name)?.pack, r = await fetch(`tests/${pack ? 'pack-' + pack : name}.json`); if (!r.ok) throw Error(name); const d = await r.json(); return pack ? d[name] : d; };
 /** Loads what a page needs before it is drawn. Returns true while the player has to wait. */
 function needs(r) {
   const [, kind, id] = r.match(/^(tests?|letter|patient)(?:-(.+))?$/) || [], want = !kind ? '' : kind === 'letter' ? !D.writing.some(x => x.id === id) && !X?.letters && 'letters' : kind === 'patient' ? !D.speaking.some(x => x.id === id) && !X?.cards && 'cards' : !X?.index ? 'index' : kind === 'test' && T?.id !== id && id;
