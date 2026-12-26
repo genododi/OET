@@ -1,7 +1,9 @@
 # Hospital Shift
 
-The game version of OET Study, published as a claude.ai artifact (not part of the GitHub Pages build).
+The game version of OET Study. It is part of the website at `/OET/game/index.html` (so it is also in the Mac and iPhone apps), and the same files are published as a claude.ai artifact.
 
-- `build-data.ts` makes `data/` and `audio/` from the site's own question bank: `npx tsx game/build-data.ts` (needs ffmpeg).
-- `index.html`, `style.css`, `art.js` and `game.js` are plain files with no build step. Serve this folder to try it locally.
-- Four Listening items are left out because their answers are not fairly supported by the recording; see `faulty` in `build-data.ts`.
+- `index.html`, `style.css`, `art.js` and `game.js` are plain files with no build step.
+- `build-data.ts` makes `data/` and `audio/` from the site's own question bank: `npx tsx game/build-data.ts` (needs ffmpeg). Four Listening items are left out because their answers are not fairly supported by the recording; see `faulty` in that file.
+- `scripts/build-game.mjs` runs in `npm run build`. It copies the game to `dist/game` and writes `tests/`: every Benchmark, Jahshan, official and supplied paper with questions, plus the letters and role-plays with model answers. New study files are picked up by the next build.
+- To try it locally with the full tests, run `npm run build` and `npm run preview`, then open `/OET/game/index.html`.
+- On the site, progress is saved under `oet-hospital-shift:` so the site's study profiles and backups include it.

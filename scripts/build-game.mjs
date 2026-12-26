@@ -1,0 +1,164 @@
+// Copies the Hospital Shift game (game/) into the site build and turns every OET
+// test on the site into the one shape the game plays. It runs in each build, so
+// newly supplied study files reach the game without extra work.
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { runnerImport } from 'vite';
+
+const out = process.argv[2] || 'dist/game';
+const json = async file => JSON.parse(await fs.readFile(file, 'utf8'));
+await fs.mkdir(path.join(out, 'tests'), { recursive: true });
+for (const name of ['index.html', 'style.css', 'art.js', 'game.js']) await fs.copyFile(`game/${name}`, path.join(out, name));
+for (const folder of ['data', 'audio']) await fs.cp(`game/${folder}`, path.join(out, folder), { recursive: true });
+
+const index = [];
+const tight = text => text.replace(/\n[ \t]*(?:\n[ \t]*)+/g, '\n');
+const add = async (entry, test) => {
+  if (test) {
+    // A printed page often serves several parts, so each page is stored once and the parts point to it.
+    const pages = [], seen = new Map(), point = list => list?.map(p => { const k = `${p.u}|${p.x}`; if (!seen.has(k)) { seen.set(k, pages.length); pages.push(p); } return seen.get(k); });
+    for (const p of test.parts) { if (p.left) p.left = point(p.left); if (p.print) p.print = point(p.print); }
+    test.pages = pages;
+    await fs.writeFile(path.join(out, 'tests', `${entry.id}.json`), JSON.stringify({ ...entry, ...test })); entry.n = test.parts.reduce((n, p) => n + p.qs.length, 0); entry.keyed = test.parts.reduce((n, p) => n + p.qs.filter(q => q.a).length, 0);
+  }
+  index.push(entry);
+};
+/** Splits "A. one  B. two" options out of a printed question, or keeps the print as it is. */
+function question(n, printed, extra = {}) {
+  const text = printed.trim(), at = letter => [...text.matchAll(new RegExp(`(^|\\n)[ \\t]*(?:\\([${letter}${letter.toLowerCase()}]\\)|[${letter}${letter.toLowerCase()}][).:]|${letter}(?=[ \\t]+\\S))[ \\t]*`, 'g'))].map(m => [letter, m.index, m.index + m[0].length]);
+  // Read backwards from the last options, so "A patient…" at the start of a question is not taken for option A.
+  let found = [];
+  for (const letters of ['ABCD', 'ABC']) {
+    let end = Infinity; const got = [];
+    for (const letter of [...letters].reverse()) { const hit = at(letter).filter(m => m[1] < end).at(-1); if (!hit) break; got.unshift(hit); end = hit[1]; }
+    if (got.length === letters.length && got[0][1] > 0) { found = got; break; }
+  }
+  if (extra.o && found.length >= 3) return { n, ...extra, q: text.slice(0, found[0][1]).trim(), o: found.map(([letter, , start], i) => [letter, text.slice(start, found[i + 1]?.[1]).replace(/\s+/g, ' ').trim()]) };
+  return { n, ...extra, q: text, ...(extra.o ? { o: extra.o.map(letter => [letter, '']) } : {}) };
+}
+const watermark = /^(?:edubenchmark\.com(?:\/.*)?|(?:om|k\.c|ar|m|ch|en|ub|ed))$/i;
+const clean = text => text.split('\n').map(x => x.trim()).filter(x => !watermark.test(x)).join('\n').replace(/\n{3,}/g, '\n\n').trim();
+
+/* Benchmark Listening and Reading */
+const benchmark = await json('src/data/benchmarkCollection.json');
+for (const e of benchmark.entries.filter(e => ['listening', 'reading'].includes(e.skill))) {
+  const sheet = await json(`public/benchmark/questions/${e.id}.json`), listening = e.skill === 'listening';
+  const parts = ['A', 'B', 'C'].map(part => {
+    const qs = sheet.questions.filter(q => q.part === part).map(q => question(q.number, q.prompt, { id: `${part}-${q.number}`, g: q.group, ...(part === 'A' ? {} : { o: q.choices }), ...(e.answers?.[q.number] ? { a: e.answers[q.number] } : {}), ...(q.sourceNote || q.numberingNote ? { note: q.sourceNote || q.numberingNote } : {}) }));
+    return { name: `Part ${part}`, part, qs,
+      ...(listening && part === 'A' ? { flow: sheet.notes.flatMap(note => [{ h: note.group }, ...note.content.map(c => c.number ? { q: `A-${c.number}` } : tight(c.text))]) } : {}),
+      ...(listening ? {} : { left: sheet.readingParts[part].map(p => ({ p: p.number, x: clean(p.text), u: `${e.assetPath}#page=${p.number}` })) }),
+      ...(e.keyParts?.[part] ? { key: `${e.assetPath}#page=${e.keyParts[part]}` } : e.keyPath ? { key: e.keyPath } : {}) };
+  });
+  await add({ id: `benchmark-${e.id}`, k: 'test', s: e.skill, set: 'benchmark', title: `Benchmark ${e.title}`, ...(listening ? { audio: 1 } : {}) }, { parts, ...(e.audio ? { sound: [{ u: e.audio.url, l: 'Full recording' }] } : {}) });
+}
+
+/* Official samples: two complete Listening papers with the site's accepted answers, then the papers that open on the site or at OET */
+const { module: real } = await runnerImport(path.resolve('src/data/realListeningTests.ts'), { configFile: false, logLevel: 'error' });
+for (const [i, t] of real.realListeningTests.entries()) {
+  const paper = t.questionPdf.replace(/^\//, '');
+  await add({ id: `official-listening-${i + 1}`, k: 'test', s: 'listening', set: 'official', title: `Official OET Listening sample ${i + 1}`, audio: 1 }, { sound: [{ u: t.audioPath.replace(/^\//, ''), l: 'Full recording' }], paper,
+    parts: ['A', 'B', 'C'].map(part => ({ name: `Part ${part}`, part, qs: t.answers.filter(a => a.part === part).map(a => ({ id: `${part}-${a.number}`, n: a.number, q: `Question ${a.number} on the printed paper`, a: a.accepted.join(' / '), ...(part === 'A' ? {} : { o: ['A', 'B', 'C'].map(x => [x, '']) }) })) })) });
+}
+const link = (id, s, title, url, about) => index.push({ id, k: 'link', s, set: 'official', title, url, about });
+for (const i of [1, 2]) link(`official-reading-${i}`, 'reading', `Official OET Reading sample ${i}`, '#practice/reading', 'The original paper with its answer sheet and clock, on the study site.');
+const authentic = await json('src/data/authenticListening.json');
+for (const [i, t] of authentic.tests.entries()) link(`official-soundcloud-${i + 1}`, 'listening', `${t.title} (OET’s own player)`, '#listening', 'The recording streams from OET, so it needs the internet.');
+for (const i of [1, 2, 3, 4]) link(`official-computer-${i}`, 'reading', `Official Medicine computer sample ${i}`, `https://training.prod.prometric.mindgrb.io/CBLA-Tutorial/OETNew_SampleTest${i}_Med/launch_html_delivery.html`, 'Listening and Reading in the real computer test screen, at the test provider’s site.');
+
+/* Jahshan Reading */
+const collection = await json('src/data/jahshanCollection.json'), pages = await json('src/data/jahshanReadingPages.json');
+const layout = async page => { try { return (await json(`public/jahshan-reading-layouts/${page}.json`)).text.trim(); } catch { return ''; } };
+for (const t of (await json('src/data/jahshanReadingQuestions.json')).tests) {
+  const about = collection.readingTests.find(x => x.number === t.number), where = pages.tests.find(x => x.number === t.number), parts = [];
+  for (const s of t.sections) {
+    const left = [];
+    // Part A opens at its instructions and texts, not at the book's cover page. Test 1 keeps its strategy lesson.
+    for (const page of where.parts[s.part].filter(page => t.number === 1 || s.part !== 'A' || page >= where.firstTextPage - 1)) left.push({ p: page, x: await layout(page), i: `jahshan-reading-pages/${page}.webp`, u: `jahshan-reading-pages/${page}.webp` });
+    parts.push({ name: `Part ${s.part}${t.sections.length > 3 ? `: ${s.label}` : ''}`, part: s.part, left, key: `jahshan-reading-pages/${about.answerPage}.webp`,
+      qs: s.questions.map(q => question(q.number, q.prompt, { id: q.id, g: q.group || undefined, ...(q.kind === 'choice' ? { o: s.part === 'B' ? ['A', 'B', 'C'] : ['A', 'B', 'C', 'D'] } : {}), ...(q.answer ? { a: q.answer } : {}) })) });
+  }
+  await add({ id: `jahshan-reading-${t.number}`, k: 'test', s: 'reading', set: 'jahshan', title: `Jahshan Reading ${about.title.replace(/^(\d+)\s*-\s*/, '$1: ')}` }, { parts });
+}
+
+/* Jahshan Listening: one test for each numbered set, one part for each original recording */
+const heard = await json('src/data/jahshanListeningQuestions.json'), keys = await json('src/data/jahshanListeningAnswers.json'), sound = await json('src/data/jahshanListeningAudio.json');
+for (const group of collection.groups) {
+  const sheets = heard.worksheets.filter(w => w.setNumber === group.number); if (!sheets.length) continue;
+  const parts = [];
+  for (const w of sheets) {
+    const file = collection.files.find(f => f.id === w.trackId), track = sound.tracks.find(t => t.id === w.trackId), marks = keys.worksheets.find(k => k.trackId === w.trackId);
+    for (const p of w.parts) {
+      const answers = marks?.parts.find(k => k.part === p.part)?.questions ?? [], qs = [], flow = []; let open = null, group_ = '';
+      for (const c of p.content) {
+        if (c.questionId) { const key = answers.find(a => a.id === c.questionId); open = { id: c.questionId, n: key?.number ?? +c.questionId.split('-')[1], text: '', key, g: group_ }; group_ = ''; qs.push(open); flow.push({ q: c.questionId }); }
+        else { if (p.part !== 'A' && open) open.text += c.text; else if (p.part !== 'A') group_ += c.text; flow.push(tight(c.text)); }
+      }
+      parts.push({ name: sheets.length > 3 ? file.name.replace(/\.\w+$/, '') : `Part ${p.part}`, part: p.part, sound: [{ u: track.path, l: 'Original recording' }], ...(p.part === 'A' ? { flow } : {}),
+        qs: qs.map(q => question(q.n, q.text, { id: q.id, g: q.g.trim() || undefined, ...(p.part === 'A' ? {} : { o: ['A', 'B', 'C'] }), ...(q.key?.answer ? { a: q.key.answer } : {}), ...(q.key?.note ? { note: q.key.note } : {}) })) });
+    }
+  }
+  parts.sort((a, b) => sheets.length > 3 ? a.name.localeCompare(b.name, 'en', { numeric: true }) : a.part.localeCompare(b.part));
+  const names = new Set(), seen = p => { let id = p.part; for (let i = 2; names.has(id); i++) id = p.part + i; names.add(id); return id; };
+  for (const p of parts) { const slot = seen(p); if (slot === p.part) continue; for (const q of p.qs) q.id = `${slot}:${q.id}`; for (const f of p.flow ?? []) if (f.q) f.q = `${slot}:${f.q}`; }
+  await add({ id: `jahshan-listening-${group.number}`, k: 'test', s: 'listening', set: 'jahshan', title: `Jahshan Listening ${group.title.replace(/^(\d+)\s*-\s*/, '$1: ')}`, audio: 1 }, { parts });
+}
+
+/* Writing and Speaking cards that already have a model answer */
+const supplied = (await json('src/data/desktopMaterials.generated.json')).files, imported = (await json('public/imported-resources/catalog.json')).files, files = new Map();
+for (const f of [...supplied, ...imported]) if (!files.has(f.sha256)) files.set(f.sha256, f);
+const texts = new Map();
+const textOf = async file => { if (!texts.has(file.sha256)) texts.set(file.sha256, await json(`public/${file.textPath}`).then(d => d.pages ?? [], () => [])); return texts.get(file.sha256); };
+const models = await json('public/material-practice/model-answers.json'), forTest = Object.fromEntries(Object.entries(models.byTest).flatMap(([test, ids]) => ids.map(id => [id, test])));
+const usedIn = {}; for (const [sha, ids] of Object.entries(models.bySha)) for (const id of ids) (usedIn[id] ??= []).push(sha);
+const letters = [], cards = [];
+for (const a of Object.values(models.answers)) {
+  const test = forTest[a.id], [origin, number] = (test ?? '').split(':');
+  let text = '', original = '';
+  if (test) { const e = benchmark.entries.find(e => e.id === number), file = origin === 'benchmark' ? e.textPath : `official-exam-text/sample-${number}-writing.json`; text = (await json(`public/${file}`)).pages.map(p => p.text).join('\n\n'); original = e ? `${e.assetPath}#page=${e.startPage}` : `official-exam-papers/sample-${number}-writing.pdf`; }
+  else for (const [sha, on] of Object.entries(a.pages ?? Object.fromEntries((usedIn[a.id] ?? []).map(sha => [sha, null]))).sort(([x], [y]) => (y === a.file) - (x === a.file))) {
+    const file = files.get(sha); if (!file) continue; const wanted = on === null ? (await textOf(file)).slice(0, 6).map(p => p.number) : [on].flat(), printed = (await textOf(file)).filter(p => wanted.includes(p.number)).map(p => p.text).join('\n\n').trim();
+    original ||= `${file.assetPath}${file.format === 'pdf' ? `#page=${wanted[0] ?? 1}` : ''}`; if (printed.length > text.length && printed.length > 200) { text = printed; original = `${file.assetPath}${file.format === 'pdf' ? `#page=${wanted[0] ?? 1}` : ''}`; if (text.length > 600) break; }
+  }
+  const base = { id: a.id, title: a.title, src: a.source, original }, set = origin === 'benchmark' ? 'benchmark' : origin === 'official' ? 'official' : 'cards';
+  if (a.kind === 'letter') { letters.push({ ...base, notes: clean(text), model: a.letter.join('\n\n'), say: a.phrases, need: [], skip: [] }); index.push({ id: a.id, k: 'letter', s: 'writing', set, title: test ? `${origin === 'official' ? 'Official OET Writing' : 'Benchmark Writing'} ${number.replace(/\D/g, '')}: ${a.title}` : a.title }); }
+  else { cards.push({ ...base, card: clean(text), points: [], keys: [], say: a.phrases, turns: a.turns.map(t => [t.role === 'doctor' ? 0 : 1, t.text]) }); index.push({ id: a.id, k: 'card', s: 'speaking', set, title: a.title }); }
+}
+for (const i of [1, 2]) {
+  const card = await json(`public/official-exam-text/sample-${i}-speaking-candidate.json`), title = `Official OET Speaking sample ${i}`;
+  cards.push({ id: `official-speaking-${i}`, title, src: 'Official OET sample test, Medicine', original: `official-exam-papers/sample-${i}-speaking-candidate.pdf`, card: card.text.split('\n').map(x => x.trim()).join('\n').replace(/\n{3,}/g, '\n\n'), points: [], keys: [], say: [], turns: [] });
+  index.push({ id: `official-speaking-${i}`, k: 'card', s: 'speaking', set: 'official', title });
+}
+await fs.writeFile(path.join(out, 'tests/letters.json'), JSON.stringify(letters));
+await fs.writeFile(path.join(out, 'tests/cards.json'), JSON.stringify(cards));
+
+/* The learner's own OET and AMR files: every file with questions, minus copies of the tests above */
+const own = new Set(benchmark.entries.map(e => e.sourceSha256)), byQuestions = new Map();
+const keyLetter = text => /^\s*\(?([A-D])\)?(?:[).:\s]|$)/i.exec(text)?.[1].toUpperCase();
+for (const [sha, about] of Object.entries((await json('public/material-practice/index.json')).files)) {
+  if (own.has(sha) || !files.has(sha)) continue;
+  const sheet = await json(`public/${about.sheetPath}`), units = sheet.units.filter(u => u.questions.length), qs = units.flatMap(u => u.questions); if (!qs.length) continue;
+  const same = qs.map(q => q.prompt.slice(0, 60)).join('|'), score = qs.filter(q => q.answer?.text).length * 2 + (units.some(u => u.recordings.length) ? 1 : 0), old = byQuestions.get(same);
+  if (!old || score > old.score) byQuestions.set(same, { sha, sheet, units, score });
+}
+const original = (doc, page) => `${doc.assetPath}${doc.format === 'pdf' && page ? `#page=${page}` : ''}`, ownTests = [];
+for (const { sha, sheet, units } of byQuestions.values()) {
+  const docs = new Map(sheet.documents.map(d => [d.sha256, d])), pagesOf = async (source, numbers) => { const doc = docs.get(source) ?? files.get(source); return doc ? (await textOf(doc)).filter(p => numbers.includes(p.number) && p.text.trim()).map(p => ({ p: p.number, x: clean(p.text), u: original(doc, p.number) })) : []; };
+  const parts = [];
+  for (const [at, u] of units.entries()) {
+    const left = []; for (const passage of u.passages ?? []) left.push(...await pagesOf(passage.sourceSha256, passage.pages));
+    const key = u.questions.find(q => q.answer)?.answer ?? null, keyDoc = key?.source ?? u.answerSources[0];
+    parts.push({ name: u.label || `Part ${at + 1}`, ...(u.part ? { part: u.part } : {}), ...(u.notice ? { notice: u.notice } : {}), ...(left.length ? { left } : { print: await pagesOf(u.sourceSha256, u.pages) }),
+      ...(u.recordings.length ? { sound: u.recordings.map(id => sheet.documents.find(d => d.id === id || d.sha256 === id)).filter(Boolean).map(d => ({ u: d.assetPath, l: d.filename })) } : {}), ...(keyDoc?.assetPath ? { key: original(keyDoc, key?.page) } : {}),
+      qs: u.questions.map((q, i) => { const o = q.choices.length > 1 ? q.choices : undefined, letter = q.answer?.text && o ? keyLetter(q.answer.text) : undefined, a = o ? (o.includes(letter) ? letter : undefined) : q.answer?.text; return question(q.number, q.prompt, { id: `${at}-${i}`, ...(o ? { o } : {}), ...(a ? { a } : {}), ...(q.answer?.text && !a ? { note: `Printed answer: ${q.answer.text}` } : {}) }); }) });
+  }
+  const skills = units.flatMap(u => u.skills), sound_ = parts.some(p => p.sound?.length), order = sound_ ? ['listening', 'reading'] : ['reading', 'listening'];
+  ownTests.push([{ id: `file-${sha.slice(0, 16)}`, k: 'test', s: order.sort((a, b) => skills.filter(x => x === b).length - skills.filter(x => x === a).length)[0], set: 'files', title: files.get(sha).filename.replace(/\.\w{2,4}$/, '').replace(/[_\s]+/g, ' ').trim(), ...(sound_ ? { audio: 1 } : {}) }, { paper: files.get(sha).assetPath, parts }]);
+}
+const share = ([, t]) => { const qs = t.parts.flatMap(p => p.qs); return qs.filter(q => q.a).length / qs.length; };
+for (const [entry, test] of ownTests.sort((a, b) => share(b) - share(a) || a[0].title.localeCompare(b[0].title, 'en', { numeric: true }))) await add(entry, test);
+
+await fs.writeFile(path.join(out, 'tests/index.json'), JSON.stringify(index));
+const count = {}; for (const x of index) count[`${x.set} ${x.k} ${x.s}`] = (count[`${x.set} ${x.k} ${x.s}`] ?? 0) + 1;
+if ((count['benchmark test listening'] ?? 0) < 20 || (count['benchmark test reading'] ?? 0) < 20 || (count['jahshan test reading'] ?? 0) < 26 || (count['jahshan test listening'] ?? 0) < 25 || letters.length < 150 || cards.length < 120 || new Set(index.map(x => x.id)).size !== index.length) throw Error(`The game is missing tests: ${JSON.stringify(count)}`);
+console.log(`Hospital Shift game prepared: ${index.length} full tests and cards.`, JSON.stringify(count));

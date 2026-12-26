@@ -1,5 +1,9 @@
 import type { NavSection } from '../types';
 import type { AppIconName } from '../components/AppIcon';
+import { baseUrl } from './baseUrl';
+
+/** The game is its own page beside the app (see game/ and scripts/build-game.mjs). The full file name also works in the Mac app and offline. */
+export const hospitalShift = {url:`${baseUrl}game/index.html`,label:'Hospital Shift',description:'Play your tests as shifts in a hospital, with a plan for your exam date.'};
 
 export const priorityCollections: {id: NavSection; label: string; description: string; icon: AppIconName; accent: string}[] = [
   {id:'benchmark',label:'Benchmark',description:'Work through the original tests, one skill at a time.',icon:'exam',accent:'teal'},
