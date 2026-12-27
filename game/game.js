@@ -78,7 +78,7 @@ async function connect() {
   }, () => { cloud.ready = false; cloud.state = 'off'; });
 }
 
-const DEFAULTS = { avatar: 0, goal: 2, exam: '', sound: false, calm: false, text: 100, transcripts: false, timed: false, endless: false, plan: false, days: [1, 1, 1, 1, 1, 0, 0], mins: 30, feel: { listening: 2, reading: 2, writing: 2, speaking: 2 } };
+const DEFAULTS = { avatar: 0, goal: 2, exam: '', sound: false, calm: false, text: 100, transcripts: false, script: true, follow: true, sync: true, timed: false, endless: false, plan: false, days: [1, 1, 1, 1, 1, 0, 0], mins: 30, feel: { listening: 2, reading: 2, writing: 2, speaking: 2 } };
 const me = () => ({ ...DEFAULTS, ...store.me });
 const setMe = patch => { put('me', { ...me(), ...patch, t: Date.now() }); applyOptions(); hud(); };
 function applyOptions() { const m = me(); document.documentElement.style.fontSize = m.text + '%'; document.documentElement.classList.toggle('calm', m.calm); }
@@ -542,15 +542,76 @@ const gapBox = (q, t, over) => `<input type="text" class="gapbox" id="a-${q.id.r
 const testQ = (q, t, over) => `<li class="tq">${q.g ? `<p class="lead">${esc(q.g)}</p>` : ''}${q.o ? `<fieldset><legend><b class="num">${q.n}</b> <span class="printed">${esc(q.q)}</span></legend><div class="picks${q.o.some(x => x[1]) ? '' : ' short'}">${q.o.map(([k, text]) => `<label class="${over && q.a === k ? 'good' : over && t.a[q.id] === k && q.a ? 'bad' : ''}"><input type="radio" name="q-${q.id}" data-ans="${q.id}" value="${k}" ${t.a[q.id] === k ? 'checked' : ''} ${over ? 'disabled' : ''}><span><b>${k}</b> ${esc(text)}</span></label>`).join('')}</div></fieldset>` : `<label for="a-${q.id.replace(/\W/g, '_')}"><b class="num">${q.n}</b> <span class="printed">${esc(q.q)}</span></label>${gapBox(q, t, over)}`}${over ? result(q, t) : ''}</li>`;
 const sheetPage = (p, i, open) => p.i && ONSITE ? `<figure><img src="${asset(p.i)}" alt="Printed page ${p.p}" loading="${i > 1 ? 'lazy' : 'eager'}"><figcaption><details><summary>Read page ${p.p} as text</summary><div class="printed">${esc(p.x)}</div></details></figcaption></figure>` : `<section class="page"><h3>${typeof p.p === 'number' ? `Page ${p.p}` : esc(p.p)}</h3>${p.x ? `<div class="printed">${esc(p.x)}</div>` : '<p>This page is a picture.</p>'}${p.u ? `<p>${origin(p.u, 'See the original page')}</p>` : ''}</section>`;
 function testPage(id) {
-  const d = T.d, t = testOf(id), p = d.parts[T.at], m = t.m[partKey()], over = !!m, sounds = p.sound?.length ? p.sound : d.sound || [], left = (p.left || []).map(i => d.pages[i]), print = (p.print || []).map(i => d.pages[i]), partDone = i => !!t.m[i];
+  const d = T.d, t = testOf(id), p = d.parts[T.at], m = t.m[partKey()], over = !!m, sounds = soundsOf(p), left = (p.left || []).map(i => d.pages[i]), print = (p.print || []).map(i => d.pages[i]), partDone = i => !!t.m[i];
   const flow = p.flow?.map(x => typeof x === 'string' ? esc(x) : x.h ? `<strong>${esc(x.h)}</strong>\n` : (() => { const q = p.qs.find(y => y.id === x.q); return q ? `<span class="slot"><b class="num">${q.n}</b> ${gapBox(q, t, over)}</span>` : ''; })()).join('');
   const parts = d.parts.length < 2 ? '' : d.parts.length > 6 ? `<label class="partpick">Part<select id="part-pick">${d.parts.map((x, i) => `<option value="${i}" ${i === T.at ? 'selected' : ''}>${esc(x.name)}${partDone(i) ? ' (finished)' : ''}</option>`).join('')}</select></label>` : `<div class="row parts-row" role="group" aria-label="Parts">${d.parts.map((x, i) => `<button class="btn small ${i === T.at ? '' : 'alt'}" data-do="part" data-i="${i}" ${i === T.at ? 'aria-current="true"' : ''}>${partDone(i) ? icon.ok : ''}${esc(x.name)}</button>`).join('')}</div>`;
   return head(d.s, d.title, '', '#tests', 'Back to Full tests') + `<div class="in fulltest"><div class="card bar-row">${parts}<div class="row"><button class="btn alt small" data-do="clock">${t.ends ? 'Stop the clock' : 'Start the exam clock'}</button>${t.ends ? `<p><b id="clock">${clock((t.ends - Date.now()) / 1000)}</b> left${d.s === 'reading' && p.part !== 'A' ? ' for Parts B and C together' : ''}</p>` : ''}<p id="answered">${answeredText()}</p></div></div>
-${sounds.length ? `<section class="card sounds" aria-label="Recording">${sounds.map((x, i) => `<div><p><b>${esc(x.l)}</b></p><audio controls preload="none" src="${esc(x.src || asset(x.u))}" data-full="${i}"></audio></div>`).join('')}<p class="note" id="nosound" hidden>This recording cannot play here. ${ONSITE ? 'Check your connection and try again.' : `<a href="${LIVE}game/index.html#test-${id}" target="_blank" rel="noopener">Open this test on your OET site${icon.out}</a>`}</p></section>` : ''}
 ${over ? `<section class="card marks" id="marked" tabindex="-1"><h2>${esc(p.name)} finished</h2><p class="big">${m.n ? `<b>${m.c} of ${m.n}</b> right` : 'Now mark your answers'}${T.got?.xp ? ` <b>+${T.got.xp}</b> XP` : ''}</p>${m.n < m.all ? `<p>${plural(m.all - m.n, 'question')} ${d.parts.some(x => x.key) || p.qs.some(q => q.a) ? 'still to mark from the printed key' : 'to mark yourself, because no answer key came with this paper'}.</p>` : ''}<p class="note">This is practice accuracy, not an OET score.</p>${T.got ? news(T.got) : ''}<div class="row">${T.at + 1 < d.parts.length ? `<button class="btn" data-do="part" data-i="${T.at + 1}">Next: ${esc(d.parts[T.at + 1].name)}</button>` : '<a class="btn" href="#tests">Choose another test</a>'}<button class="btn alt" data-do="redo">Do this part again</button>${p.key ? origin(p.key, 'Printed answer key') : ''}</div></section>` : ''}
-<div class="${left.length ? 'split-test' : ''}">${left.length ? `<section class="card passage" tabindex="0" aria-label="Reading text">${left.map((x, i) => sheetPage(x, i)).join('')}</section>` : ''}<section class="card"><h2 id="part-h" tabindex="-1">${esc(p.name)}</h2>${p.notice ? `<p class="note">${esc(p.notice)}</p>` : ''}${d.paper && !left.length ? `<p>${origin(d.paper, 'Open the original paper')}</p>` : ''}${print.length ? `<details class="key"><summary>Show the printed page</summary>${print.map((x, i) => sheetPage(x, i)).join('')}</details>` : ''}${flow ? `<div class="printed flow">${flow}</div>${over ? `<h3>Your answers</h3><ol class="tqs">${p.qs.map(q => `<li class="tq"><p><b class="num">${q.n}</b> ${esc(t.a[q.id] || 'No answer')}</p>${result(q, t)}</li>`).join('')}</ol>` : ''}` : `<ol class="tqs">${p.qs.map(q => testQ(q, t, over)).join('')}</ol>`}${over ? '' : '<div class="row"><button class="btn" data-do="mark">Finish this part</button></div><p id="sure" hidden></p>'}</section></div></div>`;
+${left.length ? soundCard(id, p) : ''}<div class="${left.length ? 'split-test' : sounds.length ? 'split-test heard' : ''}">${left.length ? '' : soundCard(id, p)}${left.length ? `<section class="card passage" tabindex="0" aria-label="Reading text">${left.map((x, i) => sheetPage(x, i)).join('')}</section>` : ''}<section class="card"><h2 id="part-h" tabindex="-1">${esc(p.name)}</h2>${p.notice ? `<p class="note">${esc(p.notice)}</p>` : ''}${d.paper && !left.length ? `<p>${origin(d.paper, 'Open the original paper')}</p>` : ''}${print.length ? `<details class="key"><summary>Show the printed page</summary>${print.map((x, i) => sheetPage(x, i)).join('')}</details>` : ''}${flow ? `<div class="printed flow">${flow}</div>${over ? `<h3>Your answers</h3><ol class="tqs">${p.qs.map(q => `<li class="tq"><p><b class="num">${q.n}</b> ${esc(t.a[q.id] || 'No answer')}</p>${result(q, t)}</li>`).join('')}</ol>` : ''}` : `<ol class="tqs">${p.qs.map(q => testQ(q, t, over)).join('')}</ol>`}${over ? '' : '<div class="row"><button class="btn" data-do="mark">Finish this part</button></div><p id="sure" hidden></p>'}</section></div></div>`;
 }
-document.addEventListener('error', e => { if (e.target.dataset?.full) $('#nosound').hidden = false; }, true);
+
+/* The recording of the part on screen. One player lives through every redraw, so choosing a part moves it instead of starting it again. */
+let rec = null;
+const soundsOf = p => p.sound?.length ? p.sound : T.d.sound || [], soundAt = p => Math.min(T.snd || 0, soundsOf(p).length - 1), saidOf = s => T.d.said?.[s?.t];
+function soundCard(id, p) {
+  const all = soundsOf(p), s = all[soundAt(p)], said = saidOf(s), m = me(); if (!s) return '';
+  const box = (k, text) => `<label class="tick"><input type="checkbox" id="snd-${k}" data-set="${k}" ${m[k] ? 'checked' : ''}><span>${text}</span></label>`;
+  return `<section class="card sounds" aria-label="Recording">${all.length > 1 ? `<label class="partpick">Recording<select id="snd-pick">${all.map((x, i) => `<option value="${i}" ${x === s ? 'selected' : ''}>${esc(x.l)}</option>`).join('')}</select></label>` : `<p><b>${esc(s.l)}</b></p>`}<div id="player"></div><p class="note" id="loading" role="status" hidden>Loading the whole recording, so it can start at this part…</p><p class="note" id="nosound" hidden>This recording cannot play here. ${ONSITE ? 'Check your connection and try again.' : `<a href="${LIVE}game/index.html#test-${id}" target="_blank" rel="noopener">Open this test on your OET site${icon.out}</a>`}</p>
+${said ? `<details class="script" ${m.script ? 'open' : ''}><summary>Transcript</summary><div id="lines" class="lines" role="group" aria-label="Transcript. Choose a line to hear it.">${said.s.map(([at, text, check], i) => `<button type="button" id="ln-${i}" data-do="line" data-i="${i}" tabindex="${i ? -1 : 0}"><span class="at">${clock(at)}</span><span>${esc(text)}${check ? ` <small title="${esc(check)}">Check wording</small>` : ''}</span></button>`).join('')}</div>${box('follow', 'Scroll with the recording')}<p class="note">Written by a computer from the recording, so some words are wrong.${said.m ? ' “Check wording” marks medical words, numbers or negatives it was unsure of.' : ''} Mark your answers from the key.</p><button type="button" class="link" data-do="script">Save the transcript</button></details>` : '<p class="note">This recording has no transcript.</p>'}${samePart(s.u).some(x => x.at !== p.at[soundAt(p)]) ? box('sync', 'Questions follow the recording') : ''}
+${said?.w.length ? `<aside id="words" ${rec?.over ? '' : 'hidden'}><h3>Words to revise from this recording</h3><p>${said.w.map(esc).join(', ')}</p></aside>` : ''}</section>`;
+}
+/** Every part of this test that uses the same recording, with the second where it starts. */
+const samePart = u => T.d.parts.flatMap((p, i) => soundsOf(p).flatMap((s, k) => s.u === u && p.at && p.at[k] !== null ? [{ i, at: p.at[k] }] : []));
+function dropSound() { if (!rec) return; const r = rec; rec = null; r.a.pause(); r.a.removeAttribute('src'); r.a.load(); r.a.remove(); if (r.blob) URL.revokeObjectURL(r.blob); }
+/** Puts the player back after a redraw. `on` says whether it was playing before. */
+function mountSound(on) {
+  const slot = $('#player'); if (!slot) return dropSound();
+  const p = T.d.parts[T.at], s = soundsOf(p)[soundAt(p)], key = T.id + ' ' + s.u;
+  if (rec?.key !== key) {
+    dropSound(); const a = document.createElement('audio'); a.controls = true; a.preload = 'metadata'; a.id = 'full'; a.dataset.full = '0'; a.setAttribute('aria-label', s.l); a.src = s.src || asset(s.u);
+    const r = rec = { key, id: T.id, u: s.u, a, line: -1, want: null, over: false }, mine = f => () => { if (rec === r) f(); };
+    a.addEventListener('loadedmetadata', mine(() => { if (reach(1)) jump(); else wholeSound(); }));
+    // Safari can drop a jump made before it has any sound to play.
+    a.addEventListener('canplay', mine(() => { if (r.goal != null && a.currentTime < r.goal - 2) a.currentTime = r.goal; r.goal = null; }));
+    for (const e of ['timeupdate', 'seeked']) a.addEventListener(e, mine(() => { showLine(); if (e === 'timeupdate') followPart(); }));
+    a.addEventListener('ended', mine(() => { r.over = true; const w = $('#words'); if (w) w.hidden = false; }));
+    a.addEventListener('error', mine(() => { if (a.getAttribute('src')) $('#nosound').hidden = false; }));
+    // The first part opens at the very beginning, with the instructions. Any other part opens where it starts.
+    const at = p.at?.[soundAt(p)] || 0; if (at >= 60) seekSound(at);
+  }
+  slot.append(rec.a); rec.line = -1; showLine(true);
+  if (on && rec.a.paused) rec.a.play().catch(() => {});
+}
+/** Whether the player can move that far. Some servers only send a recording from its beginning. */
+const reach = s => { const a = rec.a, n = a.seekable.length; return !Number.isFinite(a.duration) || (n && a.seekable.end(n - 1) >= Math.min(s, a.duration) - 1); };
+function seekSound(s) { rec.want = s; if (rec.a.readyState >= 1) { if (reach(s)) jump(); else wholeSound(); } else { rec.line = -1; showLine(true); } }
+function jump() { const r = rec; if (r.want == null) return; const s = Math.min(r.want, r.a.duration || r.want); r.want = null; r.goal = s; r.a.currentTime = s; r.line = -1; showLine(true); }
+async function wholeSound() {
+  const r = rec; if (r.blob || r.busy) return; r.busy = true; const note = on => { const n = $('#loading'); if (n) n.hidden = !on; }; note(true);
+  try { const x = await fetch(r.a.src); if (!x.ok) throw Error(x.status); const b = await x.blob(); if (rec !== r) return; const on = !r.a.paused, at = r.want ?? r.a.currentTime; r.blob = URL.createObjectURL(b); r.want = at; r.a.src = r.blob; if (on) r.a.play().catch(() => {}); }
+  catch { if (rec === r) r.want = null; } finally { r.busy = false; if (rec === r) note(false); }
+}
+/** Marks the line being spoken and scrolls the transcript, never the page. */
+function showLine(now) {
+  const box = $('#lines'), said = saidOf(soundsOf(T.d.parts[T.at])[soundAt(T.d.parts[T.at])]); if (!box || !said) return;
+  const t = (rec.want ?? rec.a.currentTime) + .05; let i = said.s.length - 1; while (i > 0 && said.s[i][0] > t) i--;
+  if (i === rec.line) return; const old = $('[aria-current]', box), line = box.children[i]; rec.line = i;
+  if (old) { old.removeAttribute('aria-current'); old.tabIndex = -1; } if (box.children[0] !== line) box.children[0].tabIndex = -1; line.setAttribute('aria-current', 'true'); line.tabIndex = 0;
+  if (me().follow && (now || Date.now() - (rec.hands || 0) > 4000)) box.scrollTo({ top: line.offsetTop - box.clientHeight / 3, behavior: now || calm() ? 'auto' : 'smooth' });
+}
+/** Turns to the questions of the part being played, unless the player is still typing an answer. */
+function followPart() {
+  if (!me().sync || rec.a.paused || rec.want != null || rec.a.seeking) return;
+  const parts = samePart(rec.u), cur = parts.find(x => x.i === T.at), t = rec.a.currentTime, at = Math.max(...parts.map(x => x.at).filter(x => x <= t));
+  if (!Number.isFinite(at) || cur?.at === at || document.activeElement?.matches('.gapbox')) return;
+  const f = document.activeElement?.id; T.at = parts.find(x => x.at === at).i; saveTest({ at: T.at }); render(false); if (f) document.getElementById(f)?.focus({ preventScroll: true }); say(`${T.d.parts[T.at].name}. The questions followed the recording.`);
+}
+function showPart(i) {
+  T.at = i; saveTest({ at: i }); render(false); const p = T.d.parts[i], at = p.at?.[soundAt(p)]; if (rec && at != null) seekSound(at);
+}
+document.addEventListener('toggle', e => { if (e.target.matches?.('.script') && e.target.open !== me().script) { setMe({ script: e.target.open }); if (e.target.open && rec) { rec.line = -1; showLine(true); } } }, true);
+for (const e of ['wheel', 'touchmove']) document.addEventListener(e, x => { if (rec && x.target.closest?.('#lines')) rec.hands = Date.now(); }, { passive: true });
+document.addEventListener('keydown', e => { const b = e.target.closest?.('#lines button'), to = b && { ArrowDown: b.nextElementSibling, ArrowUp: b.previousElementSibling, Home: b.parentNode.firstElementChild, End: b.parentNode.lastElementChild }[e.key]; if (to) { e.preventDefault(); if (rec) rec.hands = Date.now(); to.focus(); } });
 document.addEventListener('play', e => { document.querySelectorAll('audio').forEach(a => { if (a !== e.target) a.pause(); }); }, true);
 
 /* ---------- Recovery, library, tools, record, options ---------- */
@@ -603,11 +664,13 @@ function go(name, force) { if (route() === name) return render(); location.hash 
 function render(top = true) {
   const r = route() || 'home', v = $('#view'); clearInterval(tick);
   if (R?.kind === 'mock' && Date.now() > R.ends && r === 'play') return mockNext();
+  const on = !!rec && !rec.a.paused; if (rec && r !== 'test-' + rec.id) dropSound();
   if (needs(r)) return;
   const m = r.match(/^(letter|patient|test)-(.+)$/);
   if (top) { stopAudio(); stopMic(); }
   const y = scrollY;
   v.innerHTML = m ? ({ letter: letterPage, patient: patientPage, test: testPage })[m[1]](m[2]) : (V[r] || V.home)();
+  mountSound(on);
   const h = $('h1', v); document.title = 'Hospital Shift';
   hud(); if (top) { scrollTo(0, 0); if (booted) h?.focus({ preventScroll: true }); booted = true; } else scrollTo(0, y);
   markPlay(); const log_ = $('.log'); if (log_) log_.scrollTop = 1e6;
@@ -645,7 +708,9 @@ const DO = {
   pull: () => { const data = {}; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith(PROFILE + 'oet-')) data[k.slice(PROFILE.length)] = localStorage.getItem(k); } $('#imported').textContent = importSite(data); } catch { $('#imported').textContent = 'The saved results on this device could not be read.'; } },
   more: () => { const n = pickT.show; pickT.show += 40; $('#testlist').innerHTML = testList(); document.querySelectorAll('#testlist li a')[n]?.focus(); },
   retest: () => { T = null; render(); },
-  part: b => { T.at = +b.dataset.i; saveTest({ at: T.at }); render(false); $('#part-h').focus(); },
+  part: b => { showPart(+b.dataset.i); $('#part-h').focus({ preventScroll: !!rec && !!b.closest('.parts-row') }); },
+  line: b => { rec.over = false; seekSound(saidOf(soundsOf(T.d.parts[T.at])[soundAt(T.d.parts[T.at])]).s[+b.dataset.i][0]); rec.a.play().catch(() => {}); },
+  script: async () => { const s = soundsOf(T.d.parts[T.at])[soundAt(T.d.parts[T.at])], filename = `${s.l.replace(/\.\w{2,4}$/, '')}-transcript.txt`, data = saidOf(s).s.map(([at, text]) => `[${clock(at)}] ${text}`).join('\n'); if (caps.downloads) return caps.downloads.save({ filename, data }).then(() => toast('The transcript was saved.'), e => { if (e?.code !== 'declined') toast('The transcript could not be saved here.'); }); const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([data], { type: 'text/plain' })); a.download = filename; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1e4); },
   clock: () => { const mins = T.d.s === 'listening' ? 45 : T.d.parts[T.at].part === 'A' ? 15 : 45, on = store['test-' + T.id]?.ends; warned = ''; saveTest({ ends: on ? 0 : Date.now() + mins * 6e4 }); render(false); $('[data-do=clock]').focus(); },
   mark: () => markPart(), redo: () => redoPart(),
   self: b => { const t = testOf(T.id); saveTest({ r: { ...t.r, [b.dataset.q]: +b.dataset.v } }); scorePart(false); render(false); document.getElementById(b.id)?.focus(); },
@@ -686,7 +751,8 @@ document.addEventListener('change', e => {
   else if (d.part) partPick[d.part] = t.value;
   else if (d.ans && t.type === 'radio') answerTest(d.ans, t.value);
   else if (d.tests && d.tests !== 'q') { pickT[d.tests] = t.type === 'checkbox' ? t.checked : t.value; pickT.show = 40; $('#testlist').innerHTML = testList(); }
-  else if (t.id === 'part-pick') { T.at = +t.value; saveTest({ at: T.at }); render(false); $('#part-h')?.focus(); }
+  else if (t.id === 'part-pick') { showPart(+t.value); $('#part-h')?.focus({ preventScroll: !!rec }); }
+  else if (t.id === 'snd-pick') { T.snd = +t.value; showPart(T.at); $('#snd-pick')?.focus(); }
   else if (d.lib && d.lib !== 'q') { lib[d.lib] = t.value; $('#shelf').innerHTML = shelf(); }
   else if (d.me) setMe({ [d.me]: d.me === 'goal' ? Math.min(20, Math.max(1, +t.value || 1)) : +t.value });
   else if (d.why || d.rule) { const id = d.why || d.rule, x = stat(id); put('q', { items: { ...store.q.items, [id]: { ...x, [d.why ? 'r' : 'u']: t.value, l: Date.now() } } }); }

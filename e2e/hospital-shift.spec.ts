@@ -4,6 +4,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 
 type Sound = { u: string; a?: string };
+type TimedTest = { id: string; sound?: { t?: number }[]; said?: { s: unknown[] }[]; parts: { name: string; at?: (number | null)[]; sound?: { t?: number }[] }[] };
 type PackedTest = { sound?: Sound[]; parts: { sound?: Sound[] }[] };
 
 // The dev server does not hold the built game, so these checks build it and serve it at its live address.
@@ -27,7 +28,7 @@ test('the study desk opens the game, and the game leads back', async ({ page }) 
 test('a full Listening paper is marked and its answers are kept', async ({ page }) => {
   await page.goto('game/index.html#test-benchmark-listening-1');
   await expect(page.locator('audio')).toHaveAttribute('src', /^https:\/\/github\.com\/genododi\/OET\/releases\//);
-  await page.getByRole('button', { name: 'Part B' }).click();
+  await page.getByRole('button', { name: 'Part B', exact: true }).click();
   await page.locator('.tq').first().getByRole('radio').first().check();
   await page.reload();
   await expect(page.locator('.tq').first().getByRole('radio').first()).toBeChecked();
@@ -101,6 +102,34 @@ test('the hand-checked papers are marked', async ({ page }) => {
   await page.getByRole('button', { name: 'Finish this part' }).click();
   await page.getByRole('button', { name: 'Finish this part' }).click();
   await expect(page.locator('#marked')).toContainText('no answer key came with this paper');
+});
+
+test('the recording jumps to the chosen part and its transcript scrolls along', async ({ page }) => {
+  // Ten minutes and more of silence, sent whole: a server that cannot start in the middle must not break the jump.
+  const sound = Buffer.alloc(44 + 8000 * 1300, 128); sound.write('RIFF', 0); sound.writeUInt32LE(sound.length - 8, 4); sound.write('WAVEfmt ', 8); sound.writeUInt32LE(16, 16); sound.writeUInt16LE(1, 20); sound.writeUInt16LE(1, 22); sound.writeUInt32LE(8000, 24); sound.writeUInt32LE(8000, 28); sound.writeUInt16LE(1, 32); sound.writeUInt16LE(8, 34); sound.write('data', 36); sound.writeUInt32LE(sound.length - 44, 40);
+  await page.route(/releases\/.*\.mp3$/, route => route.fulfill({ status: 200, headers: { 'access-control-allow-origin': '*', 'content-type': 'audio/wav' }, body: sound }));
+  await page.goto('game/index.html#test-benchmark-listening-1');
+  const player = page.locator('#full'), now = () => player.evaluate((audio: HTMLAudioElement) => audio.currentTime), line = page.locator('#lines [aria-current]');
+  await page.getByRole('button', { name: 'Part C', exact: true }).click();
+  await expect.poll(now).toBeCloseTo(1160.5, 0);
+  await expect(line).toContainText('19:20'); await expect(line).toBeInViewport();
+  // One player: it keeps playing while the questions change, in both directions.
+  await player.evaluate((audio: HTMLAudioElement) => { audio.muted = true; return audio.play(); });
+  await page.getByRole('button', { name: 'Part B', exact: true }).click();
+  await expect.poll(now).toBeGreaterThan(612.4); expect(await now()).toBeLessThan(640);
+  await expect.poll(() => player.evaluate((audio: HTMLAudioElement) => audio.paused)).toBe(false);
+  await player.evaluate((audio: HTMLAudioElement) => { audio.currentTime = 1170; });
+  await expect(page.locator('#part-h')).toHaveText('Part C');
+  await page.getByLabel('Questions follow the recording').uncheck();
+  await page.locator('#ln-3').click();
+  await expect.poll(now).toBeLessThan(60);
+  await expect(page.locator('#part-h')).toHaveText('Part C');
+});
+
+test('every test with a recording has its transcript and part starts', () => {
+  const folder = path.join(built, 'tests'), tests = readdirSync(folder).filter(name => /^(benchmark-l|official-l|jahshan-l|file-|extra-)/.test(name)).map(name => JSON.parse(readFileSync(path.join(folder, name), 'utf8')) as TimedTest);
+  const missing = tests.flatMap(item => item.parts.filter(part => { const sounds = part.sound?.length ? part.sound : item.sound ?? []; return sounds.some((sound, i) => !item.said?.[sound.t ?? -1]?.s.length || part.at?.[i] === undefined); }).map(part => `${item.id} ${part.name}`));
+  expect(tests.filter(item => item.said).length).toBeGreaterThan(200); expect(missing).toEqual([]);
 });
 
 test('the artifact version plays every full recording from its own files', async ({ page }) => {

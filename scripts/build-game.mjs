@@ -6,6 +6,7 @@ import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { runnerImport } from 'vite';
 import { extraTests } from './game-extra-tests.mjs';
+import { transcripts } from './game-transcripts.mjs';
 import { rolePlays, writingPapers } from './game-papers.mjs';
 
 // Usage: node scripts/build-game.mjs [folder] [--packs]. An artifact takes fewer files than a website, so --packs groups the tests.
@@ -15,10 +16,16 @@ await fs.mkdir(path.join(out, 'tests'), { recursive: true });
 for (const name of ['index.html', 'style.css', 'art.js', 'game.js']) await fs.copyFile(`game/${name}`, path.join(out, name));
 for (const folder of ['data', 'audio']) await fs.cp(`game/${folder}`, path.join(out, folder), { recursive: true });
 
+/* Every supplied file, once */
+const supplied = (await json('src/data/desktopMaterials.generated.json')).files, imported = (await json('public/imported-resources/catalog.json')).files, files = new Map();
+for (const f of [...supplied, ...imported]) if (!files.has(f.sha256)) files.set(f.sha256, f);
+const addTranscripts = await transcripts(files);
+
 const index = [], packs = [];
 const tight = text => text.replace(/\n[ \t]*(?:\n[ \t]*)+/g, '\n');
 const add = async (entry, test) => {
   if (test) {
+    await addTranscripts(test);
     // A printed page often serves several parts, so each page is stored once and the parts point to it.
     const pages = [], seen = new Map(), point = list => list?.map(p => { const k = `${p.u}|${p.x}`; if (!seen.has(k)) { seen.set(k, pages.length); pages.push(p); } return seen.get(k); });
     for (const p of test.parts) { if (p.left) p.left = point(p.left); if (p.print) p.print = point(p.print); }
@@ -115,8 +122,6 @@ for (const group of collection.groups) {
 }
 
 /* Writing and Speaking cards that already have a model answer */
-const supplied = (await json('src/data/desktopMaterials.generated.json')).files, imported = (await json('public/imported-resources/catalog.json')).files, files = new Map();
-for (const f of [...supplied, ...imported]) if (!files.has(f.sha256)) files.set(f.sha256, f);
 const texts = new Map();
 const textOf = async file => { if (!texts.has(file.textPath)) texts.set(file.textPath, await json(`public/${file.textPath}`).then(d => d.pages?.length ? d.pages : d.text && file.format !== 'zip' ? [{ number: 1, text: d.text }] : [], () => [])); return texts.get(file.textPath); };
 const models = await json('public/material-practice/model-answers.json'), forTest = Object.fromEntries(Object.entries(models.byTest).flatMap(([test, ids]) => ids.map(id => [id, test])));
