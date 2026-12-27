@@ -44,6 +44,10 @@ describe('Hospital Shift clue words', () => {
     expect(found.map(([from, to]) => text.slice(from, to))).toEqual(['balance', 'training', 'risk', 'fracture']);
     expect(found.every(x => x[2][0] === 'q1')).toBe(true);
   });
+  it('does not send a question that prints its own text to another page', () => {
+    const own = 'Physical restraints: attempt verbal intervention before considering seclusion, document cardiopulmonary status, tightness, pain, distress, monitoring intervals, consent, supervision, alternatives, debriefing, escalation, medication and discontinuation. The guidelines advise staff to';
+    expect(Study.clues('Calling a consult. The guidelines advise physicians on several points.', [{ id: 'q1', q: own }])).toEqual([]);
+  });
   it('marks nothing when the match is weak', () => expect(Study.clues(text, [{ id: 'q1', q: 'Which vaccine was given to the children?' }])).toEqual([]));
 });
 

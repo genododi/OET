@@ -104,7 +104,10 @@ ${reasons.length ? `<h2>Why you miss questions</h2><ul class="chips">${reasons.m
   DO.clues = b => { clue = { on: !clue.on, q: '', id: g.T.id }; redraw('#' + b.id); };
   DO.locate = b => { clue = { on: true, q: b.dataset.q, id: g.T.id }; redraw(`[data-do=locate][data-q="${CSS.escape(b.dataset.q)}"]`); find(b.dataset.i); };
   async function find(i) {
-    await overlay(); const part = $(`.part[data-at="${i}"]`), hit = [...part?.querySelectorAll('[data-clue]') || []].find(m => m.dataset.clue.split(' ').includes(clue.q)), said = $('#cluesay-' + i), text = hit ? 'Marked in yellow. Read the words around it to check the meaning.' : 'No clear match. The text probably says this in other words, so read for the meaning.';
+    await overlay(); const part = $(`.part[data-at="${i}"]`), hits = [...part?.querySelectorAll('[data-clue]') || []].filter(m => m.dataset.clue.split(' ').includes(clue.q)), sheets = new Map(), long = Study.keywords(g.T.d.parts[i]?.qs.find(q => q.id === clue.q)?.q || '').length > 24;
+    // Every page marks its own best sentence. Go to the page that shares the most words with the question.
+    for (const m of hits) { const k = m.closest('[data-page], .page') || part, x = sheets.get(k) || { first: m, words: new Set() }; x.words.add(m.textContent.toLowerCase() || m.getAttribute('x') + m.getAttribute('y')); sheets.set(k, x); }
+    const hit = [...sheets.values()].sort((a, b) => b.words.size - a.words.size)[0]?.first, said = $('#cluesay-' + i), text = hit ? 'Marked in yellow. Read the words around it to check the meaning.' : long ? 'No clear match. The text for this question may be printed in the question itself.' : 'No clear match. The text probably says this in other words, so read for the meaning.';
     if (said) said.textContent = text; if (!hit) return toast(text); toast('Marked in yellow in the text.'); hit.closest('details')?.setAttribute('open', ''); hit.scrollIntoView({ block: 'center', behavior: calm() ? 'auto' : 'smooth' });
   }
   /** Printed pages are pictures, so their marks are drawn on top from the page's stored word positions. */

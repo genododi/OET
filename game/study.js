@@ -32,14 +32,15 @@ const Study = (() => {
     return cut.map(([at, n]) => { const raw = text.slice(at, at + n); return { text: raw.trim(), from: at + raw.match(/^\s*/)[0].length }; }).filter(x => x.text.length > 16 && !x.text.includes('?') && !/^\s*[A-D][).]\s/.test(x.text));
   }
   /** Words of a question found together in one sentence of the text. It points to a likely place and never proves an answer.
-      Returns [[from, to, [question ids]]] in order, and nothing at all when the match is weak. */
+      Returns [[from, to, [question ids]]] in order, and nothing at all when the match is weak.
+      A long question often prints its own text, so two of its many words somewhere else would mean nothing. */
   function clues(text, questions) {
     const lines = sentences(text), found = [];
     for (const q of questions) {
-      const words = keywords(q.q), asked = flat(q.q); let best = null;
+      const words = keywords(q.q), asked = flat(q.q), need = Math.max(2, Math.min(8, Math.ceil(words.length / 6))); let best = null;
       for (const line of lines) {
         if (asked.includes(flat(line.text))) continue;
-        const hits = words.filter(w => new RegExp(`\\b${w}\\b`, 'i').test(line.text)); if (hits.length < 2 || hits.join('').length < 11) continue;
+        const hits = words.filter(w => new RegExp(`\\b${w}\\b`, 'i').test(line.text)); if (hits.length < need || hits.join('').length < 11) continue;
         const score = hits.length * 3 - line.text.length / 1500; if (!best || score > best.score) best = { line, score };
       }
       if (best) for (const m of best.line.text.matchAll(/[a-z][a-z'-]{2,}/gi)) if (words.includes(m[0].toLowerCase())) found.push([best.line.from + m.index, best.line.from + m.index + m[0].length, [q.id]]);
