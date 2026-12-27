@@ -92,7 +92,7 @@ export function complete(unit, pages, skill) {
   const shape = (n, text) => {
     const letters = lettered(text); if (letters.size >= 3) return { prompt: text, choices: ['A', 'B', 'C', 'D'].slice(0, letters.has('D') ? 4 : 3) };
     if (unit.part === 'A') return { prompt: text, choices: skill === 'reading' && n <= 7 && /which text|information (?:comes|about)|In which text/i.test(whole) ? ['A', 'B', 'C', 'D'] : [] };
-    const lines = unit.part && unlettered(text, want); return lines ? { prompt: lines.q, choices: ['A', 'B', 'C', 'D'].slice(0, want), options: lines.o } : { prompt: text, choices: [] };
+    const lines = unit.part && unlettered(text, want); return lines ? { prompt: lines.q, choices: ['A', 'B', 'C', 'D'].slice(0, want), options: lines.o, text } : { prompt: text, choices: [] };
   };
   let added = all.filter(x => !x.had && x.text.replace(/[\W_]/g, '').length > 3).map(x => ({ number: x.n, sourcePage: x.page, kind: x.gap ? 'blank' : 'question', ...(x.gap ? { prompt: x.text, choices: [] } : shape(x.n, x.text)) }));
   // An answer sheet has numbers too, but no questions.
@@ -147,4 +147,141 @@ export function scannedChoices(text, want) {
   // In Part B the text to read follows the choices, so its first line must not look like the rest of the last choice.
   if (want === 3 && rest[3] && /^[a-z]/.test(rest[3].t)) return null;
   return { q: [lines.slice(0, first).map(x => x.t).join('\n'), rest.slice(want).map(x => x.t).join('\n')].filter(Boolean).join('\n\n'), o: o.map((x, i) => ['ABCD'[i], x]) };
+}
+
+/* ---------- Choices ---------- */
+const NOISE = /[A-Za-z]{3}/, SMALL = /^(?:a|an|as|at|be|by|do|go|he|if|in|is|it|me|my|no|of|on|or|so|to|up|us|we|i)$/i;
+/** Drops what an online test prints around its questions, also where the scan misread it ("2©lect one:"). */
+const FOOTER = /^\W*(?:Scanned by CamScanner|PRA[CG]TICE TEST \d+\b.{0,12}|Copyrights? @.*|\[CANDIDATE NO\.?\].*|(?:[SAMPLE] ){1,5}[SAMPLE]|SAMPLE)\W*$/;
+export const offScreen = text => text.split('\n').filter(x => !FOOTER.test(x.trim()) && !SCREEN.test(x.trim()) && !(/answered|Marked|Flag|juestic/i.test(x) && /^\W*(?:\w{0,2}\W+)?(?:Not yet answered|Marked (?:out|ou\w*) (?:of|or)\b.*|\W*\w{0,2}\W*Flag question|juestic)\W*$/i.test(x.trim()))).map(x => x.replace(/^\s*Not yet answered\s+(?=\S)/i, '').replace(/\s*\bMarked out o[fr] [\d.]+.*$/i, '').replace(/\s*\S{0,3}(?:lect|elect) one:\s*$/i, '')).join('\n').replace(/\n{3,}/g, '\n\n').trim();
+/** What one printed line is: a choice with its letter, a choice whose round letter mark was misread, a letter alone, or text. */
+function kindOf(raw) {
+  const line = raw.trim(); let m = /^\(?([A-Ha-h])[).:]?\)?$/.exec(line);
+  if (m) return { lone: m[1].toUpperCase(), t: '' };
+  m = /^(.{0,9}?)(?<![A-Za-z0-9])[([]?([A-Ha-h])(?:[A-Ha-h]\)|[).:\]]|,(?=\s))\)?\s*(\S.*)$/.exec(line);
+  if (m && !/[A-Za-z]{4}/.test(m[1]) && !/^[a-z]\.[a-z]\./i.test(line)) return { l: m[2].toUpperCase(), t: m[3] };
+  m = /^([A-H])[a-h]?\s+([\w“‘"'(<>≥≤].*)$/.exec(line); if (m) return { l: m[1], bare: 1, t: m[2] };
+  m = /^(.{0,9}?)(?:\(?[@©®¥]+\s*\)?|\(\s*\)|\(?[0OQ]\)|[•●○◦▪□☐])\s*(\S.*)$/.exec(line); if (m && !NOISE.test(m[1])) { const x = kindOf(m[2]); return x.l && !x.bare ? x : { mark: 1, t: m[2] }; }
+  return { t: line };
+}
+/** Leading scraps of one or two characters that are not words. */
+const unscrap = text => { let t = text.replace(/^[^\w“"'‘(<>≥≤£$€~±+°µα-ωÀ-ÿ]+(?=\S)/, ''); for (let m; (m = /^(\S{1,2})\s+(?=\S)/.exec(t)) && (m[1] === 'i' || !SMALL.test(m[1])) && !/^\d|^[A-Z]{2}$/.test(m[1]);) t = t.slice(m[0].length).replace(/^[^\w“"'‘(]+(?=\S)/, ''); return t.replace(/\s*[|;]\s*$/, '').replace(/\s+/g, ' ').trim(); };
+/**
+ * Reads the choices printed under a question when their letters stand alone on a line, were misread or are missing.
+ * Every choice must be found and stand in order, otherwise the question keeps its print. Returns { q, o }.
+ */
+export function printedChoices(printed, want, loose = true) {
+  const raw = offScreen(printed).split('\n'), rows = raw.map(kindOf).map((r, i) => ({ ...r, i, end: /[.?!]\s*$/.test(raw[i]) })).filter(r => r.t || r.lone);
+  if (rows.length < want + 1) return null;
+  const isMark = r => r.l || r.mark || r.lone, letters = 'ABCDEFGH';
+  // The question ends where the choices begin: at A, at the first misread mark, or after its question mark.
+  let first = rows.findIndex((r, i) => i && (r.l === 'A' || r.lone === 'A' || r.mark));
+  const later = rows.findIndex((r, i) => i && (r.l === 'B' || r.lone === 'B'));
+  if (first < 0 || later > 0 && later < first) { const stop = rows.findLastIndex((r, i) => i < (later > 0 ? later : rows.length) && /[?:]$/.test(r.t) && !isMark(r)); if (later === 2 && stop < 0) first = 1; else if (stop >= 0) first = stop + 1; else if (rows.length === want + 1 && !rows.some(isMark)) first = 1; else return null; }
+  // A sentence that ends right above the first misread mark is choice A without its mark.
+  if (first > 1 && rows[first]?.mark && rows[first - 1].end && !/[?!]$/.test(rows[first - 1].t) && !isMark(rows[first - 1])) first--;
+  // Single capitals are the letters of a "SAMPLE" stamp or choice letters that lost their line.
+  const lone = rows.slice(first).filter(r => r.lone).length, body = rows.slice(first).filter(r => r.t && !/^\W*\w?\W*$/.test(r.t)); if (body.length < want) return null;
+  const clean = list => { const o = list.map(g => unscrap(g.map(r => r.t).join(' '))); return o.every(x => x.length > 1 && x.length <= 190 && !/_{3}|\b(?:You hear|You now have|Extract \d|Questions? \d)/i.test(x)) && new Set(o).size === o.length ? o : null; };
+  const done = (o, used) => { if (!o) return null; const q = rows.slice(0, first).map(r => r.lone ?? raw[r.i].trim()).filter(x => !/^[A-Z](?: [A-Z])?$/.test(x)).join('\n').trim(), after = used < body.length ? raw.slice(body[used].i).join('\n').trim() : ''; if (want === 3 && /^\W*D[.)]/.test(after)) return null; return q.replace(/[\W\d_]/g, '').length < 5 ? null : { q, after, o: o.map((x, i) => [letters[i], x]) }; };
+  // Without any letters, only a full set of sentences under a question counts, unless the part always has choices.
+  if (!loose && rows.slice(first).filter(r => r.l || r.mark).length < 2 && !(body.length === want && (/[?:]$/.test(rows[first - 1].t) || first === 1 && !rows[0].end && rows[0].t.length > 25) && body.every(r => /^[A-Z(]/.test(r.t) && r.end))) return null;
+  // One line, or one marked line, for each choice.
+  const fits = list => list.every((r, i) => !r.l || r.bare && r.l === 'A' && i !== 0 || r.l === letters[i]) || list.filter((r, i) => r.l === letters[i]).length >= want - 1 && list.every(r => r.l);
+  const starts = body.map((r, i) => isMark(r) ? i : -1).filter(i => i >= 0);
+  if (body.length === want && fits(body)) return done(clean(body.map(r => [r])), want);
+  if (starts.length >= want && starts[0] === 0) {
+    const list = starts.slice(0, want).map(i => body[i]); if (fits(list) && !lone) {
+      let last = starts[want - 1] + 1; const stop = starts[want] ?? body.length; const wide = Math.max(...body.slice(0, last).map(r => r.t.length));
+      while (last < stop && !body[last - 1].end && (/^[a-z(]/.test(body[last].t) || body[last - 1].t.length > wide * .85) && !/^(?:Extract|Questions?|Now look|Text|Part [ABC]\b)/i.test(body[last].t)) last++;
+      return done(clean(starts.slice(0, want).map((s, i) => body.slice(s, i === want - 1 ? last : starts[i + 1]))), last); } }
+  // Some choices lost their letter: the lines between two known ones must split evenly.
+  const near = body.slice(0, want); if (starts.length && (near[0] && isMark(near[0]) || !isMark(near[0])) && near.every((r, i) => !r.l || r.l === letters[i]) && near.some(isMark) && isMark(near[want - 1])) {
+    let last = want; while (last < body.length && !isMark(body[last]) && !body[last - 1].end && /^[a-z(]/.test(body[last].t)) last++;
+    return done(clean(near.map((r, i) => i === want - 1 ? body.slice(i, last) : [r])), last); }
+  // No letters at all: whole sentences that end with a full stop.
+  const groups = [[]]; let used = 0; for (const r of body) { if (isMark(r) && groups.at(-1).length) groups.push([]); groups.at(-1).push(r); used++; if (r.end) { if (groups.length >= want) break; groups.push([]); } }
+  if (!groups.at(-1).length) groups.pop();
+  if (groups.length === want && used === body.length && groups.every(g => g.length <= 2 && g.at(-1).end) && groups.every((g, i) => !g[0].l || g[0].l === letters[i])) return done(clean(groups), used);
+  return null;
+}
+/**
+ * The letter a printed answer stands for among these choices. An answer that spells its choice out must match it:
+ * one file can hold several tests, and a key for another test must never mark this one.
+ */
+export function answerLetter(text, choices) {
+  const m = /^\s*\(?([A-H])\)?(?:[).:\s]+|$)([\s\S]*)$/i.exec(text), letter = m && choices.some(c => c[0] === m[1].toUpperCase()) ? m[1].toUpperCase() : undefined, spelled = (m ? m[2] : text).trim();
+  const words = x => new Set(x.toLowerCase().match(/[a-z0-9]{3,}/g) ?? []), said = words(spelled); if (said.size < 3 || choices.some(c => !c[1])) return { letter };
+  const like = choices.map(c => { const w = words(c[1]); let n = 0; for (const x of said) if (w.has(x)) n++; return [c[0], n / Math.max(1, Math.min(said.size, w.size))]; }), own = like.find(x => x[0] === letter)?.[1] ?? 0; if (own >= .4) return { letter };
+  const best = [...like].sort((a, b) => b[1] - a[1]); return best[0][1] >= .7 && best[0][1] - best[1][1] >= .3 ? { letter: best[0][0] } : { other: 1 };
+}
+/** Leftovers of the scan around a choice: its own letter once more, a misread round mark, a stamp's single capital after the full stop. */
+export const tidyChoice = (letter, text) => text.replace(/^[(\[]?(?:[0OQ]|[@©®¥]+)[)\]]\s*/, '').replace(new RegExp(`^${letter}[.)]\\s+`), '').replace(/^[.,;:|]+\s*(?=[A-Za-z])/, '').replace(/([.?!])\s+(?:[A-Z]|\W)$/, '$1').trim();
+
+/* ---------- Other copies of the same paper ---------- */
+const same = (a, b) => { const x = plain(a.slice(0, 160)).slice(0, 40), y = plain(b.slice(0, 160)).slice(0, 40); if (x.length < 8 || y.length < 8) return x === y && x.length > 3; if (x.slice(0, 24) === y.slice(0, 24)) return true; const w = t => new Set(t.toLowerCase().match(/[a-z]{3,}/g) ?? []), p = w(a.slice(0, 160)), q = w(b.slice(0, 160)); let n = 0; for (const t of p) if (q.has(t)) n++; return n >= 5 && n / Math.max(p.size, q.size) > .75; };
+const full = q => !q.gone && (!q.o || q.o.every(c => c[1]));
+const wordsOf = q => new Set([q.q.slice(0, 400), ...(q.o ?? []).map(c => c[1])].join(' ').toLowerCase().match(/[a-z]{4,}/g) ?? []);
+/** Choices so badly scanned that a clean copy is better. */
+const noisy = q => q.o?.some(c => /[®©~<>|\\]|MED ?C[A-Z]{2}|(?:\s\W){2}/.test(c[1]));
+/** Runs of rising numbers: a part can hold two extracts that both count from 1. */
+const runs = qs => { const out = [[]]; for (const q of qs) { if (out.at(-1).length && q.n <= out.at(-1).at(-1).n) out.push([]); out.at(-1).push(q); } return out; };
+/** The clean question with the same number that shares most of its words with this one, if there is exactly one such. */
+function alike(q, slot) {
+  if (!slot) return null; const w = wordsOf(q), hits = [];
+  for (const x of slot.values()) { const y = wordsOf(x); let n = 0; for (const t of y) if (w.has(t)) n++; if (n >= 7 && n / y.size >= .45) hits.push([x, n / y.size]); }
+  hits.sort((a, b) => b[1] - a[1]); return hits.length && (hits.length < 2 || hits[0][1] - hits[1][1] > .15 || same(hits[0][0].q, hits[1][0].q)) ? hits[0][0] : null;
+}
+/**
+ * A question that is unreadable or lost its choices in one scan is often whole in another copy of the same paper.
+ * Two parts count as copies when at least three questions, and three quarters of those both can show, agree in number and wording.
+ */
+export function fromCopies(parts, donors) {
+  const start = q => plain(q.q.slice(0, 90)).slice(0, 24), at = new Map(), stems = new Map(), clean = new Map(); let filled = 0;
+  for (const d of donors) if (d.part) for (const qs of runs(d.qs)) {
+    const copy = { part: d.part, by: new Map(qs.map(q => [q.n, q])) };
+    for (const q of qs) { if (q.gone) continue; const k = start(q), key = `${d.part}|${q.n}|${k}`; if (k.length > 7) { if (!at.has(key)) at.set(key, []); at.get(key).push(copy); } if (d.part !== 'A' && q.o && full(q)) { const stem = plain(q.q.slice(0, 160)).slice(0, 40); if (stem.length > 24 && !stems.has(stem)) stems.set(stem, q); if (!noisy(q)) { const slot = `${d.part}|${q.n}`; if (!clean.has(slot)) clean.set(slot, new Map()); clean.get(slot).set(stem, q); } } }
+  }
+  const holes = p => qs => qs.filter(q => q.gone || (p.part === 'B' || p.part === 'C') && (!(q.o && full(q)) || noisy(q)));
+  for (const p of parts) {
+    if (!p.part) continue;
+    for (const run of runs(p.qs)) {
+      const bad = holes(p)(run); if (!bad.length) continue;
+      const good = run.filter(q => !q.gone && start(q).length > 7), near = new Map(); let best = null;
+      for (const q of good) for (const d of at.get(`${p.part}|${q.n}|${start(q)}`) ?? []) near.set(d, (near.get(d) ?? 0) + 1);
+      for (const [d, hits] of near) {
+        if (hits < 2) continue; const gives = bad.filter(q => { const x = d.by.get(q.n); return x && full(x) && (p.part === 'A' || x.o) && start(x).length > 7; }).length; if (!gives || best && gives < best.gives) continue;
+        const both = good.filter(q => d.by.has(q.n)), agree = both.filter(q => same(q.q, d.by.get(q.n).q)).length; if (agree < 3 || agree < both.length * .75) continue;
+        if (!best || gives > best.gives || agree > best.agree) best = { d, agree, gives };
+      }
+      for (const q of bad) {
+        const twin = best?.d.by.get(q.n), k = plain(q.q.slice(0, 160)).slice(0, 40), x = twin && full(twin) && (p.part === 'A' || twin.o) && start(twin).length > 7 && (q.gone || same(q.q, twin.q)) ? twin : !q.gone && p.part !== 'A' ? stems.get(k) ?? alike(q, clean.get(`${p.part}|${q.n}`)) : null; if (!x || x === q || noisy(x)) continue;
+        Object.assign(q, { q: x.q, copy: 1 }); if (x.o) q.o = x.o; else delete q.o; if (x.next) q.next = x.next; delete q.gone; delete q.note;
+        // An answer marks the letters of the copy it came with.
+        if (x.o && q.a && !x.o.some(c => c[0] === q.a)) delete q.a; if (!q.a && x.a) q.a = x.a; filled++;
+      }
+    }
+  }
+  return filled;
+}
+/** Some files print their key as "1. B It avoids…". That is no part to answer: it marks the part whose choices it spells out. */
+export function keyParts(parts) {
+  const out = [];
+  for (const p of parts) {
+    const read = p.qs.filter(q => !q.gone), lines = read.filter(q => !q.o && /^\(?[A-D]\)?[).:]?(?:\s+\S|$)/.test(q.q)); let used = false;
+    if (read.length > 2 && lines.length >= read.length * .9) for (const t of out.filter(t => t.part === p.part)) {
+      const queue = runs(p.qs), blocks = runs(t.qs), pairs = [];
+      for (const [i, block] of blocks.entries()) for (const q of block) { const k = (queue[i] ?? []).find(k => k.n === q.n && !k.gone); if (k && q.o && full(q)) pairs.push([q, answerLetter(k.q, q.o), k]); }
+      const spelled = pairs.filter(([, , k]) => k.q.length > 14); if (spelled.length < 3 || spelled.filter(([, x]) => x.letter && !x.other).length < spelled.length * .75) continue;
+      for (const [q, x] of pairs) if (!q.a && x.letter) q.a = x.letter; used = true;
+    }
+    if (!used) out.push(p);
+  }
+  return out;
+}
+/** Note completion is always Part A of Listening, whatever a file's own headings say. */
+export function notesPart(p) {
+  if (p.part !== 'B' && p.part !== 'C' || !p.sound?.length && !/listening/i.test(p.name)) return;
+  const read = p.qs.filter(q => !q.gone), gaps = read.filter(q => !q.o && /\(\d{1,2}\)|_{3,}/.test(q.q));
+  if (gaps.length > 3 && gaps.length >= read.length * .8 && gaps.every(q => q.n <= 24)) { p.name = p.name.replace(/\bPart [BC]\b/, 'Part A'); p.part = 'A'; }
 }

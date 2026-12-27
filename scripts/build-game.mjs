@@ -6,7 +6,7 @@ import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { runnerImport } from 'vite';
 import { extraTests } from './game-extra-tests.mjs';
-import { complete, lastChoice, readKey, scannedChoices } from './game-questions.mjs';
+import { answerLetter, complete, fromCopies, keyParts, notesPart, lastChoice, offScreen, printedChoices, readKey, scannedChoices, tidyChoice } from './game-questions.mjs';
 import { transcripts } from './game-transcripts.mjs';
 import { rolePlays, writingPapers } from './game-papers.mjs';
 
@@ -22,10 +22,11 @@ const supplied = (await json('src/data/desktopMaterials.generated.json')).files,
 for (const f of [...supplied, ...imported]) if (!files.has(f.sha256)) files.set(f.sha256, f);
 const addTranscripts = await transcripts(files);
 
-const index = [], packs = [];
+const index = [], packs = [], copies = [];
 const tight = text => text.replace(/\n[ \t]*(?:\n[ \t]*)+/g, '\n');
 const add = async (entry, test) => {
   if (test) {
+    if (entry.set !== 'files') copies.push(...test.parts.map(p => ({ part: p.part, qs: p.qs })));
     await addTranscripts(test);
     // A printed page often serves several parts, so each page is stored once and the parts point to it.
     const pages = [], seen = new Map(), point = list => list?.map(p => { const k = `${p.u}|${p.x}`; if (!seen.has(k)) { seen.set(k, pages.length); pages.push(p); } return seen.get(k); });
@@ -42,22 +43,33 @@ const add = async (entry, test) => {
   }
   index.push(entry);
 };
-/** Splits "A. one  B. two" options out of a printed question, or keeps the print as it is. */
-function question(n, printed, extra = {}) {
+/** What follows a question belongs to it only up to the next question's number. */
+const rest = (text, n) => { const at = text.search(new RegExp(`^[ \\t]*${n + 1}(?:[.)]|[ \\t]*$|[ \\t]+[A-Z])`, 'm')); return (at < 0 ? text : text.slice(0, at)).trim(); };
+/** Splits "A. one  B. two" options out of a printed question, or keeps the print as it is. `free` holds how many choices such a question has when its sheet did not say it had any. */
+const question = (...given) => { const got = readQuestion(...given); return got.o ? { ...got, o: got.o.map(([letter, text]) => [letter, tidyChoice(letter, text)]) } : got; };
+function readQuestion(n, printed, extra = {}, free = null) {
   // Some papers print "ANSWER:" after each question, and some put choice D on C's line.
-  const text = printed.replace(/^[ \t]*Feedback\s*\n\s*Your answer is[\s\S]*/im, '').replace(/[ \t]*\bANSWERS?(?:\s*:(?!\s*_)|\s*-{3}|[ \t]*$|[ \t]+Part [ABC]\b)[^\n]*/gm, '').replace(/^([ \t]*C[.)].+?)[ \t]+(D[.)][ \t]+\S)/gm, '$1\n$2').trim(), at = letter => [...text.matchAll(new RegExp(`(^|\\n)[ \\t]*(?:\\([${letter}${letter.toLowerCase()}]\\)|[${letter}${letter.toLowerCase()}][).:]|${letter}(?=[ \\t]+\\S))[ \\t]*`, 'g'))].map(m => [letter, m.index, m.index + m[0].length]);
+  const text = offScreen(printed.replace(/^[ \t]*Feedback\s*\n\s*Your answer is[\s\S]*/im, '')).replace(/[ \t]*\bANSWERS?(?:\s*:(?!\s*_)|\s*-{3}|[ \t]*$|[ \t]+Part [ABC]\b)[^\n]*/gm, '').replace(/^([ \t]*C[.)].+?)[ \t]+(D[.)][ \t]+\S)/gm, '$1\n$2').trim();
+  const at = letter => [...text.matchAll(new RegExp(`(^|\\n)[ \\t]*(?:\\([${letter}${letter.toLowerCase()}]\\)|[${letter}${letter.toLowerCase()}][).:]${letter < 'E' ? `|${letter}(?=[ \\t]+\\S)` : ''})[ \\t]*`, 'g'))].map(m => [letter, m.index, m.index + m[0].length]);
   // Read backwards from the last options, so "A patient…" at the start of a question is not taken for option A.
-  let found = [];
-  for (const letters of ['ABCD', 'ABC']) {
-    let end = Infinity; const got = [];
-    for (const letter of [...letters].reverse()) { const hit = at(letter).filter(m => m[1] < end).at(-1); if (!hit) break; got.unshift(hit); end = hit[1]; }
-    if (got.length === letters.length && got[0][1] > 0) { found = got; break; }
-  }
-  if (extra.o && found.length >= 3) {
+  let whole = null;
+  const sets = extra.o || free ? [...(free?.includes(5) ? ['ABCDEFGH', 'ABCDEFG', 'ABCDEF', 'ABCDE'] : []), 'ABCD', 'ABC'] : [];
+  // A few prints run into the next question, where only reading forwards from the first options works.
+  for (const forwards of [false, true]) for (const letters of sets) {
+    let end = forwards ? 0 : Infinity; const found = [];
+    for (const letter of forwards ? letters : [...letters].reverse()) { const hits = at(letter), hit = forwards ? hits.find(m => m[1] > end) : hits.filter(m => m[1] < end).at(-1); if (!hit) break; if (forwards) found.push(hit); else found.unshift(hit); end = hit[1]; }
+    if (found.length !== letters.length || !found[0][1]) continue;
     const [last, after] = lastChoice(text.slice(found.at(-1)[2])), next = /^(?:Now look at|Extract \d|QUESTIONS? \d)/i.test(after);
-    return { n, ...extra, q: `${text.slice(0, found[0][1]).trim()}${after && !next ? `\n\n${after}` : ''}`, o: found.map(([letter, , start], i) => [letter, (i === found.length - 1 ? last : text.slice(start, found[i + 1][1])).replace(/\s+/g, ' ').trim()]), ...(next ? { next: after } : {}) };
+    const got = { n, ...extra, q: `${text.slice(0, found[0][1]).trim()}${after && !next ? `\n\n${rest(after, n)}` : ''}`.trim(), o: found.map(([letter, , start], i) => [letter, (i === found.length - 1 ? last : text.slice(start, found[i + 1][1])).replace(/\s+/g, ' ').trim()]), ...(next ? { next: after } : {}) };
+    if (got.o.every(x => x[1] && x[1].length < 170 && !/(?:^|\s)[(]?[B-E][.)]\s+\S/.test(x[1]))) return got;
+    if (!forwards && letters.length < 5) whole ??= got;
   }
-  return { n, ...extra, q: text, ...(extra.o ? { o: extra.o.map(letter => [letter, '']) } : {}) };
+  // The plain reading failed, so look for letters that stand alone, were misread or are missing.
+  if (extra.o || free) for (const want of [...new Set([...(free ?? []), ...(extra.o ? [extra.o.length] : [])])]) {
+    const got = printedChoices(text, want, !free || free.length < 3); if (!got) continue; const next = /^(?:Now look at|Extract \d|QUESTIONS? \d)/i.test(got.after);
+    return { n, ...extra, q: `${got.q}${got.after && !next ? `\n\n${rest(got.after, n)}` : ''}`.trim(), o: got.o, ...(next ? { next: got.after } : {}) };
+  }
+  return whole ?? { n, ...extra, q: text, ...(extra.o ? { o: extra.o.map(letter => [letter, '']) } : {}) };
 }
 const watermark = /^(?:edubenchmark\.com(?:\/.*)?|(?:om|k\.c|ar|m|ch|en|ub|ed))$/i;
 const clean = text => text.split('\n').map(x => x.trim()).filter(x => !watermark.test(x)).join('\n').replace(/\n{3,}/g, '\n\n').trim();
@@ -178,7 +190,7 @@ await fs.writeFile(path.join(out, 'tests/cards.json'), JSON.stringify(cards));
 
 /* The learner's own OET and AMR files: every file with questions, minus copies of the tests above */
 const own = new Set(benchmark.entries.map(e => e.sourceSha256)), byQuestions = new Map();
-const keyLetter = text => /^\s*\(?([A-D])\)?(?:[).:\s]|$)/i.exec(text)?.[1].toUpperCase();
+const skillOf = u => u.recordings.length || u.skills.includes('listening') && !u.skills.includes('reading') ? 'listening' : 'reading';
 for (const [sha, about] of Object.entries((await json('public/material-practice/index.json')).files)) {
   // The mini mock's Part C has one readable question here and all three in game-extra-tests.mjs.
   if (own.has(sha) || !files.has(sha) || sha.startsWith('47a6498b')) continue;
@@ -214,17 +226,29 @@ for (const { sha, sheet, units, found } of byQuestions.values()) {
     const own_ = u.questions.length > 0, at = own_ ? place++ : `x${extra++}`, more = found.get(u);
     const left = []; for (const passage of u.passages ?? []) left.push(...await pagesOf(passage.sourceSha256, passage.pages));
     const key = u.questions.find(q => q.answer)?.answer ?? null, keyDoc = key?.source ?? u.answerSources[0];
-    parts.push({ name: u.label || `Part ${parts.length + 1}`, ...(units.some(x => !x.questions.length) ? { m: String(at) } : {}), ...(u.part ? { part: u.part } : {}), ...(u.notice ? { notice: u.notice } : {}), ...(more?.missing.length ? { gone: more.missing.length } : {}), ...(left.length ? { left, ...(more?.missing.length ? { print: await pagesOf(u.sourceSha256, u.pages) } : {}) } : { print: await pagesOf(u.sourceSha256, u.pages) }),
+    parts.push({ name: u.label || `Part ${parts.length + 1}`, m: String(at), ...(u.part ? { part: u.part } : {}), ...(u.notice ? { notice: u.notice } : {}), ...(left.length ? { left, ...(more?.missing.length ? { print: await pagesOf(u.sourceSha256, u.pages) } : {}) } : { print: await pagesOf(u.sourceSha256, u.pages) }),
       ...(u.recordings.length || !own_ && hears.length === 1 ? { ...(u.recordings.length ? {} : { guess: 1 }), sound: (u.recordings.length ? u.recordings : hears).map(id => sheet.documents.find(d => d.id === id || d.sha256 === id)).filter(Boolean).map(d => ({ u: d.assetPath, l: d.filename })) } : {}), ...(keyDoc?.assetPath ? { key: original(keyDoc, key?.page) } : {}),
       qs: inOrder(u.questions.map((q, i) => [q, `${at}-${i}`]), [...more?.added ?? [], ...(more?.missing ?? []).map(n => ({ number: n, gone: 1 }))]).map(([q, id]) => {
-        if (q.gone) return { n: q.number, id: `${at}-n${q.number}`, q: 'This question could not be read from your file. Find it by its number on the printed page.', ...(u.part === 'B' || u.part === 'C' ? { o: ['A', 'B', 'C', ...(u.questions.some(x => x.choices.includes('D')) || more.added.some(x => x.choices.includes('D')) ? ['D'] : [])].map(x => [x, '']) } : {}) };
-        const print = more?.better?.get(q) ?? q, o = print.choices.length > 1 ? print.choices : undefined, letter = q.answer?.text && o ? keyLetter(q.answer.text) : undefined, a = o ? (o.includes(letter) ? letter : undefined) : q.answer?.text, about = { id: id ?? `${at}-n${q.number}`, ...(o ? { o } : {}), ...(a ? { a } : {}), ...(q.answer?.text && !a ? { note: `Printed answer: ${q.answer.text}` } : {}) };
-        return print.options ? { n: q.number, ...about, q: print.prompt, o: o.map((x, i) => [x, print.options[i]]) } : question(q.number, print.prompt, about); }) });
+        if (q.gone) return { n: q.number, id: `${at}-n${q.number}`, gone: 1, q: 'This question could not be read from your file. Find it by its number on the printed page.', ...(u.part === 'B' || u.part === 'C' ? { o: ['A', 'B', 'C', ...(u.questions.some(x => x.choices.includes('D')) || more.added.some(x => x.choices.includes('D')) ? ['D'] : [])].map(x => [x, '']) } : {}) };
+        const print = more?.better?.get(q) ?? q, about = { id: id ?? `${at}-n${q.number}`, ...(print.choices.length > 1 ? { o: print.choices } : {}) };
+        // Part A of the exam has no printed choices. Elsewhere the sheet may have missed them.
+        const read = question(q.number, print.text ?? print.prompt, about, u.part === 'A' ? ((print.text ?? print.prompt).match(/^\s*(?:@|©|\(?[A-D][).])\s*\S/gm)?.length ?? 0) >= 3 ? [4, 3] : null : u.part === 'B' ? [3, 4] : u.part ? skillOf(u) === 'listening' ? [3, 4] : [4, 3] : [5, 4, 3]);
+        const got = print.options && !read.o?.every(x => x[1]) && !print.options.some(x => /^[A-H][.)]\s/.test(x)) ? { n: q.number, ...about, q: print.prompt, o: print.choices.map((x, i) => [x, print.options[i]]) } : read;
+        const key_ = q.answer?.text && got.o ? answerLetter(q.answer.text, got.o) : {}, a = got.o ? key_.letter : q.answer?.text;
+        return { ...got, ...(a ? { a } : {}), ...(q.answer?.text && !a && !key_.other ? { note: `Printed answer: ${q.answer.text}` } : {}) }; }) });
   }
   const skills = (units.some(u => u.questions.length) ? units.filter(u => u.questions.length) : units).flatMap(u => u.skills), sound_ = parts.some(p => p.sound?.length), order = sound_ ? ['listening', 'reading'] : ['reading', 'listening'];
-  ownTests.push([{ id: `file-${sha.slice(0, 16)}`, k: 'test', s: order.sort((a, b) => skills.filter(x => x === b).length - skills.filter(x => x === a).length)[0], set: 'files', title: files.get(sha).filename.replace(/\.\w{2,4}$/, '').replace(/[_\s]+/g, ' ').trim(), ...(sound_ ? { audio: 1 } : {}) }, { paper: files.get(sha).assetPath, parts }]);
+  ownTests.push([{ id: `file-${sha.slice(0, 16)}`, k: 'test', s: order.sort((a, b) => skills.filter(x => x === b).length - skills.filter(x => x === a).length)[0], set: 'files', title: files.get(sha).filename.replace(/\.\w{2,4}$/, '').replace(/[_\s]+/g, ' ').trim(), ...(sound_ ? { audio: 1 } : {}) }, { paper: files.get(sha).assetPath, parts: keyParts(parts) }]);
 }
 ownTests.push(...await extraTests(start => [...files.values()].find(f => f.sha256.startsWith(start)), textOf));
+const whole = copies.concat(ownTests.flatMap(([, t]) => t.parts)); let filled = 0;
+// A copy that was completed first can complete the next one.
+const ownParts = ownTests.flatMap(([, t]) => t.parts); ownParts.forEach(notesPart); for (let i = 0, got = 1; i < 3 && got; i++) filled += got = fromCopies(ownParts, whole);
+for (const [, t] of ownTests) {
+  const moved = t.parts.some((p, i) => p.m !== undefined && p.m !== String(i));
+  for (const p of t.parts) { const gone = p.qs.filter(q => q.gone).length; if (gone) p.gone = gone; else if (p.left) delete p.print; if (!moved) delete p.m; for (const q of p.qs) { delete q.gone; delete q.copy; } }
+}
+console.log(`${filled} questions completed from other copies of the same paper.`);
 const share = ([, t]) => { const qs = t.parts.flatMap(p => p.qs); return qs.filter(q => q.a).length / qs.length; };
 for (const [entry, test] of ownTests.sort((a, b) => share(b) - share(a) || a[0].title.localeCompare(b[0].title, 'en', { numeric: true }))) await add(entry, test);
 
