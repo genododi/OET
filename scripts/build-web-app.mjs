@@ -4,7 +4,7 @@ import { execFileSync } from 'node:child_process';
 const base = '/OET/';
 const assets = (await readdir('dist/assets')).filter(name => /\.(?:js|css|woff2?|wasm)$/.test(name)).sort();
 // The game opens offline with its question bank and test list. Its clips and full tests are saved when they are first used.
-const game = [...['index.html', 'style.css', 'art.js', 'game.js', 'tests/index.json'].map(name => `game/${name}`), ...(await readdir('dist/game/data')).sort().map(name => `game/data/${name}`)];
+const game = [...['index.html', 'style.css', 'art.js', 'voice.js', 'reviews.js', 'study.js', 'usmle.js', 'more.js', 'game.js', 'tests/index.json'].map(name => `game/${name}`), ...(await readdir('dist/game/data')).sort().map(name => `game/data/${name}`)];
 const files = ['index.html', 'manifest.webmanifest', 'apple-touch-icon.png', 'stethoscope-icon.svg', 'app-icons/stethoscope-192.png', 'app-icons/stethoscope-512.png', 'icons.svg', 'recent-materials.json', 'imported-resources/catalog.json', 'material-practice/index.json', ...game, ...assets.map(name => `assets/${name}`)];
 const hash = createHash('sha256');
 const commit = execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();

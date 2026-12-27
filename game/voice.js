@@ -63,7 +63,7 @@ const Voice = (() => {
         if (done) break;
       }
       if (!text.trim()) throw fail('upstream_error'); return { text };
-    }, { own: mac ? 'the mentor on this Mac' : 'the Anthropic key you saved on your OET site' });
+    }, { own: mac ? 'the mentor on this Mac' : 'the Anthropic key saved in this browser' });
   }
 
   /** Records the learner: one file for the whole talk and one for each turn. */

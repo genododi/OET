@@ -7,7 +7,7 @@ import { tips } from '../src/data/tips';
 import { pearlsPitfalls } from '../src/data/pearlsPitfalls';
 import { dailyPearls } from '../src/data/dailyPearls';
 import { guideSections } from '../src/data/guide';
-import { notebookLessons, notebookWritingChecklist } from '../src/data/notebookNotes';
+import { notebookLessons, notebookSource, notebookWritingChecklist } from '../src/data/notebookNotes';
 import { mentorCurriculum } from '../src/data/mentorCurriculum';
 import { mentorReferences } from '../src/data/mentorReferences';
 import { bookPdfs } from '../src/data/books';
@@ -17,6 +17,8 @@ import { eslLabListening, engVidLessons } from '../src/data/externalLearning';
 import { usmleBankByStep } from '../src/data/usmleTaskBank';
 import { usmleOfficialResources } from '../src/data/usmleCourses';
 import { LAB_CATEGORIES } from '../src/data/labValues';
+import { dailyOetProgression } from '../src/data/dailyOetProgression';
+import { ashganGuideMeta, ashganRelatedTelegram } from '../src/data/ashganGuide';
 import { studyTools, priorityCollections } from '../src/lib/studyNavigation';
 import { practiceModules } from '../src/data/practice';
 import { buildPracticeSession } from '../src/lib/sessionBuilder';
@@ -89,15 +91,22 @@ const about = (title: string) => (['listening', 'reading', 'writing', 'speaking'
 const booked = new Set(bookPdfs.map(book => book.pdfPath));
 save('library', [
   ...guideSections.map(g => ({ kind: 'guide', skill: about(g.title), id: g.id, title: g.title, list: g.content })),
-  ...mentorCurriculum.map(m => ({ kind: 'lesson', skill: m.subtest, id: m.id, title: m.title, text: m.goal, list: m.steps, check: m.checkpoint })),
+  ...mentorCurriculum.map(m => ({ kind: 'lesson', skill: m.subtest, id: m.id, title: m.title, text: m.goal, list: m.steps, check: m.checkpoint, ...(/^(?:listen|read)-[abc]$/.test(m.id) ? { part: m.id.slice(-1).toUpperCase() } : {}) })),
   ...notebookLessons.map((n, i) => ({ kind: 'note', skill: 'writing', id: `note-${i}`, title: n.title, text: n.text, practice: n.task })),
   { kind: 'note', skill: 'writing', id: 'note-checklist', title: 'Writing checklist', list: notebookWritingChecklist },
+  { kind: 'note', skill: 'writing', id: 'note-report', title: notebookSource.title, text: `A report NotebookLM wrote from ${notebookSource.sourceCount} of your sources, brought in on ${notebookSource.importedAt}. Rules it could not support, such as fixed word limits, are marked in the summary.`, by: 'Study summary, text file', url: 'notebook-notes/oet-writing-guide.md' },
+  { kind: 'note', skill: 'writing', id: 'note-notebook', title: 'Open the original notebook', text: 'Needs your own Google access. Later changes there do not reach this page.', by: 'NotebookLM', url: notebookSource.url },
+  { kind: 'note', skill: 'reading', id: 'note-reading', title: 'Read for evidence', text: 'Note the setting and audience, read the question for its purpose, then go back to the passage for the proof.', list: ['Write your answer before you check the key.', 'Copy the phrase that supports it.', 'Explain why each wrong choice does not fit the passage.'] },
+  { kind: 'note', skill: 'speaking', id: 'note-speaking', title: 'John Davies: explore the patient’s concerns', text: 'A busy accountant is worried about an investigation and about time away from work. Prepare for 3 minutes, then speak for 5. He says: “I’m worried about the procedure, and I can’t keep taking time off work.”', list: ['Open with a question and find out what worries him most.', 'Acknowledge the worry without making guarantees.', 'Ask permission to explain, then use short, clear sections.', 'Invite questions, check understanding and agree the next steps.'] },
+  { kind: 'note', skill: 'listening', id: 'note-listening', title: 'Use original recordings', text: 'Written transcripts and AI audio overviews are not original OET recordings. Practise with the recorded tests, which come with their own questions and keys.', practice: 'Open Full tests, choose Listening and do one part with its key.' },
   ...bookPdfs.map(b => ({ kind: 'link', skill: about(b.title), id: b.id, title: b.title, text: b.description, by: `${b.author}, PDF`, url: b.pdfPath.slice(1) })),
   ...studyResources.filter(r => !r.localPath || !booked.has(r.localPath)).map(r => ({ kind: 'link', skill: r.subtest === 'general' ? '' : r.subtest, id: r.id, title: r.title, text: r.description, by: r.sourceLabel, url: r.localPath?.slice(1) ?? r.sourceUrl })),
   ...mentorReferences.map(r => ({ kind: 'link', skill: r.skills.length === 1 ? r.skills[0] : '', id: r.id, title: r.title, text: r.teachingNote ?? '', by: `${r.author}, ${r.kind.toLowerCase()}`, url: r.url })),
   ...youtubeVideoSamples.map((v, i) => ({ kind: 'link', skill: v.subtest, id: `video-${i}`, title: v.title, text: v.note, by: `${v.provider}, video`, url: v.url })),
   ...eslLabListening.map((x, i) => ({ kind: 'link', skill: 'listening', id: `esl-${i}`, title: x.title, text: x.use, by: `ESL Lab${x.level ? `, ${x.level.toLowerCase()}` : ''}`, url: x.url })),
   ...engVidLessons.map((x, i) => ({ kind: 'link', skill: x.skill === 'vocabulary' ? '' : x.skill ?? '', id: `engvid-${i}`, title: x.title, text: x.use, by: 'engVid, video lesson', url: x.url })),
+  { kind: 'link', skill: '', id: 'ashgan-page', title: `${ashganGuideMeta.groupName}, Facebook page`, text: 'Dr Ashgan’s public OET page.', by: 'Study group', url: ashganGuideMeta.facebookPageUrl },
+  ...ashganRelatedTelegram.map((t, i) => ({ kind: 'link', skill: '', id: `telegram-${i}`, title: t.label, text: t.visibility === 'private' ? 'A private Telegram study group. You join it with an invitation.' : t.note.replace(/^Public channel — /, 'A public channel: ').replace(/; preview at .*$/, '.'), by: 'Telegram', url: t.url })),
   ...walkthroughs.map(w => ({ kind: 'walkthrough', skill: w.skill, id: w.id, title: w.title, format: w.format, steps: w.steps, material: w.material, question: w.question, answer: w.answer, reasoning: w.reasoning, transfer: w.transfer })),
   ...dailyPearls.map((p, i) => ({ kind: 'daily', skill: p.skill, id: `daily-${i}`, title: p.title, text: p.pearl, avoid: p.pitfall, practice: p.practice })),
   ...pearlsPitfalls.map(p => ({ kind: p.type, skill: p.subtest, id: p.id, title: p.title, text: p.description })),
@@ -110,6 +119,9 @@ save('usmle', [
   ...usmleOfficialResources.map(r => ({ link: r.name, text: r.description, by: `${r.step}. ${r.access}`, url: r.url })),
 ]);
 save('tools', [...priorityCollections.map(c => ({ id: c.id, label: c.label, text: c.description, group: 'collections' })), { id: 'reviews', label: 'My test reviews', text: 'Mentor reviews of the tests you marked Done.', group: 'collections' }, ...studyTools.map(t => ({ id: t.id, label: t.label, text: t.description, group: t.category }))]);
+
+/** Each daily stage of the site: its focus, the one thinking skill it adds, and one task for each OET skill. */
+save('challenge', dailyOetProgression.map(d => ({ n: d.stage, f: d.focus, r: d.reasoningLayers.at(-1), l: [d.taskIds.listening, d.taskIds.reading, d.taskIds.writing, d.taskIds.speaking] })));
 
 mkdirSync(`${here}audio`, { recursive: true });
 for (const task of listening) {

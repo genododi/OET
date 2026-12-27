@@ -8,16 +8,19 @@ import { runnerImport } from 'vite';
 import { extraTests } from './game-extra-tests.mjs';
 import { answerLetter, complete, fromCopies, keyParts, notesPart, lastChoice, offScreen, printedChoices, readKey, scannedChoices, tidyChoice } from './game-questions.mjs';
 import { transcripts } from './game-transcripts.mjs';
+import { usmleLibrary } from './game-usmle.mjs';
 import { rolePlays, unshift, writingPapers } from './game-papers.mjs';
 
 // Usage: node scripts/build-game.mjs [folder] [--packs]. An artifact takes fewer files than a website, so --packs groups the tests.
 const packed = process.argv.includes('--packs'), out = process.argv.slice(2).find(x => !x.startsWith('--')) || 'dist/game';
 const json = async file => JSON.parse(await fs.readFile(file, 'utf8'));
 await fs.mkdir(path.join(out, 'tests'), { recursive: true });
-for (const name of ['index.html', 'style.css', 'art.js', 'reviews.js', 'game.js']) await fs.copyFile(`game/${name}`, path.join(out, name));
+for (const name of ['index.html', 'style.css', 'art.js', 'reviews.js', 'study.js', 'usmle.js', 'more.js', 'game.js']) await fs.copyFile(`game/${name}`, path.join(out, name));
 const mentorModel = /MENTOR_MODEL = '([\w.-]+)'/.exec(await fs.readFile('src/lib/mentorApi.ts', 'utf8'))?.[1]; if (!mentorModel) throw Error('The mentor model name was not found.');
 await fs.writeFile(path.join(out, 'voice.js'), (await fs.readFile('game/voice.js', 'utf8')).replace('__MENTOR_MODEL__', mentorModel));
 for (const folder of ['data', 'audio']) await fs.cp(`game/${folder}`, path.join(out, folder), { recursive: true });
+
+await usmleLibrary(out);
 
 /* Every supplied file, once */
 const supplied = (await json('src/data/desktopMaterials.generated.json')).files, imported = (await json('public/imported-resources/catalog.json')).files, files = new Map();

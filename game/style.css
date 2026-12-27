@@ -43,7 +43,7 @@ main:focus, h1:focus, h2:focus { outline: none; }
 /* The hospital */
 .scene { position: relative; isolation: isolate; background: var(--sky); padding-top: 1.6rem; overflow: hidden; } .sky { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
 .town { display: grid; grid-template-columns: minmax(0, 1fr) 17.5rem; grid-template-areas: 'intro intro' 'building board'; gap: 0 1.75rem; width: min(100% - 2rem, 76rem); margin-inline: auto; align-items: end; }
-.intro { grid-area: intro; display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1.4rem; } .intro h1 { margin: 0; } .intro p { margin: 0; flex: 1; font-size: 1.15rem; }
+.intro { grid-area: intro; display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1.4rem; } .intro h1 { margin: 0; } .intro p { margin: 0; flex: 1 1 14rem; font-size: 1.15rem; }
 .building { grid-area: building; } .roof { position: relative; display: block; text-decoration: none; } .roof svg { width: 100%; height: auto; }
 .sign { display: block; padding: .55rem .9rem .75rem; background: var(--card); color: var(--ink); line-height: 1.3; } .sign b { display: block; font-family: Fredoka, system-ui, sans-serif; font-weight: 600; font-size: 1.2rem; } .sign small { display: block; color: var(--soft); }
 .roof .sign { position: absolute; left: 24%; bottom: 46px; max-width: 34%; border-radius: 10px; padding-bottom: .55rem; }
@@ -158,3 +158,20 @@ mark { background: var(--mark); color: inherit; padding: 0 .15em; border-radius:
 .saved-review { max-width: 56rem; margin-bottom: .8rem; border-left: 8px solid var(--ward); } .saved-review > summary { min-height: 44px; align-content: center; cursor: pointer; } .saved-review > summary > span { display: inline-block; vertical-align: middle; max-width: calc(100% - 2rem); } .saved-review > summary small { display: block; color: var(--soft); } .saved-review[open] > summary { margin-bottom: 1rem; } .saved-review h2 { font-size: 1.3rem; } .saved-review h3 { margin-top: 1.1rem; } .saved-review .said-list { padding: 0; }
 .mentor { margin-bottom: 1.2rem; padding: 1rem 1.2rem; border-radius: 12px; background: light-dark(#fffaf0, #3a2950); } .mentor > :last-child { margin-bottom: 0; }
 .missed { display: grid; gap: .6rem; margin-bottom: 1rem; list-style: none; } .missed li { padding: .8rem 1rem; border-radius: 12px; background: var(--badbg); } .missed b { overflow-wrap: anywhere; } .missed li > b, .missed span { display: block; }
+
+/* ---------- USMLE, readiness, notes, lessons, offline ---------- */
+.tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.2rem; } .tabs a { display: inline-flex; align-items: center; min-height: 44px; padding: .4rem 1rem; border: 2px solid var(--soft); border-radius: 12px; background: var(--card); text-decoration: none; } .tabs a[aria-current] { background: var(--act); color: var(--onact); border-color: var(--act); }
+.stem { max-width: 46rem; margin-bottom: 1rem; } .stem:focus { outline: none; } .stem p { text-wrap: pretty; } .verdict > p { max-width: 46rem; }
+.shots figure { margin: 0 0 1rem; } .shots img { display: block; max-width: 100%; height: auto; border: 2px solid var(--line); border-radius: 8px; background: #fff; }
+.opts [aria-pressed=true] { border-color: var(--act); box-shadow: inset 0 0 0 2px var(--act); }
+.numbers .flagged { border-style: dashed; border-width: 3px; }
+.facts { display: flex; flex-wrap: wrap; gap: .8rem 2.4rem; } .facts dt { color: var(--soft); } .facts dd { margin: 0; font: 600 1.7rem Fredoka, system-ui, sans-serif; }
+.pdfs .card { display: flex; flex-direction: column; gap: .3rem; align-items: flex-start; } .pdfs .card > b a { display: inline; height: auto; padding: 0; border: 0; background: none; text-decoration: underline; } .hist + form { margin-top: 1rem; } .pdfs small { color: var(--soft); } .pdfs .tick { min-height: 44px; }
+.move { margin-bottom: 1.4rem; border-left: 8px solid var(--ward); } .ready { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 1rem; margin-bottom: 1.4rem; list-style: none; } .ready .card { border-top: 8px solid var(--ward); } .ready .bar { margin-bottom: .8rem; }
+.notebox { display: block; max-width: 46rem; margin: 1rem 0; } .notebox small, .scores small { display: block; color: var(--soft); font-weight: 400; } .scores { margin-top: 1rem; }
+.why textarea { min-height: 4.2rem; } .links + .links { margin-top: 0; }
+.clues { align-items: end; margin-bottom: 1rem; } .clues label { flex: 0 1 14rem; } .clues .note { flex: 1 1 100%; margin: 0; }
+.shot { position: relative; } .shot img { display: block; margin: 0; } .shot svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; } .shot rect { fill: #ffd400; opacity: .42; }
+.allparts ~ .card, .heard ~ .card { margin-top: 1rem; }
+.stage { display: flex; flex-direction: column; gap: .4rem; align-items: flex-start; } .stage p { margin: 0; } .stage .btn { margin-top: auto; } .move .chips { margin-bottom: 1rem; }
+::placeholder { color: var(--soft); opacity: 1; }
