@@ -48,6 +48,8 @@ export async function transcripts(files) {
   /** Adds the transcripts to a test, and to each part the second where it starts in each of its recordings. */
   return async function addTranscripts(test) {
     const said = [], at = new Map();
+    // A part restored by game-questions.mjs keeps the paper's recording only if that part is heard in it.
+    for (const p of test.parts) if (p.guess) { delete p.guess; const s = p.sound[0]; if (!read.has(s.u)) read.set(s.u, await make(s.u)); if (!(read.get(s.u)?.starts[p.part] > 0)) delete p.sound; }
     for (const s of [...(test.sound || []), ...test.parts.flatMap(p => p.sound || [])]) {
       if (!read.has(s.u)) read.set(s.u, await make(s.u)); const got = read.get(s.u); if (!got) continue;
       if (!at.has(s.u)) { at.set(s.u, said.length); said.push(got.said); } s.t = at.get(s.u);

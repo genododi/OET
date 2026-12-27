@@ -28,13 +28,16 @@ test('the study desk opens the game, and the game leads back', async ({ page }) 
 test('a full Listening paper is marked and its answers are kept', async ({ page }) => {
   await page.goto('game/index.html#test-benchmark-listening-1');
   await expect(page.locator('audio')).toHaveAttribute('src', /^https:\/\/github\.com\/genododi\/OET\/releases\//);
-  await page.getByRole('button', { name: 'Part B', exact: true }).click();
-  await page.locator('.tq').first().getByRole('radio').first().check();
+  const partB = page.getByRole('region', { name: 'Part B' });
+  await partB.getByRole('radio').first().check();
+  await expect(page.getByRole('button', { name: 'Part B', exact: true })).toHaveAttribute('aria-current', 'true');
+  await expect(page.locator('#answered')).toHaveText('1 of 42 answered');
   await page.reload();
-  await expect(page.locator('.tq').first().getByRole('radio').first()).toBeChecked();
-  await page.getByRole('button', { name: 'Finish this part' }).click();
-  await page.getByRole('button', { name: 'Finish this part' }).click();
-  await expect(page.locator('#marked')).toContainText('of 6 right');
+  await expect(partB.getByRole('radio').first()).toBeChecked();
+  await page.getByRole('button', { name: 'Finish Part B' }).click();
+  await page.getByRole('button', { name: 'Finish Part B' }).click();
+  await expect(page.locator('#marked-1')).toContainText('of 6 right');
+  await expect(page.locator('#marked-0')).toHaveCount(0);
   expect(await page.evaluate(() => Object.keys(localStorage).some(key => key === 'oet-hospital-shift:test-benchmark-listening-1'))).toBe(true);
 });
 
@@ -42,11 +45,45 @@ test('typed answers accept the printed alternatives', async ({ page }) => {
   await page.goto('game/index.html#test-official-listening-1');
   await page.getByLabel('Answer 2', { exact: true }).fill('His right leg');
   await page.getByLabel('Answer 3', { exact: true }).fill('mild');
-  await page.getByRole('button', { name: 'Finish this part' }).click();
-  await page.getByRole('button', { name: 'Finish this part' }).click();
-  await expect(page.locator('#marked')).toContainText('1 of 24 right');
+  await page.getByRole('button', { name: 'Finish Part A' }).click();
+  await page.getByRole('button', { name: 'Finish Part A' }).click();
+  await expect(page.locator('#marked-0')).toContainText('1 of 24 right');
   await page.locator('.tq').nth(2).getByRole('button', { name: 'Count it as right' }).click();
-  await expect(page.locator('#marked')).toContainText('2 of 24 right');
+  await expect(page.locator('#marked-0')).toContainText('2 of 24 right');
+});
+
+test('every question of a Listening or Reading paper is on the page', async ({ page }) => {
+  const numbers = () => page.locator('.fulltest .num').evaluateAll(all => all.map(x => Number(x.textContent)));
+  const upTo = (n: number, from = 1) => Array.from({ length: n - from + 1 }, (_, i) => i + from);
+  for (const id of ['benchmark-listening-1', 'jahshan-listening-3', 'official-listening-1', 'official-listening-2']) {
+    await page.goto(`game/index.html#test-${id}`);
+    await expect(page.locator('#answered')).toHaveText('0 of 42 answered');
+    expect(await numbers(), id).toEqual(upTo(42));
+  }
+  await expect(page.getByRole('region', { name: 'Part B' }).locator('legend').first()).not.toHaveText('25');
+  for (const id of ['benchmark-reading-1', 'official-reading-1']) {
+    await page.goto(`game/index.html#test-${id}`);
+    await expect(page.locator('#answered')).toHaveText('0 of 42 answered');
+    expect((await numbers()).sort((a, b) => a - b), id).toEqual([...upTo(20), ...upTo(22)].sort((a, b) => a - b));
+  }
+  // A file with many papers shows one whole paper at a time.
+  await page.goto('game/index.html#test-file-0300375e981d9b16');
+  await expect(page.locator('#answered')).toHaveText('0 of 42 answered');
+  await page.locator('#paper-pick').selectOption({ index: 1 });
+  await expect(page.locator('#answered')).toHaveText('0 of 42 answered');
+  expect(await numbers()).toEqual(upTo(42));
+});
+
+test('no paper from the library skips a question without saying so', () => {
+  type Part = { name: string; gone?: number; qs: { id: string; q: string }[] };
+  const folder = path.join(built, 'tests'), files = readdirSync(folder).filter(name => name.startsWith('file-')), wrong: string[] = []; let total = 0;
+  for (const name of files) {
+    const { parts } = JSON.parse(readFileSync(path.join(folder, name), 'utf8')) as { parts: Part[] }, ids = parts.flatMap(part => part.qs.map(q => q.id));
+    total += ids.length; if (new Set(ids).size !== ids.length) wrong.push(`${name}: two questions share an id`);
+    for (const part of parts) { const unread = part.qs.filter(q => q.q.startsWith('This question could not be read')).length; if (unread !== (part.gone ?? 0)) wrong.push(`${name} ${part.name}: ${unread} unread, the page says ${part.gone ?? 0}`); }
+  }
+  expect(wrong).toEqual([]);
+  expect(total).toBeGreaterThan(35_000);
 });
 
 test('every collection is listed', async ({ page }) => {
@@ -86,22 +123,22 @@ test('a patient-side card says so and the visit can be finished', async ({ page 
 
 test('the hand-checked papers are marked', async ({ page }) => {
   await page.goto('game/index.html#test-extra-part-c-1');
-  await expect(page.locator('.passage')).toContainText('neurotechnology');
+  await expect(page.locator('.passage').first()).toContainText('neurotechnology');
   await page.locator('.tq').first().getByRole('radio').nth(1).check();
-  await page.getByRole('button', { name: 'Finish this part' }).click();
-  await page.getByRole('button', { name: 'Finish this part' }).click();
-  await expect(page.locator('#marked')).toContainText('of 6 right');
+  await page.getByRole('button', { name: /^Finish / }).first().click();
+  await page.getByRole('button', { name: /^Finish / }).first().click();
+  await expect(page.locator('#marked-0')).toContainText('of 6 right');
   await page.goto('game/index.html#test-extra-mini-listening');
   await expect(page.locator('audio')).toHaveAttribute('src', /\.mp3$/);
   await page.getByLabel('Answer 4', { exact: true }).fill('granddaughter');
-  await page.getByRole('button', { name: 'Finish this part' }).click();
-  await page.getByRole('button', { name: 'Finish this part' }).click();
-  await expect(page.locator('#marked')).toContainText('1 of 12 right');
+  await page.getByRole('button', { name: /^Finish / }).first().click();
+  await page.getByRole('button', { name: /^Finish / }).first().click();
+  await expect(page.locator('#marked-0')).toContainText('1 of 12 right');
   await page.goto('game/index.html#test-extra-depression');
   await page.getByLabel('Answer 33', { exact: true }).fill('involvement');
-  await page.getByRole('button', { name: 'Finish this part' }).click();
-  await page.getByRole('button', { name: 'Finish this part' }).click();
-  await expect(page.locator('#marked')).toContainText('no answer key came with this paper');
+  await page.getByRole('button', { name: /^Finish / }).first().click();
+  await page.getByRole('button', { name: /^Finish / }).first().click();
+  await expect(page.locator('#marked-0')).toContainText('no answer key came with this paper');
 });
 
 test('the recording jumps to the chosen part and its transcript scrolls along', async ({ page }) => {
@@ -113,17 +150,17 @@ test('the recording jumps to the chosen part and its transcript scrolls along', 
   await page.getByRole('button', { name: 'Part C', exact: true }).click();
   await expect.poll(now).toBeCloseTo(1160.5, 0);
   await expect(line).toContainText('19:20'); await expect(line).toBeInViewport();
-  // One player: it keeps playing while the questions change, in both directions.
+  // One player: it keeps playing while the page moves to other questions, in both directions.
   await player.evaluate((audio: HTMLAudioElement) => { audio.muted = true; return audio.play(); });
   await page.getByRole('button', { name: 'Part B', exact: true }).click();
   await expect.poll(now).toBeGreaterThan(612.4); expect(await now()).toBeLessThan(640);
   await expect.poll(() => player.evaluate((audio: HTMLAudioElement) => audio.paused)).toBe(false);
   await player.evaluate((audio: HTMLAudioElement) => { audio.currentTime = 1170; });
-  await expect(page.locator('#part-h')).toHaveText('Part C');
+  await expect(page.locator('.parts-row [aria-current]')).toHaveText('Part C');
   await page.getByLabel('Questions follow the recording').uncheck();
   await page.locator('#ln-3').click();
   await expect.poll(now).toBeLessThan(60);
-  await expect(page.locator('#part-h')).toHaveText('Part C');
+  await expect(page.locator('.parts-row [aria-current]')).toHaveText('Part C');
 });
 
 test('every test with a recording has its transcript and part starts', () => {

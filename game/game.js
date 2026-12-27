@@ -482,7 +482,7 @@ function needs(r) {
   if (broken === want) { broken = ''; v.innerHTML = head('', 'This test did not load', '', '#tests', 'Back to Full tests') + `<section class="in sheet"><p>Check your connection. Tests you have opened before on the OET site also work offline.</p><div class="row"><button class="btn" data-do="retest">Try again</button><a class="btn alt" href="#tests">Full tests</a></div></section>`; hud(); $('h1', v).focus(); return true; }
   v.innerHTML = '<p class="in loading" role="status">Fetching the paper…</p>'; hud();
   if (fetching === want) return true; fetching = want;
-  getTest(want).then(d => { X ||= {}; if (['index', 'letters', 'cards'].includes(want)) X[want] = d; else T = { id: want, d, at: Math.min(testOf(want).at || 0, d.parts.length - 1) }; }, () => { broken = want; }).finally(() => { fetching = ''; if (route() === r) render(); });
+  getTest(want).then(d => { X ||= {}; if (['index', 'letters', 'cards'].includes(want)) X[want] = d; else T = { id: want, d, papers: papersIn(d.parts), at: Math.min(testOf(want).at || 0, d.parts.length - 1) }; }, () => { broken = want; }).finally(() => { fetching = ''; if (route() === r) render(); });
   return true;
 }
 const testOf = id => store['test-' + id] || { t: 0, a: {}, r: {}, m: {} };
@@ -517,47 +517,74 @@ function allowed(key) {
   out.delete(''); return out;
 }
 const rightAnswer = (q, a) => a !== undefined && a !== '' && (q.o ? a === q.a : allowed(q.a).has(plain(a)));
-const partKey = () => String(T.at);
+/** The name a part's result is saved under. Parts that were added later have their own, so older results still fit. */
+const partKey = (i = T.at) => T.d.parts[i].m ?? String(i);
+/** All the parts of a test are on one page. A file that holds many papers opens one whole paper at a time. */
+function papersIn(parts) {
+  const out = []; let rank = 0, n = 0;
+  parts.forEach((p, i) => { const now = ' ABC'.indexOf(p.part || ' '); if (!i || parts.length > 6 && (now < rank || now === rank && now && p.qs.length >= 15 || n + p.qs.length > 60)) { out.push([]); n = 0; } out.at(-1).push(i); rank = now; n += p.qs.length; });
+  return out;
+}
+const paperNow = () => T.papers.find(x => x.includes(T.at));
+/** "Part B" where that is enough to tell the parts of a paper apart. */
+const shortName = i => { const p = T.d.parts[i]; return p.part && paperNow().filter(x => T.d.parts[x].part === p.part).length === 1 ? `Part ${p.part}` : p.name.length > 44 ? `${p.name.slice(0, 42).trim()}…` : p.name; };
 /** 1 right, 0 wrong, undefined when only the player can tell. A player's own mark wins. */
 const verdict = (q, t) => t.r[q.id] !== undefined ? t.r[q.id] : q.a ? +rightAnswer(q, t.a[q.id]) : undefined;
 function answerTest(id, value) { store['test-' + T.id] = { ...testOf(T.id), a: { ...testOf(T.id).a, [id]: value }, t: Date.now() }; keep('test-' + T.id); clearTimeout(typing); const key = 'test-' + T.id; typing = setTimeout(() => queue(key), 1500); const n = $('#answered'); if (n) n.textContent = answeredText(); }
-const answeredText = () => { const p = T.d.parts[T.at], t = testOf(T.id); return `${p.qs.filter(q => (t.a[q.id] || '').trim()).length} of ${p.qs.length} answered`; };
+const answeredText = () => { const qs = paperNow().flatMap(i => T.d.parts[i].qs), t = testOf(T.id); return `${qs.filter(q => (t.a[q.id] || '').trim()).length} of ${qs.length} answered`; };
 function scorePart(finish) {
   const p = T.d.parts[T.at], t = testOf(T.id), v = p.qs.map(q => verdict(q, t)), m = { c: v.filter(x => x === 1).length, n: v.filter(x => x !== undefined).length, all: p.qs.length, x: (t.m[partKey()]?.x) };
   if (finish) m.x = Date.now().toString(36); saveTest({ m: { ...t.m, [partKey()]: m } }); return m;
 }
 function markPart() {
   const p = T.d.parts[T.at], t = testOf(T.id), done = p.qs.filter(q => (t.a[q.id] || '').trim()).length;
-  if (done < p.qs.length && Date.now() - sure > 8000) { sure = Date.now(); $('#sure').textContent = `${plural(p.qs.length - done, 'question')} unanswered. Press the button again to finish anyway.`; $('#sure').hidden = false; say($('#sure').textContent); return; }
-  sure = 0; stopAudio(); const m = scorePart(true), got = done ? award('t' + m.x, { k: 'test', s: T.d.s, d: T.id, xp: Math.min(200, 10 + done * 2 + m.c * 4), ...(m.n ? { c: m.c, n: m.n } : {}) }) : { xp: 0, news: [] };
-  T.got = got; render(false); $('#marked').focus(); $('#marked').scrollIntoView({ behavior: calm() ? 'auto' : 'smooth', block: 'start' });
+  if (done < p.qs.length && Date.now() - sure > 8000) { sure = Date.now(); $('#sure-' + T.at).textContent = `${plural(p.qs.length - done, 'question')} unanswered. Press the button again to finish anyway.`; $('#sure-' + T.at).hidden = false; say($('#sure-' + T.at).textContent); return; }
+  sure = 0; const m = scorePart(true), got = done ? award('t' + m.x, { k: 'test', s: T.d.s, d: T.id, xp: Math.min(200, 10 + done * 2 + m.c * 4), ...(m.n ? { c: m.c, n: m.n } : {}) }) : { xp: 0, news: [] };
+  T.got = got; render(false); $('#marked-' + T.at).focus(); $('#marked-' + T.at).scrollIntoView({ behavior: calm() ? 'auto' : 'smooth', block: 'start' });
 }
-function redoPart() { const p = T.d.parts[T.at], t = testOf(T.id), a = { ...t.a }, r = { ...t.r }, m = { ...t.m }; for (const q of p.qs) { delete a[q.id]; delete r[q.id]; } delete m[partKey()]; T.got = null; saveTest({ a, r, m }); render(false); $('#part-h').focus(); $('#part-h').scrollIntoView(); }
+function redoPart() { const p = T.d.parts[T.at], t = testOf(T.id), a = { ...t.a }, r = { ...t.r }, m = { ...t.m }; for (const q of p.qs) { delete a[q.id]; delete r[q.id]; } delete m[partKey()]; T.got = null; saveTest({ a, r, m }); render(false); $('#part-h-' + T.at).focus(); $('#part-h-' + T.at).scrollIntoView(); }
 /** The right answer and, where the printed key cannot be matched by machine, the player's own mark. */
 function result(q, t) {
   const v = verdict(q, t), own = !q.a || (!q.o && !rightAnswer(q, t.a[q.id]) && (t.a[q.id] || '').trim()), id = q.id.replace(/\W/g, '_');
   return `<div class="res ${v === 1 ? 'good' : v === 0 ? 'bad' : ''}"><p>${v === 1 ? `${icon.ok}<b>Correct.</b>` : v === 0 ? `${icon.no}<b>${(t.a[q.id] || '').trim() ? 'Not a match.' : 'No answer.'}</b>` : '<b>No typed key for this question.</b>'} ${q.a ? `Key: <b>${esc(q.a)}</b>` : T.d.parts.some(x => x.key) ? 'Check it against the printed key.' : 'No answer key came with this paper, so check it against the text or recording.'}</p>${q.note ? `<p>${esc(q.note)}</p>` : ''}${own ? `<div class="row"><button id="s1-${id}" class="btn alt small" data-do="self" data-q="${q.id}" data-v="1" aria-pressed="${t.r[q.id] === 1}">Count it as right</button><button id="s0-${id}" class="btn alt small" data-do="self" data-q="${q.id}" data-v="0" aria-pressed="${t.r[q.id] === 0}">Count it as wrong</button></div>` : ''}</div>`;
 }
 const gapBox = (q, t, over) => `<input type="text" class="gapbox" id="a-${q.id.replace(/\W/g, '_')}" data-ans="${q.id}" aria-label="Answer ${q.n}" value="${esc(t.a[q.id] || '')}" ${over ? 'readonly' : ''} autocomplete="off" autocapitalize="off" spellcheck="false">`;
-const testQ = (q, t, over) => `<li class="tq">${q.g ? `<p class="lead">${esc(q.g)}</p>` : ''}${q.o ? `<fieldset><legend><b class="num">${q.n}</b> <span class="printed">${esc(q.q)}</span></legend><div class="picks${q.o.some(x => x[1]) ? '' : ' short'}">${q.o.map(([k, text]) => `<label class="${over && q.a === k ? 'good' : over && t.a[q.id] === k && q.a ? 'bad' : ''}"><input type="radio" name="q-${q.id}" data-ans="${q.id}" value="${k}" ${t.a[q.id] === k ? 'checked' : ''} ${over ? 'disabled' : ''}><span><b>${k}</b> ${esc(text)}</span></label>`).join('')}</div></fieldset>` : `<label for="a-${q.id.replace(/\W/g, '_')}"><b class="num">${q.n}</b> <span class="printed">${esc(q.q)}</span></label>${gapBox(q, t, over)}`}${over ? result(q, t) : ''}</li>`;
+const testQ = (q, t, over, before) => `<li class="tq">${q.g && q.g !== before?.g ? `<p class="lead">${esc(q.g)}</p>` : ''}${q.o ? `<fieldset><legend><b class="num">${q.n}</b> <span class="printed">${esc(q.q)}</span></legend><div class="picks${q.o.some(x => x[1]) ? '' : ' short'}">${q.o.map(([k, text]) => `<label class="${over && q.a === k ? 'good' : over && t.a[q.id] === k && q.a ? 'bad' : ''}"><input type="radio" name="q-${q.id}" data-ans="${q.id}" value="${k}" ${t.a[q.id] === k ? 'checked' : ''} ${over ? 'disabled' : ''}><span><b>${k}</b> ${esc(text)}</span></label>`).join('')}</div></fieldset>` : `<label for="a-${q.id.replace(/\W/g, '_')}"><b class="num">${q.n}</b> <span class="printed">${esc(q.q)}</span></label>${gapBox(q, t, over)}`}${over ? result(q, t) : ''}</li>`;
 const sheetPage = (p, i, open) => p.i && ONSITE ? `<figure><img src="${asset(p.i)}" alt="Printed page ${p.p}" loading="${i > 1 ? 'lazy' : 'eager'}"><figcaption><details><summary>Read page ${p.p} as text</summary><div class="printed">${esc(p.x)}</div></details></figcaption></figure>` : `<section class="page"><h3>${typeof p.p === 'number' ? `Page ${p.p}` : esc(p.p)}</h3>${p.x ? `<div class="printed">${esc(p.x)}</div>` : '<p>This page is a picture.</p>'}${p.u ? `<p>${origin(p.u, 'See the original page')}</p>` : ''}</section>`;
 function testPage(id) {
-  const d = T.d, t = testOf(id), p = d.parts[T.at], m = t.m[partKey()], over = !!m, sounds = soundsOf(p), left = (p.left || []).map(i => d.pages[i]), print = (p.print || []).map(i => d.pages[i]), partDone = i => !!t.m[i];
-  const flow = p.flow?.map(x => typeof x === 'string' ? esc(x) : x.h ? `<strong>${esc(x.h)}</strong>\n` : (() => { const q = p.qs.find(y => y.id === x.q); return q ? `<span class="slot"><b class="num">${q.n}</b> ${gapBox(q, t, over)}</span>` : ''; })()).join('');
-  const parts = d.parts.length < 2 ? '' : d.parts.length > 6 ? `<label class="partpick">Part<select id="part-pick">${d.parts.map((x, i) => `<option value="${i}" ${i === T.at ? 'selected' : ''}>${esc(x.name)}${partDone(i) ? ' (finished)' : ''}</option>`).join('')}</select></label>` : `<div class="row parts-row" role="group" aria-label="Parts">${d.parts.map((x, i) => `<button class="btn small ${i === T.at ? '' : 'alt'}" data-do="part" data-i="${i}" ${i === T.at ? 'aria-current="true"' : ''}>${partDone(i) ? icon.ok : ''}${esc(x.name)}</button>`).join('')}</div>`;
-  return head(d.s, d.title, '', '#tests', 'Back to Full tests') + `<div class="in fulltest"><div class="card bar-row">${parts}<div class="row"><button class="btn alt small" data-do="clock">${t.ends ? 'Stop the clock' : 'Start the exam clock'}</button>${t.ends ? `<p><b id="clock">${clock((t.ends - Date.now()) / 1000)}</b> left${d.s === 'reading' && p.part !== 'A' ? ' for Parts B and C together' : ''}</p>` : ''}<p id="answered">${answeredText()}</p></div></div>
-${over ? `<section class="card marks" id="marked" tabindex="-1"><h2>${esc(p.name)} finished</h2><p class="big">${m.n ? `<b>${m.c} of ${m.n}</b> right` : 'Now mark your answers'}${T.got?.xp ? ` <b>+${T.got.xp}</b> XP` : ''}</p>${m.n < m.all ? `<p>${plural(m.all - m.n, 'question')} ${d.parts.some(x => x.key) || p.qs.some(q => q.a) ? 'still to mark from the printed key' : 'to mark yourself, because no answer key came with this paper'}.</p>` : ''}<p class="note">This is practice accuracy, not an OET score.</p>${T.got ? news(T.got) : ''}<div class="row">${T.at + 1 < d.parts.length ? `<button class="btn" data-do="part" data-i="${T.at + 1}">Next: ${esc(d.parts[T.at + 1].name)}</button>` : '<a class="btn" href="#tests">Choose another test</a>'}<button class="btn alt" data-do="redo">Do this part again</button>${p.key ? origin(p.key, 'Printed answer key') : ''}</div></section>` : ''}
-${left.length ? soundCard(id, p) : ''}<div class="${left.length ? 'split-test' : sounds.length ? 'split-test heard' : ''}">${left.length ? '' : soundCard(id, p)}${left.length ? `<section class="card passage" tabindex="0" aria-label="Reading text">${left.map((x, i) => sheetPage(x, i)).join('')}</section>` : ''}<section class="card"><h2 id="part-h" tabindex="-1">${esc(p.name)}</h2>${p.notice ? `<p class="note">${esc(p.notice)}</p>` : ''}${d.paper && !left.length ? `<p>${origin(d.paper, 'Open the original paper')}</p>` : ''}${print.length ? `<details class="key"><summary>Show the printed page</summary>${print.map((x, i) => sheetPage(x, i)).join('')}</details>` : ''}${flow ? `<div class="printed flow">${flow}</div>${over ? `<h3>Your answers</h3><ol class="tqs">${p.qs.map(q => `<li class="tq"><p><b class="num">${q.n}</b> ${esc(t.a[q.id] || 'No answer')}</p>${result(q, t)}</li>`).join('')}</ol>` : ''}` : `<ol class="tqs">${p.qs.map(q => testQ(q, t, over)).join('')}</ol>`}${over ? '' : '<div class="row"><button class="btn" data-do="mark">Finish this part</button></div><p id="sure" hidden></p>'}</section></div></div>`;
+  const d = T.d, t = testOf(id), paper = paperNow(), many = T.papers.length > 1, names = paper.map(shortName);
+  if (!paper.includes(T.hear) || !soundsOf(d.parts[T.hear]).length) T.hear = [T.at, ...paper].find(i => soundsOf(d.parts[i]).length) ?? T.at;
+  const heard = soundsOf(d.parts[T.hear]).length > 0, done = i => !!t.m[partKey(i)];
+  const picker = many ? `<label class="partpick">Paper<select id="paper-pick">${T.papers.map((x, i) => `<option value="${x[0]}" ${x === paper ? 'selected' : ''}>${i + 1} of ${T.papers.length}: ${esc(paperName(x))}${x.every(done) ? ' (finished)' : ''}</option>`).join('')}</select></label>` : '';
+  const jumps = paper.length < 2 ? '' : `<div class="row parts-row" role="group" aria-label="Parts">${paper.map((i, k) => `<button class="btn small ${i === T.at ? '' : 'alt'}" data-do="part" data-i="${i}" ${i === T.at ? 'aria-current="true"' : ''}>${done(i) ? icon.ok : ''}${esc(names[k])}</button>`).join('')}</div>`;
+  const all = paper.map((i, k) => partView(i, names[k], t)).join('');
+  return head(d.s, d.title, '', '#tests', 'Back to Full tests') + `<div class="in fulltest"><div class="card bar-row">${picker}${jumps}<div class="row"><button class="btn alt small" data-do="clock">${t.ends ? 'Stop the clock' : 'Start the exam clock'}</button>${t.ends ? `<p><b id="clock">${clock((t.ends - Date.now()) / 1000)}</b> left${d.s === 'reading' && d.parts[T.at].part !== 'A' ? ' for Parts B and C together' : ''}</p>` : ''}<p id="answered">${answeredText()}</p></div></div>
+${heard ? `<div class="heard"><div class="listen">${soundCard(id, d.parts[T.hear])}</div><div class="allparts">${all}</div></div>` : `<div class="allparts">${all}</div>`}${many ? nextPaper(paper) : ''}</div>`;
 }
+const paperName = x => { const n = T.d.parts[x[0]].name; return x.length > 1 && n.replace(/ · Part [ABC]$/, '') || n; };
+const nextPaper = paper => { const next = T.papers[T.papers.indexOf(paper) + 1]; return next ? `<div class="row"><button class="btn alt" data-do="paper" data-i="${next[0]}">Next paper: ${esc(paperName(next))}</button></div>` : ''; };
+/** One part with all its questions. */
+function partView(i, name, t) {
+  const d = T.d, p = d.parts[i], m = t.m[partKey(i)], over = !!m, left = (p.left || []).map(x => d.pages[x]), print = (p.print || []).map(x => d.pages[x]), got = i === T.at && T.got, next = paperNow()[paperNow().indexOf(i) + 1], plays = soundsOf(p).length > 0 && paperNow().length > 1;
+  const flow = p.flow?.map(x => typeof x === 'string' ? esc(x) : x.h ? `<strong>${esc(x.h)}</strong>\n` : (() => { const q = p.qs.find(y => y.id === x.q); return q ? `<span class="slot"><b class="num">${q.n}</b> ${gapBox(q, t, over)}</span>` : ''; })()).join(''), page = print[0]?.u || d.paper;
+  return `<section class="part" data-at="${i}" aria-labelledby="part-h-${i}">${over ? `<section class="card marks" id="marked-${i}" tabindex="-1"><h2>${esc(p.name)} finished</h2><p class="big">${m.n ? `<b>${m.c} of ${m.n}</b> right` : 'Now mark your answers'}${got?.xp ? ` <b>+${got.xp}</b> XP` : ''}</p>${m.n < m.all ? `<p>${plural(m.all - m.n, 'question')} ${d.parts.some(x => x.key) || p.qs.some(q => q.a) ? 'still to mark from the printed key' : 'to mark yourself, because no answer key came with this paper'}.</p>` : ''}<p class="note">This is practice accuracy, not an OET score.</p>${got ? news(got) : ''}<div class="row">${next !== undefined ? `<button class="btn" data-do="part" data-i="${next}">Next: ${esc(shortName(next))}</button>` : '<a class="btn" href="#tests">Choose another test</a>'}<button class="btn alt" data-do="redo">Do this part again</button>${p.key ? origin(p.key, 'Printed answer key') : ''}</div></section>` : ''}
+<div class="${left.length ? 'split-test' : ''}">${left.length ? `<section class="card passage" tabindex="0" aria-label="Reading text, ${esc(name)}">${left.map((x, k) => sheetPage(x, k)).join('')}</section>` : ''}<section class="card"><div class="part-top"><h2 id="part-h-${i}" tabindex="-1">${esc(p.name)}</h2>${plays ? `<button class="btn alt small" data-do="hear" data-i="${i}" aria-label="Play ${esc(name)}">${icon.play}Play</button>` : ''}</div>${p.notice ? `<p class="note">${esc(p.notice)}</p>` : ''}${p.gone ? `<p class="note">${plural(p.gone, 'question')} here could not be read from your file. ${page ? origin(page, 'Open the printed page') : ''}</p>` : ''}${p.paper || d.paper && !left.length ? `<p>${origin(p.paper || d.paper, 'Open the original paper')}</p>` : ''}${print.length ? `<details class="key"><summary>Show the printed page</summary>${print.map((x, k) => sheetPage(x, k)).join('')}</details>` : ''}${flow ? `<div class="printed flow">${flow}</div>${over ? `<h3>Your answers</h3><ol class="tqs">${p.qs.map(q => `<li class="tq"><p><b class="num">${q.n}</b> ${esc(t.a[q.id] || 'No answer')}</p>${result(q, t)}</li>`).join('')}</ol>` : ''}` : `<ol class="tqs">${p.qs.map((q, k) => testQ(q, t, over, p.qs[k - 1])).join('')}</ol>`}${over ? '' : `<div class="row"><button class="btn" data-do="mark">Finish ${paperNow().length > 1 ? esc(name) : 'this part'}</button></div><p id="sure-${i}" hidden></p>`}</section></div></section>`;
+}
+/** Working in a part makes it the current one, without redrawing the page. */
+function atPart(i) {
+  if (i === T.at) return; T.at = i; T.got = null; sure = 0; saveTest({ at: i });
+  document.querySelectorAll('.parts-row [data-do=part]').forEach(b => { const on = +b.dataset.i === i; b.classList.toggle('alt', !on); if (on) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+}
+for (const e of ['focusin', 'click']) document.addEventListener(e, x => { const p = T && route() === 'test-' + T.id && x.target.closest?.('.part'); if (p) atPart(+p.dataset.at); }, true);
 
 /* The recording of the part on screen. One player lives through every redraw, so choosing a part moves it instead of starting it again. */
 let rec = null;
-const soundsOf = p => p.sound?.length ? p.sound : T.d.sound || [], soundAt = p => Math.min(T.snd || 0, soundsOf(p).length - 1), saidOf = s => T.d.said?.[s?.t];
+const soundsOf = p => p.sound?.length ? p.sound : T.d.sound || [], soundAt = p => Math.min(T.snd || 0, soundsOf(p).length - 1), hearing = () => T.d.parts[T.hear], saidOf = s => T.d.said?.[s?.t];
 function soundCard(id, p) {
   const all = soundsOf(p), s = all[soundAt(p)], said = saidOf(s), m = me(); if (!s) return '';
   const box = (k, text) => `<label class="tick"><input type="checkbox" id="snd-${k}" data-set="${k}" ${m[k] ? 'checked' : ''}><span>${text}</span></label>`;
-  return `<section class="card sounds" aria-label="Recording">${all.length > 1 ? `<label class="partpick">Recording<select id="snd-pick">${all.map((x, i) => `<option value="${i}" ${x === s ? 'selected' : ''}>${esc(x.l)}</option>`).join('')}</select></label>` : `<p><b>${esc(s.l)}</b></p>`}<div id="player"></div><p class="note" id="loading" role="status" hidden>Loading the whole recording, so it can start at this part…</p><p class="note" id="nosound" hidden>This recording cannot play here. ${ONSITE ? 'Check your connection and try again.' : `<a href="${LIVE}game/index.html#test-${id}" target="_blank" rel="noopener">Open this test on your OET site${icon.out}</a>`}</p>
-${said ? `<details class="script" ${m.script ? 'open' : ''}><summary>Transcript</summary><div id="lines" class="lines" role="group" aria-label="Transcript. Choose a line to hear it.">${said.s.map(([at, text, check], i) => `<button type="button" id="ln-${i}" data-do="line" data-i="${i}" tabindex="${i ? -1 : 0}"><span class="at">${clock(at)}</span><span>${esc(text)}${check ? ` <small title="${esc(check)}">Check wording</small>` : ''}</span></button>`).join('')}</div>${box('follow', 'Scroll with the recording')}<p class="note">Written by a computer from the recording, so some words are wrong.${said.m ? ' “Check wording” marks medical words, numbers or negatives it was unsure of.' : ''} Mark your answers from the key.</p><button type="button" class="link" data-do="script">Save the transcript</button></details>` : '<p class="note">This recording has no transcript.</p>'}${samePart(s.u).some(x => x.at !== p.at[soundAt(p)]) ? box('sync', 'Questions follow the recording') : ''}
+  return `<div class="card playbar" role="group" aria-label="Recording">${all.length > 1 ? `<label class="partpick">Recording<select id="snd-pick">${all.map((x, i) => `<option value="${i}" ${x === s ? 'selected' : ''}>${esc(x.l)}</option>`).join('')}</select></label>` : `<p><b>${esc(s.l)}</b></p>`}<div id="player"></div></div><section class="card sounds" aria-label="Transcript"><p class="note" id="loading" role="status" hidden>Loading the whole recording, so it can start at this part…</p><p class="note" id="nosound" hidden>This recording cannot play here. ${ONSITE ? 'Check your connection and try again.' : `<a href="${LIVE}game/index.html#test-${id}" target="_blank" rel="noopener">Open this test on your OET site${icon.out}</a>`}</p>
+${said ? `<details class="script" ${m.script ? 'open' : ''}><summary>Transcript</summary><div id="lines" class="lines" role="group" aria-label="Transcript. Choose a line to hear it.">${said.s.map(([at, text, check], i) => `<button type="button" id="ln-${i}" data-do="line" data-i="${i}" tabindex="${i ? -1 : 0}"><span class="at">${clock(at)}</span><span>${esc(text)}${check ? ` <small title="${esc(check)}">Check wording</small>` : ''}</span></button>`).join('')}</div>${box('follow', 'Scroll with the recording')}<p class="note">Written by a computer from the recording, so some words are wrong.${said.m ? ' “Check wording” marks medical words, numbers or negatives it was unsure of.' : ''} Mark your answers from the key.</p><button type="button" class="link" data-do="script">Save the transcript</button></details>` : '<p class="note">This recording has no transcript.</p>'}${samePart(s.u).filter(x => paperNow().includes(x.i)).some(x => x.at !== p.at[soundAt(p)]) ? box('sync', 'Questions follow the recording') : ''}
 ${said?.w.length ? `<aside id="words" ${rec?.over ? '' : 'hidden'}><h3>Words to revise from this recording</h3><p>${said.w.map(esc).join(', ')}</p></aside>` : ''}</section>`;
 }
 /** Every part of this test that uses the same recording, with the second where it starts. */
@@ -566,7 +593,7 @@ function dropSound() { if (!rec) return; const r = rec; rec = null; r.a.pause();
 /** Puts the player back after a redraw. `on` says whether it was playing before. */
 function mountSound(on) {
   const slot = $('#player'); if (!slot) return dropSound();
-  const p = T.d.parts[T.at], s = soundsOf(p)[soundAt(p)], key = T.id + ' ' + s.u;
+  const p = hearing(), s = soundsOf(p)[soundAt(p)], key = T.id + ' ' + s.u;
   if (rec?.key !== key) {
     dropSound(); const a = document.createElement('audio'); a.controls = true; a.preload = 'metadata'; a.id = 'full'; a.dataset.full = '0'; a.setAttribute('aria-label', s.l); a.src = s.src || asset(s.u);
     const r = rec = { key, id: T.id, u: s.u, a, line: -1, want: null, over: false }, mine = f => () => { if (rec === r) f(); };
@@ -593,21 +620,27 @@ async function wholeSound() {
 }
 /** Marks the line being spoken and scrolls the transcript, never the page. */
 function showLine(now) {
-  const box = $('#lines'), said = saidOf(soundsOf(T.d.parts[T.at])[soundAt(T.d.parts[T.at])]); if (!box || !said) return;
+  const box = $('#lines'), said = saidOf(soundsOf(hearing())[soundAt(hearing())]); if (!box || !said) return;
   const t = (rec.want ?? rec.a.currentTime) + .05; let i = said.s.length - 1; while (i > 0 && said.s[i][0] > t) i--;
   if (i === rec.line) return; const old = $('[aria-current]', box), line = box.children[i]; rec.line = i;
   if (old) { old.removeAttribute('aria-current'); old.tabIndex = -1; } if (box.children[0] !== line) box.children[0].tabIndex = -1; line.setAttribute('aria-current', 'true'); line.tabIndex = 0;
   if (me().follow && (now || Date.now() - (rec.hands || 0) > 4000)) box.scrollTo({ top: line.offsetTop - box.clientHeight / 3, behavior: now || calm() ? 'auto' : 'smooth' });
 }
-/** Turns to the questions of the part being played, unless the player is still typing an answer. */
+/** Goes to the questions of the next part when the recording reaches it, unless the player is still typing an answer. */
 function followPart() {
-  if (!me().sync || rec.a.paused || rec.want != null || rec.a.seeking) return;
-  const parts = samePart(rec.u), cur = parts.find(x => x.i === T.at), t = rec.a.currentTime, at = Math.max(...parts.map(x => x.at).filter(x => x <= t));
-  if (!Number.isFinite(at) || cur?.at === at || document.activeElement?.matches('.gapbox')) return;
-  const f = document.activeElement?.id; T.at = parts.find(x => x.at === at).i; saveTest({ at: T.at }); render(false); if (f) document.getElementById(f)?.focus({ preventScroll: true }); say(`${T.d.parts[T.at].name}. The questions followed the recording.`);
+  if (rec.a.paused || rec.want != null || rec.a.seeking) return;
+  const parts = samePart(rec.u).filter(x => paperNow().includes(x.i)), t = rec.a.currentTime, at = Math.max(...parts.map(x => x.at).filter(x => x <= t));
+  if (!Number.isFinite(at)) return; rec.now ??= parts.find(x => x.i === T.hear)?.at; if (at === rec.now || me().sync && document.activeElement?.matches('.gapbox')) return;
+  rec.now = at; const to = parts.find(x => x.at === at).i; T.hear = to; if (!me().sync || to === T.at) return;
+  atPart(to); showHead(to); say(`${T.d.parts[to].name}. The questions followed the recording.`);
 }
+const showHead = i => $('#part-h-' + i)?.scrollIntoView({ block: 'start', behavior: calm() ? 'auto' : 'smooth' });
+/** Goes to a part's questions and moves the recording to where that part starts. */
 function showPart(i) {
-  T.at = i; saveTest({ at: i }); render(false); const p = T.d.parts[i], at = p.at?.[soundAt(p)]; if (rec && at != null) seekSound(at);
+  const p = T.d.parts[i], before = paperNow(), old = rec?.u; atPart(i);
+  if (soundsOf(p).length) T.hear = i;
+  if (paperNow() !== before || old && soundsOf(hearing())[soundAt(hearing())].u !== old) render(false);
+  const at = soundsOf(p).length ? p.at?.[soundAt(p)] : null; if (rec && at != null) { rec.now = at; seekSound(at); }
 }
 document.addEventListener('toggle', e => { if (e.target.matches?.('.script') && e.target.open !== me().script) { setMe({ script: e.target.open }); if (e.target.open && rec) { rec.line = -1; showLine(true); } } }, true);
 for (const e of ['wheel', 'touchmove']) document.addEventListener(e, x => { if (rec && x.target.closest?.('#lines')) rec.hands = Date.now(); }, { passive: true });
@@ -708,9 +741,11 @@ const DO = {
   pull: () => { const data = {}; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith(PROFILE + 'oet-')) data[k.slice(PROFILE.length)] = localStorage.getItem(k); } $('#imported').textContent = importSite(data); } catch { $('#imported').textContent = 'The saved results on this device could not be read.'; } },
   more: () => { const n = pickT.show; pickT.show += 40; $('#testlist').innerHTML = testList(); document.querySelectorAll('#testlist li a')[n]?.focus(); },
   retest: () => { T = null; render(); },
-  part: b => { showPart(+b.dataset.i); $('#part-h').focus({ preventScroll: !!rec && !!b.closest('.parts-row') }); },
-  line: b => { rec.over = false; seekSound(saidOf(soundsOf(T.d.parts[T.at])[soundAt(T.d.parts[T.at])]).s[+b.dataset.i][0]); rec.a.play().catch(() => {}); },
-  script: async () => { const s = soundsOf(T.d.parts[T.at])[soundAt(T.d.parts[T.at])], filename = `${s.l.replace(/\.\w{2,4}$/, '')}-transcript.txt`, data = saidOf(s).s.map(([at, text]) => `[${clock(at)}] ${text}`).join('\n'); if (caps.downloads) return caps.downloads.save({ filename, data }).then(() => toast('The transcript was saved.'), e => { if (e?.code !== 'declined') toast('The transcript could not be saved here.'); }); const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([data], { type: 'text/plain' })); a.download = filename; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1e4); },
+  part: b => { const i = +b.dataset.i; showPart(i); $('#part-h-' + i).focus({ preventScroll: true }); showHead(i); },
+  hear: b => { const i = +b.dataset.i; showPart(i); rec?.a.play().catch(() => {}); $(`[data-do=hear][data-i="${i}"]`)?.focus({ preventScroll: true }); },
+  paper: b => { showPart(+b.dataset.i); scrollTo(0, 0); $('h1').focus({ preventScroll: true }); },
+  line: b => { rec.over = false; seekSound(saidOf(soundsOf(hearing())[soundAt(hearing())]).s[+b.dataset.i][0]); rec.a.play().catch(() => {}); },
+  script: async () => { const s = soundsOf(hearing())[soundAt(hearing())], filename = `${s.l.replace(/\.\w{2,4}$/, '')}-transcript.txt`, data = saidOf(s).s.map(([at, text]) => `[${clock(at)}] ${text}`).join('\n'); if (caps.downloads) return caps.downloads.save({ filename, data }).then(() => toast('The transcript was saved.'), e => { if (e?.code !== 'declined') toast('The transcript could not be saved here.'); }); const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([data], { type: 'text/plain' })); a.download = filename; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1e4); },
   clock: () => { const mins = T.d.s === 'listening' ? 45 : T.d.parts[T.at].part === 'A' ? 15 : 45, on = store['test-' + T.id]?.ends; warned = ''; saveTest({ ends: on ? 0 : Date.now() + mins * 6e4 }); render(false); $('[data-do=clock]').focus(); },
   mark: () => markPart(), redo: () => redoPart(),
   self: b => { const t = testOf(T.id); saveTest({ r: { ...t.r, [b.dataset.q]: +b.dataset.v } }); scorePart(false); render(false); document.getElementById(b.id)?.focus(); },
@@ -751,8 +786,8 @@ document.addEventListener('change', e => {
   else if (d.part) partPick[d.part] = t.value;
   else if (d.ans && t.type === 'radio') answerTest(d.ans, t.value);
   else if (d.tests && d.tests !== 'q') { pickT[d.tests] = t.type === 'checkbox' ? t.checked : t.value; pickT.show = 40; $('#testlist').innerHTML = testList(); }
-  else if (t.id === 'part-pick') { showPart(+t.value); $('#part-h')?.focus({ preventScroll: !!rec }); }
-  else if (t.id === 'snd-pick') { T.snd = +t.value; showPart(T.at); $('#snd-pick')?.focus(); }
+  else if (t.id === 'paper-pick') { showPart(+t.value); $('#paper-pick')?.focus({ preventScroll: true }); }
+  else if (t.id === 'snd-pick') { T.snd = +t.value; showPart(T.hear); $('#snd-pick')?.focus(); }
   else if (d.lib && d.lib !== 'q') { lib[d.lib] = t.value; $('#shelf').innerHTML = shelf(); }
   else if (d.me) setMe({ [d.me]: d.me === 'goal' ? Math.min(20, Math.max(1, +t.value || 1)) : +t.value });
   else if (d.why || d.rule) { const id = d.why || d.rule, x = stat(id); put('q', { items: { ...store.q.items, [id]: { ...x, [d.why ? 'r' : 'u']: t.value, l: Date.now() } } }); }
