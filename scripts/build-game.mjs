@@ -8,13 +8,15 @@ import { runnerImport } from 'vite';
 import { extraTests } from './game-extra-tests.mjs';
 import { answerLetter, complete, fromCopies, keyParts, notesPart, lastChoice, offScreen, printedChoices, readKey, scannedChoices, tidyChoice } from './game-questions.mjs';
 import { transcripts } from './game-transcripts.mjs';
-import { rolePlays, writingPapers } from './game-papers.mjs';
+import { rolePlays, unshift, writingPapers } from './game-papers.mjs';
 
 // Usage: node scripts/build-game.mjs [folder] [--packs]. An artifact takes fewer files than a website, so --packs groups the tests.
 const packed = process.argv.includes('--packs'), out = process.argv.slice(2).find(x => !x.startsWith('--')) || 'dist/game';
 const json = async file => JSON.parse(await fs.readFile(file, 'utf8'));
 await fs.mkdir(path.join(out, 'tests'), { recursive: true });
 for (const name of ['index.html', 'style.css', 'art.js', 'game.js']) await fs.copyFile(`game/${name}`, path.join(out, name));
+const mentorModel = /MENTOR_MODEL = '([\w.-]+)'/.exec(await fs.readFile('src/lib/mentorApi.ts', 'utf8'))?.[1]; if (!mentorModel) throw Error('The mentor model name was not found.');
+await fs.writeFile(path.join(out, 'voice.js'), (await fs.readFile('game/voice.js', 'utf8')).replace('__MENTOR_MODEL__', mentorModel));
 for (const folder of ['data', 'audio']) await fs.cp(`game/${folder}`, path.join(out, folder), { recursive: true });
 
 /* Every supplied file, once */
@@ -161,7 +163,7 @@ for (const a of Object.values(models.answers)) {
     original ||= `${file.assetPath}${file.format === 'pdf' ? `#page=${wanted[0] ?? 1}` : ''}`; if (printed.length > text.length && printed.length > 200) { text = printed; original = `${file.assetPath}${file.format === 'pdf' ? `#page=${wanted[0] ?? 1}` : ''}`; if (text.length > 600) break; }
   }
   const base = { id: a.id, title: a.title, src: a.source, original }, set = origin === 'benchmark' ? 'benchmark' : origin === 'official' ? 'official' : 'cards';
-  if (a.kind === 'letter') { letters.push({ ...base, notes: clean(text), model: a.letter.join('\n\n'), say: a.phrases, need: [], skip: [] }); index.push({ id: a.id, k: 'letter', s: 'writing', set, title: test ? `${origin === 'official' ? 'Official OET Writing' : 'Benchmark Writing'} ${number.replace(/\D/g, '')}: ${a.title}` : a.title }); }
+  if (a.kind === 'letter') { letters.push({ ...base, notes: clean(text), model: a.letter.join('\n\n'), say: a.phrases, kept: a.kept, left: a.left, need: [], skip: [] }); index.push({ id: a.id, k: 'letter', s: 'writing', set, title: test ? `${origin === 'official' ? 'Official OET Writing' : 'Benchmark Writing'} ${number.replace(/\D/g, '')}: ${a.title}` : a.title }); }
   else { cards.push({ ...base, card: clean(text), points: [], keys: [], say: a.phrases, turns: a.turns.map(t => [t.role === 'doctor' ? 0 : 1, t.text]) }); index.push({ id: a.id, k: 'card', s: 'speaking', set, title: a.title }); }
 }
 for (const i of [1, 2]) {
@@ -171,20 +173,29 @@ for (const i of [1, 2]) {
 }
 /* Writing papers and role-play cards in the supplied files that have no model answer */
 // Some files draw their bullets with a symbol font, which has no meaning outside that font.
-const paperText = text => clean(text.replace(/[\uE000-\uF8FF\u007F]|(?![\t\n\r])[\u0000-\u001F]/g, '•'));
-const readable = await Promise.all([...files.values()].filter(f => f.textPath).map(async file => ({ file, pages: await textOf(file) })));
+const paperText = text => clean(text.replace(/[\uE000-\uF8FF\u007F\u082E\u085B]|(?![\t\n\r])[\u0000-\u001F]/g, '•'));
+const readable = await Promise.all([...files.values()].filter(f => f.textPath).map(async file => ({ file, pages: (await textOf(file)).map(p => ({ ...p, text: unshift(p.text) })) })));
 const more = (kind, list, shape) => {
   // Medicine first, because the game is for doctors.
   const order = job => ['Medicine', '', 'Nursing'].indexOf(job) + 1 || 9, used = new Map();
   for (const [x] of list.map((x, i) => [x, i]).sort(([a, i], [b, j]) => order(a.job) - order(b.job) || i - j)) {
     const name = x.file.filename.replace(/\.\w{2,4}$/, '').replace(/[_\s]+/g, ' ').trim(), page = `more-${x.file.sha256.slice(0, 12)}-${x.page}`, again = used.get(page) ?? 0, id = again ? `${page}-${again + 1}` : page; used.set(page, again + 1);
-    const item = { id, src: name, original: `${x.file.assetPath}${x.file.format === 'pdf' ? `#page=${x.page}` : ''}`, ...(x.job ? { job: x.job } : {}), ...shape(x, name) };
+    const item = { id, src: name, original: `${x.file.assetPath}${x.file.format === 'pdf' ? `#page=${x.at ?? x.page}` : ''}`, ...(x.job ? { job: x.job } : {}), ...shape(x, name) };
     (kind === 'letter' ? letters : cards).push(item); index.push({ id, k: kind, s: kind === 'letter' ? 'writing' : 'speaking', set: 'more', title: item.title, from: name, ...(x.job ? { job: x.job } : {}), ...(x.side === 'patient' ? { side: 'patient' } : {}) });
   }
 };
 const modelLetters = letters.length, modelCards = cards.length;
 more('letter', writingPapers(readable, letters), (x, name) => ({ title: x.to ? `Letter to ${x.to}` : name, notes: paperText(x.text), model: '', say: [], need: [], skip: [] }));
 more('card', rolePlays(readable, cards), x => ({ title: x.title, card: paperText(x.text), ...(x.patient ? { patient: paperText(x.patient) } : {}), ...(x.side === 'patient' ? { side: 'patient' } : {}), points: [], keys: [], say: [], turns: [] }));
+// One supplied booklet prints its own answers at the back, so they are shown under the model for comparison.
+const PRINTED = { 3: 24, 4: 25, 7: 26, 8: 27, 10: 28, 12: 29, 14: 30, 16: 31, 19: 32, 20: 33, 22: 34 }, booklet = readable.find(f => f.file.filename.startsWith('OET-Writing for all professions') && f.pages.length === 34);
+for (const x of letters) { const at = booklet && x.id.startsWith(`more-${booklet.file.sha256.slice(0, 12)}-`) && PRINTED[x.id.split('-')[2]]; if (at) x.printed = paperText(booklet.pages[at - 1].text.replace(/^.*(?:ANSWERS|OET) – [^\n]*\n/, '').replace(/\n[^\n]*CANDIDATE INFORMATION[^\n]*/g, '')).replace(/[ \t]{2,}/g, '  '); }
+/* Model answers written for the papers that came without one: game/models/*.json, by paper id */
+const ours = {}; for (const name of (await fs.readdir('game/models')).filter(n => n.endsWith('.json') && n !== 'game-cards.json')) for (const [id, m] of Object.entries(await json(`game/models/${name}`))) { if (ours[id]) throw Error(`${id} has two model answers.`); ours[id] = m; }
+let written = 0; const listed = new Map(index.map(x => [x.id, x]));
+for (const x of [...letters, ...cards]) { const m = ours[x.id]; if (m && !x.model && !x.turns?.length) { delete ours[x.id]; if (m.why) x.why = m.why; else { if (m.letter) x.model = m.letter; else x.turns = m.turns; x.say = m.say ?? []; x.mine = 1; written++; } } if (x.model || x.turns?.length) listed.get(x.id).model = x.mine ? 2 : 1; }
+if (Object.keys(ours).length) console.log(`Model answers whose paper was not found: ${Object.keys(ours).join(', ')}`);
+console.log(`${written} model answers written for this game added; ${[...letters, ...cards].filter(x => !x.model && !x.turns?.length).length} papers have none.`);
 await fs.writeFile(path.join(out, 'tests/letters.json'), JSON.stringify(letters));
 await fs.writeFile(path.join(out, 'tests/cards.json'), JSON.stringify(cards));
 
@@ -254,6 +265,10 @@ for (const [entry, test] of ownTests.sort((a, b) => share(b) - share(a) || a[0].
 
 for (const [i, p] of packs.entries()) await fs.writeFile(path.join(out, `tests/pack-${i + 1}.json`), JSON.stringify(p.tests));
 await fs.writeFile(path.join(out, 'tests/index.json'), JSON.stringify(index));
+/* The recently added list, with a way into the test made from each file */
+const tested = new Set(index.map(x => x.id)), skillNames = ['listening', 'reading', 'writing', 'speaking'];
+const recent = (await json('public/recent-materials.json')).files.map(f => { const test = `file-${f.sha256.slice(0, 16)}`; return { id: f.id, name: f.filename, t: f.addedAt.slice(0, 10), fmt: f.format, s: f.skills.filter(x => skillNames.includes(x)), from: [...new Set(f.sources.map(x => x.kind))], at: Date.parse(f.addedAt), ...(tested.has(test) ? { test } : {}) }; }).sort((a, b) => b.at - a.at || a.name.localeCompare(b.name)).map(({ at, ...x }) => (void at, x));
+await fs.writeFile(path.join(out, 'tests/recent.json'), JSON.stringify(recent));
 const count = {}; for (const x of index) count[`${x.set} ${x.k} ${x.s}`] = (count[`${x.set} ${x.k} ${x.s}`] ?? 0) + 1;
 if ((count['benchmark test listening'] ?? 0) < 20 || (count['benchmark test reading'] ?? 0) < 20 || (count['jahshan test reading'] ?? 0) < 26 || (count['jahshan test listening'] ?? 0) < 25 || modelLetters < 150 || modelCards < 120 || letters.length - modelLetters < 100 || cards.length - modelCards < 80 || new Set(index.map(x => x.id)).size !== index.length) throw Error(`The game is missing tests: ${JSON.stringify(count)}`);
 console.log(`Hospital Shift game prepared: ${index.length} full tests and cards.`, JSON.stringify(count));

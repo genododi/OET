@@ -94,7 +94,7 @@ test('every collection is listed', async ({ page }) => {
   }
 });
 
-test('a writing paper with no model letter can be written and checked', async ({ page }) => {
+test('a writing paper from the files is checked beside its model letter', async ({ page }) => {
   await page.goto('game/index.html#tests-writing');
   await page.getByLabel('Collection').selectOption('more');
   await page.getByLabel('Search').fill('Helen Wu');
@@ -102,7 +102,7 @@ test('a writing paper with no model letter can be written and checked', async ({
   await expect(page.locator('.notes .printed')).toContainText('DOCTORS');
   await page.getByLabel('Your letter').fill(`Dear Dr Wu,\n\nI am writing to refer this patient. ${'The patient needs your review soon. '.repeat(20)}\n\nYours sincerely,\nDoctor`);
   await page.getByRole('button', { name: 'Check my letter' }).click();
-  await expect(page.locator('#marks')).toContainText('This paper came without a model answer');
+  await expect(page.locator('#marks')).toContainText('This model was written for this game');
   await expect(page.locator('#marks')).toContainText('XP');
 });
 

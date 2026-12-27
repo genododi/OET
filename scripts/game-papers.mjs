@@ -4,7 +4,7 @@
 // Lessons, personal corrections and scans that name a task but do not print a paper to do.
 const NOT_PAPERS = /ALL NEEDED NOTES|Grammar-Writing|Writing guidance|OET-SUBSCRIPTION|corrected letters|writing مهم|Do and Don|Strategies you can use|Authentic Reading|JE PROMETS|Jane Simms plus/i;
 // Pages that print only the end of a set of notes, or a scan too poor to use.
-const PART_ONLY = /^(?:Tom Riddle|FB_IMG_1561640989298|FB_IMG_1560336843791|pg 1|IMG_20190628_104358|IMG_20190630_155028|IMG_20190624_104512)\.|^(?:Dr Ashgan - Writing L - Pharmacy.*#17|notes and letter\.pdf#3)$/;
+const PART_ONLY = /^(?:Tom Riddle|Robert Griffith|FB_IMG_1561640989298|FB_IMG_1560336843791|pg 1|IMG_20190628_104358|IMG_20190630_155028|IMG_20190624_104512)\.|^(?:Dr Ashgan - Writing L - Pharmacy.*#17|notes and letter\.pdf#3|Writing-Pharmacisits-Notes-1\.pdf#40)$/;
 // Readers the task sentence names in a way that cannot be read by rule, or that the scan misspells.
 const READERS = { 'OET-Writing for all professions': { 8: 'the maternal and child health nurse' }, 'oet_writing_tasks_final': { 7: 'Dr Andrew McDonald', 30: 'the patient’s daughter', 33: 'the Board', 35: 'the patient’s wife' }, 'Doctor’s_Guide': { 1649: 'Dr John Expert' }, 'Dr Ashgan': { 1: 'Mr Smith’s medical practitioner', 9: 'Mr Davidson', 30: 'Mrs Paloma’s oncologist' }, 'Kenneth Phillips': { 1: 'Dr Maureen Martinson' }, 'Writing Nurses1-10': { 15: 'Bill O’Riley' }, 'Kate-Murray': { 1: 'Kate Murray’s parents' }, 'Harry Kovacs': { 2: 'John Dyer' }, 'Alfred Billy': { 51: 'a physiotherapy centre' }, 'BenchmarkCASENOTES': { 35: 'the general surgery ward residential nurse', 52: 'the patient’s community health nurse' }, 'Rosalind Hinds': { 1: 'the community midwifery team' }, 'Margaret Helen Martin': { 1: 'the Director of Nursing' }, 'inform letter': { 1: 'the parents' } };
 // Cards whose setting is printed apart from its label, or that need the topic to tell them apart.
@@ -16,6 +16,15 @@ const TASK = /writing\s+task/i, ASK = /using the information|write (?:a|an) (?:\
 const OPENS = /writing sub-?test|read (?:the|\(he) (?:following )?cases? notes|read the notes|assume that|today.?s date|^\W*(?:case )?notes\W*$|case notes?:|patient (?:details|history)|^\W*(?:patient|name|patient.?s name)\s*:|you are (?:\w+ ){0,3}(?:a|an|the) /im;
 const NOTES = /date of birth|\bDOB\b|histor|diagnos|medication|treatment|admi(?:t|ssion)|discharge|patient/i;
 const LETTER = /^\s*(?:\d+[ .)]*)?Dear\b/im, SIGNED = /yours (?:sincerely|faithfully)[^\n]*(?:\n[^\n]*){0,2}/gi;
+// The heading a paper prints above its notes, which can be pages before its task.
+const HEAD = /time allowed|read the [^.]{0,80}\bbelow/i;
+/** Some pages print lines in a font whose letters were stored 25 places too low: "7VZ[" is "Post". */
+const LOW = { '\u0003': ' ', ò: '–', '¶': '–', Ä: 'fi', Ɉ: 'ff', º: '‘', '»': '’', '\u082e': '•' };
+export const unshift = text => /\u0003[^\n]*\u0003/.test(text) ? text.replace(/^([ \t]*\u082e *[^\n\u0003]{1,2})\n[ \t]*\u0003 ?/gm, '$1').split('\n').map(line => {
+  if (!/\u0003|\u082e/.test(line)) return line;
+  const plain = /^(?:[ \t]*[\d.]+(?=\u0003)|[^\u0003]*[b-z][^\u0003 ]*)?/.exec(line)[0];
+  return plain + line.slice(plain.length).replace(/[^ \t]/g, c => LOW[c] ?? (c < 'b' ? String.fromCharCode(c.charCodeAt(0) + 25) : c));
+}).join('\n') : text;
 const words = text => text.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().split(' ');
 /** Runs of four words, which still match when two scans of one paper differ a little. */
 const runs = text => { const w = words(text), set = new Set(); for (let i = 0; i + 4 <= w.length; i++) set.add(w.slice(i, i + 4).join(' ')); return set; };
@@ -65,14 +74,17 @@ export function writingPapers(files, letters) {
       // A model letter for the paper before can end at the top of the first page.
       const whole = [...pages.slice(first, i).map(p => p.text), own].join('\n\n'), signed = [...whole.matchAll(SIGNED)].at(-1); let text = whole.slice(signed ? signed.index + signed[0].length : 0).trim();
       const heading = text.search(/writing sub-?test|time allowed|read the (?:case )?notes/i); if (heading > 150 && !OPENS.test(text.slice(0, heading))) text = text.slice(heading);
+      // Notes that run over several pages: go back to the page that prints the paper's heading.
+      let start = first; const headed = at => HEAD.test((pages[at]?.text ?? '').slice(0, 500));
+      if (!HEAD.test(text.slice(0, 500))) for (let at = first - 1; at >= Math.max(0, first - 3); at--) { const above = pages[at].text; if (above.length > 9000 || (TASK.test(above) && ASK.test(above)) || (LETTER.test(above) && !headed(at))) break; if (headed(at)) { start = at; text = [...pages.slice(start, first).map(p => p.text.trim()), text].join('\n\n'); break; } }
       if (lesson(text)) continue;
       if (!opened(text) && words(text).length < 170) continue;
       if (words(text).length < 110 || !NOTES.test(text) || seen(text, .45)) continue;
       const number = pages[first].number; if (PART_ONLY.test(file.filename) || PART_ONLY.test(`${file.filename}#${number}`)) continue;
-      found.push({ file, page: number, text, to: Object.entries(READERS).find(([name]) => file.filename.startsWith(name))?.[1][number] ?? recipient(own), job: profession(text, file.filename), clear: readable(text) });
+      found.push({ file, page: number, at: pages[start].number, text, to: Object.entries(READERS).find(([name]) => file.filename.startsWith(name))?.[1][number] ?? recipient(own), job: profession(text, file.filename), clear: readable(text) });
     }
   }
-  return found.filter(x => x.clear >= .74);
+  return found.filter(x => x.clear >= .66);
 }
 
 const BULLET = /(?:^|\n)\s*(?:[•·▪●*–►➢o©¢«e+®°]|-|\d\.)\s*\S/g;
