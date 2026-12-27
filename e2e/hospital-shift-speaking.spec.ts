@@ -107,3 +107,20 @@ test('the study pages of the site are in the game', async ({ page }) => {
   await page.goto('game/index.html#ask'); await expect(page.locator('#view')).toContainText('The mentor needs Claude');
   await page.goto('game/index.html#usmle'); await page.locator('.opts button').first().click(); await expect(page.locator('#verdict')).toBeVisible(); await expect(page.locator('.sheet')).toContainText('1 of 15 answered');
 });
+
+test('the mentor reviews a finished paper by itself, and a failed review can be tried again', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('oet-study-partner-anthropic-key', 'test-key'));
+  let status = 429; const prompts: string[] = [];
+  await page.route('https://api.anthropic.com/**', route => {
+    prompts.push((JSON.parse(route.request().postData() ?? '{}') as { messages: { content: string }[] }).messages[0].content);
+    return route.fulfill({ status, headers: { 'content-type': 'text/event-stream', 'access-control-allow-origin': '*' }, body: `data: ${JSON.stringify({ delta: { text: '## Mistakes to revisit\n- **Question 2**: listen for the side.\n\n## Coverage and limits\nAll 42 answered.' } })}\n\n` });
+  });
+  await page.goto('game/index.html#test-official-listening-1'); await page.getByLabel('Answer 2', { exact: true }).fill('left leg');
+  for (const part of ['A', 'B', 'C']) { const finish = page.getByRole('button', { name: `Finish Part ${part}` }); await finish.click(); await finish.click(); await expect(finish).toHaveCount(0); }
+  await page.getByRole('link', { name: 'Read your review' }).first().click(); await expect(page.locator('.saved-review')).toContainText('Too many requests just now');
+  await expect(page.locator('.missed')).toContainText('left leg'); status = 200;
+  await page.getByRole('button', { name: 'Try the mentor review again' }).click();
+  await expect(page.locator('.mentor')).toContainText('Question 2: listen for the side.'); await expect(page.locator('.mentor')).toContainText('1 of 42 questions had saved answers'); await expect(page.locator('.mentor')).not.toContainText('All 42 answered');
+  expect(prompts).toHaveLength(2); expect(prompts[1]).toContain('Learner: left leg'); expect(prompts[1]).toContain('SOURCE');
+  await page.locator('label:has(#autoreview)').click(); await page.reload(); await expect(page.locator('#autoreview')).not.toBeChecked(); await expect(page.locator('.mentor')).toBeVisible();
+});

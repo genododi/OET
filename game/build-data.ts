@@ -18,6 +18,8 @@ import { usmleBankByStep } from '../src/data/usmleTaskBank';
 import { usmleOfficialResources } from '../src/data/usmleCourses';
 import { LAB_CATEGORIES } from '../src/data/labValues';
 import { studyTools, priorityCollections } from '../src/lib/studyNavigation';
+import { practiceModules } from '../src/data/practice';
+import { buildPracticeSession } from '../src/lib/sessionBuilder';
 
 const here = new URL('.', import.meta.url).pathname;
 const save = (name: string, rows: unknown[]) => {
@@ -114,3 +116,14 @@ for (const task of listening) {
   const out = `${here}audio/${task.id}.mp3`;
   if (!existsSync(out)) execFileSync('ffmpeg', ['-v', 'error', '-i', `${here}../public/audio/question-matched/${task.id}.mp3`, '-ac', '1', '-b:a', '56k', '-map_metadata', '-1', out]);
 }
+
+/** The site's Learning exercises. Each is a set of the questions, letters or role-plays above, so only their numbers are kept. The site retired its Listening ones. */
+const known = { reading: new Set(bankBySubtest.reading.map(t => t.id)), writing: new Set(writing.map(t => t.id)), speaking: new Set(bankBySubtest.speaking.map(t => t.id)) };
+const short = { reading: 'read-', writing: 'write-', speaking: 'speak-' };
+save('exercises', practiceModules.flatMap(m => {
+  if (m.subtest === 'listening') return [];
+  const s = m.subtest, made = m.title.includes(' ['), ids = buildPracticeSession(m).tasks.filter(t => t.subtest === s).map(t => t.id.slice(m.id.length + 1));
+  if (!ids.length || ids.some(id => !known[s].has(id) || !id.startsWith(short[s]))) throw Error(`${m.id} uses a task the game does not have`);
+  // The text of the numbered sets repeats the title and names a source file, so only the hand-written ones keep it.
+  return [{ id: m.id, s, t: m.title.replace(/ \[[^\]]*\]$/, ''), x: m.topic.replace(/ · original advanced scenario$/, ''), m: m.durationMinutes, ...(made ? {} : { d: m.description }), q: ids.map(id => id.slice(short[s].length)).join(' ') }];
+}));

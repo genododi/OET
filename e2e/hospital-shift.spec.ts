@@ -190,3 +190,36 @@ test('the artifact version plays every full recording from its own files', async
   await expect.poll(() => page.locator('audio').evaluate((audio: HTMLAudioElement) => audio.currentTime)).toBeGreaterThan(0.3);
   await expect(page.locator('#nosound')).toBeHidden();
 });
+
+test('a finished paper is reviewed from its answers, without Claude', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('oet-test-reviews-v1', JSON.stringify([{ id: 'a-1', completionId: 'x', title: 'A review from the site', createdAt: '2026-01-02T10:00:00Z', state: 'complete', text: '## My next practice\n- Read <img src=x> aloud', answered: 3, total: 42 }])));
+  await page.goto('game/index.html#test-official-listening-1');
+  await page.getByLabel('Answer 2', { exact: true }).fill('His right leg'); await page.getByLabel('Answer 3', { exact: true }).fill('zzz');
+  await page.getByRole('region', { name: 'Part B' }).getByRole('radio').first().check();
+  for (const part of ['A', 'B', 'C']) { const finish = page.getByRole('button', { name: `Finish Part ${part}` }); await finish.click(); await finish.click(); await expect(finish).toHaveCount(0); }
+  await page.locator('#marked-2').getByRole('link', { name: 'Read your review' }).click();
+  await expect(page.locator('h1')).toHaveText('My test reviews'); const mine = page.locator('.saved-review').first();
+  await expect(mine).toContainText('3 of 42 questions had saved answers. 39 were left blank'); await expect(mine.locator('.missed')).toContainText('You answered zzz');
+  await expect(page.locator('.saved-review')).toHaveCount(2); await page.locator('.saved-review summary').nth(1).click();
+  await expect(page.locator('.saved-review').nth(1)).toContainText('Read <img src=x> aloud');
+  await page.getByLabel('Search my reviews').fill('from the site'); await expect(page.locator('.saved-review')).toHaveCount(1);
+  await page.reload(); await expect(page.locator('.saved-review')).toHaveCount(2);
+});
+
+test('the learning exercises of the site can be done here', async ({ page }) => {
+  await page.goto('game/index.html#tools');
+  await page.locator('.tools li', { hasText: 'Learning exercises' }).getByRole('button').click();
+  await expect(page.locator('#exlist')).toContainText('3,116 exercises');
+  await page.getByLabel('Search').fill('catheter care bundle'); await page.locator('#exlist a').click();
+  await page.getByRole('button', { name: 'Start', exact: true }).click(); await expect(page.locator('.monitor')).toContainText('1 of 20');
+  for (let i = 0; i < 20; i++) { await page.locator('.opts button').first().click(); await page.getByRole('button', { name: i < 19 ? 'Next question' : 'See your results' }).click(); }
+  await page.getByRole('link', { name: 'Back to the exercise' }).click(); await expect(page.locator('.sheet')).toContainText('Exercise finished');
+  await page.getByRole('link', { name: 'Choose another exercise' }).click(); await expect(page.locator('#exlist')).toContainText(/Done, \d+ of 20 right/);
+  await page.getByLabel('Search').fill('return to a retirement home'); await page.locator('#exlist a').first().click();
+  await page.getByRole('link', { name: 'Write it' }).click(); await expect(page.locator('.exstrip')).toContainText('Discharge Letter: Return to a Retirement Home');
+  await page.getByLabel('Your letter').fill(`Dear Nurse,\n\nI am writing to refer this patient. ${'The patient needs your review soon. '.repeat(20)}\n\nYours sincerely,\nDoctor`);
+  await page.getByRole('button', { name: 'Check my letter' }).click(); await page.getByRole('link', { name: 'Exercise finished' }).click();
+  await expect(page.locator('.exsteps')).toContainText('Done');
+  await page.goto('game/index.html#exercises'); await page.locator('label:has(#exs-speaking)').click(); await page.getByRole('button', { name: 'Start Smart Practice: Speaking' }).click();
+  await expect(page.locator('.exsteps li')).toHaveCount(2); await page.locator('.exsteps a').first().click(); await expect(page.locator('.exstrip')).toContainText('step 1 of 2');
+});

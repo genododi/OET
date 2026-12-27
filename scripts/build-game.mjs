@@ -14,7 +14,7 @@ import { rolePlays, unshift, writingPapers } from './game-papers.mjs';
 const packed = process.argv.includes('--packs'), out = process.argv.slice(2).find(x => !x.startsWith('--')) || 'dist/game';
 const json = async file => JSON.parse(await fs.readFile(file, 'utf8'));
 await fs.mkdir(path.join(out, 'tests'), { recursive: true });
-for (const name of ['index.html', 'style.css', 'art.js', 'game.js']) await fs.copyFile(`game/${name}`, path.join(out, name));
+for (const name of ['index.html', 'style.css', 'art.js', 'reviews.js', 'game.js']) await fs.copyFile(`game/${name}`, path.join(out, name));
 const mentorModel = /MENTOR_MODEL = '([\w.-]+)'/.exec(await fs.readFile('src/lib/mentorApi.ts', 'utf8'))?.[1]; if (!mentorModel) throw Error('The mentor model name was not found.');
 await fs.writeFile(path.join(out, 'voice.js'), (await fs.readFile('game/voice.js', 'utf8')).replace('__MENTOR_MODEL__', mentorModel));
 for (const folder of ['data', 'audio']) await fs.cp(`game/${folder}`, path.join(out, folder), { recursive: true });
