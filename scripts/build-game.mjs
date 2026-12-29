@@ -10,12 +10,13 @@ import { answerLetter, complete, fromCopies, keyParts, notesPart, lastChoice, of
 import { transcripts } from './game-transcripts.mjs';
 import { usmleLibrary } from './game-usmle.mjs';
 import { rolePlays, unshift, writingPapers } from './game-papers.mjs';
+import { backgroundOf, splitCard, tasksOf } from './game-tasks.mjs';
 
 // Usage: node scripts/build-game.mjs [folder] [--packs]. An artifact takes fewer files than a website, so --packs groups the tests.
 const packed = process.argv.includes('--packs'), out = process.argv.slice(2).find(x => !x.startsWith('--')) || 'dist/game';
 const json = async file => JSON.parse(await fs.readFile(file, 'utf8'));
 await fs.mkdir(path.join(out, 'tests'), { recursive: true });
-for (const name of ['index.html', 'style.css', 'art.js', 'reviews.js', 'study.js', 'usmle.js', 'more.js', 'game.js']) await fs.copyFile(`game/${name}`, path.join(out, name));
+for (const name of ['index.html', 'style.css', 'art.js', 'reviews.js', 'study.js', 'usmle.js', 'more.js', 'speak.js', 'game.js']) await fs.copyFile(`game/${name}`, path.join(out, name));
 const mentorModel = /MENTOR_MODEL = '([\w.-]+)'/.exec(await fs.readFile('src/lib/mentorApi.ts', 'utf8'))?.[1]; if (!mentorModel) throw Error('The mentor model name was not found.');
 await fs.writeFile(path.join(out, 'voice.js'), (await fs.readFile('game/voice.js', 'utf8')).replace('__MENTOR_MODEL__', mentorModel));
 for (const folder of ['data', 'audio']) await fs.cp(`game/${folder}`, path.join(out, folder), { recursive: true });
@@ -200,6 +201,9 @@ for (const x of [...letters, ...cards]) { const m = ours[x.id]; if (m && !x.mode
 if (Object.keys(ours).length) console.log(`Model answers whose paper was not found: ${Object.keys(ours).join(', ')}`);
 console.log(`${written} model answers written for this game added; ${[...letters, ...cards].filter(x => !x.model && !x.turns?.length).length} papers have none.`);
 await fs.writeFile(path.join(out, 'tests/letters.json'), JSON.stringify(letters));
+// In the exam the doctor never sees the patient's card, so a print that holds both is separated here.
+for (const x of cards) if (x.side !== 'patient') { const two = !x.patient && splitCard(x.card, x.id); if (two) Object.assign(x, two); x.tasks = tasksOf(x.card, x.id); const back = backgroundOf(x.card, x.tasks); if (back) x.back = back; }
+{ const own = cards.filter(x => x.side !== 'patient'), bare = own.filter(x => x.tasks.length < 3), both = own.filter(x => /role\s?-?player/i.test(x.card.slice(80))); console.log(`${own.filter(x => x.patient).length} of ${own.length} role-plays keep the patient's card apart; ${bare.length} have fewer than 3 tasks.`); if (bare.length > 12 || both.length > 2) throw Error(`Role-play cards were not separated: ${[...bare, ...both].map(x => x.id).join(', ')}`); }
 await fs.writeFile(path.join(out, 'tests/cards.json'), JSON.stringify(cards));
 
 /* The learner's own OET and AMR files: every file with questions, minus copies of the tests above */

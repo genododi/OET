@@ -53,8 +53,8 @@ const Voice = (() => {
     if (!mac && !key()) return null;
     return Object.assign(async (prompt, { onText, signal } = {}) => {
       const stop = signal || AbortSignal.timeout(90000), messages = [{ role: 'user', content: prompt }];
-      const r = await (mac ? fetch('../desktop/ai/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: stop, body: JSON.stringify({ messages, stream: true, json: false, max_tokens: 1600 }) })
-        : fetch('https://api.anthropic.com/v1/messages', { method: 'POST', signal: stop, headers: { 'content-type': 'application/json', 'x-api-key': key(), 'anthropic-version': '2023-06-01', 'anthropic-dangerous-direct-browser-access': 'true' }, body: JSON.stringify({ model: '__MENTOR_MODEL__', max_tokens: 2400, thinking: { type: 'disabled' }, stream: true, messages }) }));
+      const r = await (mac ? fetch('../desktop/ai/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: stop, body: JSON.stringify({ messages, stream: true, json: false, max_tokens: 2600 }) })
+        : fetch('https://api.anthropic.com/v1/messages', { method: 'POST', signal: stop, headers: { 'content-type': 'application/json', 'x-api-key': key(), 'anthropic-version': '2023-06-01', 'anthropic-dangerous-direct-browser-access': 'true' }, body: JSON.stringify({ model: '__MENTOR_MODEL__', max_tokens: 4000, thinking: { type: 'disabled' }, stream: true, messages }) }));
       if (!r.ok) throw fail({ 401: 'not_granted', 403: 'not_granted', 429: 'rate_limited' }[r.status] || 'upstream_error');
       const read = r.body.pipeThrough(new TextDecoderStream()).getReader(); let buffer = '', text = '';
       for (;;) {

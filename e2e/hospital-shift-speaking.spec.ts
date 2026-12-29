@@ -33,7 +33,8 @@ test('a spoken visit is heard, recorded and played back', async ({ page }) => {
   await page.getByRole('button', { name: 'End the visit' }).click();
   await expect(page.locator('#view')).toContainText('How the visit went');
   await expect(page.locator('.marks audio')).toHaveAttribute('src', /^blob:/);
-  await expect(page.getByRole('button', { name: 'Hear this turn' })).toHaveCount(4);
+  await expect(page.locator('.turns li.you button')).toHaveCount(4); await expect(page.locator('.replay')).toContainText('Your own voice was recorded');
+  await page.locator('.turns li.you button').first().click(); await expect(page.locator('.turns [aria-current]')).toBeVisible();
   await expect(page.locator('#view')).toContainText('nothing here is an OET score');
 });
 
@@ -64,6 +65,7 @@ test('the Speaking test runs from warm-up to feedback', async ({ page }) => {
   for (const n of [1, 2]) {
     await page.getByRole('button', { name: `Open role card ${n}` }).click();
     await expect(page.locator('h1')).toContainText(`Role-play ${n} of 2`); await expect(page.locator('#view')).not.toContainText('model answer');
+    await expect(page.getByText('Show the patient’s card')).toHaveCount(0); await expect(page.locator('#coach')).toHaveCount(0);
     await page.getByRole('button', { name: 'I’m ready' }).click(); await type(page);
     await page.getByRole('button', { name: 'End the visit' }).click();
   }
@@ -123,4 +125,60 @@ test('the mentor reviews a finished paper by itself, and a failed review can be 
   await expect(page.locator('.mentor')).toContainText('Question 2: listen for the side.'); await expect(page.locator('.mentor')).toContainText('1 of 42 questions had saved answers'); await expect(page.locator('.mentor')).not.toContainText('All 42 answered');
   expect(prompts).toHaveLength(2); expect(prompts[1]).toContain('Learner: left leg'); expect(prompts[1]).toContain('SOURCE');
   await page.locator('label:has(#autoreview)').click(); await page.reload(); await expect(page.locator('#autoreview')).not.toBeChecked(); await expect(page.locator('.mentor')).toBeVisible();
+});
+
+const CARD = 'patient-new-diabetes-doubting';
+test('a coached talk gives help, keeps the notes, and can be replayed line by line', async ({ page }) => {
+  await page.addInitScript(() => { const said: string[] = []; Object.assign(window, { said, SpeechSynthesisUtterance: class { constructor(public text: string) {} } }); Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => [], cancel() {}, speak: (u: { text: string; onend?: () => void }) => { said.push(u.text); setTimeout(() => u.onend?.(), 400); } } }); });
+  await page.goto(`game/index.html#${CARD}`); await expect(page.locator('.rolecard')).toContainText('Your tasks'); await expect(page.getByText('Show the patient’s card')).toHaveCount(0);
+  await page.locator('label:has(#coach)').click(); await page.getByRole('button', { name: 'Prepare for 3 minutes' }).click(); await page.getByLabel('Notes on your card').fill('greet, then ask');
+  await page.getByRole('button', { name: 'I’m ready' }).click(); await expect(page.getByLabel('Notes on your card')).toHaveValue('greet, then ask');
+  await page.getByRole('button', { name: 'Help me' }).click(); await expect(page.locator('#coach')).toContainText('Opening'); await expect(page.locator('#coach li')).toHaveCount(2);
+  await type(page, ['What is wrong?', ...LINES]); await expect(page.locator('#coach')).toContainText('You checked what they understood'); await page.getByRole('button', { name: 'End the visit' }).click();
+  await expect(page.locator('.turns')).toContainText('Start with a greeting'); await expect(page.getByText('Show the patient’s card')).toHaveCount(1);
+  await page.evaluate(() => { (window as unknown as { said: string[] }).said.length = 0; });
+  await page.locator('.turns li.you button').nth(1).click(); await expect(page.locator('.turns [aria-current]')).toContainText('Hello, my name is Dr Lee'); await expect(page.locator('.turns [aria-current]')).toContainText('Patient'); await page.getByRole('button', { name: 'Stop', exact: true }).click(); await expect(page.locator('.turns [aria-current]')).toHaveCount(0);
+  expect(await page.evaluate(() => (window as unknown as { said: string[] }).said[0])).toContain('Hello, my name is Dr Lee');
+  await page.locator('.tasklist label').first().click(); await expect(page.locator('.tasks')).toContainText('1 of 4 ticked');
+  await page.goto('game/index.html#reviews'); await expect(page.locator('.tasklist input').first()).toBeChecked(); await expect(page.locator('.turns')).toContainText('Hello, my name is Dr Lee');
+  await page.goto('game/index.html#speaking'); await expect(page.locator('#view')).toContainText('Work on next'); await expect(page.locator('.nextup, .sheet p').first()).toBeVisible();
+});
+
+test('the patient starts to answer before the whole reply has arrived, and the review pins its notes', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('oet-study-partner-anthropic-key', 'test-key');
+    const said: [string, boolean][] = [], state = { ended: false }; Object.assign(window, { said, SpeechSynthesisUtterance: class { constructor(public text: string) {} } });
+    Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => [], cancel() {}, speak: (u: { text: string; onend?: () => void }) => { said.push([u.text.trim(), state.ended]); setTimeout(() => u.onend?.(), 50); } } });
+    const real = window.fetch;
+    window.fetch = async (url, init) => {
+      if (!String(url).includes('api.anthropic.com')) return real(url, init);
+      const review = String(init?.body).includes('Return only JSON'), text = review ? [JSON.stringify({ criteria: [{ name: 'Intelligibility', mark: 6, level: 'Not judged', evidence: 'Listen back.', next: '' }, { name: 'Fluency', mark: 4, level: 'Developing', evidence: 'Clear.', next: '' }], tasks: [{ n: 1, state: 'Covered', evidence: 'Said early.' }, { n: 2, state: 'Not done', evidence: '' }], notes: [{ turn: 2, kind: 'Improve', said: 'sorry', better: 'That must have been a shock.', why: 'It names the feeling.' }], misheard: ['anaemia'], practise: 'Explain one result.' })] : ['Patient: I don’t believe this result. ', 'Could it be a mistake?'];
+      state.ended = false; const code = new TextEncoder();
+      return new Response(new ReadableStream({ async start(c) { for (const [i, t] of text.entries()) { if (i) await new Promise(r => setTimeout(r, 900)); c.enqueue(code.encode(`data: ${JSON.stringify({ delta: { text: t } })}\n\n`)); if (!i && text.length > 1) c.enqueue(code.encode(`data: ${JSON.stringify({ delta: { text: 'C' } })}\n\n`)); } state.ended = true; c.close(); } }), { status: 200 });
+    };
+  });
+  await page.goto(`game/index.html#${CARD}`); await page.getByRole('button', { name: 'Start talking' }).click(); await type(page, LINES.slice(0, 1));
+  const said = () => page.evaluate(() => (window as unknown as { said: [string, boolean][] }).said);
+  await expect.poll(async () => (await said()).length).toBeGreaterThan(1); const heard = await said(); expect(heard[0]).toEqual(['I don’t believe this result.', false]); expect(heard.map(x => x[0]).join(' ')).toBe('I don’t believe this result. CCould it be a mistake?');
+  await type(page, LINES.slice(1)); await page.getByRole('button', { name: 'End the visit' }).click();
+  await expect(page.locator('.nine')).toContainText('Practice mark 4 of 6'); await expect(page.locator('.nine li').first()).toContainText('Not judged'); await expect(page.locator('#view')).toContainText('not OET marks');
+  await expect(page.locator('.tasks')).toContainText('1 of 4 covered'); await expect(page.locator('.pin')).toContainText('That must have been a shock.');
+  await page.getByRole('button', { name: 'Practise these in Say it' }).click(); await expect(page.locator('.sayword')).toHaveText('anaemia');
+});
+
+test('Say it shows what was understood, and works by hand without a microphone', async ({ page, browser, baseURL }) => {
+  await page.addInitScript(() => { class Ear { onstart?: () => void; onend?: () => void; onresult?: (e: unknown) => void; start() { setTimeout(() => { this.onstart?.(); setTimeout(() => this.onresult?.({ results: [Object.assign([{ transcript: (window as unknown as { sayNow: string }).sayNow }], { isFinal: true })] }), 50); }, 10); } stop() { setTimeout(() => this.onend?.(), 10); } } Object.assign(window, { SpeechRecognition: Ear, webkitSpeechRecognition: Ear, sayNow: 'take 50 ml after each meal' }); });
+  await page.goto('game/index.html#sayit'); await page.getByText('Numbers', { exact: true }).click(); await page.getByRole('button', { name: 'Say it', exact: true }).click();
+  await expect(page.locator('#sayres')).toContainText('Not understood: fifteen'); await page.evaluate(() => { (window as unknown as { sayNow: string }).sayNow = 'take 15 ml after each meal'; });
+  await page.getByRole('button', { name: 'Say it again' }).click(); await expect(page.locator('#sayres')).toContainText('Understood.'); await expect(page.locator('.saybar')).toContainText('1 of 10 today');
+  await page.getByLabel('Add your own word or phrase').fill('sputum'); await page.getByRole('button', { name: 'Add', exact: true }).click(); await page.getByText('My words', { exact: true }).click(); await expect(page.locator('.sayword')).toHaveText('sputum');
+  await page.goto('game/index.html#phrases'); await page.getByRole('link', { name: 'Checking' }).click(); await expect(page.locator('.bank')).toContainText('in your own words'); await page.getByRole('button', { name: 'Say it' }).first().click(); await expect(page.locator('.sayword')).toContainText('in your own words');
+  const bare = await browser.newPage({ baseURL }); await bare.route(/\/OET\/game\//, route => route.fulfill({ path: path.join(built, new URL(route.request().url()).pathname.replace('/OET/game/', '')) }));
+  await bare.addInitScript(() => Object.assign(window, { SpeechRecognition: undefined, webkitSpeechRecognition: undefined })); await bare.goto('game/index.html#sayit'); await bare.getByRole('button', { name: 'It was clear' }).click(); await expect(bare.locator('.saybar')).toContainText('1 of 10 today'); await bare.close();
+});
+
+test('no role-play shows the doctor what the patient’s card says', () => {
+  const cards = (JSON.parse(readFileSync(path.join(built, 'tests/cards.json'), 'utf8')) as { id: string; card: string; side?: string; patient?: string; tasks?: string[] }[]).filter(x => x.side !== 'patient');
+  expect(cards.length).toBeGreaterThan(180); expect(cards.filter(x => /answer the doctor|you are the patient|ask the doctor/i.test(x.card)).map(x => x.id)).toEqual([]);
+  expect(cards.filter(x => x.patient).length).toBeGreaterThan(175); expect(cards.filter(x => (x.tasks?.length ?? 0) < 3).length).toBeLessThan(8);
 });
