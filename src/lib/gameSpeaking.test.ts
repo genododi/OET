@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import source from '../../game/speak.js?raw';
-import { splitCard, tasksOf, backgroundOf } from '../../scripts/game-tasks.mjs';
+import { splitCard, tasksOf, backgroundOf, readCards, cardText, tidy } from '../../scripts/game-tasks.mjs';
 
 type Turn = { d: string; p?: string };
 type Talk = {
@@ -78,10 +78,23 @@ describe('role-play cards', () => {
   const doctor = 'CANDIDATE CARD NO. 1 MEDICINE\nSETTING Suburban Clinic\nDOCTOR This 40-year-old patient has had a cough for three weeks and is worried that the cause is serious. You are seeing the patient for the first time today, and the chest is clear.\nTASK\n• Find out about the cough\n• Explain that it is likely to be viral\n• Reassure the patient\n';
   const patient = 'ROLEPLAYER CARD NO. 1 MEDICINE\nSETTING Suburban Clinic\nPATIENT You are 40 years old and you have had a cough for three weeks. You are worried because your uncle had lung cancer, and you want the doctor to send you for a scan today.\nTASK\n• Ask the doctor what is causing the cough\n• Ask the doctor for a scan\n';
   it('separates the two sides, whichever comes first', () => {
-    for (const text of [doctor + patient, patient + doctor]) { const two = splitCard(text, 'x'); expect(two?.card).toContain('Reassure the patient'); expect(two?.card).not.toContain('your uncle'); expect(two?.patient).toContain('your uncle'); }
-    expect(splitCard(doctor, 'x')).toBeNull();
+    for (const text of [doctor + patient, patient + doctor]) { const two = splitCard(text); expect(two?.card).toContain('Reassure the patient'); expect(two?.card).not.toContain('your uncle'); expect(two?.patient).toContain('your uncle'); }
+    expect(splitCard(doctor)).toBeNull();
   });
   it('lists the tasks and the background', () => {
-    const tasks = tasksOf(doctor, 'x'); expect(tasks).toEqual(['Find out about the cough', 'Explain that it is likely to be viral', 'Reassure the patient']); expect(backgroundOf(doctor, tasks)).toMatch(/^Suburban Clinic\nThis 40-year-old patient .* clear\.$/s);
+    const clean = tidy(doctor), tasks = tasksOf(clean); expect(tasks).toEqual(['Find out about the cough', 'Explain that it is likely to be viral', 'Reassure the patient']); expect(backgroundOf(clean, tasks)).toMatch(/^Suburban Clinic\nThis 40-year-old patient .* clear\.$/s);
+  });
+  it('keeps tasks that start with an adverb, and the word doctor in the background', () => {
+    const card = 'SETTING Clinic\nDOCTOR This patient saw another doctor last week and is unhappy with the advice. The patient has come today to ask for antibiotics.\nTASK\n• Briefly explain the results.\n• Politely decline to give antibiotics.\n• Arrange a review.', tasks = tasksOf(card);
+    expect(tasks).toEqual(['Briefly explain the results', 'Politely decline to give antibiotics', 'Arrange a review']); expect(backgroundOf(card, tasks)).toContain('saw another doctor last week');
+  });
+  it('clears what the scan added to a card', () => {
+    const card = tidy('OCCUPATIONAL ENGLISH TEST\nSETTING Clinic\nPATIENT You have a concem about a graft , from last year.\nTASK\n© Ask what to do next.\n+» Say that you will retum.');
+    expect(card).not.toMatch(/OCCUPATIONAL|©|»|concem|retum| ,/); expect(card).toContain('concern about a graft, from'); expect(card).toContain('• Ask what to do next.'); expect(card).toContain('• Say that you will return.');
+  });
+  it('reads the cards typed in from the page, and stops at a line it cannot read', () => {
+    const cards = readCards('# note\n@ one two\nD Clinic | A patient has a cough.\n- Ask about it.\nP Clinic | PARENT | Your son has a cough.\n- Say so.\n\n@ three\n~ wrnog => wrong\n~ junk =>\n');
+    expect(cardText(cards.get('two')!.D!, 'DOCTOR')).toBe('SETTING: Clinic\n\nDOCTOR: A patient has a cough.\n\nTASK\n• Ask about it.'); expect(cardText(cards.get('one')!.P!, 'PATIENT')).toContain('PARENT: Your son'); expect(cards.get('three')!.fix).toEqual([['wrnog', 'wrong'], ['junk', '']]);
+    expect(() => readCards('@ one\n@ one')).toThrow('line 2'); expect(() => readCards('@ one\nD no parts')).toThrow('line 2'); expect(() => readCards('@ one\nwhat is this')).toThrow('line 2');
   });
 });

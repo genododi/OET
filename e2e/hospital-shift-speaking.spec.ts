@@ -139,7 +139,7 @@ test('a coached talk gives help, keeps the notes, and can be replayed line by li
   await page.evaluate(() => { (window as unknown as { said: string[] }).said.length = 0; });
   await page.locator('.turns li.you button').nth(1).click(); await expect(page.locator('.turns [aria-current]')).toContainText('Hello, my name is Dr Lee'); await expect(page.locator('.turns [aria-current]')).toContainText('Patient'); await page.getByRole('button', { name: 'Stop', exact: true }).click(); await expect(page.locator('.turns [aria-current]')).toHaveCount(0);
   expect(await page.evaluate(() => (window as unknown as { said: string[] }).said[0])).toContain('Hello, my name is Dr Lee');
-  await page.locator('.tasklist label').first().click(); await expect(page.locator('.tasks')).toContainText('1 of 4 ticked');
+  await page.locator('.tasklist label').first().click(); await expect(page.locator('.tasks')).toContainText('1 of 5 ticked');
   await page.goto('game/index.html#reviews'); await expect(page.locator('.tasklist input').first()).toBeChecked(); await expect(page.locator('.turns')).toContainText('Hello, my name is Dr Lee');
   await page.goto('game/index.html#speaking'); await expect(page.locator('#view')).toContainText('Work on next'); await expect(page.locator('.nextup, .sheet p').first()).toBeVisible();
 });
@@ -162,7 +162,7 @@ test('the patient starts to answer before the whole reply has arrived, and the r
   await expect.poll(async () => (await said()).length).toBeGreaterThan(1); const heard = await said(); expect(heard[0]).toEqual(['I don’t believe this result.', false]); expect(heard.map(x => x[0]).join(' ')).toBe('I don’t believe this result. CCould it be a mistake?');
   await type(page, LINES.slice(1)); await page.getByRole('button', { name: 'End the visit' }).click();
   await expect(page.locator('.nine')).toContainText('Practice mark 4 of 6'); await expect(page.locator('.nine li').first()).toContainText('Not judged'); await expect(page.locator('#view')).toContainText('not OET marks');
-  await expect(page.locator('.tasks')).toContainText('1 of 4 covered'); await expect(page.locator('.pin')).toContainText('That must have been a shock.');
+  await expect(page.locator('.tasks')).toContainText('1 of 5 covered'); await expect(page.locator('.pin')).toContainText('That must have been a shock.');
   await page.getByRole('button', { name: 'Practise these in Say it' }).click(); await expect(page.locator('.sayword')).toHaveText('anaemia');
 });
 
@@ -178,7 +178,9 @@ test('Say it shows what was understood, and works by hand without a microphone',
 });
 
 test('no role-play shows the doctor what the patient’s card says', () => {
-  const cards = (JSON.parse(readFileSync(path.join(built, 'tests/cards.json'), 'utf8')) as { id: string; card: string; side?: string; patient?: string; tasks?: string[] }[]).filter(x => x.side !== 'patient');
-  expect(cards.length).toBeGreaterThan(180); expect(cards.filter(x => /answer the doctor|you are the patient|ask the doctor/i.test(x.card)).map(x => x.id)).toEqual([]);
-  expect(cards.filter(x => x.patient).length).toBeGreaterThan(175); expect(cards.filter(x => (x.tasks?.length ?? 0) < 3).length).toBeLessThan(8);
+  const cards = (JSON.parse(readFileSync(path.join(built, 'tests/cards.json'), 'utf8')) as { id: string; card: string; side?: string; patient?: string; tasks?: string[]; back?: string; original?: string }[]);
+  expect(cards.length).toBeGreaterThan(210); expect(cards.filter(x => x.side).map(x => x.id)).toEqual([]); expect(cards.filter(x => /answer the doctor|you are the patient|ask the doctor/i.test(x.card)).map(x => x.id)).toEqual([]);
+  expect(cards.filter(x => !x.patient).length).toBeLessThan(5); expect(cards.filter(x => (x.tasks?.length ?? 0) < 3).length).toBeLessThan(4);
+  // Nothing that only a scan prints is left on either side.
+  expect(cards.filter(x => !x.back || /[©®¢«»¥|~\\\uE000-\uF8FF]|concem|retum/.test(`${x.card}${x.patient ?? ''}${x.back}${x.tasks?.join('')}`)).map(x => x.id)).toEqual([]);
 });

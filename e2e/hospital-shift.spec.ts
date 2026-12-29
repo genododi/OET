@@ -106,11 +106,13 @@ test('a writing paper from the files is checked beside its model letter', async 
   await expect(page.locator('#marks')).toContainText('XP');
 });
 
-test('a patient-side card says so and the visit can be finished', async ({ page }) => {
+test('a role-play with only the patient’s side says so, and the visit can be finished', async ({ page }) => {
   const list = JSON.parse(readFileSync(path.join(built, 'tests/index.json'), 'utf8')) as { id: string; set: string; side?: string; k: string; job?: string }[];
-  const cards = list.filter(item => item.set === 'more' && item.k === 'card');
-  await page.goto(`game/index.html#patient-${cards.find(item => item.side && item.job === 'Nursing')?.id}`);
-  await expect(page.locator('.rolecard')).toContainText('You are the nurse');
+  // Every role-play now has both sides, so one is shown here without the nurse's.
+  const id = list.find(item => item.set === 'more' && item.k === 'card' && item.job === 'Nursing')?.id;
+  await page.route('**/tests/cards.json*', async route => { const cards = JSON.parse(readFileSync(path.join(built, 'tests/cards.json'), 'utf8')) as { id: string; card: string; patient?: string; side?: string }[]; const one = cards.find(x => x.id === id)!; one.side = 'patient'; one.card = one.patient!; await route.fulfill({ json: cards }); });
+  await page.goto(`game/index.html#patient-${id}`);
+  await expect(page.locator('.rolecard')).toContainText('Only the patient’s side came with this role-play. You are the nurse');
   await page.getByRole('button', { name: 'Start talking' }).click();
   for (const line of ['Hello, my name is Sam. How are you feeling today?', 'I am sorry to hear that. What worries you most?', 'First, let me explain the plan.', 'Can you tell me the plan in your own words?']) {
     await page.getByLabel('What do you say?').fill(line);

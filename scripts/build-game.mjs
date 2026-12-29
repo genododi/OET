@@ -10,7 +10,7 @@ import { answerLetter, complete, fromCopies, keyParts, notesPart, lastChoice, of
 import { transcripts } from './game-transcripts.mjs';
 import { usmleLibrary } from './game-usmle.mjs';
 import { rolePlays, unshift, writingPapers } from './game-papers.mjs';
-import { backgroundOf, splitCard, tasksOf } from './game-tasks.mjs';
+import { backgroundOf, cardText, readCards, splitCard, tasksOf, tidy } from './game-tasks.mjs';
 
 // Usage: node scripts/build-game.mjs [folder] [--packs]. An artifact takes fewer files than a website, so --packs groups the tests.
 const packed = process.argv.includes('--packs'), out = process.argv.slice(2).find(x => !x.startsWith('--')) || 'dist/game';
@@ -202,8 +202,24 @@ if (Object.keys(ours).length) console.log(`Model answers whose paper was not fou
 console.log(`${written} model answers written for this game added; ${[...letters, ...cards].filter(x => !x.model && !x.turns?.length).length} papers have none.`);
 await fs.writeFile(path.join(out, 'tests/letters.json'), JSON.stringify(letters));
 // In the exam the doctor never sees the patient's card, so a print that holds both is separated here.
-for (const x of cards) if (x.side !== 'patient') { const two = !x.patient && splitCard(x.card, x.id); if (two) Object.assign(x, two); x.tasks = tasksOf(x.card, x.id); const back = backgroundOf(x.card, x.tasks); if (back) x.back = back; }
-{ const own = cards.filter(x => x.side !== 'patient'), bare = own.filter(x => x.tasks.length < 3), both = own.filter(x => /role\s?-?player/i.test(x.card.slice(80))); console.log(`${own.filter(x => x.patient).length} of ${own.length} role-plays keep the patient's card apart; ${bare.length} have fewer than 3 tasks.`); if (bare.length > 12 || both.length > 2) throw Error(`Role-play cards were not separated: ${[...bare, ...both].map(x => x.id).join(', ')}`); }
+const byEye = readCards(await fs.readFile('scripts/game-cards.txt', 'utf8'));
+for (const x of cards) {
+  const eye = byEye.get(x.id), row = listed.get(x.id); byEye.delete(x.id); if (x.side === 'patient' && !eye?.D) { x.card = tidy(x.card); continue; }
+  // The scan gave only the patient's side, and the clinician's was typed in from the page.
+  if (x.side) { delete x.side; delete row.side; } if (eye?.D?.role === 'NURSE') x.job = row.job = 'Nursing';
+  // A correction also finds its words where the print breaks the line between them.
+  for (const [wrong, right] of eye?.fix ?? []) { const at = new RegExp(wrong.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/ /g, '\\s+'), 'g'), was = `${x.card}\n${x.patient ?? ''}`; x.card = x.card.replace(at, () => right); if (x.patient) x.patient = x.patient.replace(at, () => right); if (`${x.card}\n${x.patient ?? ''}` === was) throw Error(`${x.id} has no “${wrong}” to correct.`); }
+  const two = !x.patient && splitCard(x.card); if (two) Object.assign(x, two);
+  if (eye?.P) x.patient = cardText(eye.P, 'PATIENT'); else if (x.patient) x.patient = tidy(x.patient);
+  if (eye?.D) { const role = { Physiotherapy: 'PHYSIOTHERAPIST', Nursing: 'NURSE', 'Occupational Therapy': 'OCCUPATIONAL THERAPIST' }[x.job] ?? 'DOCTOR'; x.card = cardText(eye.D, role); x.tasks = eye.D.tasks.map(t => t.replace(/(?<!etc|e\.g|i\.e)\.$/, '')); x.back = `${eye.D.setting}\n${eye.D.text}`; }
+  else { x.card = tidy(x.card); x.tasks = tasksOf(x.card); const back = backgroundOf(x.card, x.tasks); if (back) x.back = back; }
+}
+if (byEye.size) throw Error(`game-cards.txt names cards that do not exist: ${[...byEye.keys()].join(', ')}`);
+{
+  const own = cards.filter(x => x.side !== 'patient'), none = own.filter(x => !x.tasks.length || !x.back), both = own.filter(x => /role\s?-?player/i.test(x.card));
+  console.log(`${own.filter(x => x.patient).length} of ${own.length} role-plays keep the patient's card apart; ${none.length} have no tasks or background.`);
+  if (none.length || both.length) throw Error(`Role-play cards were not separated: ${[...none, ...both].map(x => x.id).join(', ')}`);
+}
 await fs.writeFile(path.join(out, 'tests/cards.json'), JSON.stringify(cards));
 
 /* The learner's own OET and AMR files: every file with questions, minus copies of the tests above */
