@@ -120,4 +120,45 @@ class ReliablePublicationTests(unittest.TestCase):
         source=(ROOT/'sync-study-library.py').read_text()
         self.assertLess(source.index("'push','origin','main'"),source.rindex('transcription_command(args.library)'))
 
+class WithoutTheDriveTests(unittest.TestCase):
+    """New files must reach the app while GENODODI is unplugged, without touching published ones."""
+
+    def row(self,sha,batch=None,size=10):
+        path=f'offline-library/files/{sha}.pdf' if batch is None else f'https://github.com/genododi/OET/releases/download/genododi-library-2026-10-19{"" if batch==1 else f"-{batch}"}/{sha}.pdf'
+        return {'sha256':sha,'id':'offline-'+sha,'bytes':size,'assetPath':path}
+
+    def test_a_library_of_new_files_keeps_everything_already_published(self):
+        plan=runpy.run_path(str(ROOT/'release_batches.py'))['plan']
+        previous=[self.row('a',1),self.row('b',1),self.row('c',2)];new={'d':self.row('d'),'e':self.row('e',size=5)}
+        batches,kept=plan(new,previous,keep_published=True,limit=2)
+        self.assertEqual(list(kept),['a','b','c'])
+        self.assertEqual([(number,[row['sha256'] for row in rows]) for number,rows in batches],[(2,['e']),(3,['d'])])
+        batches,kept=plan({'a':self.row('a'),'d':self.row('d')},previous,limit=2)
+        self.assertEqual((list(kept),[(number,[row['sha256'] for row in rows]) for number,rows in batches]),(['a'],[(1,['a','d'])]))
+
+    def test_only_new_files_wait_and_a_finished_one_is_not_repeated(self):
+        with tempfile.TemporaryDirectory() as folder:
+            day=Path(folder)/'Telegram Inbox/Group/2026-12-30';day.mkdir(parents=True)
+            for name in ['new.pdf','old.pdf','odd.pdf','.hidden.pdf','loading.pdf.part']:(day/name).write_text(name)
+            sha=sync['file_sha']
+            waiting=sync['waiting_files'](Path(folder),{sha(day/'old.pdf')},{sha(day/'odd.pdf')})
+            self.assertEqual([path.name for path in waiting.values()],['new.pdf'])
+            self.assertEqual(sync['waiting_files'](Path(folder)/'missing',set(),set()),{})
+
+    def test_files_move_to_the_drive_without_replacing_a_different_original(self):
+        with tempfile.TemporaryDirectory() as folder:
+            local=Path(folder)/'mac';drive=Path(folder)/'drive'
+            for root,text in [(local,'new'),(drive,'other')]:
+                (root/'Telegram Inbox').mkdir(parents=True);(root/'Telegram Inbox/test.pdf').write_text(text)
+            (local/'Telegram Inbox/fresh.pdf').write_text('fresh')
+            self.assertEqual(sync['move_to_drive'](local,drive),2)
+            self.assertEqual(sorted(path.read_text() for path in (drive/'Telegram Inbox').iterdir()),['fresh','new','other'])
+            self.assertEqual(sync['study_files'](local),[])
+
+    def test_published_sheets_and_recording_matches_stay_as_they_are(self):
+        keep=runpy.run_path(str(ROOT/'build-material-practice.py'))['keep_existing']
+        index,report=keep({'a':1},{'version':1,'files':[{'sha256':'a','matchedQuestions':6}]},{'a':2,'b':3},{'version':1,'files':[{'sha256':'a','matchedQuestions':0},{'sha256':'b','matchedQuestions':0}]})
+        self.assertEqual(index,{'a':1,'b':3})
+        self.assertEqual([(row['sha256'],row['matchedQuestions']) for row in report['files']],[('a',6),('b',0)])
+
 if __name__=='__main__':unittest.main()

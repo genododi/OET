@@ -35,6 +35,11 @@ class RecentMaterialsTests(unittest.TestCase):
         entries = recent.build_entries([[file]], {}, [], [dict(file, sourcePaths=['Case.pdf'])], [], '2026-10-28T00:00:00+00:00')
         self.assertIn({'kind': 'telegram', 'label': 'Telegram'}, entries[0]['sources'])
 
+    def test_new_files_name_their_group_and_listed_ones_do_not_change(self):
+        self.assertEqual(recent.inbox_group(['Other/x.pdf', 'Telegram Inbox/OET beginners for all/2026-12-30/x.pdf']), 'OET beginners for all')
+        self.assertIsNone(recent.inbox_group(['Telegram Inbox/x.pdf']))
+        self.assertEqual(recent.keep_known([{'sha256': 'a', 'n': 2}, {'sha256': 'b', 'n': 2}], [{'sha256': 'a', 'n': 1}]), [{'sha256': 'a', 'n': 1}, {'sha256': 'b', 'n': 2}])
+
 
 if __name__ == '__main__':
     unittest.main()

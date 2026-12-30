@@ -134,7 +134,12 @@ def questions_on_page(text, number, part=None, needs_review=False):
         if not question['choices'] and part=='A' and re.search(r'which text|information (?:comes|about)|In which text',text,re.I) and question['number']<=7: question['choices']=['A','B','C','D']
     return sorted((q for q in questions if q['prompt'].strip()),key=lambda q:q['offset'])
 
-def build(library):
+def keep_existing(old_index,old_report,index,report):
+    """Published sheets stay exactly as they are; only new files are added."""
+    known={row['sha256'] for row in old_report['files']}
+    return {**index,**old_index},{**report,'files':old_report['files']+[row for row in report['files'] if row['sha256'] not in known]}
+
+def build(library,new_only=False):
     if not (library/'catalog.json').is_file():
         raise ValueError('Connect GENODODI before regenerating practice matches. Existing published questions have been left intact.')
     bundled=json.loads((ROOT/'src/data/desktopMaterials.generated.json').read_text())['files']
@@ -297,7 +302,12 @@ def build(library):
     audio_report=publish_audio_matches(ROOT,files,payloads,doc,AUDIO)
     publish_container_matches(ROOT,files,payloads,doc)
     stats=collections.Counter()
+    old_index={}
+    if new_only:
+        old_index={sha:row for sha,row in json.loads((out/'index.json').read_text())['files'].items() if sha in files and (ROOT/'public'/row['sheetPath']).is_file()}
+        index,audio_report=keep_existing(old_index,json.loads((out/'audio-matches.json').read_text()),index,audio_report)
     for sha,payload in payloads.items():
+        if sha in old_index:continue
         units=payload['units'];target=out/'sheets'/f'{sha}.json';target.write_text(json.dumps(payload,ensure_ascii=False)+'\n')
         index[sha]={'sheetPath':f'material-practice/sheets/{sha}.json','units':len(units),'questions':sum(len(u['questions']) for u in units),'recordings':sum(d['role']=='recording' for d in payload['documents'])}
         stats['questions']+=index[sha]['questions'];stats['answers']+=sum('answer' in q for unit in units for q in unit['questions'])
@@ -306,4 +316,4 @@ def build(library):
     print(json.dumps({'sourceFiles':len(index),**stats,'audioFiles':len(audio_report['files']),'matchedAudioFiles':sum(row['matchedQuestions']>0 for row in audio_report['files'])}),flush=True)
 
 if __name__=='__main__':
-    parser=argparse.ArgumentParser();parser.add_argument('--library',default='/Volumes/GENODODI/OET/Mac App/offline-library');args=parser.parse_args();build(Path(args.library))
+    parser=argparse.ArgumentParser();parser.add_argument('--library',default='/Volumes/GENODODI/OET/Mac App/offline-library');parser.add_argument('--new-only',action='store_true',help='The library holds only new files; leave published sheets unchanged');args=parser.parse_args();build(Path(args.library),args.new_only)

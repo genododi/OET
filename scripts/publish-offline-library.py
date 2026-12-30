@@ -15,9 +15,10 @@ import time
 import os
 import ipaddress
 from pathlib import Path
+from release_batches import plan
 
 ROOT=Path(__file__).resolve().parents[1]
-parser=argparse.ArgumentParser();parser.add_argument('--library',required=True);parser.add_argument('--apply',action='store_true');parser.add_argument('--workers',type=int,default=1);parser.add_argument('--finalize',action='store_true');args=parser.parse_args()
+parser=argparse.ArgumentParser();parser.add_argument('--library',required=True);parser.add_argument('--apply',action='store_true');parser.add_argument('--workers',type=int,default=1);parser.add_argument('--finalize',action='store_true');parser.add_argument('--keep-published',action='store_true',help='The library holds only new files; keep every resource published before');args=parser.parse_args()
 library=Path(args.library).resolve();catalog=json.loads((library/'catalog.json').read_text())
 # Apply local privacy decisions before creating any GitHub asset or searchable copy.
 state = Path.home() / 'Library/Application Support/OET Study/library-sync'
@@ -34,19 +35,8 @@ if private_hashes:
 # the whole library would move old assets into different release batches.
 previous_path=ROOT/'public/imported-resources/catalog.json'
 previous=json.loads(previous_path.read_text())['files'] if previous_path.exists() else []
-assigned={};used=set()
-for row in previous:
-    if row['sha256'] not in rows:continue
-    tag=row['assetPath'].split('/download/',1)[1].split('/',1)[0]
-    suffix=tag.removeprefix('genododi-library-2026-10-19')
-    number=int(suffix[1:]) if suffix else 1
-    assigned.setdefault(number,[]).append(rows[row['sha256']]);used.add(row['sha256'])
-fresh=sorted((row for sha,row in rows.items() if sha not in used),key=lambda row:(row['bytes'],row['id']))
-number=max(assigned,default=1)
-for row in fresh:
-    if len(assigned.get(number,[]))>=500:number+=1
-    assigned.setdefault(number,[]).append(row)
-batches=[(number,assigned[number]) for number in sorted(assigned)]
+# A library of new files only must never drop what is already published.
+batches,published_by_sha=plan(rows,[row for row in previous if row['sha256'] not in private_hashes],args.keep_published)
 files=list(rows.values())
 if not args.apply:raise SystemExit(f'{len(files)} originals in {len(batches)} release batches. Use --apply to publish.')
 # macOS's native resolver remains reliable when Go's DNS lookup is interrupted.
@@ -67,7 +57,7 @@ try:
     dns=subprocess.run(['curl','-fsS','--max-time','15','-H','accept: application/dns-json','https://cloudflare-dns.com/dns-query?name=uploads.github.com&type=A'],capture_output=True,text=True,check=True)
     upload_ip=next(answer['data'] for answer in json.loads(dns.stdout).get('Answer',[]) if answer.get('type')==1 and ipaddress.ip_address(answer['data']).is_global)
 except (subprocess.SubprocessError,ValueError,StopIteration):pass
-remote={};published_by_sha={row['sha256']:row for row in previous if row['sha256'] in rows}
+remote={}
 for number,batch in batches:
     i=number-1
     tag='genododi-library-2026-10-19'+(f'-{number}' if number>1 else '')

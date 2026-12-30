@@ -40,13 +40,32 @@ library. Subsequent scheduled runs continue the remaining work. Completed text
 and transcripts are reused only for matching original checksums.
 
 The scheduled chat follow-up checks hourly while the Mac is available. If the
-drive is disconnected, existing study data remains usable. Unrelated source
+drive is disconnected, existing study data remains usable and new files saved on
+the Mac are still published (see below). Unrelated source
 edits, failed checks or a diverging GitHub branch stop automatic publication for
 review; no profiles, backups, models or originals are reset. GitHub access is
 needed for publishing and release verification, not for offline study.
 
 After a successful installed update, reopen **OET Study** when convenient. The
 updater does not close a running study session or interrupt a recording.
+
+## Without the GENODODI drive
+
+New files do not have to wait for the drive. Put them on the Mac under
+`~/Library/Application Support/OET Study/new-study-files`, laid out as on the
+drive: `Telegram Inbox/<group>/<YYYY-MM-DD>/<file>`. When the drive is away,
+`npm run materials:sync` publishes the files waiting there: it reads scanned
+pages, uploads the originals, prepares practice sheets, commits to GitHub main
+and confirms the website, which also brings them to the game and the iPhone app.
+
+- Such a run only adds. Everything already published stays exactly as it is.
+- Files marked `publicSharing: false` in the Telegram ledgers stay private.
+- An installed app on the drive is rebuilt when the drive is back. So is any link
+  between a new recording and an older paper, which needs every original.
+- The next run with the drive moves the files into its `Telegram Inbox`, removing
+  each local copy only after the drive's copy is proven identical.
+- At least 3 GB of the Mac's storage is kept free. Tested with
+  `scripts/tests/test_material_sync.py`.
 
 Save study attachments from the Telegram group in
 `/Volumes/GENODODI/OET/Telegram Inbox` to include them in the same import. Direct

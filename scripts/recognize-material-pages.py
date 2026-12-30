@@ -22,9 +22,10 @@ def persist(path,payload):
     target=path.with_suffix('.tmp');target.write_text(json.dumps(payload,ensure_ascii=False)+'\n');target.replace(path)
 
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--library',default='/Volumes/GENODODI/OET/Mac App/offline-library');parser.add_argument('--limit',type=int);parser.add_argument('--cached-only',action='store_true');parser.add_argument('--images-only',action='store_true');args=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument('--library',default='/Volumes/GENODODI/OET/Mac App/offline-library');parser.add_argument('--limit',type=int);parser.add_argument('--cached-only',action='store_true');parser.add_argument('--images-only',action='store_true');parser.add_argument('--library-only',action='store_true',help='Read only the files of this library, not every published one');args=parser.parse_args()
     library=Path(args.library);cache=library/'ocr-cache';cache.mkdir(exist_ok=True)
     catalogs=[ROOT/'src/data/desktopMaterials.generated.json',ROOT/'public/imported-resources/catalog.json',library/'catalog.json']
+    if args.library_only:catalogs=catalogs[-1:]
     inventories=[json.loads(path.read_text()) for path in catalogs]
     files={f['sha256']:f for c in inventories for f in c['files'] if f['format'] in ({'pdf'} | IMAGE_FORMATS) and (not args.images_only or f['format'] in IMAGE_FORMATS)}
     # A fresh checkout or cleanup can remove tmp between daily updates.

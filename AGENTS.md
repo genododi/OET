@@ -41,6 +41,8 @@ The user requires the iPhone app (`ios/`) to stay independent of the Mac app:
 New study files from the OET Telegram groups (OET beginners for all, OET study
 group for all, OET SPEAKING MASTER) arrive through the daily Telegram checker into
 `/Volumes/GENODODI/OET/Telegram Inbox` and are published by
-`scripts/sync-study-library.py`. Keep that path working: a fetched file is only
+`scripts/sync-study-library.py`. The user does not want this to depend on the drive:
+while it is unplugged, files saved under `~/Library/Application Support/OET Study/new-study-files`
+are published from there (`docs/supplied-library-updates.md`). Keep both paths working: a fetched file is only
 done once it is committed to GitHub `main` and live on GitHub Pages, which is
 also how it reaches the iPhone app.

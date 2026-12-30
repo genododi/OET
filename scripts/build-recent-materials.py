@@ -81,9 +81,24 @@ def build_entries(catalogs, history, previous, external, attachments, now):
     return sorted(result, key=lambda file: (-datetime.datetime.fromisoformat(file['addedAt']).timestamp(), file['filename'].casefold(), file['sha256']))
 
 
+def inbox_group(paths):
+    """The group folder of a file saved as Telegram Inbox/<group>/<date>/<file>."""
+    for path in paths:
+        found = re.match(r'Telegram Inbox/([^/]+)/\d{4}-\d{2}-\d{2}/', path)
+        if found:
+            return found[1]
+    return None
+
+
+def keep_known(files, previous):
+    old = {file['sha256']: file for file in previous}
+    return [old.get(file['sha256'], file) for file in files]
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--library', default='/Volumes/GENODODI/OET/Mac App/offline-library')
+    parser.add_argument('--new-only', action='store_true', help='The library holds only new files; leave listed ones unchanged')
     args = parser.parse_args()
     target = ROOT/'public/recent-materials.json'
     external = read_files(Path(args.library)/'catalog.json')
@@ -97,7 +112,12 @@ def main():
             group = ledger.get('groupName', 'Study group')
             attachments.extend((file['sha256'], group) for file in ledger.get('saved', []) if SHA.fullmatch(file.get('sha256', '')))
     previous = json.loads(target.read_text()).get('files', []) if target.exists() else []
+    if args.new_only:
+        named = {sha for sha, _ in attachments}
+        attachments.extend((file['sha256'], group) for file in external if file['sha256'] not in named and (group := inbox_group(file.get('sourcePaths', []))))
     files = build_entries([read_files(ROOT/name) for name in CATALOGS], first_imports(ROOT), previous, external, attachments, datetime.datetime.now(datetime.timezone.utc).isoformat())
+    if args.new_only:
+        files = keep_known(files, previous)
     temporary = target.with_suffix('.tmp')
     temporary.write_text(json.dumps({'version': 1, 'files': files}, ensure_ascii=False, separators=(',', ':'))+'\n')
     temporary.replace(target)

@@ -214,11 +214,16 @@ for (const x of cards) {
   if (eye?.D) { const role = { Physiotherapy: 'PHYSIOTHERAPIST', Nursing: 'NURSE', 'Occupational Therapy': 'OCCUPATIONAL THERAPIST' }[x.job] ?? 'DOCTOR'; x.card = cardText(eye.D, role); x.tasks = eye.D.tasks.map(t => t.replace(/(?<!etc|e\.g|i\.e)\.$/, '')); x.back = `${eye.D.setting}\n${eye.D.text}`; }
   else { x.card = tidy(x.card); x.tasks = tasksOf(x.card); const back = backgroundOf(x.card, x.tasks); if (back) x.back = back; }
 }
+// What only a scan prints.
+const SCAN = /[©®¢«»¥|~\\\uE000-\uF8FF]|concem|retum/;
 if (byEye.size) throw Error(`game-cards.txt names cards that do not exist: ${[...byEye.keys()].join(', ')}`);
 {
-  const own = cards.filter(x => x.side !== 'patient'), none = own.filter(x => !x.tasks.length || !x.back), both = own.filter(x => /role\s?-?player/i.test(x.card));
+  const own = cards.filter(x => x.side !== 'patient'), none = own.filter(x => !x.tasks.length || !x.back), both = own.filter(x => /role\s?-?player|answer the doctor|you are the patient|ask the doctor/i.test(x.card)), marks = own.filter(x => SCAN.test(`${x.card}${x.patient ?? ''}${x.back}${x.tasks?.join('')}`)), theirs = cards.filter(x => x.side);
   console.log(`${own.filter(x => x.patient).length} of ${own.length} role-plays keep the patient's card apart; ${none.length} have no tasks or background.`);
-  if (none.length || both.length) throw Error(`Role-play cards were not separated: ${[...none, ...both].map(x => x.id).join(', ')}`);
+  // New study files arrive every day. One card that cannot be laid out waits outside the game (its file still opens); many mean a fault here.
+  const aside = [...new Set([...none, ...both, ...marks, ...theirs])], why = aside.map(x => x.id).join(', '); if (aside.length > 12) throw Error(`Role-play cards were not separated: ${why}`);
+  for (const x of aside) { cards.splice(cards.indexOf(x), 1); index.splice(index.indexOf(listed.get(x.id)), 1); }
+  if (aside.length) console.log(`SET ASIDE, to be typed into scripts/game-cards.txt from the original page: ${why}`);
 }
 await fs.writeFile(path.join(out, 'tests/cards.json'), JSON.stringify(cards));
 

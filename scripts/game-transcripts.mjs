@@ -22,7 +22,7 @@ const CHECKED = {
 /** @param files every supplied file, by sha256 */
 export async function transcripts(files) {
   const { module: site } = await runnerImport(path.resolve('src/lib/listeningKeywords.ts'), { configFile: false, logLevel: 'error' });
-  const from = new Map(), jahshan = await json('src/data/jahshanCollection.json'), read = new Map();
+  const unheard = new Set(), from = new Map(), jahshan = await json('src/data/jahshanCollection.json'), read = new Map();
   for (const f of files.values()) if (f.assetPath) from.set(f.assetPath, { file: `material-practice/transcripts/${f.sha256}`, sha: f.sha256, name: f.filename });
   for (const e of (await json('src/data/benchmarkCollection.json')).entries) if (e.audio) from.set(e.audio.url, { file: `benchmark/transcripts/${e.id}`, sha: e.audio.sha256, name: e.title });
   for (const t of (await json('src/data/jahshanListeningAudio.json')).tracks) from.set(t.path, { file: `jahshan-transcripts/${t.id}`, sha: t.sourceSha256, name: jahshan.files.find(f => f.id === t.id)?.name ?? '' });
@@ -58,7 +58,7 @@ export async function transcripts(files) {
     test.said = said;
     for (const p of test.parts) {
       const sounds = p.sound?.length ? p.sound : test.sound || [], extract = /Extract \d/.exec(p.name)?.[0];
-      if (sounds.length) p.at = sounds.map(s => { const starts = read.get(s.u)?.starts ?? {}, found = extract in starts ? starts[extract] : starts[p.part ?? 'A']; if (found === undefined) throw Error(`No start for ${p.name} in ${s.l}`); return found && +found.toFixed(1); });
+      if (sounds.length) p.at = sounds.map(s => { if (!read.get(s.u)) return undefined; const starts = read.get(s.u)?.starts ?? {}, found = extract in starts ? starts[extract] : starts[p.part ?? 'A']; if (found === undefined) { unheard.add(`${p.name} in ${s.l}`); if (unheard.size > 12) throw Error(`No start for ${[...unheard].join('; ')}`); console.log(`NO START, to be added to CHECKED in scripts/game-transcripts.mjs: ${p.name} in ${s.l} (${s.a})`); p.notice = [p.notice, 'The start of this part was not found in the recording, so it plays from the beginning.'].filter(Boolean).join(' '); return 0; } return found && +found.toFixed(1); });
       if (p.at?.[0] === null) p.notice = [p.notice, `Your files hold no recording of ${extract}. The one above is the other extract.`].filter(Boolean).join(' ');
     }
   };

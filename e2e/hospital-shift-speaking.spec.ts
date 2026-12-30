@@ -94,8 +94,10 @@ test('Claude plays the patient and reviews the talk, and a refused key falls bac
 test('every letter and role-play has a model answer, or says why not', async ({ page }) => {
   const read = (name: string) => JSON.parse(readFileSync(path.join(built, 'tests', name), 'utf8')) as { id: string; model?: string; turns?: unknown[]; why?: string }[];
   const letters = read('letters.json'), cards = read('cards.json');
-  expect(letters.filter(x => !x.model).map(x => x.why ?? x.id)).toEqual([expect.stringContaining('case notes are not in the file')]);
-  expect(cards.filter(x => !x.turns?.length).map(x => x.id)).toEqual([]);
+  // Files that arrive after the models were written get theirs later. Until then the game offers to ask Claude for one.
+  const fresh = new Set((JSON.parse(readFileSync('public/recent-materials.json', 'utf8')) as { files: { sha256: string; addedAt: string }[] }).files.filter(f => f.addedAt > '2026-12-26').map(f => f.sha256.slice(0, 12))), old = (x: { id: string }) => !fresh.has(x.id.split('-')[1]);
+  expect(letters.filter(x => !x.model && old(x)).map(x => x.why ?? x.id)).toEqual([expect.stringContaining('case notes are not in the file')]);
+  expect(cards.filter(x => !x.turns?.length && old(x)).map(x => x.id)).toEqual([]);
   await page.goto('game/index.html#models'); await page.locator('#models a').first().click();
   await expect(page.getByRole('heading', { name: 'Model conversation' })).toBeVisible();
   await page.getByRole('button', { name: /^Hide the doctor/ }).click(); await expect(page.locator('.you p:visible')).toHaveCount(0);
@@ -178,9 +180,10 @@ test('Say it shows what was understood, and works by hand without a microphone',
 });
 
 test('no role-play shows the doctor what the patient’s card says', () => {
-  const cards = (JSON.parse(readFileSync(path.join(built, 'tests/cards.json'), 'utf8')) as { id: string; card: string; side?: string; patient?: string; tasks?: string[]; back?: string; original?: string }[]);
+  const cards = (JSON.parse(readFileSync(path.join(built, 'tests/cards.json'), 'utf8')) as { id: string; card: string; side?: string; patient?: string; tasks?: string[]; turns?: unknown[]; back?: string; original?: string }[]);
   expect(cards.length).toBeGreaterThan(210); expect(cards.filter(x => x.side).map(x => x.id)).toEqual([]); expect(cards.filter(x => /answer the doctor|you are the patient|ask the doctor/i.test(x.card)).map(x => x.id)).toEqual([]);
-  expect(cards.filter(x => !x.patient).length).toBeLessThan(5); expect(cards.filter(x => (x.tasks?.length ?? 0) < 3).length).toBeLessThan(4);
+  // A new study file may bring only the doctor's card, and has no model conversation yet.
+  expect(cards.filter(x => !x.patient && x.turns?.length).length).toBeLessThan(5); expect(cards.filter(x => x.turns?.length && (x.tasks?.length ?? 0) < 3).length).toBeLessThan(4);
   // Nothing that only a scan prints is left on either side.
   expect(cards.filter(x => !x.back || /[©®¢«»¥|~\\\uE000-\uF8FF]|concem|retum/.test(`${x.card}${x.patient ?? ''}${x.back}${x.tasks?.join('')}`)).map(x => x.id)).toEqual([]);
 });

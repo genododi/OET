@@ -6,6 +6,7 @@ committed; an unclean checkout or diverging GitHub source requires review.
 import argparse
 import datetime
 import fcntl
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -13,6 +14,7 @@ import subprocess
 import sys
 import time
 import signal
+import shutil
 
 ROOT=Path(__file__).resolve().parents[1]
 NODE_RUNTIME=Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin'
@@ -20,6 +22,10 @@ TRANSCRIPTION_ROOT=Path.home()/'Library/Application Support/OET Study/local-ai/t
 os.environ['PATH']=os.pathsep.join([str(NODE_RUNTIME),'/opt/homebrew/bin',str(Path.home()/'.local/bin'),os.environ.get('PATH','')])
 os.environ.setdefault('GODEBUG','netdns=cgo')  # the Mac's own DNS lookup survives interruptions better than gh's
 os.environ.setdefault('HF_HOME',str(TRANSCRIPTION_ROOT/'models'))
+APP_DATA=Path.home()/'Library/Application Support/OET Study'
+NEW_FILES=APP_DATA/'new-study-files'  # laid out like the drive: Telegram Inbox/<group>/<date>/<file>
+NEW_LIBRARY=APP_DATA/'new-files-library'
+RESERVE_BYTES=3*1024**3
 GENERATED=['public/recent-materials.json','public/imported-resources','public/material-practice','public/jahshan-transcripts','public/benchmark/transcripts','src/data/desktopMaterials.generated.json','public/supplied-materials/text','src/data/recordingQuestionMatches.json']
 
 def configure_developer_tools(environment,platform=sys.platform,tools=Path('/Library/Developer/CommandLineTools')):
@@ -81,8 +87,34 @@ def unpushed_generated_commit(root=ROOT):
         raise ValueError('Commits with source changes have not been pushed; they need review before automatic publication.')
     return True
 
+def study_files(folder):
+    return [path for path in sorted(folder.rglob('*')) if path.is_file() and not path.is_symlink() and not any(part.startswith('.') for part in path.relative_to(folder).parts) and not path.name.endswith(('.part','.partial'))] if folder.is_dir() else []
+
+def file_sha(path):
+    with path.open('rb') as stream:return hashlib.file_digest(stream,'sha256').hexdigest()
+
+def published_hashes(root=ROOT):
+    return {row['sha256'] for name in ['src/data/desktopMaterials.generated.json','public/imported-resources/catalog.json'] for row in json.loads((root/name).read_text())['files']}
+
+def waiting_files(folder,known,handled):
+    """New files by checksum, leaving out published ones and any an earlier finished run could not use."""
+    return {sha:path for path in study_files(folder) if (sha:=file_sha(path)) not in known and sha not in handled}
+
+def move_to_drive(folder,source):
+    """Hand files published without the drive to it. Each local copy goes only once the drive's copy is proven identical."""
+    moved=0
+    for path in study_files(folder):
+        relative=path.relative_to(folder);sha=file_sha(path);target=source/relative
+        if target.exists() and file_sha(target)!=sha:target=target.with_name(f'{target.stem}-{sha[:8]}{target.suffix}')
+        if not target.exists():
+            target.parent.mkdir(parents=True,exist_ok=True);partial=target.with_name('.'+target.name+'.partial')
+            shutil.copyfile(path,partial);partial.replace(target)
+        if file_sha(target)!=sha:raise ValueError('The drive copy differs from the original: '+path.name)
+        path.unlink();moved+=1
+    return moved
+
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--source',default='/Volumes/GENODODI/OET');parser.add_argument('--library',default='/Volumes/GENODODI/OET/Mac App/offline-library');parser.add_argument('--check-only',action='store_true');args=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument('--source',default='/Volumes/GENODODI/OET');parser.add_argument('--library',default='/Volumes/GENODODI/OET/Mac App/offline-library');parser.add_argument('--new-files',default=str(NEW_FILES),help='New files to publish while the drive is away');parser.add_argument('--check-only',action='store_true');args=parser.parse_args()
     state_root=Path.home()/'Library/Application Support/OET Study/library-sync';state_root.mkdir(parents=True,exist_ok=True)
     with (state_root/'sync.lock').open('w') as lock:
         try:fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
@@ -92,7 +124,14 @@ def main():
         def save(**changes):
             state.update(changes);temporary=state_root/'status.tmp';temporary.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n');temporary.replace(state_root/'status.json')
         try:
-            if not Path(args.source).is_dir():save(status='waiting-for-drive');print('GENODODI is disconnected; existing study data is unchanged.');return
+            new_files=Path(args.new_files);handled_path=state_root/'new-files-handled.json';without_drive=not Path(args.source).is_dir()
+            if without_drive:
+                handled=set(json.loads(handled_path.read_text())) if handled_path.exists() else set();waiting=waiting_files(new_files,published_hashes(),handled)
+                pending=run(['git','status','--porcelain'],capture=True)
+                # A finished transcript also waits here for the next update.
+                if args.check_only or not waiting and not (pending and generated_only(pending)):save(status='waiting-for-drive');print('GENODODI is disconnected and there are no new files on this Mac; existing study data is unchanged.');return
+                if shutil.disk_usage(new_files if new_files.is_dir() else ROOT).free<RESERVE_BYTES+2*sum(path.stat().st_size for path in waiting.values()):raise ValueError('This Mac is too full to add the new study files.')
+                new_files.mkdir(parents=True,exist_ok=True);args.source,args.library=str(new_files),str(NEW_LIBRARY);save(source=args.source,withoutDrive=True,newFiles=len(waiting))
             if run(['git','branch','--show-current'],capture=True)!='main':raise ValueError('Automatic publication requires the main branch; other branch work is preserved.')
             status=run(['git','status','--porcelain'],capture=True)
             if run(['git','diff','--cached','--name-only'],capture=True):raise ValueError('The Git index contains staged work; automatic sync will not commit it.')
@@ -106,20 +145,22 @@ def main():
             save(status='source-checked',gitCommit=head)
             if args.check_only:
                 run(['npm','run','desktop:check'],timeout=2400);save(status='verified');return
+            if not without_drive:save(movedToDrive=move_to_drive(new_files,Path(args.source)))
+            new_only=['--new-only'] if without_drive else []
             run([sys.executable,'scripts/import-offline-library.py','--source',args.source,'--output',args.library])
             run([sys.executable,'scripts/expand-study-archives.py','--library',args.library,'--destination',str(Path(args.source)/'Imported Archives')])
             run([sys.executable,'scripts/refresh-supplied-formats.py'])
             run([sys.executable,'scripts/import-offline-library.py','--source',args.source,'--output',args.library])
             save(status='recognising-source-pages')
-            run([sys.executable,'scripts/recognize-material-pages.py','--library',args.library,'--limit','250'])
+            run([sys.executable,'scripts/recognize-material-pages.py','--library',args.library,*(['--limit','1000','--library-only'] if without_drive else ['--limit','250'])])
             save(status='publishing-originals')
-            run([sys.executable,'scripts/publish-offline-library.py','--library',args.library,'--workers','1','--apply'])
-            run([sys.executable,'scripts/build-material-practice.py','--library',args.library])
+            run([sys.executable,'scripts/publish-offline-library.py','--library',args.library,'--workers','1','--apply',*(['--keep-published'] if without_drive else [])])
+            run([sys.executable,'scripts/build-material-practice.py','--library',args.library,*new_only])
             matcher=TRANSCRIPTION_ROOT/'venv/bin/python'
-            if matcher.is_file():
+            if matcher.is_file() and not without_drive:  # comparing sound needs every original
                 run([str(matcher),'scripts/verify-recording-question-links.py','--library',args.library,'--apply'])
                 run([sys.executable,'scripts/build-material-practice.py','--library',args.library])
-            run([sys.executable,'scripts/build-recent-materials.py','--library',args.library])
+            run([sys.executable,'scripts/build-recent-materials.py','--library',args.library,*new_only])
             # Re-link drafted model answers and list new Telegram cards/tasks that still need one.
             answers=json.loads(run([sys.executable,'scripts/build-model-answers.py','--pending',str(state_root/'model-answers-pending.json')],capture=True).splitlines()[-1])
             save(modelAnswers=answers.get('modelAnswers'),pendingModelAnswers=answers.get('pendingCards'),pendingModelAnswerFiles=answers.get('pendingFiles'))
@@ -139,6 +180,7 @@ def main():
             except (OSError,ValueError):installed={}
             rebuild=bool(changed) or installed.get('gitCommit')!=current
             def update_mac_app():
+                if without_drive and not installed_app_path().is_dir():save(macApp='updates when GENODODI is connected');return
                 if rebuild:
                     save(status='building-mac-app',gitCommit=current);run(['npm','run','desktop:build'])
                     run(['env','OET_SMOKE_EXECUTABLE='+str(installed_app_path()/'Contents/MacOS/OET Study'),'OET_SMOKE_LIBRARY=1','node','scripts/verify-macos-app.mjs'])
@@ -158,12 +200,14 @@ def main():
                 save(websiteUpdatedTo=current)
             problems=run_independently([('Mac app',update_mac_app),('Website',confirm_website)])
             if problems:raise RuntimeError(' | '.join(problems))
-            save(status='complete',gitCommit=current,updated=bool(changed),reopenApp=rebuild);print(json.dumps(state),flush=True)
+            if without_drive:handled_path.write_text(json.dumps(sorted(handled|set(waiting))))
+            else:shutil.rmtree(NEW_LIBRARY,ignore_errors=True)  # the drive's library now holds these files
+            save(status='complete',gitCommit=current,updated=bool(changed),reopenApp=rebuild and installed_app_path().is_dir());print(json.dumps(state),flush=True)
             # The slow recording backlog runs last, so it can never hold back new files.
             # Finished transcripts are published with the next update.
             for problem in run_independently([('Recording backlog',lambda:run(transcription_command(args.library),timeout=7200))]):save(backlogNote=problem)
         except Exception as error:
-            if not Path(args.source).is_dir():save(status='waiting-for-drive',message='GENODODI was disconnected during the update; it will resume when the drive is back.')
+            if not Path(args.source).is_dir() and not state.get('withoutDrive'):save(status='waiting-for-drive',message='GENODODI was disconnected during the update; it will resume when the drive is back.')
             else:save(status='needs-attention',message=str(error))
             raise
 
