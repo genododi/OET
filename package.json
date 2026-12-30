@@ -59,7 +59,7 @@
     "desktop:check-collection-completion": "node scripts/verify-macos-collection-completion.mjs",
     "desktop:check-usmle-shared": "node scripts/verify-macos-usmle-shared.mjs",
     "desktop:mentor-check": "node scripts/evaluate-local-mentor.mjs",
-    "test:desktop": "node --test desktop/*.test.mjs",
+    "test:desktop": "node --test desktop/*.test.mjs scripts/tests/game-artifact.node.mjs",
     "test:offline-library": "python3 -m unittest discover -s scripts/tests -p 'test_internal_library.py'",
     "test:usmle-shared": "python3 -m unittest discover -s scripts/tests -p 'test_usmle_shared.py' && python3 scripts/verify-usmle-shared.py && node --test scripts/tests/usmle-shared-media.node.mjs scripts/tests/copy-build-assets.node.mjs",
     "test:imported-resources": "node scripts/verify-imported-resources.mjs",

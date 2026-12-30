@@ -1,17 +1,19 @@
 // An artifact may only play its own files, so its full tests need their own copies of the recordings.
-// Usage: node scripts/build-game-sound.mjs <folder built with build-game.mjs --packs> <folder for the copies>
+// Usage: node scripts/build-game-sound.mjs <folder built with build-game.mjs --packs> <folder for the copies> [sounds.json from the artifact]
 // Makes a small speech copy of every recording the tests use, and keeps one copy where several tests hold
 // the same recording. The copies go in the artifact's media store (upload_asset), because one version of an
 // artifact holds at most 256 MB. copies.json in the second folder says which copy each recording uses;
 // tests/sounds.json in the artifact then maps each recording to the id its copy got. Needs ffmpeg.
+// With sounds.json named, recordings that already have a copy there are left out.
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
-const run = promisify(execFile), [packs, out] = process.argv.slice(2);
+import { recordings } from './game-artifact-changes.mjs';
+const run = promisify(execFile), [packs, out, sounds] = process.argv.slice(2);
 if (!out) throw Error('Name the folder that build-game.mjs --packs wrote, then a folder for the copies.');
-const wanted = new Map();
-for (const name of (await fs.readdir(path.join(packs, 'tests'))).filter(x => x.startsWith('pack-'))) for (const test of Object.values(JSON.parse(await fs.readFile(path.join(packs, 'tests', name), 'utf8')))) for (const s of [...(test.sound || []), ...test.parts.flatMap(p => p.sound || [])]) wanted.set(s.a, s.u);
+const wanted = await recordings(packs);
+if (sounds) for (const name of Object.keys(JSON.parse(await fs.readFile(sounds, 'utf8')))) wanted.delete(name);
 await fs.mkdir(out, { recursive: true });
 const length = async file => Number((await run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file])).stdout);
 /** The loudness of every tenth of a second: the same speech gives the same shape whatever the file format. */
