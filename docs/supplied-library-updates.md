@@ -58,6 +58,10 @@ drive: `Telegram Inbox/<group>/<YYYY-MM-DD>/<file>`. When the drive is away,
 pages, uploads the originals, prepares practice sheets, commits to GitHub main
 and confirms the website, which also brings them to the game and the iPhone app.
 
+The Mac's daily Telegram checker saves into this folder by itself when the drive is
+away and then runs this update, so nothing has to be copied by hand. It stops before
+the Mac gets too full and tries the same file again on its next run.
+
 - Such a run only adds. Everything already published stays exactly as it is.
 - Files marked `publicSharing: false` in the Telegram ledgers stay private.
 - An installed app on the drive is rebuilt when the drive is back. So is any link

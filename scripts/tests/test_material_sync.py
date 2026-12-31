@@ -111,8 +111,10 @@ class ReliablePublicationTests(unittest.TestCase):
             git('config','user.email','test@example.com');git('config','user.name','Test');git('checkout','-B','main')
             (work/'public').mkdir();(work/'public/recent-materials.json').write_text('{}');git('add','.');git('commit','-m','start');git('push','origin','main')
             self.assertFalse(sync['unpushed_generated_commit'](work))
+            self.assertFalse(sync['work_waiting']({},'',work))
             (work/'public/recent-materials.json').write_text('{"new":1}');git('commit','-am','study data')
             self.assertTrue(sync['unpushed_generated_commit'](work))
+            self.assertTrue(sync['work_waiting']({},'',work))  # sent without the drive too
             (work/'app.ts').write_text('code');git('add','.');git('commit','-m','source')
             with self.assertRaisesRegex(ValueError,'review'):sync['unpushed_generated_commit'](work)
 

@@ -87,6 +87,10 @@ def unpushed_generated_commit(root=ROOT):
         raise ValueError('Commits with source changes have not been pushed; they need review before automatic publication.')
     return True
 
+def work_waiting(waiting,pending,root=ROOT):
+    """Without the drive: new files, a finished transcript, or an update that never reached GitHub."""
+    return bool(waiting) or bool(pending and generated_only(pending)) or unpushed_generated_commit(root)
+
 def study_files(folder):
     return [path for path in sorted(folder.rglob('*')) if path.is_file() and not path.is_symlink() and not any(part.startswith('.') for part in path.relative_to(folder).parts) and not path.name.endswith(('.part','.partial'))] if folder.is_dir() else []
 
@@ -128,8 +132,8 @@ def main():
             if without_drive:
                 handled=set(json.loads(handled_path.read_text())) if handled_path.exists() else set();waiting=waiting_files(new_files,published_hashes(),handled)
                 pending=run(['git','status','--porcelain'],capture=True)
-                # A finished transcript also waits here for the next update.
-                if args.check_only or not waiting and not (pending and generated_only(pending)):save(status='waiting-for-drive');print('GENODODI is disconnected and there are no new files on this Mac; existing study data is unchanged.');return
+                # A finished transcript or an update that was not sent also waits here.
+                if args.check_only or not work_waiting(waiting,pending):save(status='waiting-for-drive');print('GENODODI is disconnected and there are no new files on this Mac; existing study data is unchanged.');return
                 if shutil.disk_usage(new_files if new_files.is_dir() else ROOT).free<RESERVE_BYTES+2*sum(path.stat().st_size for path in waiting.values()):raise ValueError('This Mac is too full to add the new study files.')
                 new_files.mkdir(parents=True,exist_ok=True);args.source,args.library=str(new_files),str(NEW_LIBRARY);save(source=args.source,withoutDrive=True,newFiles=len(waiting))
             if run(['git','branch','--show-current'],capture=True)!='main':raise ValueError('Automatic publication requires the main branch; other branch work is preserved.')
