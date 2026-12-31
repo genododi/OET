@@ -2,7 +2,7 @@
 // doctor's card, so the player sees only their own side and can check which tasks they covered.
 
 const HEAD = /(?:^|\n)[^\n]{0,14}?(?:R?ROLE\s?-?\s?PLAY(?:ER)?(?:[’'`]?S)?[^\n]{0,4}\s?CARD|(?:C\s?|E[CG] ?|C?A)?ANDID\w{2,5}\s?(?:[’'`]?S)?\s?CARD|(?<=ROLEPLA)YER CARD|YER CARD)[^\n]*/gi;
-const SETTING = /(?:^|\n)[^\nA-Za-z]{0,6}SETTING\b/gi, THEIRS = 'PATIENT|CARER|PARENT|RELATIVE|MOTHER|FATHER|DAUGHTER|SON', OURS = 'DOCTOR|NURSE|PHARMACIST|PHYSIOTHERAPIST|SURGEON';
+const SETTING = /(?:^|\n)[^\nA-Za-z]{0,6}SETTING\b/gi, THEIRS = 'PATIENT|CUSTOMER|CARER|PARENT|RELATIVE|MOTHER|FATHER|DAUGHTER|SON', OURS = 'DOCTOR|NURSE|PHARMACIST|PHYSIOTHERAPIST|SURGEON';
 const label = names => new RegExp(`(?:^|\\n)[^\\w\\n]*(?:${names})(?:\\/\\w+)?[^\\w\\n]*(?:\\n|:|\\s{3,}|\\s(?=You|The|This|An?\\b))`, 'i');
 const count = (text, re) => (text.match(re) ?? []).length, wordy = text => count(text, /[a-z]{3,}/gi) >= 30;
 /** Above 0 when the text is written to the patient ("Ask the doctor…"), below 0 when it is written to the clinician. */

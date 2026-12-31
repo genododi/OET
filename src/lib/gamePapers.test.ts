@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 // The game's paper finder is a build script, so it has no types.
 // @ts-expect-error -- plain JavaScript module
-import { unshift, writingPapers } from '../../scripts/game-papers.mjs';
+import { rolePlays, unshift, writingPapers } from '../../scripts/game-papers.mjs';
 
 type Model = { letter?: string; turns?: [number, string][]; say?: string[]; why?: string };
 /** Stores the letters 25 places too low, as the font in one supplied file does. */
@@ -21,6 +21,17 @@ describe('writing papers in the supplied files', () => {
     const known = { notes: pages.map(p => p.text).join(' ').split(/\s+/).reverse().join(' '), model: '' };
     const got = writingPapers([{ file: { filename: 'paper.pdf', sha256: 'a'.repeat(64), format: 'pdf', skills: ['writing'] }, pages }], [known, known]);
     expect(got).toHaveLength(1); expect(got[0].text).toContain('Pat Example'); expect(got[0].at ?? got[0].page).toBe(1);
+  });
+});
+
+describe('role-play cards in the supplied files', () => {
+  it('gives the learner the candidate card when the examiner card is printed above it', () => {
+    const card = (who: string, role: string, intro: string) => `OET Speaking Role-play\n          ${who} CARD NO. 1 | PHARMACY\nSETTING        Community Pharmacy\n\n${role}${intro} The blocked nose began after a cold two weeks ago and the spray gave good relief at first but now it feels worse than before.\n\nTASK      •   Talk about the spray and how long it has been used.\n          •   Ask what happens next if this option does not work.\n          •   Agree on a plan before the end of the visit.\n`;
+    const theirs = card('EXAMINER', 'CUSTOMER        ', 'You want another bottle of nasal spray for your blocked nose.'), ours = card('CANDIDATE', 'PHARMACIST ', 'A customer wants another bottle of nasal spray for a blocked nose.');
+    const known = { card: `${theirs} ${ours}`.split(/\s+/).reverse().join(' ') };
+    const got = rolePlays([{ file: { filename: 'cards.pdf', sha256: 'b'.repeat(64), format: 'pdf', skills: ['speaking'] }, pages: [{ number: 3, text: `${theirs}\n\n${ours}`, extraction: 'text' }] }], [known, known]);
+    expect(got).toHaveLength(1); expect(got[0].side).toBe('doctor');
+    expect(got[0].text).toContain('A customer wants'); expect(got[0].text).not.toContain('You want another'); expect(got[0].patient).toContain('You want another');
   });
 });
 

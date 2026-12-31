@@ -1,0 +1,1238 @@
+{
+ "more-9a1499e3dfb6-3": {
+  "turns": [
+   [
+    0,
+    "Hello, I’m the pharmacist. I understand your son has a rash. Could you tell me what happened?"
+   ],
+   [
+    1,
+    "He’s sixteen. He was climbing a tree, and some sap got on his upper left arm. Now it’s red, with little blisters, and it’s swollen."
+   ],
+   [
+    0,
+    "That sounds uncomfortable for him. What have you done for it so far?"
+   ],
+   [
+    1,
+    "I bathed it and put some Savlon on. Was that right? I’m worried it’s going to spread."
+   ],
+   [
+    0,
+    "You did exactly the right thing. Bathing the arm removes any sap that’s left on the skin, so well done for acting quickly."
+   ],
+   [
+    1,
+    "That’s a relief. He’s had eczema since he was a baby. Is this the same thing?"
+   ],
+   [
+    0,
+    "It’s a good question, because the names are confusing. What he had as a baby is atopic eczema. It usually gets better by the age of four, and if it comes back, it tends to be on the eyelids, neck and wrists."
+   ],
+   [
+    1,
+    "So this one is different?"
+   ],
+   [
+    0,
+    "Yes. I believe this is contact eczema. It means his skin has reacted to something that touched it, and here that’s probably the sap. Does that make sense?"
+   ],
+   [
+    1,
+    "It does. So what else can I do? I’ve got some Papaw ointment at home. Would that work?"
+   ],
+   [
+    0,
+    "I can see why you’d think of it. I can’t promise it would help, and I’d rather you used a plain moisturiser with no fragrance, because perfumed products can irritate the skin more."
+   ],
+   [
+    1,
+    "All right. Anything for the blisters?"
+   ],
+   [
+    0,
+    "Yes. Dip a thin cloth in water and lay it on the rash for thirty minutes, four to six times a day. That should soothe it."
+   ],
+   [
+    1,
+    "I can do that. And after that?"
+   ],
+   [
+    0,
+    "Once the blisters have settled, we’d usually suggest hydrocortisone 1% ointment, but only if it’s still itchy."
+   ],
+   [
+    1,
+    "Isn’t that a steroid? I don’t like the idea of that. I’d rather have something else."
+   ],
+   [
+    0,
+    "Many parents feel the same way. What worries you most about it?"
+   ],
+   [
+    1,
+    "I’ve heard steroids are strong, and he’s still young."
+   ],
+   [
+    0,
+    "I understand. This one is very weak, and using it for a short time is safe. You may not need it at all, so let’s start with the moisturiser and the wet cloths. How does that sound?"
+   ],
+   [
+    1,
+    "That sounds better. And I only think about the ointment if he’s still itching?"
+   ],
+   [
+    0,
+    "Exactly. Just so I know I’ve been clear, could you tell me what you’ll do when you get home?"
+   ],
+   [
+    1,
+    "Plain moisturiser, and a wet cloth for half an hour, four to six times a day."
+   ],
+   [
+    0,
+    "Perfect. If it spreads, or you’re worried at all, please come back or see your doctor."
+   ]
+  ],
+  "say": [
+   "You did exactly the right thing.",
+   "What worries you most about it?",
+   "This one is very weak, and using it for a short time is safe.",
+   "Could you tell me what you’ll do when you get home?"
+  ]
+ },
+ "more-9a1499e3dfb6-4": {
+  "turns": [
+   [
+    0,
+    "Hello, I’m the pharmacist. How can I help you today?"
+   ],
+   [
+    1,
+    "It’s my eye. It’s red and itchy, it keeps watering, and it feels as if there’s grit in it."
+   ],
+   [
+    0,
+    "That sounds very irritating. Is there any discharge, anything thick or sticky?"
+   ],
+   [
+    1,
+    "No, it’s just watery. But my daughter’s getting married in a couple of days, and I can’t have red eyes in all the photos!"
+   ],
+   [
+    0,
+    "Congratulations! I can see why you’re anxious, so let’s see what we can do before the big day. From what you’ve told me, you have what we call red eye."
+   ],
+   [
+    1,
+    "Red eye? What causes that?"
+   ],
+   [
+    0,
+    "It can be an infection, an irritation or an allergy."
+   ],
+   [
+    1,
+    "So how do I know it isn’t an infection? Isn’t the treatment different?"
+   ],
+   [
+    0,
+    "It is. An infection often needs its own treatment. But you have no discharge, which is reassuring, so this looks more like an irritation."
+   ],
+   [
+    1,
+    "Can you give me something to take the redness away?"
+   ],
+   [
+    0,
+    "Yes. I’d suggest eye drops called Albalon A. They contain an antihistamine, which calms the itching, and a decongestant, which reduces the redness. Before I give you them, may I ask about your health?"
+   ],
+   [
+    1,
+    "Of course."
+   ],
+   [
+    0,
+    "Do you have any heart condition?"
+   ],
+   [
+    1,
+    "No, nothing like that."
+   ],
+   [
+    0,
+    "Good. I ask because people with a heart condition shouldn’t use these drops."
+   ],
+   [
+    1,
+    "I see. To be honest, I’m not sure that drops will be enough."
+   ],
+   [
+    0,
+    "It’s natural to wonder. Because there’s no discharge, the drops should clear the irritation before the wedding. Would you be willing to try them?"
+   ],
+   [
+    1,
+    "All right, I’ll give them a go. How long can I use them?"
+   ],
+   [
+    0,
+    "For no more than one week. If your eye isn’t better by then, you may need an anti-allergy eye drop, or to see a doctor."
+   ],
+   [
+    1,
+    "One week at most. Got it."
+   ],
+   [
+    0,
+    "Is there anything else you’d like to ask?"
+   ],
+   [
+    1,
+    "No, that’s everything. I feel calmer now."
+   ],
+   [
+    0,
+    "I’m glad. Come back if anything changes, and enjoy the wedding."
+   ]
+  ],
+  "say": [
+   "I can see why you’re anxious.",
+   "Before I give you them, may I ask about your health?",
+   "Would you be willing to try them?",
+   "For no more than one week."
+  ]
+ },
+ "more-9a1499e3dfb6-6": {
+  "turns": [
+   [
+    0,
+    "Hello, I’m the pharmacist. What can I do for you?"
+   ],
+   [
+    1,
+    "I need something to stop this cough. It’s driving me mad."
+   ],
+   [
+    0,
+    "I’m sorry, that sounds exhausting. How long have you had it?"
+   ],
+   [
+    1,
+    "I’ve had a cold for over a week, and now it’s gone to my chest. I’m bringing up lots of greeny-yellow stuff."
+   ],
+   [
+    0,
+    "I see. And how do you feel in yourself? Any temperature?"
+   ],
+   [
+    1,
+    "Yes, I’ve got a temperature, and I feel awful."
+   ],
+   [
+    0,
+    "What have you already tried?"
+   ],
+   [
+    1,
+    "Cough suppressants, antihistamines, even a humidifier. Nothing works. I just want a good strong cough mixture."
+   ],
+   [
+    0,
+    "You’ve clearly done your best with it. May I tell you what concerns me?"
+   ],
+   [
+    1,
+    "Go on."
+   ],
+   [
+    0,
+    "A cough for over a week, coloured phlegm and a temperature together suggest that a bacterial infection may have developed in your chest."
+   ],
+   [
+    1,
+    "But a cough mixture would stop the cough, wouldn’t it?"
+   ],
+   [
+    0,
+    "It might quieten it, but that’s the problem. Coughing is how your body clears the phlegm. If we stop it, the infection stays in your chest, and you could be ill for longer."
+   ],
+   [
+    1,
+    "Look, I’m really busy at the moment. I haven’t got time for anything else. Can’t you just sell me a bottle?"
+   ],
+   [
+    0,
+    "I do understand, and I know another appointment is the last thing you need. But I’d be letting you down if I sold you something that could make this last longer."
+   ],
+   [
+    1,
+    "So what am I supposed to do?"
+   ],
+   [
+    0,
+    "An infection like this can only be treated effectively with an antibiotic, and for that you need a prescription from a doctor."
+   ],
+   [
+    1,
+    "Isn’t there any other way?"
+   ],
+   [
+    0,
+    "I’m afraid not. The sooner you’re treated, the sooner you can get back to everything you need to do. Could you see your doctor today or tomorrow?"
+   ],
+   [
+    1,
+    "I suppose I could ring them this afternoon."
+   ],
+   [
+    0,
+    "That would be very sensible. Tell them how long you’ve had it, and about the temperature and the colour of the phlegm."
+   ],
+   [
+    1,
+    "Fine. I’ll go."
+   ],
+   [
+    0,
+    "Thank you. Bring the prescription here and I’ll get it ready for you. If you feel worse before then, please get medical help straight away."
+   ]
+  ],
+  "say": [
+   "What have you already tried?",
+   "May I tell you what concerns me?",
+   "I’d be letting you down if I sold you something that could make this last longer.",
+   "The sooner you’re treated, the sooner you can get back to everything you need to do."
+  ]
+ },
+ "more-9a1499e3dfb6-7": {
+  "turns": [
+   [
+    0,
+    "Hello, I’m the pharmacist. I have your prescription here for your blood pressure tablets. Do you have a few minutes to talk?"
+   ],
+   [
+    1,
+    "Yes, but I only need the same tablets again."
+   ],
+   [
+    0,
+    "Of course. I noticed that your last supply was nearly three months ago, and it was enough for one month. Could you tell me how you’ve been getting on with them?"
+   ],
+   [
+    1,
+    "Well, I haven’t been taking them all the time."
+   ],
+   [
+    0,
+    "Thank you for being honest. Lots of people find it difficult. What gets in the way?"
+   ],
+   [
+    1,
+    "They make me so tired. So if I’m going out, or I’ve got a lot to do, I leave out the morning one."
+   ],
+   [
+    0,
+    "That must be frustrating when you have a busy day. So most evenings you take one, but some mornings you don’t?"
+   ],
+   [
+    1,
+    "That’s right. And honestly, on the days I don’t take it, I feel great. Active and alert. So I don’t think I need them that often."
+   ],
+   [
+    0,
+    "I can see why it looks that way. The difficulty is that high blood pressure usually has no symptoms, so you can feel well while it’s still too high."
+   ],
+   [
+    1,
+    "Really? I’d have thought I’d notice."
+   ],
+   [
+    0,
+    "Most people don’t. The tablets only control your pressure if you take them regularly, one in the morning and one in the evening, every day."
+   ],
+   [
+    1,
+    "And if I don’t?"
+   ],
+   [
+    0,
+    "Over the years, the chance of a heart attack or a stroke goes up. I’m not saying this to frighten you. I’d just like you to have the full picture."
+   ],
+   [
+    1,
+    "I hear you, but I can’t be half asleep all day."
+   ],
+   [
+    0,
+    "No, and you shouldn’t have to be. If the tiredness makes it hard, you could ask your doctor to change it to something with fewer side effects."
+   ],
+   [
+    1,
+    "I didn’t know that was possible."
+   ],
+   [
+    0,
+    "It often is. Would you be willing to talk to your doctor this week?"
+   ],
+   [
+    1,
+    "Maybe. I don’t really like changing things."
+   ],
+   [
+    0,
+    "That’s understandable. Until you’ve seen them, could you take both tablets each day, as it says on the label?"
+   ],
+   [
+    1,
+    "I’ll try."
+   ],
+   [
+    0,
+    "That’s a good start. So, just to check, what’s the plan?"
+   ],
+   [
+    1,
+    "Morning and evening, every day, and I ask the doctor about something that doesn’t make me tired."
+   ],
+   [
+    0,
+    "Exactly. Please don’t stop them on your own, and come and see me if you have any trouble."
+   ]
+  ],
+  "say": [
+   "Could you tell me how you’ve been getting on with them?",
+   "What gets in the way?",
+   "High blood pressure usually has no symptoms, so you can feel well while it’s still too high.",
+   "I’d just like you to have the full picture."
+  ]
+ },
+ "more-9a1499e3dfb6-9": {
+  "turns": [
+   [
+    0,
+    "Hello, I’m the pharmacist. How can I help?"
+   ],
+   [
+    1,
+    "I’d like another bottle of this nasal spray, please. My nose is still blocked."
+   ],
+   [
+    0,
+    "I’m sorry to hear that. How long have you been using it?"
+   ],
+   [
+    1,
+    "About two weeks. I had a cold, and it was brilliant at first. Now it almost seems worse."
+   ],
+   [
+    0,
+    "That must be annoying. I think I know why it’s happening. May I explain?"
+   ],
+   [
+    1,
+    "Please do. Why has it stopped working?"
+   ],
+   [
+    0,
+    "These sprays are meant for just a few days. After that, they irritate the lining of your nose, and the small blood vessels inside it widen. That makes your nose feel blocked again."
+   ],
+   [
+    1,
+    "So the spray is blocking my nose?"
+   ],
+   [
+    0,
+    "In a way, yes. We call it rebound congestion. You use the spray because you’re blocked, and the spray keeps you blocked."
+   ],
+   [
+    1,
+    "But it gave me such good relief. Can’t I just have one more bottle?"
+   ],
+   [
+    0,
+    "I understand, because nobody likes a blocked nose. But the congestion will carry on for as long as you use it, so another bottle wouldn’t be the best thing for you."
+   ],
+   [
+    1,
+    "So what else is there?"
+   ],
+   [
+    0,
+    "What do you know about saline spray?"
+   ],
+   [
+    1,
+    "Isn’t that just salt water? I don’t see how that could help."
+   ],
+   [
+    0,
+    "It does sound too simple, doesn’t it? It takes the place of the decongestant, so it helps you to break the habit. It also gives the lining of your nose a chance to recover."
+   ],
+   [
+    1,
+    "Hmm. I’m not convinced."
+   ],
+   [
+    0,
+    "That’s fair. What makes you doubtful?"
+   ],
+   [
+    1,
+    "I just think I’ll be blocked up all night."
+   ],
+   [
+    0,
+    "It may take a little while to settle, and I’d rather be honest about that. But if you stay on the other spray, it won’t settle at all. Would you try the saline and see how you get on?"
+   ],
+   [
+    1,
+    "All right, I’ll try it. But what if it doesn’t work?"
+   ],
+   [
+    0,
+    "Then come back and see me. We can look at the other options, and that might mean getting further medical advice."
+   ],
+   [
+    1,
+    "OK. So I stop the old one and use this one."
+   ],
+   [
+    0,
+    "That’s it. Do you have any other questions?"
+   ],
+   [
+    1,
+    "No, that’s clear. Thank you."
+   ]
+  ],
+  "say": [
+   "May I explain?",
+   "What do you know about saline spray?",
+   "I’d rather be honest about that.",
+   "Then come back and see me."
+  ]
+ },
+ "more-9a1499e3dfb6-10": {
+  "turns": [
+   [
+    0,
+    "Hello, I’m the pharmacist. You look upset. What’s happened?"
+   ],
+   [
+    1,
+    "You gave me the wrong tablets! I came here for sleeping tablets, and you’ve given me something for depression."
+   ],
+   [
+    0,
+    "I’m sorry this has worried you. Let’s sit down over here, where it’s private, and look at it together. What made you think there was a mistake?"
+   ],
+   [
+    1,
+    "My daughter’s a nurse. She looked it up in her drug book today, and it says it’s an antidepressant. I’m not depressed!"
+   ],
+   [
+    0,
+    "I can see why that was a shock. I’d have felt the same way. May I explain what this medicine is and why—"
+   ],
+   [
+    1,
+    "You did it on purpose, didn’t you? You decided that I was depressed."
+   ],
+   [
+    0,
+    "Not at all, and I’m sorry it felt like that. Nobody has said you’re depressed. Your doctor prescribed this to help you sleep, and it’s the medicine I gave you."
+   ],
+   [
+    1,
+    "Then why is it in the book as an antidepressant?"
+   ],
+   [
+    0,
+    "Your daughter read it correctly. It does belong to that group. But one of its main effects is that it makes people sleepy, so doctors often prescribe it for sleeping difficulties."
+   ],
+   [
+    1,
+    "That sounds like an excuse to me."
+   ],
+   [
+    0,
+    "I understand that it’s hard to trust this just now. Would it help to see the prescription?"
+   ],
+   [
+    1,
+    "Yes, it would."
+   ],
+   [
+    0,
+    "Here it is. This is the name your doctor wrote, and this is the name on your box. They’re the same."
+   ],
+   [
+    1,
+    "Well, they do match. But I still don’t like it."
+   ],
+   [
+    0,
+    "That’s all right. What worries you most about taking it?"
+   ],
+   [
+    1,
+    "That people will think I’m depressed. And that I don’t need something like that."
+   ],
+   [
+    0,
+    "Thank you for telling me. Your information is private, and your doctor chose it for your sleep and for nothing else. You’ve taken it for two nights, haven’t you? How did you sleep?"
+   ],
+   [
+    1,
+    "Actually, very well. Better than I have for ages."
+   ],
+   [
+    0,
+    "I’m pleased to hear it. That’s just what your doctor was hoping for. How would you feel about carrying on with it?"
+   ],
+   [
+    1,
+    "I suppose so, if it’s really for sleep."
+   ],
+   [
+    0,
+    "It is. If you’re still unsure, please talk to your doctor, and your daughter is welcome to ring me. Is there anything else you’d like to know?"
+   ],
+   [
+    1,
+    "No. I’m sorry I shouted."
+   ],
+   [
+    0,
+    "There’s no need to apologise. You were right to ask."
+   ]
+  ],
+  "say": [
+   "What made you think there was a mistake?",
+   "Your daughter read it correctly.",
+   "Would it help to see the prescription?",
+   "You were right to ask."
+  ]
+ },
+ "more-9a1499e3dfb6-12": {
+  "turns": [
+   [
+    0,
+    "Hello, I’m the pharmacist. How can I help you today?"
+   ],
+   [
+    1,
+    "It’s a bit embarrassing, actually. It’s my feet."
+   ],
+   [
+    0,
+    "Please don’t be embarrassed. I talk about feet every day. Would you like to go somewhere more private?"
+   ],
+   [
+    1,
+    "No, here is fine. I’ve got itchy white patches between my toes. When I try to take the flaky skin off, it can bleed."
+   ],
+   [
+    0,
+    "That sounds sore. How long have you had it?"
+   ],
+   [
+    1,
+    "I only noticed it recently. I want you to know I’m a clean person. I don’t know why this has happened."
+   ],
+   [
+    0,
+    "I’m sure you are. From what you’ve described, it’s likely to be athlete’s foot. That’s a fungal infection of the skin, and it’s not always caused by poor hygiene. Plenty of people who wash every day get it."
+   ],
+   [
+    1,
+    "Oh, thank goodness. So how do I get rid of it?"
+   ],
+   [
+    0,
+    "With an antifungal medicine. It comes as a cream, a spray or a powder. Which would you find easiest?"
+   ],
+   [
+    1,
+    "A cream, I think."
+   ],
+   [
+    0,
+    "That’s fine. I’ll show you how to use it before you go."
+   ],
+   [
+    1,
+    "It gets so itchy that I pick the skin off. Is that OK?"
+   ],
+   [
+    0,
+    "I know it’s tempting, but please try not to. Scratching and picking can spread the infection, and it makes the skin bleed, as you’ve seen."
+   ],
+   [
+    1,
+    "I’ll try. Is there anything else I should do?"
+   ],
+   [
+    0,
+    "Yes, a few simple things. Dry your feet well, especially between the toes, and keep a separate towel just for your feet."
+   ],
+   [
+    1,
+    "A separate towel. All right."
+   ],
+   [
+    0,
+    "Wear clean cotton socks every day, and try not to keep your shoes on for long periods."
+   ],
+   [
+    1,
+    "Can I give it to my family?"
+   ],
+   [
+    0,
+    "It can spread, so don’t share towels, socks or shoes. And don’t walk barefoot in public showers or changing rooms. Does that sound manageable?"
+   ],
+   [
+    1,
+    "Yes, that’s all easy enough."
+   ],
+   [
+    0,
+    "Good. Just to be sure I’ve explained it well, what will you do at home?"
+   ],
+   [
+    1,
+    "Use the cream, dry between my toes, have my own towel, and no picking!"
+   ],
+   [
+    0,
+    "Perfect. If it isn’t getting better, come back and see me."
+   ]
+  ],
+  "say": [
+   "Please don’t be embarrassed.",
+   "It’s not always caused by poor hygiene.",
+   "I know it’s tempting, but please try not to.",
+   "Does that sound manageable?"
+  ]
+ },
+ "more-9a1499e3dfb6-13": {
+  "turns": [
+   [
+    0,
+    "Good morning, I’m the hospital pharmacist. I’ve come to talk about the medicine you’ll take home. How are you feeling?"
+   ],
+   [
+    1,
+    "Better, thank you. My leg was throbbing and so swollen. They said it was a blood clot, but I don’t really know what that is."
+   ],
+   [
+    0,
+    "Let me explain, and please stop me at any time. When you cut yourself, your blood makes a kind of seal to stop the bleeding. That’s a clot, and it’s useful."
+   ],
+   [
+    1,
+    "So why was mine a problem?"
+   ],
+   [
+    0,
+    "Because it formed inside a blood vessel in your leg. There, it can block the vessel and stop the blood flowing. That’s why your leg was painful and swollen."
+   ],
+   [
+    1,
+    "I see. I’ve never had one before. Will I get another one?"
+   ],
+   [
+    0,
+    "It’s natural to worry about that. The medicine I’m giving you is there to help prevent it. It’s called an anticoagulant."
+   ],
+   [
+    1,
+    "Anti-what? I don’t know that word."
+   ],
+   [
+    0,
+    "It’s a long word for a blood thinner. It makes your blood less likely to form clots. The one you’re taking is called warfarin."
+   ],
+   [
+    1,
+    "All right. How do I take it?"
+   ],
+   [
+    0,
+    "One brown tablet and one blue tablet together, twice a day, at the same times each day, with water. I’ll write that down for you as well."
+   ],
+   [
+    1,
+    "That seems like a lot of medicine. Does it have side effects?"
+   ],
+   [
+    0,
+    "I understand your concern. The main one is bleeding, because your blood takes longer to clot. So there are some warning signs that you need to know."
+   ],
+   [
+    1,
+    "What are they?"
+   ],
+   [
+    0,
+    "Blood in your urine, very bad bruising, or difficulty breathing. If you notice any of those, get medical help immediately. Don’t wait."
+   ],
+   [
+    1,
+    "Blood in my urine, bad bruises, trouble breathing. And if I forget a tablet?"
+   ],
+   [
+    0,
+    "Try not to miss any, because the effect can wear off within a day. If you do forget, take it as soon as you remember, but never take a double dose."
+   ],
+   [
+    1,
+    "No doubling up. I’ll remember that."
+   ],
+   [
+    0,
+    "How do you usually remember things like this at home?"
+   ],
+   [
+    1,
+    "I have my breakfast and dinner at the same time every day."
+   ],
+   [
+    0,
+    "Then taking them at those times could work very well. Could you tell me how you’ll take them, so I know I’ve been clear?"
+   ],
+   [
+    1,
+    "One brown and one blue, twice a day, with water. And I go for help if I see blood."
+   ],
+   [
+    0,
+    "That’s excellent. Is there anything else on your mind?"
+   ],
+   [
+    1,
+    "No, you’ve made it much clearer. Thank you."
+   ]
+  ],
+  "say": [
+   "Please stop me at any time.",
+   "It’s a long word for a blood thinner.",
+   "If you notice any of those, get medical help immediately.",
+   "Take it as soon as you remember, but never take a double dose."
+  ]
+ },
+ "more-9a1499e3dfb6-15": {
+  "turns": [
+   [
+    0,
+    "Hello, I’m the pharmacist. What can I do for you?"
+   ],
+   [
+    1,
+    "It’s this blister on my lip. It’s itchy and it’s full of fluid. Do you think it’s a cold sore? I’ve never had one."
+   ],
+   [
+    0,
+    "It does look irritated. When did it appear?"
+   ],
+   [
+    1,
+    "Two or three days ago. A few days ago it was tingling there, almost burning."
+   ],
+   [
+    0,
+    "Thank you, that’s very helpful. The tingling and then the blister mean that it’s likely to be a cold sore, as you thought."
+   ],
+   [
+    1,
+    "Oh no. Aren’t they really contagious?"
+   ],
+   [
+    0,
+    "They are, I’m afraid. You can pass it on from the moment you feel the tingling until it has completely healed."
+   ],
+   [
+    1,
+    "So I’ve been contagious for days?"
+   ],
+   [
+    0,
+    "Yes, but please don’t blame yourself. It’s very common, and you couldn’t have known. For now, avoid kissing anyone and don’t share cups or towels, and wash your hands if you touch it."
+   ],
+   [
+    1,
+    "I will. How long will it take to go?"
+   ],
+   [
+    0,
+    "It should start to heal within ten days. I can give you a cream to ease the pain in the meantime."
+   ],
+   [
+    1,
+    "That would be great. I’m worried about it leaving a mark."
+   ],
+   [
+    0,
+    "I’d also recommend a cold sore patch. It covers the skin while it heals and helps to avoid scarring."
+   ],
+   [
+    1,
+    "Good idea. I’ll take both. How can I stop it happening again?"
+   ],
+   [
+    0,
+    "They often come back when something sets them off. Tiredness, stress, strong sunlight, or another infection, such as a chest infection. Does any of that sound familiar?"
+   ],
+   [
+    1,
+    "I’ve been very stressed at work, and I’m not sleeping much."
+   ],
+   [
+    0,
+    "That could well be the reason. Getting more rest may help, and so may protecting your lips in strong sun."
+   ],
+   [
+    1,
+    "I’ll try. Should I see a doctor?"
+   ],
+   [
+    0,
+    "Not at the moment. But if it hasn’t started to heal within ten days, please speak to your GP."
+   ],
+   [
+    1,
+    "Ten days. OK."
+   ],
+   [
+    0,
+    "Is there anything else you’d like to ask?"
+   ],
+   [
+    1,
+    "No, I feel better about it now."
+   ],
+   [
+    0,
+    "Good. If you feel that tingling again, come in early."
+   ]
+  ],
+  "say": [
+   "When did it appear?",
+   "You can pass it on from the moment you feel the tingling until it has completely healed.",
+   "Does any of that sound familiar?",
+   "If it hasn’t started to heal within ten days, please speak to your GP."
+  ]
+ },
+ "more-9a1499e3dfb6-16": {
+  "turns": [
+   [
+    0,
+    "Good morning, I’m the hospital pharmacist. I’d like to talk about your diabetes tablets, if now is a good time."
+   ],
+   [
+    1,
+    "Yes, come in. I suppose I’m in trouble."
+   ],
+   [
+    0,
+    "Not at all. I’d just like to make things easier for you. How do you manage your tablets at home?"
+   ],
+   [
+    1,
+    "Most of the time I remember. I think. But some days I just forget. It happens to everybody."
+   ],
+   [
+    0,
+    "It really does. And when you realise you’ve forgotten one, what do you do?"
+   ],
+   [
+    1,
+    "I take two the next time, to make up for it. I know I need them. I don’t forget on purpose, you know."
+   ],
+   [
+    0,
+    "I can hear that it’s frustrating, and I know you’re trying to do the right thing. May I explain why both of those can cause problems?"
+   ],
+   [
+    1,
+    "Go on."
+   ],
+   [
+    0,
+    "When tablets are missed, your diabetes isn’t controlled, and that’s what brought you into hospital. If it carries on, you could have to come back with serious side effects."
+   ],
+   [
+    1,
+    "I don’t want that. But doesn’t a double dose fix it?"
+   ],
+   [
+    0,
+    "I’m afraid it can be dangerous. Two doses together can be an overdose. It can make you very sick, give you diarrhoea, drop your blood pressure, or even stop your heart."
+   ],
+   [
+    1,
+    "Goodness. I didn’t realise it could do all that."
+   ],
+   [
+    0,
+    "Most people don’t, so please don’t feel bad. From now on, never double up. Do you live with anyone who could remind you?"
+   ],
+   [
+    1,
+    "No, I’m on my own, and my family aren’t nearby. I like my independence, though."
+   ],
+   [
+    0,
+    "I’d like to help you keep it. What do you do at the same time every day?"
+   ],
+   [
+    1,
+    "I always make a cup of tea in the morning."
+   ],
+   [
+    0,
+    "Then you could keep your tablets next to the kettle. A pillbox with the days on it shows whether you’ve taken them, and you could set an alarm as well. Which of those would suit you?"
+   ],
+   [
+    1,
+    "The pillbox. And perhaps an alarm on my phone."
+   ],
+   [
+    0,
+    "Good choice. I could also ask for a nurse to visit you at home and help you with your medicines. How would you feel about that?"
+   ],
+   [
+    1,
+    "Would they take over?"
+   ],
+   [
+    0,
+    "No, you’d still be in charge. They’d be there to support you."
+   ],
+   [
+    1,
+    "Then yes, please. That would be nice."
+   ],
+   [
+    0,
+    "I’ll ask for the referral today. So, what will you do if you miss a tablet?"
+   ],
+   [
+    1,
+    "I won’t take two. I’ll look at the box, and ask if I’m not sure."
+   ],
+   [
+    0,
+    "That’s exactly right."
+   ]
+  ],
+  "say": [
+   "I’d just like to make things easier for you.",
+   "When you realise you’ve forgotten one, what do you do?",
+   "I’d like to help you keep it.",
+   "How would you feel about that?"
+  ]
+ },
+ "more-9a1499e3dfb6-18": {
+  "turns": [
+   [
+    0,
+    "Hello, I’m the hospital pharmacist. I hear your little girl is ready to go home. How is she doing?"
+   ],
+   [
+    1,
+    "Much better, thank you. She started the amoxicillin two days ago, and it seems to be working."
+   ],
+   [
+    0,
+    "That’s lovely to hear. It must have been frightening when her oxygen dropped."
+   ],
+   [
+    1,
+    "It was. I’m just glad we’re going home."
+   ],
+   [
+    0,
+    "I’m sure. I’d like to explain her antibiotic before you leave. She hasn’t finished the course yet, so you’ll need to complete it at home. Is that all right?"
+   ],
+   [
+    1,
+    "Yes, of course. How much do I give her, and how often?"
+   ],
+   [
+    0,
+    "It’s 5 ml, three times a day. I’ll give you a syringe, so it’s easy to measure. Would you like me to show you?"
+   ],
+   [
+    1,
+    "Yes, please. When should I give it?"
+   ],
+   [
+    0,
+    "Spread the doses through the day. The times are on the label, and we can go through them together so that they fit in with her day."
+   ],
+   [
+    1,
+    "That would help. Where do I keep it?"
+   ],
+   [
+    0,
+    "It must be kept in the fridge, and out of her reach."
+   ],
+   [
+    1,
+    "In the fridge. And what if I forget one?"
+   ],
+   [
+    0,
+    "Give it as soon as you remember. But don’t give her two doses together to catch up."
+   ],
+   [
+    1,
+    "Right. Can I stop early if she’s better in a day or two?"
+   ],
+   [
+    0,
+    "I’m glad you asked, because many parents wonder about that. Please don’t. She may look well while some of the bacteria are still there. If you stop too soon, the infection could come back."
+   ],
+   [
+    1,
+    "I wouldn’t want to go through that again."
+   ],
+   [
+    0,
+    "No, so it’s really important that she finishes the whole course, even if she’s running around."
+   ],
+   [
+    1,
+    "I understand. I’ll finish it."
+   ],
+   [
+    0,
+    "Thank you. I’ve told you a lot, so could you tell me how you’ll give it?"
+   ],
+   [
+    1,
+    "5 ml, three times a day, keep it in the fridge, no double doses, and finish the bottle as you’ve told me."
+   ],
+   [
+    0,
+    "Perfect. If she gets worse, or has any trouble breathing, get medical help straight away. Do you have any other questions?"
+   ],
+   [
+    1,
+    "No, that’s very clear."
+   ]
+  ],
+  "say": [
+   "It must have been frightening.",
+   "I’m glad you asked, because many parents wonder about that.",
+   "It’s really important that she finishes the whole course.",
+   "I’ve told you a lot, so could you tell me how you’ll give it?"
+  ]
+ },
+ "more-9a1499e3dfb6-19": {
+  "turns": [
+   [
+    0,
+    "Hello, I’m the pharmacist. How can I help?"
+   ],
+   [
+    1,
+    "I’ve got a small hard lump at the bottom of my big toe. It’s been there for a few months."
+   ],
+   [
+    0,
+    "I see. Does it hurt at all?"
+   ],
+   [
+    1,
+    "No, I often forget about it. But now it’s warmer I want to wear sandals, and I feel self-conscious."
+   ],
+   [
+    0,
+    "I can understand that. Has it changed, or have you noticed any others?"
+   ],
+   [
+    1,
+    "No, just the one. I’m hoping you’ve got a quick fix."
+   ],
+   [
+    0,
+    "Let me tell you what I think it is first. It looks like a verruca. Have you heard of that?"
+   ],
+   [
+    1,
+    "I’ve heard the word. What is it exactly?"
+   ],
+   [
+    0,
+    "It’s an infection caused by a virus. It makes the skin cells on your foot grow too much and get thicker, so you get a rough lump."
+   ],
+   [
+    1,
+    "An infection? How could I have picked that up?"
+   ],
+   [
+    0,
+    "It spreads quite quickly in wet places, so you most likely caught it at a swimming pool or in shared showers. Do you use either of those?"
+   ],
+   [
+    1,
+    "I go swimming every week. That must be it."
+   ],
+   [
+    0,
+    "It could well be. It’s very common, and it isn’t a sign that you’ve done anything wrong."
+   ],
+   [
+    1,
+    "OK. So what are my options? I need it gone quickly."
+   ],
+   [
+    0,
+    "I’d love to give you a quick fix, but I’m afraid there isn’t one. What I suggest is a cream with salicylic acid, and then covering it with duct tape."
+   ],
+   [
+    1,
+    "Duct tape? Really? And how long will that take?"
+   ],
+   [
+    0,
+    "It’s hard to say. It could be a few weeks, or a few months."
+   ],
+   [
+    1,
+    "Months? That’s ridiculous."
+   ],
+   [
+    0,
+    "I know it’s not what you were hoping to hear, and I’d rather tell you now than disappoint you later. The most important thing is to keep going, because people often stop too early."
+   ],
+   [
+    1,
+    "So if I keep doing it, it’ll go?"
+   ],
+   [
+    0,
+    "That gives you the best chance. Do you think you could make it part of your routine, perhaps before bed?"
+   ],
+   [
+    1,
+    "I suppose so. All right, I’ll do it."
+   ],
+   [
+    0,
+    "Great. I’ll show you how to put it on. Come back if it hurts or spreads, or if you’re not sure it’s working."
+   ]
+  ],
+  "say": [
+   "Let me tell you what I think it is first.",
+   "I’d love to give you a quick fix, but I’m afraid there isn’t one.",
+   "I’d rather tell you now than disappoint you later.",
+   "Do you think you could make it part of your routine?"
+  ]
+ }
+}
