@@ -34,7 +34,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: |
-          sudo apt-get update -q && sudo apt-get install -qy poppler-utils
+          sudo apt-get update -q && sudo apt-get install -qy poppler-utils tesseract-ocr
           python -m pip install -q --require-hashes -r scripts/requirements-telegram.txt
       - id: fetch
         env:

@@ -25,10 +25,13 @@ workflow does nothing.
 
 - Only the three groups named in `scripts/fetch-telegram-files.py`, and only their
   attachments: no message text, senders or other chats. It never writes to Telegram.
-- PDF, Word, PowerPoint and audio files from the last 14 days that are not published.
-- It only counts, and never downloads, files Telegram protects from saving, photos,
-  videos, voice notes and archives. Nobody is there to look at them before they
-  become public. Files that look personal, such as results or passports, are left out.
+- PDF, Word, PowerPoint, audio and photos from the last 14 days that are not published.
+- Photos are added without anyone looking first, as the owner asked on 31 December
+  2026. Each is read on GitHub before it is kept. One that looks personal (a result,
+  a passport) or has almost no readable text (a face, a meme, some handwriting) is
+  left out and only counted. This check is not perfect.
+- It never downloads files Telegram protects from saving, videos, voice notes and
+  archives. Documents that look personal are left out too.
 - The job that holds the login installs only the pinned Telegram library and cannot
   write to GitHub. A second job, without the login, runs
   `scripts/sync-study-library.py` on macOS, as the Mac does while the drive is away.

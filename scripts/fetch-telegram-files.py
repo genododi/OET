@@ -1,8 +1,9 @@
 """Fetch new study files from the owner's three OET Telegram groups, for .github/workflows/telegram.yml.
 
 Reads attachments only: never message text, senders or other chats, and never writes to Telegram. A file is left
-out, and only counted, when Telegram or the group protects it from saving, when it is a photo, a video, a voice
-note or an archive (those need a person to look first), or when it looks personal rather than study material.
+out, and only counted, when Telegram or the group protects it from saving, when it is a video, a voice note or an
+archive (those need a person to look first), when it looks personal rather than study material, or when it is a
+photo without readable text. The owner chose to have photos of study pages added without looking at each one.
 """
 import argparse
 import datetime
@@ -16,6 +17,8 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 GROUPS = ('OET beginners for all', 'OET study group for all', 'OET SPEAKING MASTER')
 FORMATS = {'.pdf', '.docx', '.doc', '.pptx', '.mp3', '.m4a', '.wav', '.ogg'}
+PHOTOS = {'.jpg', '.jpeg', '.png'}
+PHOTO_WORDS = 12  # a photographed study page has many more; a selfie, sticker or meme has fewer
 CATALOGS = ('src/data/desktopMaterials.generated.json', 'public/imported-resources/catalog.json')
 # The owner's Mac reviewed everything up to its last finished check, including files it keeps private.
 FIRST = datetime.datetime(2026, 12, 26, 15, 55, tzinfo=datetime.timezone.utc)
@@ -23,6 +26,8 @@ DAYS = 14
 LARGEST = 200 * 1024 ** 2
 PERSONAL_NAME = re.compile(r'passport|\bvisa\b|\bcv\b|resume|curriculum.?vitae|certificate|diploma|transcript of records|\bmy (?:result|score|letter)|score.?report|statement of results|invoice|receipt|payment|bank.?(?:statement|account)|salary|contract|\bid.?card|national.?id|boarding|ticket|registration form', re.I)
 PERSONAL_TEXT = re.compile(r'statement of results[\s\S]{0,1500}(?:date of birth|candidate number)\W{0,4}\d|passport (?:no|number)\W{0,4}\w*\d|date of birth\W{0,4}\d{1,2}\W\d{1,2}\W(?:19|20)\d\d[\s\S]{0,400}(?:nationality|e-?mail\W)|curriculum vitae|\biban\b', re.I)
+# A screenshot of someone's own result or papers. Photos carry no file name to judge by, so this is stricter.
+PERSONAL_PHOTO = re.compile(r'statement\s+of\s+results|test\s+report\s+form|your\s+(?:oet\s+)?results?\b|(?:my|congratulations)[\s\S]{0,60}\bresults?\b|passport|identity\s+card|national\s+id\b|\biban\b|candidate\s+(?:number|no)\W{0,4}\d|(?:listening|reading|writing|speaking)\W{0,6}[2-5]\d0\b[\s\S]{0,120}(?:listening|reading|writing|speaking)\W{0,6}[2-5]\d0\b', re.I)
 
 
 def plain(title):
@@ -49,32 +54,65 @@ def safe_name(name, limit=150):
     return stem.strip() + suffix
 
 
+def file_name(message):
+    """Telegram photos have no name of their own."""
+    if getattr(message, 'photo', None):
+        return f'photo_{message.date:%Y-%m-%d}_{message.id}.jpg'
+    return message.file.name or ''
+
+
 def why_left_out(message, group_protected=False):
     """None for a study document or recording, otherwise the reason it is only counted."""
     if group_protected or getattr(message, 'noforwards', False):
         return 'protected from saving'
-    if getattr(message, 'photo', None):
-        return 'photo'
     if getattr(message, 'voice', None) or getattr(message, 'video_note', None):
         return 'voice or video message'
     file = message.file
-    suffix = os.path.splitext(file.name or '')[1].lower()
+    name = file_name(message)
+    suffix = os.path.splitext(name)[1].lower()
     if getattr(message, 'video', None) or getattr(message, 'gif', None) or getattr(message, 'sticker', None):
         return 'video or sticker'
-    if suffix not in FORMATS:
+    if suffix not in FORMATS | PHOTOS:
         return 'other kind of file'
     if not file.size or file.size > LARGEST:
         return 'too large'
-    if PERSONAL_NAME.search(file.name):
+    if PERSONAL_NAME.search(name):
         return 'may be personal'
     return None
 
 
-def looks_personal(path):
-    if path.suffix.lower() != '.pdf':
+def photo_problem(text):
+    if PERSONAL_TEXT.search(text) or PERSONAL_PHOTO.search(text):
+        return 'may be personal'
+    answers = re.findall(r'(?<![A-Za-z0-9])(?:\d{1,2}\s*[-.:)]?\s*[A-D]|[A-D]\s*[-.:)]\s*\d{1,2})(?![A-Za-z0-9])', text)
+    if len(re.findall(r'[A-Za-z]{3,}', text)) < PHOTO_WORDS and len(answers) < 5:  # an answer key has few words
+        return 'photo without readable text'
+    return None
+
+
+def content_problem(path):
+    """Read a downloaded file and say why it must not be published, or None."""
+    suffix = path.suffix.lower()
+    if suffix == '.pdf':
+        result = subprocess.run(['pdftotext', '-l', '3', str(path), '-'], capture_output=True, timeout=60)
+        return 'may be personal' if PERSONAL_TEXT.search(result.stdout.decode(errors='replace')) else None
+    if suffix in PHOTOS:
+        try:
+            result = subprocess.run(['tesseract', str(path), 'stdout', '-l', 'eng', '--psm', '1'], capture_output=True, timeout=90, check=True)
+        except subprocess.SubprocessError:
+            return 'photo that could not be read'
+        return photo_problem(result.stdout.decode(errors='replace'))
+    return None
+
+
+def complete(path, message):
+    """Telegram states an exact size for files. For photos it can state another version's size, so check the picture's end."""
+    if not path.exists():
         return False
-    result = subprocess.run(['pdftotext', '-l', '3', str(path), '-'], capture_output=True, timeout=60)
-    return bool(PERSONAL_TEXT.search(result.stdout.decode(errors='replace')))
+    if getattr(message, 'photo', None):
+        data = path.read_bytes()
+        return data.startswith(b'\xff\xd8') and data.rstrip(b'\0').endswith(b'\xff\xd9')
+    return path.stat().st_size == message.file.size
 
 
 def published(root=ROOT):
@@ -96,7 +134,7 @@ async def collect(client, output, known, since, wanted=GROUPS):
             if reason:
                 left[reason] = left.get(reason, 0) + 1
                 continue
-            name = safe_name(message.file.name)
+            name = safe_name(file_name(message))
             if (name, message.file.size) in known or (message.file.name, message.file.size) in known:
                 continue
             folder = output / 'Telegram Inbox' / safe_name(chat.title) / message.date.strftime('%Y-%m-%d')
@@ -106,16 +144,21 @@ async def collect(client, output, known, since, wanted=GROUPS):
                 target = folder / f'{target.stem} ({message.id}){target.suffix}'
             partial = target.with_name('.' + target.name + '.partial')
             await client.download_media(message, file=str(partial))
-            if not partial.exists() or partial.stat().st_size != message.file.size:
+            if not complete(partial, message):
                 partial.unlink(missing_ok=True)
                 problems.append('A file did not download completely; the next check tries again')
                 continue
             partial.replace(target)
-            if looks_personal(target):
+            size = target.stat().st_size
+            if (name, size) in known:
                 target.unlink()
-                left['may be personal'] = left.get('may be personal', 0) + 1
                 continue
-            known.add((name, message.file.size))
+            reason = content_problem(target)
+            if reason:
+                target.unlink()
+                left[reason] = left.get(reason, 0) + 1
+                continue
+            known.add((name, size))
             saved += 1
     return saved, left, problems
 
