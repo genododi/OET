@@ -1,7 +1,0 @@
-#!/usr/bin/env python3
-import sys,json,subprocess
-a=sys.argv[1:];print('gh',*a[:4],file=sys.stderr)
-if a[:2]==['auth','token']:print('stand-in')
-elif a[:2]==['release','view']:print('1' if '--jq' in a else '{"isDraft":false}')
-elif a[0]=='api':print('[[]]' if '--paginate' in a else '{"id":1,"assets":[]}')
-elif a[:2]==['run','list']:print('[{"databaseId":1,"status":"completed","conclusion":"success"}]')

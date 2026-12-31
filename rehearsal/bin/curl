@@ -1,7 +1,0 @@
-#!/usr/bin/env python3
-import sys,json,os,hashlib
-u=next((x for x in sys.argv if x.startswith('https://')),'')
-if 'uploads.github.com/repos' in u:
-    f=next(x for x in sys.argv if x.startswith('@') and x!='@-')[1:];b=open(f,'rb').read();print(json.dumps({'size':len(b),'digest':'sha256:'+hashlib.sha256(b).hexdigest()}))
-elif 'genododi.github.io/OET/' in u:sys.stdout.buffer.write(open('public/'+u.split('/OET/')[1].split('?')[0],'rb').read())
-else:sys.exit(22)
