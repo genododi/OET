@@ -13,7 +13,7 @@ class Client:
         for title,messages,_ in self.chats:
             if title==chat.title:
                 for item in messages:yield item
-    async def download_media(self,item,file):self.fetched.append(item.file.name);Path(file).write_bytes(b'x'*getattr(item,'arrives',item.file.size))
+    async def download_media(self,item,file):self.fetched.append(item.file.name);Path(file).write_bytes(getattr(item,'data',None) or b'x'*getattr(item,'arrives',item.file.size))
 
 class TelegramFetchTests(unittest.TestCase):
     def collect(self,chats,known=(),wanted=('OET one',)):
@@ -30,13 +30,28 @@ class TelegramFetchTests(unittest.TestCase):
         self.assertEqual(fetched,[]);self.assertEqual(result[2],['OET one: not found in this Telegram account'])
     def test_two_groups_with_one_name_are_not_guessed(self):
         result,_,fetched=self.collect([('OET one',[message('a.pdf')],'group'),('OET One!',[message('b.pdf')],'group')]);self.assertEqual(fetched,[]);self.assertIn('more than one',result[2][0])
-    def test_protected_photos_and_personal_files_are_only_counted(self):
-        items=[message('x.docx',noforwards=True),message(None,photo=1),message('v.ogg',voice=1),message('clip.mp4',video=1),message('tool.exe'),message('Books.zip'),message('My passport.pdf'),message('big.pdf',size=M.LARGEST+1),message('Question bank.docx')]
+    def test_protected_and_personal_files_are_only_counted(self):
+        items=[message('x.docx',noforwards=True),message(None,photo=1,noforwards=True),message('v.ogg',voice=1),message('clip.mp4',video=1),message('tool.exe'),message('Books.zip'),message('My passport.pdf'),message('big.pdf',size=M.LARGEST+1),message('Question bank.docx')]
         result,files,_=self.collect([('OET one',items,'group')])
         self.assertEqual(result[0],1);self.assertEqual(sum(result[1].values()),8);self.assertTrue(files[0].endswith('Question bank.docx'))
         self.assertEqual(self.collect([('OET one',[message('x.docx')],'protected')])[2],[])
     def test_a_short_download_is_dropped_for_the_next_check(self):
         result,files,_=self.collect([('OET one',[message('a.docx',arrives=2)],'group')]);self.assertEqual((result[0],files),(0,[]));self.assertTrue(result[2])
+    def test_photos_are_named_read_and_kept_only_when_they_hold_study_text(self):
+        picture=b'\xff\xd8page\xff\xd9';read=[]
+        def problem(path):read.append(path.name);return 'photo without readable text' if path.name.endswith('_8.jpg') else None
+        real=M.content_problem;M.content_problem=problem;self.addCleanup(setattr,M,'content_problem',real)
+        items=[message(None,photo=1,id=7,data=picture,size=999),message(None,photo=1,id=8,data=picture),message(None,photo=1,id=9,data=picture[:-2])]
+        result,files,_=self.collect([('OET one',items,'group')])
+        self.assertEqual(files,['Telegram Inbox/OET one/2026-12-30/photo_2026-12-30_7.jpg'])
+        self.assertEqual(result[:2],(1,{'photo without readable text':1}));self.assertEqual(len(result[2]),1);self.assertEqual(len(read),2)
+        self.assertEqual(self.collect([('OET one',items[:1],'group')],{('photo_2026-12-30_7.jpg',len(picture))})[0][0],0)
+    def test_photo_text(self):
+        card='ROLEPLAYER CARD NO 2 NURSE Setting Community Clinic You are a 45 year old patient who has recently been diagnosed with asthma and feels worried'
+        self.assertIsNone(M.photo_problem(card))
+        self.assertIsNone(M.photo_problem('Reading test 5 Part B A-1 A-2 B-3 B-4 C-5 A-6 Part C A-7'))
+        self.assertEqual(M.photo_problem('Good morning everyone'),'photo without readable text')
+        for text in ('Statement of Results',card+' Your OET result is ready','Listening 380 Reading: 400 Writing 350 Speaking 370','Passport No A1234567'):self.assertEqual(M.photo_problem(text),'may be personal')
     def test_names_stay_inside_the_folder(self):
         for name in ('../../x.pdf','a/b.pdf','..','.hidden.pdf','n'*400+'.pdf'):
             safe=M.safe_name(name);self.assertNotIn('/',safe);self.assertFalse(safe.startswith('.'));self.assertLessEqual(len(safe.encode()),150)
