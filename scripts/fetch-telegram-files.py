@@ -18,7 +18,7 @@ GROUPS = ('OET beginners for all', 'OET study group for all', 'OET SPEAKING MAST
 FORMATS = {'.pdf', '.docx', '.doc', '.pptx', '.mp3', '.m4a', '.wav', '.ogg'}
 CATALOGS = ('src/data/desktopMaterials.generated.json', 'public/imported-resources/catalog.json')
 # The owner's Mac reviewed everything up to its last finished check, including files it keeps private.
-FIRST = datetime.datetime(2026, 12, 26, 15, 0, tzinfo=datetime.timezone.utc)
+FIRST = datetime.datetime(2026, 12, 26, 15, 55, tzinfo=datetime.timezone.utc)
 DAYS = 14
 LARGEST = 200 * 1024 ** 2
 PERSONAL_NAME = re.compile(r'passport|\bvisa\b|\bcv\b|resume|curriculum.?vitae|certificate|diploma|transcript of records|\bmy (?:result|score|letter)|score.?report|statement of results|invoice|receipt|payment|bank.?(?:statement|account)|salary|contract|\bid.?card|national.?id|boarding|ticket|registration form', re.I)
