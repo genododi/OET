@@ -1,0 +1,88 @@
+name: Daily Telegram study files
+
+# Checks the owner's three OET groups without their Mac or the GENODODI drive. See docs/telegram-daily-check.md.
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: telegram-study-files
+
+jobs:
+  # Only this job can see the Telegram login. It installs nothing but the pinned Telegram library.
+  fetch:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    outputs:
+      count: ${{ steps.fetch.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            src/data
+            public/imported-resources/catalog.json
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -qy poppler-utils
+          python -m pip install -q --require-hashes -r scripts/requirements-telegram.txt
+      - id: fetch
+        env:
+          TELEGRAM_LOGIN: ${{ secrets.TELEGRAM_LOGIN }}
+        run: |
+          if [ -z "$TELEGRAM_LOGIN" ]; then echo "Telegram is not connected yet. See docs/telegram-daily-check.md." | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          python scripts/fetch-telegram-files.py --output "$RUNNER_TEMP/new"
+      - if: steps.fetch.outputs.count > 0
+        run: tar -cf "$RUNNER_TEMP/new-study-files.tar" -C "$RUNNER_TEMP/new" .
+      - if: steps.fetch.outputs.count > 0
+        uses: actions/upload-artifact@v4
+        with:
+          name: new-study-files
+          path: ${{ runner.temp }}/new-study-files.tar
+          retention-days: 1
+
+  # The page reader needs macOS. This is the same update the Mac runs while the drive is away.
+  publish:
+    needs: fetch
+    if: needs.fetch.outputs.count > 0
+    runs-on: macos-15
+    timeout-minutes: 180
+    permissions:
+      contents: write
+      actions: write
+      checks: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: brew install --quiet poppler
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-study-files
+          path: ${{ runner.temp }}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/new" tmp
+          tar -xf "$RUNNER_TEMP/new-study-files.tar" -C "$RUNNER_TEMP/new"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python scripts/sync-study-library.py --new-files "$RUNNER_TEMP/new"

@@ -189,6 +189,7 @@ def main():
                 # The workflow remains responsible for publishing only verified web assets.
                 save(status='confirming-website',gitCommit=current)
                 def workflow_runs():return json.loads(run(['gh','run','list','--workflow','deploy.yml','--commit',current,'--limit','1','--json','databaseId,status,conclusion'],capture=True,timeout=60))
+                if os.environ.get('GITHUB_ACTIONS') and changed:run(['gh','workflow','run','deploy.yml','--ref','main'],timeout=60)  # a push made by a GitHub job starts no other job
                 runs=[]
                 for attempt in range(4):
                     runs=with_retries(workflow_runs)
